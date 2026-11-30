@@ -28907,5 +28907,87 @@
         "2026-10-19": 2.01
       }
     }
+  },
+  {
+    "slug": "times-prime-lite",
+    "name": "Times Prime Lite",
+    "website": "https://www.timesprime.com/",
+    "checked": "2026-11-30",
+    "hubble": {
+      "pct": 50.0,
+      "brand_name": "Times Prime Lite",
+      "in_store": false,
+      "works": [
+        "ONLINE"
+      ],
+      "cards": [
+        1499
+      ],
+      "min_amount": 1499,
+      "max_amount": 3999,
+      "typed": false,
+      "steps": [
+        "Visit https://www.timesprime.com/",
+        "Sign up or log in using your mobile number",
+        "Enter the Coupon Code while signing up and make the payment",
+        "Voila! Your Times Prime membership is successfully activated",
+        "Go to the “Offers” section to activate and start using your benefits."
+      ],
+      "terms": [
+        "The membership is valid for 6 months to 12 months depending on the pack, starting from the date of successful user activation.",
+        "Top Offers - 6 Months JioHotstar, 6 Months SonyLIV, 6 Months ZEE5, 6 Months Lionsgate, 6 Months 13+ OTTs via DishTV Watcho, 6 Months of Swiggy One,6 Months of MoneyControl, 6 Months Discovery+, 1 Month Curiosity Stream",
+        "The coupon code is applicable for one-time use per user only",
+        "The code must be redeemed within the validity period; expired codes will not be accepted.",
+        "Once activated, the membership and its benefits are non-transferable and cannot be cancelled or refunded."
+      ]
+    },
+    "sellers": [
+      {
+        "source": "buyhatke",
+        "label": "BuyHatke",
+        "pct": 22.74,
+        "upi_pct": 22.74,
+        "card_pct": null,
+        "url": "https://buyhatke.com/gift-cards/times-prime-lite-gift-card",
+        "online": true,
+        "offline": false,
+        "denominations": [
+          1490
+        ],
+        "typed": false,
+        "typed_min": null,
+        "typed_max": null,
+        "stack_limit": 1,
+        "value_cap": 1499.0,
+        "checked": "2026-11-05"
+      }
+    ],
+    "best": {
+      "source": "dealo",
+      "pct": 50.0
+    },
+    "online": true,
+    "offline": false,
+    "stack": "One voucher per order",
+    "steps": [
+      "Visit https://www.timesprime.com/",
+      "Sign up or log in using your mobile number",
+      "Enter the Coupon Code while signing up and make the payment",
+      "Voila! Your Times Prime membership is successfully activated"
+    ],
+    "restrictions": [],
+    "multiUse": false,
+    "canClub": null,
+    "kind": "subscription",
+    "noun": "membership",
+    "history": {
+      "dealo": {
+        "2026-11-30": 50.0
+      },
+      "buyhatke": {
+        "2026-08-20": 22.84,
+        "2026-11-05": 22.74
+      }
+    }
   }
 ]
