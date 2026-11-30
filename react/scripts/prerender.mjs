@@ -35,6 +35,7 @@ import {
   SITE_NAME,
   SITE_URL,
   brandsIndexMeta,
+  cardFacts,
   isSubscription,
   pct,
   planPrices,
@@ -193,6 +194,7 @@ function shopBody(shop) {
     '<h2>About this voucher</h2>',
     list([
       `Where to redeem? ${esc(whereToRedeemShop(shop))}`,
+      ...cardFacts(shop).map((f) => `${esc(f.q)} ${esc(f.a)}`),
       `How do I pay? ${shop.hubble ? 'From your bank app; the code arrives in seconds' : 'On the seller’s site, best rate from your bank app'}`,
       `Multi-use or single-use? ${esc(multi)}`,
       `Can it be clubbed with other offers? ${esc(club)}`,
