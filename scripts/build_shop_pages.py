@@ -165,6 +165,11 @@ SHOPS: list[tuple[str, str, str, list[str]]] = [
     ("zee5", "ZEE5", "zee5.com", []),
     ("amazon-prime", "Amazon Prime", "primevideo.com", []),
     ("swiggy-one", "Swiggy One", "swiggy.com", []),
+    # Added 30 Nov 2026: Times Prime sells three tiers at three different
+    # rates (Lite 50%, Power 46%, Privé 41%). A page holds one rate, so this
+    # page is the Lite tier, the biggest discount; the other two wait until
+    # the page can show a rate per plan.
+    ("times-prime-lite", "Times Prime Lite", "timesprime.com", ["Times Prime"]),
     # Added 23 Nov 2026 (second round): Search Console showed the searches
     # Dealo appears for are nearly all "<shop> gift card discount", and the
     # buyers came from shops with a big discount. So every recognisable shop
@@ -393,7 +398,7 @@ SHOPS: list[tuple[str, str, str, list[str]]] = [
 SUBSCRIPTIONS = {
     "sonyliv": "subscription", "zee5": "subscription", "amazon-prime": "membership", "swiggy-one": "membership",
     "hoichoi": "subscription", "gaana": "subscription", "lionsgate-play": "subscription", "livemint": "subscription",
-    "fitpass": "membership",
+    "fitpass": "membership", "times-prime-lite": "membership",
     "jiohotstar": "subscription", "epic-on": "subscription",
 }
 

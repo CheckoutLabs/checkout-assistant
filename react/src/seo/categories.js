@@ -331,6 +331,8 @@ export const CATEGORIES = [
       // added 24 Nov 2026 (a page for every well-known shop Dealo sells)
       "jiohotstar",
       "epic-on",
+      // added 30 Nov 2026
+      "times-prime-lite",
     ],
   },
   {
