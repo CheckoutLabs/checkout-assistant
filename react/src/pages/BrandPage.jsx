@@ -16,6 +16,7 @@ import {
   OTHERS_EXPLAINED,
   SELLER_NAME,
   SELLERS_EXPLAINED,
+  cardFacts,
   cardTerms,
   isSubscription,
   payExamples,
@@ -339,6 +340,9 @@ export default function BrandPage() {
       {!sub && <H2>About this voucher</H2>}
       <Box display={sub ? 'none' : 'block'} px="14px" borderRadius="14px" bg="surface2" border="1px solid" borderColor="border" mb="18px">
         <FactRow icon={<I.globe size={15} />} q="Where to redeem?" a={whereToRedeemShop(shop)} />
+        {cardFacts(shop).map((f) => (
+          <FactRow key={f.q} icon={<I.ticket size={15} />} q={f.q} a={f.a} />
+        ))}
         <FactRow icon={<I.pay size={15} />} q="How do I pay?" a={hubble ? 'From your bank app; the code arrives in seconds' : 'On the seller’s site, best rate from your bank app'} />
         <FactRow
           icon={<I.doc size={15} />}

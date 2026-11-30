@@ -276,8 +276,20 @@ export function quickAnswer(shop) {
     .join(' ');
 }
 
+// Search Console, 30 Nov 2026: on these two pages people type a "code" word
+// and the page showed up (Birkenstock at position 3.4) but got no clicks,
+// because the description never answered that word. For them the description
+// says plainly that there is no code and the gift card is the discount.
+// Only shops with this evidence belong here; do not add shops on a guess.
+const CODE_WORD = { playo: 'coupon code', birkenstock: 'discount code' };
+
 function shopDescription(shop, compare) {
   const rate = shownPct(shop);
+  const word = CODE_WORD[shop.slug];
+  if (word && rate) {
+    const text = `${shop.name} ${word}? There is none: the gift card is the discount, so ₹1,000 costs ${rupees(1000 * (1 - rate / 100))}. Sold by Dealo. Checked ${shortDate(shop.checked)}.`;
+    if (text.length <= 158) return text;
+  }
   const line = (cost) => `${shop.name} gift card (gift voucher): ${bestLine(shop)}${cost}. ${compare} Checked ${shortDate(shop.checked)}.`;
   const withCost = rate ? line(`, so a ₹1,000 card costs ${rupees(1000 * (1 - rate / 100))}`) : '';
   return withCost && withCost.length <= 158 ? withCost : line('');
@@ -441,6 +453,27 @@ export function validityOf(shop) {
   if (!m) return null;
   const n = Number(m[1]);
   return `${n} ${m[2].toLowerCase()}${n === 1 ? '' : 's'}`;
+}
+
+/** Facts only this shop's card has, read from Dealo's own card record: which
+ * values you can buy and how long it lasts. Two shops with the same rate and
+ * the same restrictions still differ here, so these rows are what makes a
+ * small shop's page its own. Nothing is guessed: a row appears only when the
+ * card record has the number. */
+export function cardFacts(shop) {
+  const h = shop.hubble;
+  if (!h || isSubscription(shop)) return [];
+  const rows = [];
+  if (h.typed && h.min_amount && h.max_amount) {
+    rows.push({ q: 'Which card values can I buy?', a: `Any amount from ${rupees(h.min_amount)} to ${rupees(h.max_amount)}.` });
+  } else if (h.cards?.length) {
+    rows.push({ q: 'Which card values can I buy?', a: `${h.cards.map(rupees).join(', ')}${h.max_amount ? `, up to ${rupees(h.max_amount)} in one order` : ''}.` });
+  } else if (h.min_amount && h.max_amount) {
+    rows.push({ q: 'Which card values can I buy?', a: `From ${rupees(h.min_amount)} to ${rupees(h.max_amount)}.` });
+  }
+  const validity = validityOf(shop);
+  if (validity) rows.push({ q: 'How long does it last?', a: `${validity}, as the card’s own terms say.` });
+  return rows;
 }
 
 export function shopFaqs(shop) {
