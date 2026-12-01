@@ -6,6 +6,7 @@ import { I } from '@/components/common/icons';
 import BuyFlow from '@/components/hubble/BuyFlow';
 import VoucherFacts from '@/components/hubble/VoucherFacts';
 import HowToRedeem from '@/components/hubble/HowToRedeem';
+import CardLimitNotice from '@/components/hubble/CardLimitNotice';
 import { hubbleApi } from '@/api/hubble.api';
 import { fmt } from '@/utils/format';
 import { outboundLink, soldEventProps, track } from '@/utils/analytics';
@@ -44,6 +45,10 @@ export function HubbleBrandCard({ brand, merchant, query, initialAmount = null, 
   const [problem, setProblem] = useState(null);
   const [attempt, setAttempt] = useState(0);
   const [buying, setBuying] = useState(false);
+  // The shop takes fewer cards on one bill than this amount needs: warn once
+  // per amount; 'over' = the shopper chose to buy them all anyway.
+  const [over, setOver] = useState(false);
+  const [seenFor, setSeenFor] = useState(null);
   const inRange = (a) => a >= brand.min_amount && (!brand.max_amount || a <= brand.max_amount);
   // 'Dealo Voucher Shown' once per card, not once per amount tried.
   const shown = useRef(false);
@@ -55,7 +60,7 @@ export function HubbleBrandCard({ brand, merchant, query, initialAmount = null, 
     if (!inRange(amount)) return undefined;
     const t = setTimeout(() => {
       hubbleApi
-        .offer(merchant, amount, brand.in_store)
+        .offer(merchant, amount, brand.in_store, null, null, over)
         .then((res) => {
           if (!live) return;
           if (!res.available) {
@@ -74,14 +79,16 @@ export function HubbleBrandCard({ brand, merchant, query, initialAmount = null, 
       clearTimeout(t);
     };
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [amount, merchant, attempt]);
+  }, [amount, merchant, attempt, over]);
 
   const pick = (a) => {
+    setOver(false);
     setTyped('');
     setAmount(a);
   };
   const onTyped = (value) => {
     const digits = value.replace(/\D/g, '').slice(0, 6);
+    setOver(false);
     setTyped(digits);
     if (digits) setAmount(Number(digits));
   };
@@ -256,7 +263,19 @@ export function HubbleBrandCard({ brand, merchant, query, initialAmount = null, 
       )}
 
       {buying && offer && (
-        <BuyFlow offer={offer} merchant={merchant} price={amount} placement="shop_card" bestPct={bestPct} src={src} onClose={() => setBuying(false)} />
+        <BuyFlow offer={offer} merchant={merchant} price={amount} overLimit={over} placement="shop_card" bestPct={bestPct} src={src} onClose={() => setBuying(false)} />
+      )}
+      {offer?.card_limit && !over && seenFor !== amount && (
+        <CardLimitNotice
+          brandName={brand.brand_name}
+          limit={offer.card_limit.limit}
+          wanted={offer.card_limit.wanted}
+          onKeep={() => setSeenFor(amount)}
+          onAnyway={() => {
+            setSeenFor(amount);
+            setOver(true);
+          }}
+        />
       )}
     </Card>
   );

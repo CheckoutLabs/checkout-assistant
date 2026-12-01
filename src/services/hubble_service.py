@@ -82,6 +82,29 @@ def _catalogue_path() -> Path:
     return _DATA / ("hubble_catalogue.json" if env == "production" else "hubble_catalogue.staging.json")
 
 
+@lru_cache(maxsize=1)
+def _reviewed() -> dict[str, dict]:
+    """The owner-reviewed sheet (data/hubble_reviewed.json, built from
+    ~/hubble-catalog-export, 1 Dec 2026), by Hubble voucher id: where the
+    voucher really works (Hubble's Online / In-store label is wrong for ~60
+    of 465: Tumi, AJIO...), how many cards one bill takes, and vouchers the
+    owner excluded. It wins over Hubble's label; the daily list refresh
+    changes nothing here."""
+    path = _DATA / "hubble_reviewed.json"
+    return json.loads(path.read_text()) if path.exists() else {}
+
+
+def _apply_review(brands: list[dict]) -> list[dict]:
+    out = []
+    for b in brands:
+        r = _reviewed().get(b["id"])
+        if not r:
+            out.append(b)
+        elif not r.get("excluded"):
+            out.append({**b, **{k: r[k] for k in ("works", "max_cards") if k in r}})
+    return out
+
+
 @lru_cache(maxsize=2)
 def _catalogue(path: Path) -> tuple[dict[str, list[dict]], dict[str, list[dict]]]:
     return _build_index(json.loads(path.read_text()))
@@ -96,8 +119,8 @@ _live: dict = {"brands": None, "index": None, "at": 0.0}
 
 def catalogue_brands() -> list[dict]:
     if _live["brands"] is not None:
-        return _live["brands"]
-    return json.loads(_catalogue_path().read_text())
+        return _apply_review(_live["brands"])
+    return _apply_review(json.loads(_catalogue_path().read_text()))
 
 
 def _index() -> tuple[dict[str, list[dict]], dict[str, list[dict]]]:
@@ -112,6 +135,7 @@ def _build_index(brands: list[dict]) -> tuple[dict[str, list[dict]], dict[str, l
     key: "Nykaa LUXE" must never answer for "Nykaa")."""
     exact: dict[str, list[dict]] = {}
     luxe: dict[str, list[dict]] = {}
+    brands = _apply_review(brands)
     for b in brands:
         exact.setdefault(normalize(b["name"]), []).append(b)
     for b in brands:
@@ -476,7 +500,7 @@ def _plain(text: str) -> str:
     return re.sub(r"\s{2,}", " ", html.unescape(_TAG.sub("", text or ""))).strip()
 
 
-def card_details(product: dict, brand_name: str, in_store: bool) -> dict:
+def card_details(product: dict, brand_name: str, in_store: bool, card_cap: int | None = None) -> dict:
     """What the Dealo voucher card shows besides the price, all from Hubble's
     own terms: an icon row of plain facts, the hand-picked things it can't
     pay for (data/hubble_card_notes.json; an item whose sentence Hubble no
@@ -498,11 +522,16 @@ def card_details(product: dict, brand_name: str, in_store: bool) -> dict:
     cant = [{k: i[k] for k in ("icon", "label")} for i in _notes().get(normalize(brand_name), [])
             if any(i["quote"] in t for t in terms)]
     per_bill = _per_bill_fact(terms, brand_name, in_store)
+    if card_cap:
+        # The owner-reviewed limit wins over what the terms' wording gave
+        # (or didn't): the row, the warning and the offer must all agree.
+        per_bill = ({"icon": "one", "title": "1 card", "sub": "per bill", "tone": "no"} if card_cap == 1
+                    else {"icon": "stack", "title": f"Up to {card_cap}", "sub": "per bill", "tone": "yes"})
     return {"facts": _facts(terms, modes, in_store, per_bill), "cant": cant[:3], "terms": terms,
             "steps": steps, "ways": usage}
 
 
-def _one_order(product: dict, amount: int, order_max: int) -> list[tuple[int, int]]:
+def _one_order(product: dict, amount: int, order_max: int, card_cap: int | None = None) -> list[tuple[int, int]]:
     """The vouchers one Hubble order can hold towards `amount`, never more
     than it: [(value, count), ...], empty if nothing fits.
 
@@ -523,6 +552,10 @@ def _one_order(product: dict, amount: int, order_max: int) -> list[tuple[int, in
         return [(one, 1)] if one >= int(rules.get("minAmount") or 1) else []
 
     max_cards = 1 if product.get("isOneVoucherOneDenominationOnly") else int(limits.get("maxNumberOfVouchersPerOrder") or 1)
+    # What the shop itself takes on one bill (owner-reviewed sheet): never
+    # sell more cards than it will accept; the rest is paid at the shop.
+    if card_cap:
+        max_cards = min(max_cards, card_cap)
     per_value = int(rules.get("maxNoOfVouchersPerDenomination") or max_cards)
     max_values = rules.get("maxNoOfDenominationsPerOrder")
     if (product.get("voucherProductProviderMetadata") or {}).get("onlySingleDenominationAllowed"):
@@ -544,7 +577,7 @@ def _one_order(product: dict, amount: int, order_max: int) -> list[tuple[int, in
     return parts
 
 
-def _orders(product: dict, price: float, pct: float) -> list[list[tuple[int, int]]] | None:
+def _orders(product: dict, price: float, pct: float, card_cap: int | None = None) -> list[list[tuple[int, int]]] | None:
     """Up to HUBBLE_MAX_ORDERS Hubble orders covering as much of `price` as
     the brand allows; the rest is paid at the shop as usual (Zepto ₹3,450 →
     ₹3,000 in cards + ₹450; AJIO ₹25,000 → one ₹10,000 voucher + ₹15,000).
@@ -562,7 +595,7 @@ def _orders(product: dict, price: float, pct: float) -> list[list[tuple[int, int
 
     orders, left = [], int(price)
     while True:
-        parts = _one_order(product, left, int(min(order_max, month_worth)))
+        parts = _one_order(product, left, int(min(order_max, month_worth)), card_cap)
         cards = sum(n for _, n in parts)
         if not parts or len(orders) == s.HUBBLE_MAX_ORDERS or cards > month_cards:
             break
@@ -574,7 +607,7 @@ def _orders(product: dict, price: float, pct: float) -> list[list[tuple[int, int
     return orders or None
 
 
-async def offer_for(merchant: str, price: float, in_store: bool = False, link: str | None = None) -> dict | None:
+async def offer_for(merchant: str, price: float, in_store: bool = False, link: str | None = None, over_limit: bool = False) -> dict | None:
     s = get_settings()
     if not s.HUBBLE_ENABLED or price <= 0:
         return None
@@ -585,9 +618,19 @@ async def offer_for(merchant: str, price: float, in_store: bool = False, link: s
     if not product or product.get("status") != "ACTIVE":
         return None
     pct = _discount_pct(product)
-    orders = _orders(product, price, pct) if pct > 0 else None
+    # Cards the shop takes on one bill. over_limit: the shopper saw the
+    # warning and chose to buy more anyway (to use on separate bills).
+    cap = None if over_limit else brand.get("max_cards")
+    orders = _orders(product, price, pct, cap) if pct > 0 else None
     if not orders:
         return None
+    card_limit = None
+    if cap:
+        # Would the shopper's amount have needed more cards than one bill takes?
+        free = _orders(product, price, pct)
+        wanted = sum(n for _, n in free[0]) if free else 0
+        if wanted > cap:
+            card_limit = {"limit": cap, "wanted": wanted}
     worths = [sum(a * c for a, c in parts) for parts in orders]
     voucher_total = sum(worths)
     you_save = round(voucher_total * pct / 100, 2)
@@ -606,10 +649,13 @@ async def offer_for(merchant: str, price: float, in_store: bool = False, link: s
         "you_pay": round(voucher_total - you_save, 2),
         "you_save": you_save,
         "rest_at_shop": max(0, int(price) - voucher_total),
+        # Set only when the amount needs more cards than the shop takes per
+        # bill: {limit, wanted}. The page warns, and may ask again with over_limit.
+        "card_limit": card_limit,
         "in_store": in_store,
         "add_voucher_url": brand.get("add_voucher_url"),
         "shop_url": shop_url(brand["id"]),
-        "card": card_details(product, brand["name"], in_store),
+        "card": card_details(product, brand["name"], in_store, None if over_limit else brand.get("max_cards")),
     }
 
 
@@ -847,7 +893,8 @@ async def brand_info(merchant: str | None = None, slug: str | None = None, in_st
         "max_amount": max_amount,
         "cards": [c for c in cards if not max_amount or c <= max_amount],
         "typed": not cards,
-        "card": card_details(product, brand["name"], brand is in_store and not online),
+        "max_cards": brand.get("max_cards"),
+        "card": card_details(product, brand["name"], brand is in_store and not online, brand.get("max_cards")),
     }
 
 
