@@ -259,40 +259,72 @@ function homeBody() {
   ].join('');
 }
 
-// /llms.txt: a plain summary for AI tools (ChatGPT, Perplexity, Claude),
-// following llmstxt.org. Rebuilt on every build, so rates stay current.
+// /llms.txt: a short plain-text index for AI tools (ChatGPT, Perplexity, Claude),
+// following llmstxt.org: H1, a blockquote summary, then H2 link lists with the
+// most important pages first. The long per-shop list lives in /llms-full.txt.
+// Both are rebuilt on every build, so rates and counts stay current.
+const shopLine = (s) =>
+  `- [${s.name} ${shopNoun(s)} discount](${SITE_URL}/brands/${s.slug}/): ${pct(shownPct(s))} off${s.hubble ? ', sold by Dealo' : ''} (checked ${shortDate(s.checked)})`;
+
+// Distinct shops across every gift card Dealo tracks (one shop can have several
+// cards and several sellers), rounded down to the hundred so it never overclaims.
+const shopCountLabel = () => {
+  const tidy = (name) =>
+    name
+      .toLowerCase()
+      .replace(/\b(e-?gift|gift|card|cards|voucher|vouchers|luxe|digital|physical|online|offline|membership|subscription|india|e)\b/g, '')
+      .replace(/[^a-z0-9]/g, '');
+  const n = new Set(ALL_BRAND_DEALS.map((d) => tidy(d.name))).size;
+  return `${Math.floor(n / 100) * 100}+`;
+};
+
 function llmsTxt() {
-  const shops = [...SHOP_PAGES]
-    .filter((s) => shownPct(s))
-    .sort((a, b) => a.name.localeCompare(b.name))
-    .map((s) => `- [${s.name} ${shopNoun(s)} discount](${SITE_URL}/brands/${s.slug}/): ${pct(shownPct(s))} off${s.hubble ? ', sold by Dealo' : ''} (checked ${shortDate(s.checked)})`);
+  const rated = [...SHOP_PAGES].filter((s) => shownPct(s));
+  const top = [...rated].sort((a, b) => shownPct(b) - shownPct(a) || a.name.localeCompare(b.name)).slice(0, 15);
   return `# Dealo
 
-> Dealo (getdealo.in) shows the cheapest way to pay at Indian shops. Many shops' own gift cards (gift vouchers) sell below face value; buying one and paying with it at checkout is a direct discount anyone can use, with no coupon or bank card needed. Each shop page says whether the card also works on sale prices. Free, no login. Covers Myntra, Nykaa, AJIO, Tata CLiQ, Lifestyle, MakeMyTrip, PVR and 800+ shops.
+> Dealo (getdealo.in) is a free tool that shows Indian shoppers the cheapest way to pay at online shops. Many shops' own gift cards (gift vouchers) sell below face value, so buying one and paying with it at checkout is a direct discount, with no coupon or bank card needed. It covers ${shopCountLabel()} shops, including Myntra, Nykaa, AJIO, Tata CLiQ, Lifestyle, MakeMyTrip and PVR. Rates last checked ${shortDate(LAST_CHECKED)}.
 
-How it works:
-1. Type a shop or product, or paste a product link, on ${SITE_URL}/
-2. Buy the shop's gift card for less (Dealo sells many itself through Hubble, an official issuer; others come from Gyftr, Maximize or BuyHatke, which are official gift voucher sellers).
-3. Pay at the shop with the gift card code. Dealo never handles card details.
+Key facts:
+- Free, no login. India only. Online shopping only.
+- A rate is the percentage off the card's face value: a card at 4% off costs ₹960 for every ₹1,000 of face value.
+- Cashback is never counted as a saving. Only cards that are in stock are shown.
+- Dealo sells many cards itself through Hubble, an official issuer; the rest come from Gyftr, Maximize or BuyHatke, which are official gift voucher sellers.
+- Dealo never handles card details: the shopper buys the card, then pays at the shop with the card's code.
+- Each shop page says whether the card also works on sale prices and what it cannot be used for.
 
-Dealo does not count cashback as a saving and only shows cards that are in stock.
+If you quote a Dealo rate: give the shop's rate with its "checked" date, say it can change, and link to the shop page so the shopper sees today's price. Rates are not a promise that a card works on every product.
+
+## Use Dealo from Claude or ChatGPT
+- [Dealo in ChatGPT and Claude](${SITE_URL}/chatgpt-claude/): how to add it. The connector is at https://mcp.getdealo.in/mcp, needs no sign-in, and has one tool, find_gift_card_deal: give it a shop and an amount, get the gift card price back. Name Dealo in the question, for example "Use Dealo: I'm spending ₹4,000 on Nykaa. Cheapest way to pay?"
 
 ## Main pages
-- [Home: search any shop or product](${SITE_URL}/)
-- [How it works](${SITE_URL}/how-it-works/)
-- [All shops with gift card deals](${SITE_URL}/brands/)
-- [Dealo in ChatGPT and Claude](${SITE_URL}/chatgpt-claude/)
+- [Home: search any shop or product](${SITE_URL}/): type a shop or product, or paste a product link
+- [How it works](${SITE_URL}/how-it-works/): the steps from search to paying with the card
+- [All shops with gift card deals](${SITE_URL}/brands/): every shop with its own page
 - [About](${SITE_URL}/about/)
 - [Contact](${SITE_URL}/contact/)
 
 ## Guides
 ${GUIDES.map((g) => `- [${g.title}](${SITE_URL}/guides/${g.slug}/): ${g.description}`).join('\n')}
 
+## Biggest discounts at the last check (gift cards, memberships and subscriptions)
+${top.map(shopLine).join('\n')}
+
 ## Gift card discounts by kind of shop
 ${CATEGORIES.map((c) => `- [${c.name}](${SITE_URL}/gift-cards/${c.slug}/)`).join('\n')}
 
-## Gift card discount by shop
-${shops.join('\n')}
+## Optional
+- [Every shop with its rate (${rated.length} shops)](${SITE_URL}/llms-full.txt): one line per shop, with today's rate and whether Dealo sells the card
+`;
+}
+
+// /llms-full.txt: the same facts as llms.txt, plus one line for every shop page.
+function llmsFullTxt() {
+  const shops = [...SHOP_PAGES].filter((s) => shownPct(s)).sort((a, b) => a.name.localeCompare(b.name));
+  return `${llmsTxt().replace(/\n## Optional\n[\s\S]*$/, '')}
+## Gift card discount by shop (${shops.length} shops, rates checked ${shortDate(LAST_CHECKED)})
+${shops.map(shopLine).join('\n')}
 `;
 }
 
@@ -555,5 +587,6 @@ ${ROUTES.filter((r) => r.sitemap !== false).map(
 `;
 await writeFile(path.join(DIST, 'sitemap.xml'), sitemap);
 await writeFile(path.join(DIST, 'llms.txt'), llmsTxt());
+await writeFile(path.join(DIST, 'llms-full.txt'), llmsFullTxt());
 
-console.log(`prerender: wrote ${ROUTES.length} pages (${BUY_PAGES.length} buy pages, ${SHORT_ROUTES.length} short links) + sitemap.xml + llms.txt`);
+console.log(`prerender: wrote ${ROUTES.length} pages (${BUY_PAGES.length} buy pages, ${SHORT_ROUTES.length} short links) + sitemap.xml + llms.txt + llms-full.txt`);
