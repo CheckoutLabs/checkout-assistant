@@ -3821,7 +3821,8 @@
   "name": "Tumi-Luxe Brand Card",
   "brand_key": "tumi",
   "works": [
-   "OFFLINE"
+   "OFFLINE",
+   "ONLINE"
   ],
   "add_voucher_url": null
  },
