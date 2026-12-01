@@ -7,6 +7,7 @@ import BuyFlow from '@/components/hubble/BuyFlow';
 import VoucherFacts from '@/components/hubble/VoucherFacts';
 import HowToRedeem from '@/components/hubble/HowToRedeem';
 import CardLimitNotice from '@/components/hubble/CardLimitNotice';
+import BrandLogo from '@/components/hubble/BrandLogo';
 import { hubbleApi } from '@/api/hubble.api';
 import { fmt } from '@/utils/format';
 import { outboundLink, soldEventProps, track } from '@/utils/analytics';
@@ -105,9 +106,7 @@ export function HubbleBrandCard({ brand, merchant, query, initialAmount = null, 
   return (
     <Card p="22px 20px">
       <Flex align="center" gap="14px" mb="18px">
-        <Flex w="44px" h="44px" flex="0 0 auto" borderRadius="12px" bg="amberSoft" color="amber" align="center" justify="center">
-          <I.ticket size={22} />
-        </Flex>
+        <BrandLogo src={brand.logo} name={brand.brand_name} />
         <Box minW={0}>
           <Text fontSize="16px" fontWeight={800} color="text" noOfLines={1}>
             {brand.brand_name} Gift Voucher

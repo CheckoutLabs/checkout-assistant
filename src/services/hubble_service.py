@@ -101,7 +101,7 @@ def _apply_review(brands: list[dict]) -> list[dict]:
         if not r:
             out.append(b)
         elif not r.get("excluded"):
-            out.append({**b, **{k: r[k] for k in ("works", "max_cards") if k in r}})
+            out.append({**b, **{k: r[k] for k in ("works", "max_cards", "logo") if k in r}})
     return out
 
 
@@ -637,6 +637,7 @@ async def offer_for(merchant: str, price: float, in_store: bool = False, link: s
     return {
         "brand_id": brand["id"],
         "brand_name": brand["name"],
+        "logo": brand.get("logo"),
         # The first (usually only) order; store_url() opens this one.
         "denominations": [{"amount": a, "count": c} for a, c in orders[0]],
         "orders": [
@@ -886,6 +887,7 @@ async def brand_info(merchant: str | None = None, slug: str | None = None, in_st
     return {
         "brand_id": brand["id"],
         "brand_name": brand["name"],
+        "logo": brand.get("logo"),
         "discount_pct": pct,
         "works": brand["works"],
         "in_store": brand is in_store and not online,

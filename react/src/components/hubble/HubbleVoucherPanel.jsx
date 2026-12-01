@@ -4,6 +4,7 @@ import { I } from '@/components/common/icons';
 import { fmt } from '@/utils/format';
 
 import VoucherFacts from './VoucherFacts';
+import BrandLogo from '@/components/hubble/BrandLogo';
 
 /**
  * The voucher step when Dealo can sell the voucher itself (through Hubble):
@@ -30,9 +31,12 @@ export default function HubbleVoucherPanel({ offer, onBuy }) {
         justifyContent="space-between"
       >
         <Flex justify="space-between" align="center">
-          <Text fontWeight={700} fontSize="15px" opacity={0.92}>
-            {offer.brand_name} Gift Voucher
-          </Text>
+          <Flex align="center" gap="10px" minW={0}>
+            <BrandLogo src={offer.logo} name={offer.brand_name} size={32} radius="9px" onDark />
+            <Text fontWeight={700} fontSize="15px" opacity={0.92} noOfLines={1}>
+              {offer.brand_name} Gift Voucher
+            </Text>
+          </Flex>
           <Text as="span" fontFamily="mono" fontWeight={700} fontSize="13px" bg="brass" color="white" borderRadius="pill" px="10px" py="4px">
             {offer.discount_pct}% off
           </Text>
