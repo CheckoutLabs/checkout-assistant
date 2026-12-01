@@ -500,7 +500,7 @@ def _plain(text: str) -> str:
     return re.sub(r"\s{2,}", " ", html.unescape(_TAG.sub("", text or ""))).strip()
 
 
-def card_details(product: dict, brand_name: str, in_store: bool) -> dict:
+def card_details(product: dict, brand_name: str, in_store: bool, card_cap: int | None = None) -> dict:
     """What the Dealo voucher card shows besides the price, all from Hubble's
     own terms: an icon row of plain facts, the hand-picked things it can't
     pay for (data/hubble_card_notes.json; an item whose sentence Hubble no
@@ -522,6 +522,11 @@ def card_details(product: dict, brand_name: str, in_store: bool) -> dict:
     cant = [{k: i[k] for k in ("icon", "label")} for i in _notes().get(normalize(brand_name), [])
             if any(i["quote"] in t for t in terms)]
     per_bill = _per_bill_fact(terms, brand_name, in_store)
+    if card_cap:
+        # The owner-reviewed limit wins over what the terms' wording gave
+        # (or didn't): the row, the warning and the offer must all agree.
+        per_bill = ({"icon": "one", "title": "1 card", "sub": "per bill", "tone": "no"} if card_cap == 1
+                    else {"icon": "stack", "title": f"Up to {card_cap}", "sub": "per bill", "tone": "yes"})
     return {"facts": _facts(terms, modes, in_store, per_bill), "cant": cant[:3], "terms": terms,
             "steps": steps, "ways": usage}
 
@@ -650,7 +655,7 @@ async def offer_for(merchant: str, price: float, in_store: bool = False, link: s
         "in_store": in_store,
         "add_voucher_url": brand.get("add_voucher_url"),
         "shop_url": shop_url(brand["id"]),
-        "card": card_details(product, brand["name"], in_store),
+        "card": card_details(product, brand["name"], in_store, None if over_limit else brand.get("max_cards")),
     }
 
 
@@ -889,7 +894,7 @@ async def brand_info(merchant: str | None = None, slug: str | None = None, in_st
         "cards": [c for c in cards if not max_amount or c <= max_amount],
         "typed": not cards,
         "max_cards": brand.get("max_cards"),
-        "card": card_details(product, brand["name"], brand is in_store and not online),
+        "card": card_details(product, brand["name"], brand is in_store and not online, brand.get("max_cards")),
     }
 
 
