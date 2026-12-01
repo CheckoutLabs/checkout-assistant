@@ -3,8 +3,10 @@ import { apiClient } from './client';
 
 export const hubbleApi = {
   /** GET /hubble/offer -> { available, offer } */
-  offer: async (merchant, price, inStore = false, bestPct = null, link = null) => {
+  offer: async (merchant, price, inStore = false, bestPct = null, link = null, overLimit = false) => {
     const params = { merchant, price: Math.round(price), in_store: inStore };
+    // The shopper saw the one-bill card limit and chose to buy more anyway.
+    if (overLimit) params.over_limit = true;
     if (bestPct != null) params.best_pct = bestPct;
     // The result's store link: its website finds the shop when Google's shop
     // name doesn't ("Decathlon Sports India" -> decathlon.in -> Decathlon).

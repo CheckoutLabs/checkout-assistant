@@ -132,8 +132,9 @@ async def offer(
     in_store: bool = False,
     best_pct: float | None = Query(default=None, description="today's best voucher rate for this shop, if any"),
     link: str | None = Query(default=None, description="the result's buy link; its website finds the shop when the name doesn't"),
+    over_limit: bool = Query(default=False, description="buy more cards than the shop takes on one bill (the shopper saw the warning)"),
 ) -> dict:
-    found = await hubble_service.offer_for(merchant, price, in_store, link)
+    found = await hubble_service.offer_for(merchant, price, in_store, link, over_limit)
     if found and not hubble_service.worth_showing(found["discount_pct"], best_pct):
         found = None
     return {"available": bool(found), "offer": found}
@@ -166,6 +167,8 @@ class SessionRequest(BaseModel):
     in_store: bool = False
     # The result's buy link, so the shop is found the same way /offer found it.
     link: str | None = None
+    # The shopper chose to buy more cards than one bill takes (after the warning).
+    over_limit: bool = False
     # Analytics only (see _attribution): the visitor's anonymous Mixpanel id
     # when they agreed to cookies, and the buy link's src / page placement.
     dealo_id: str | None = None
@@ -192,7 +195,7 @@ def _visit_source(body) -> dict:
 
 @router.post("/session")
 async def session(body: SessionRequest) -> dict:
-    found = await hubble_service.offer_for(body.merchant, body.price, body.in_store, body.link)
+    found = await hubble_service.offer_for(body.merchant, body.price, body.in_store, body.link, body.over_limit)
     if not found:
         raise HTTPException(404, "Hubble doesn't sell this voucher")
     try:

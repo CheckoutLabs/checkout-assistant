@@ -1,0 +1,2362 @@
+{
+ "01GMAVS2CHXR0XP1BZSTA9A44K": {
+  "name": "Amazon shopping",
+  "works": [
+   "ONLINE"
+  ]
+ },
+ "01GMAW2QBCBF1A41G1P2XQ4ZGE": {
+  "name": "Nykaa",
+  "works": [
+   "OFFLINE",
+   "ONLINE"
+  ]
+ },
+ "01GMAW2QBCBF1A41G1P3XQ5ZGE": {
+  "max_cards": 1,
+  "name": "Nykaa Man"
+ },
+ "01GMAW2QBCBF1A41G1P4XQ61GE": {
+  "name": "Nykaa Fashion",
+  "works": [
+   "OFFLINE",
+   "ONLINE"
+  ]
+ },
+ "01GMAW7305MKR542CD4D218D0M": {
+  "name": "Uber.",
+  "works": [
+   "ONLINE"
+  ]
+ },
+ "01GMAW822RPDJ5C50XK24QC2C4": {
+  "name": "Zomato Fixed",
+  "works": [
+   "ONLINE"
+  ]
+ },
+ "01GMAW9HTBB70C8WQQTHW6R8SR": {
+  "name": "Myntra",
+  "works": [
+   "ONLINE"
+  ]
+ },
+ "01GMAWCAYTZS0D81H82AGJW7Y2": {
+  "max_cards": 3,
+  "name": "Decathlon"
+ },
+ "01GMAWDQS384CX0GAEPN01V3QE": {
+  "name": "PVR",
+  "works": [
+   "OFFLINE",
+   "ONLINE"
+  ]
+ },
+ "01GMMNJECTDZAG2YS61K58HVG8": {
+  "name": "Flipkart",
+  "works": [
+   "ONLINE"
+  ]
+ },
+ "01GMMNSW8N40837GEZWKD1VY4G": {
+  "name": "Westside",
+  "works": [
+   "OFFLINE"
+  ]
+ },
+ "01GMMNW4PS7VCAYPJY1Z1HKTS6": {
+  "max_cards": 3,
+  "name": "Yatra"
+ },
+ "01GMMNY2PGJVHCSFRSCX3R6G8C": {
+  "max_cards": 5,
+  "name": "Croma"
+ },
+ "01GMMNZ4SYXVMCEMXG04KK2454": {
+  "name": "The Body Shop",
+  "works": [
+   "OFFLINE",
+   "ONLINE"
+  ]
+ },
+ "01GMMP0C5Y6AFHSQ6AR897CDNG": {
+  "name": "Titan Eye+",
+  "works": [
+   "OFFLINE"
+  ]
+ },
+ "01GMMP2VYWVK9GC9XK790Q5Y7X": {
+  "name": "Blue Tokai",
+  "works": [
+   "OFFLINE",
+   "ONLINE"
+  ]
+ },
+ "01GMMP3TMSYCPN3FYWHHM6XFJC": {
+  "max_cards": 5,
+  "name": "Urban Ladder"
+ },
+ "01GN6PPGBAV5MR36TV4KSMZSTY": {
+  "name": "Tata Cliq",
+  "works": [
+   "ONLINE"
+  ]
+ },
+ "01GN6QENQPA50CP3DJ5Y0J4KWB": {
+  "name": "BigBasket",
+  "works": [
+   "ONLINE"
+  ]
+ },
+ "01GN6QQJFZ244GN6XWE3TY82EC": {
+  "name": "Starbucks",
+  "works": [
+   "OFFLINE"
+  ]
+ },
+ "01GN6RVQDM8PR9V459Y9TBY2AT": {
+  "name": "BookMyShow",
+  "works": [
+   "ONLINE"
+  ]
+ },
+ "01GQJE15M8P9YDHNJCJ1VQYPGT": {
+  "name": "Third Wave Coffee",
+  "works": [
+   "OFFLINE"
+  ]
+ },
+ "01GQJEA6K30DK27H1PKA77WFYT": {
+  "name": "Pepperfry",
+  "works": [
+   "ONLINE"
+  ]
+ },
+ "01GTXQKWM3ZQNFH0TGXK8GKNHQ": {
+  "max_cards": 3,
+  "name": "MakeMyTrip",
+  "works": [
+   "OFFLINE",
+   "ONLINE"
+  ]
+ },
+ "01GTXR3DGXS21JY869HVC64096": {
+  "max_cards": 4,
+  "name": "AJIO",
+  "works": [
+   "ONLINE"
+  ]
+ },
+ "01GXT8RXXMPKJQ744VSV4KJTGC": {
+  "name": "Health & Glow",
+  "works": [
+   "OFFLINE"
+  ]
+ },
+ "01GXT9EEPJ4W78J12WBPXXA5Z2": {
+  "max_cards": 3,
+  "name": "EaseMyTrip"
+ },
+ "01GXTA1DK09MWEHKRHT5K53CYF": {
+  "name": "Forever New",
+  "works": [
+   "OFFLINE",
+   "ONLINE"
+  ]
+ },
+ "01GYW7GQHCRCCRCH6YT9ZDVXQH": {
+  "name": "Amazon Fresh",
+  "works": [
+   "ONLINE"
+  ]
+ },
+ "01H1VVFFAQ52F3E3SGEXEMNC84": {
+  "name": "Blinkit",
+  "works": [
+   "ONLINE"
+  ]
+ },
+ "01H1XKY26N13898TV295GC8ZWB": {
+  "name": "Reliance Digital",
+  "works": [
+   "OFFLINE"
+  ]
+ },
+ "01H1XM2QR9NYBND33HF0FFHHKX": {
+  "name": "Reliance Jewels",
+  "works": [
+   "OFFLINE"
+  ]
+ },
+ "01H25GVXC5G0X2PAAMQP6QMEWK": {
+  "max_cards": 5,
+  "name": "Birkenstock"
+ },
+ "01H25HGERX6CAXY6Q0BP1SJHJJ": {
+  "name": "Cleartrip",
+  "works": [
+   "ONLINE"
+  ]
+ },
+ "01H25ZHW0YWW58E18Z4SZDV06P": {
+  "name": "Kalyan Jewellers",
+  "works": [
+   "OFFLINE"
+  ]
+ },
+ "01H26096X3MES3V42TVPFB6JHA": {
+  "name": "Lifestyle",
+  "works": [
+   "ONLINE"
+  ]
+ },
+ "01H260T8SKJMRQCTCGTEYJ3AF9": {
+  "max_cards": 1,
+  "name": "Max Fashion",
+  "works": [
+   "ONLINE"
+  ]
+ },
+ "01H2E9A0P9Q702ER5BHWNAYVNW": {
+  "name": "Reliance Smart",
+  "works": [
+   "OFFLINE"
+  ]
+ },
+ "01H2E9T73K2F1ZNEYGGAF3AJF5": {
+  "max_cards": 5,
+  "name": "Vijay Sales"
+ },
+ "01H3VE2P9K9VM7JQZQ9QDJDYEM": {
+  "name": "Amazon Prime 12 Months",
+  "works": [
+   "ONLINE"
+  ]
+ },
+ "01H5024DFRQJHJ3SY7W2ZN658G": {
+  "max_cards": 1,
+  "name": "Dominos"
+ },
+ "01H52ASZZ2R3272AHZE1TTZC8E": {
+  "max_cards": 1,
+  "name": "Firstcry"
+ },
+ "01H52CJCNQ967JSPZCA7X493ZB": {
+  "max_cards": 1,
+  "name": "Himalaya"
+ },
+ "01H54N4SYZVFX7GCGPQPK9DJQE": {
+  "max_cards": 5,
+  "name": "Barbeque Nation"
+ },
+ "01H5520GK8C9RTRN0XFMVAMT4N": {
+  "name": "Baskin Robbins",
+  "works": [
+   "OFFLINE"
+  ]
+ },
+ "01H5580TXS0C8FVDD3P0BYV4A5": {
+  "name": "Chumbak",
+  "works": [
+   "OFFLINE"
+  ]
+ },
+ "01H558940T2N40W4QHV3N09Q6Q": {
+  "name": "Giva",
+  "works": [
+   "OFFLINE",
+   "ONLINE"
+  ]
+ },
+ "01H558QVNZBHXYZ68D4KDX2R2W": {
+  "max_cards": 7,
+  "name": "Hush Puppies"
+ },
+ "01H5QS8H65593Q60VBW5KQWFDB": {
+  "max_cards": 1,
+  "name": "Lakmé Salon"
+ },
+ "01H5SYXNAA269J0NRM62X9H1E0": {
+  "name": "Lifestyle",
+  "works": [
+   "OFFLINE"
+  ]
+ },
+ "01H5SZ3TGMHKHFATTFT64E8FBC": {
+  "max_cards": 1,
+  "name": "Max Fashion",
+  "works": [
+   "OFFLINE"
+  ]
+ },
+ "01H5SZADZ8RX2S2NV2B3Z9QXKK": {
+  "name": "Home Center",
+  "works": [
+   "OFFLINE"
+  ]
+ },
+ "01H5VWQYA696TSX0FRYPF4ZY0B": {
+  "name": "KFC",
+  "works": [
+   "OFFLINE",
+   "ONLINE"
+  ]
+ },
+ "01H5Z3AENC8RH99KDJZF9HT2AA": {
+  "name": "The Raymond Shop",
+  "works": [
+   "OFFLINE"
+  ]
+ },
+ "01H60W8ERJGKFKP869EPMRTZFY": {
+  "name": "BIBA",
+  "works": [
+   "ONLINE"
+  ]
+ },
+ "01H60WWBPK61W78F2DY6GZRKGP": {
+  "name": "Daily Objects",
+  "works": [
+   "ONLINE"
+  ]
+ },
+ "01H60XEJSTDHVCJ19DB92CF531": {
+  "name": "Hidesign",
+  "works": [
+   "OFFLINE",
+   "ONLINE"
+  ]
+ },
+ "01H6DRCD4SGGY0DGSKQC71XCCB": {
+  "max_cards": 5,
+  "name": "Helios"
+ },
+ "01H6DRJSY13ZRR3DP9CRVC6K4X": {
+  "max_cards": 1,
+  "name": "Indian Terrain"
+ },
+ "01H6H616P225XY8HGBE332G6FP": {
+  "max_cards": 5,
+  "name": "World of Titan",
+  "works": [
+   "OFFLINE",
+   "ONLINE"
+  ]
+ },
+ "01H6H6W7DAW5EK1RDBZ2GFN91P": {
+  "max_cards": 5,
+  "name": "Fastrack"
+ },
+ "01H6H7X2857KMEH1YD0F8MAGK9": {
+  "name": "Bhima Jewellers",
+  "works": [
+   "OFFLINE"
+  ]
+ },
+ "01H6H8754VS4S5RP1H6PZF42AS": {
+  "max_cards": 3,
+  "name": "Speedo"
+ },
+ "01H6H8CJR498FA8NSDDARZW15X": {
+  "name": "Nature's Basket",
+  "works": [
+   "OFFLINE",
+   "ONLINE"
+  ]
+ },
+ "01H6H8J97TB29PF60MMC83J7YD": {
+  "name": "The Collective",
+  "works": [
+   "OFFLINE",
+   "ONLINE"
+  ]
+ },
+ "01H6H9VA3TNS4S3GBCB9XP98GM": {
+  "name": "Pizza Hut",
+  "works": [
+   "OFFLINE",
+   "ONLINE"
+  ]
+ },
+ "01H6HE3W2ADAM7KQPWY0DNTRVS": {
+  "max_cards": 3,
+  "name": "MakeMyTrip Hotel"
+ },
+ "01H6HETVMFRB2HEM3E14Z7FZW6": {
+  "name": "Skechers",
+  "works": [
+   "OFFLINE",
+   "ONLINE"
+  ]
+ },
+ "01H6HFDB5ABS72YNADFEQBSG54": {
+  "max_cards": 3,
+  "name": "Relaxo"
+ },
+ "01H6HFYFAFE196SP82YNJE1H70": {
+  "max_cards": 1,
+  "name": "Kama Ayurveda",
+  "works": [
+   "OFFLINE",
+   "ONLINE"
+  ]
+ },
+ "01H6HG3DQ0B87WXRQ7RQQRGG90": {
+  "max_cards": 5,
+  "name": "Skinn"
+ },
+ "01H7787FZCNGN3MYHKAG71BPPH": {
+  "name": "DIESEL-Luxe Gift Card",
+  "works": [
+   "OFFLINE",
+   "ONLINE"
+  ]
+ },
+ "01H778CDA4FFM16CH57MK2XMSH": {
+  "name": "Armani Exchange-Luxe Gift Card",
+  "works": [
+   "OFFLINE",
+   "ONLINE"
+  ]
+ },
+ "01H778E1TAKCSZ5XX2TGDNSE0Y": {
+  "name": "Coach-Luxe Gift Card",
+  "works": [
+   "OFFLINE"
+  ]
+ },
+ "01H778FMZ40QZFW2T3NCG7HJJH": {
+  "name": "Michael Kors-Luxe Gift Card",
+  "works": [
+   "OFFLINE"
+  ]
+ },
+ "01H778HBDPYP7MJWQDAAMAC4V8": {
+  "name": "Emporio Armani-Luxe Gift Card",
+  "works": [
+   "OFFLINE"
+  ]
+ },
+ "01H782FT2T0XBHSDKA2QARMJZ7": {
+  "name": "Swiggy One",
+  "works": [
+   "ONLINE"
+  ]
+ },
+ "01H843KZF8M0EJ01TBAN5FCNKG": {
+  "name": "Netmeds",
+  "works": [
+   "ONLINE"
+  ]
+ },
+ "01H846XCZRZYTKA39N1BPZ3WDW": {
+  "name": "Apollo",
+  "works": [
+   "OFFLINE",
+   "ONLINE"
+  ]
+ },
+ "01H8BSFA1NP07CQMGA8J5VX2WA": {
+  "name": "Bally-Luxe Gift Card",
+  "works": [
+   "OFFLINE"
+  ]
+ },
+ "01H8BSJM4SNW4TP9PD2BE9WJ02": {
+  "name": "Bottega Veneta-Luxe Gift Card",
+  "works": [
+   "OFFLINE"
+  ]
+ },
+ "01H8BSJMAYEN5R290H13FTEJEN": {
+  "name": "Canali-Luxe Gift Card",
+  "works": [
+   "OFFLINE"
+  ]
+ },
+ "01H8BSJMFW61TCEAP1R83F6JG0": {
+  "name": "Brooks Brothers-Luxe Gift Card",
+  "works": [
+   "OFFLINE",
+   "ONLINE"
+  ]
+ },
+ "01H8BSJMSPCZ38EEZK5N8BG1JS": {
+  "name": "Dune London-Luxe Gift Card",
+  "works": [
+   "OFFLINE"
+  ]
+ },
+ "01H8BSJMY9CYCAYT0Q5235NWSY": {
+  "name": "Gas-Luxe Gift Card",
+  "works": [
+   "OFFLINE",
+   "ONLINE"
+  ]
+ },
+ "01H8BSJN8BKKE5NMMKXHD37DW6": {
+  "name": "G-Star Raw",
+  "works": [
+   "OFFLINE"
+  ]
+ },
+ "01H8BSJNCEK4FF1V1R05EPG8PX": {
+  "name": "Ferragamo",
+  "works": [
+   "OFFLINE"
+  ]
+ },
+ "01H8BSJNGHE9HJ2EJFX4DQ2MW4": {
+  "name": "Giorgio Armani-Luxe Gift Card",
+  "works": [
+   "OFFLINE"
+  ]
+ },
+ "01H8BSJNSPP3Y2RQH15K4Z3HHS": {
+  "name": "Hugo Boss-Luxe Gift Card",
+  "works": [
+   "OFFLINE"
+  ]
+ },
+ "01H8BSJNYT80NJAZ53MH643TRF": {
+  "name": "Hunkemoller",
+  "works": [
+   "OFFLINE",
+   "ONLINE"
+  ]
+ },
+ "01H8BSJP954VMEJB53W8NQTT6H": {
+  "name": "Jimmy Choo-Luxe Gift Card",
+  "works": [
+   "OFFLINE"
+  ]
+ },
+ "01H8BSJPE7B0VV59NYYPAMQHN0": {
+  "name": "Mothercare-Luxe Gift Card",
+  "works": [
+   "OFFLINE",
+   "ONLINE"
+  ]
+ },
+ "01H8BSJPKRJH0EHS0TJNBK0DYK": {
+  "name": "Hamleys-Luxe Gift Card",
+  "works": [
+   "OFFLINE",
+   "ONLINE"
+  ]
+ },
+ "01H8BSTDW8XWQA263J8G60RNDN": {
+  "name": "Kate Spade-Luxe Gift Card",
+  "works": [
+   "OFFLINE"
+  ]
+ },
+ "01H8BSTE6VCCDFADJJW1ADT0QR": {
+  "name": "Paul & Shark-Luxe Gift Card",
+  "works": [
+   "OFFLINE"
+  ]
+ },
+ "01H8BSTEB7DRY908YJ9SXS565Y": {
+  "name": "Paul Smith",
+  "works": [
+   "OFFLINE"
+  ]
+ },
+ "01H8BSTEN05J75D0E2NT8AWV6W": {
+  "name": "Replay",
+  "works": [
+   "OFFLINE"
+  ]
+ },
+ "01H8BSTET0GXZ2GYXB8PHXEXYB": {
+  "name": "Satya Paul-Luxe Gift Card",
+  "works": [
+   "OFFLINE",
+   "ONLINE"
+  ]
+ },
+ "01H8BSTF62AN77TZ1EKSY1Y3BH": {
+  "name": "Scotch & Soda-Luxe Gift Card",
+  "works": [
+   "OFFLINE"
+  ]
+ },
+ "01H8BSTFBV1KGY0E3XD99BJ0G4": {
+  "name": "Steve Madden-Luxe Gift Card",
+  "works": [
+   "OFFLINE",
+   "ONLINE"
+  ]
+ },
+ "01H8BSTFNVEEVJ5W3P0FYP5B34": {
+  "name": "Superdry-Luxe Gift Card",
+  "works": [
+   "OFFLINE",
+   "ONLINE"
+  ]
+ },
+ "01H8BSTFV86V4NT3R8NWZ1SE9R": {
+  "name": "Tumi-Luxe Brand Card",
+  "works": [
+   "OFFLINE",
+   "ONLINE"
+  ]
+ },
+ "01H8BSTG66ZH88FJEB4QTYP238": {
+  "name": "Villeroy & Boch-Luxe Gift Card",
+  "works": [
+   "OFFLINE"
+  ]
+ },
+ "01H8BSTGBHV1WSJ1T2XYXWTMH6": {
+  "name": "White Crow",
+  "works": [
+   "OFFLINE"
+  ]
+ },
+ "01H91AVC6MVN1XSPEJZY4FEY8D": {
+  "name": "ZEE5",
+  "works": [
+   "ONLINE"
+  ]
+ },
+ "01H9G17D1SM9XFERHWQMHB7363": {
+  "name": "AJIO LUXE",
+  "works": [
+   "ONLINE"
+  ]
+ },
+ "01H9G18JZMVK2M6EK6FWZTBR9G": {
+  "name": "Nykaa LUXE",
+  "works": [
+   "OFFLINE",
+   "ONLINE"
+  ]
+ },
+ "01H9G8YA7M97VCGPF94BGVZXK8": {
+  "max_cards": 3,
+  "name": "Woodland"
+ },
+ "01H9G9AWZW9DQ2NG854ZN2Z4S0": {
+  "name": "Ferns N Petals",
+  "works": [
+   "ONLINE"
+  ]
+ },
+ "01H9G9V1Z0GMVMZCFE3VABRXBM": {
+  "name": "Aurelia",
+  "works": [
+   "OFFLINE"
+  ]
+ },
+ "01H9HTEE8S753R0T6SHAB8A35H": {
+  "name": "Tanishq",
+  "works": [
+   "OFFLINE"
+  ]
+ },
+ "01H9HW09NEBE5GY1T82ETM0D71": {
+  "max_cards": 1,
+  "name": "VMart"
+ },
+ "01H9HZPTDJPYNWRPX0Q0K6ER6F": {
+  "name": "Spar Hypermart",
+  "works": [
+   "OFFLINE"
+  ]
+ },
+ "01H9J0173FWAN9WA5RN9C8HDG6": {
+  "name": "ClearTrip Hotel",
+  "works": [
+   "ONLINE"
+  ]
+ },
+ "01HCWZTXHYBYPRT948PNWTWVTT": {
+  "max_cards": 1,
+  "name": "Blissclub"
+ },
+ "01HCX0RY4FVJ7FQWS2J62H477F": {
+  "max_cards": 5,
+  "name": "Ray-Ban"
+ },
+ "01HCX10T7TGVDGNCB3Z6S27EAX": {
+  "name": "MiniKlub",
+  "works": [
+   "OFFLINE",
+   "ONLINE"
+  ]
+ },
+ "01HCX1A9PF3F76726D5VH812M8": {
+  "max_cards": 1,
+  "name": "Healthians"
+ },
+ "01HCX36RDZE98Z9C3JBYP7SBAV": {
+  "name": "PCJ Gold Jewellery",
+  "works": [
+   "OFFLINE"
+  ]
+ },
+ "01HDEN704TNG5R05K5NDPFP563": {
+  "name": "Reliance Smart Point",
+  "works": [
+   "OFFLINE"
+  ]
+ },
+ "01HDEN9VCWE7PM52RNY71NYMQK": {
+  "name": "Reliance Smart Bazaar",
+  "works": [
+   "OFFLINE"
+  ]
+ },
+ "01HDRPKWFE2SMVM54TWD8S1927": {
+  "name": "Amazon Pay",
+  "works": [
+   "ONLINE"
+  ]
+ },
+ "01HE213J14JP117BDB2XNFTET1": {
+  "name": "Myntra LUXE",
+  "works": [
+   "ONLINE"
+  ]
+ },
+ "01HE2BQF43VGNAHM51G8K66YRD": {
+  "name": "EazyDiner",
+  "works": [
+   "ONLINE"
+  ]
+ },
+ "01HEDYKNAS3BAB11EEA3AT5P6H": {
+  "max_cards": 1,
+  "name": "Wendy's"
+ },
+ "01HEDYKNAS3BAB12EEA3AT5P6H": {
+  "max_cards": 1,
+  "name": "Sweet Truth"
+ },
+ "01HEDYKNAS3BAB13EEA3AT5P6H": {
+  "max_cards": 1,
+  "name": "Lunch Box"
+ },
+ "01HEDYKNAS3BAB14EEA3AT5P6H": {
+  "max_cards": 1,
+  "name": "The Good Bowl"
+ },
+ "01HEDYKNAS3BAZT0EEA3AT5P6H": {
+  "max_cards": 1,
+  "name": "EatSure"
+ },
+ "01HEDYKNAS3BCB2GEEA3AT5P6H": {
+  "name": "Toscano",
+  "works": [
+   "OFFLINE"
+  ]
+ },
+ "01HEDYTNQMT25ERNNFKTR7DAFS": {
+  "max_cards": 1,
+  "name": "Faasos"
+ },
+ "01HEDZ4GZNQR2MXMK337VKVTQ1": {
+  "max_cards": 3,
+  "name": "MakeMyTrip Holidays"
+ },
+ "01HEDZ895FA2J2BNE9A3FR98RC": {
+  "name": "BodyCraft",
+  "works": [
+   "OFFLINE"
+  ]
+ },
+ "01HEDZTMRAB7BH97VNMNZDB746": {
+  "name": "Marriot Spa",
+  "works": [
+   "OFFLINE"
+  ]
+ },
+ "01HEDZTMRAB7BH97XNMJZDB646": {
+  "name": "Marriot Hotels",
+  "works": [
+   "OFFLINE"
+  ]
+ },
+ "01HEE01AX4NSP7XF0C30F5HJMX": {
+  "name": "ITC Hotels",
+  "works": [
+   "OFFLINE"
+  ]
+ },
+ "01HEMYMRN6GQMKN11R7NMWDDRB": {
+  "max_cards": 1,
+  "name": "Behrouz Biryani"
+ },
+ "01HEMYMRN7NB02WVS91AF3TAW9": {
+  "max_cards": 1,
+  "name": "Ovenstory"
+ },
+ "01HEQZS680SWTWBNXYMC8AZKST": {
+  "max_cards": 5,
+  "name": "O2 Spa Salon"
+ },
+ "01HF7GDJ4HHZTH4TBRHC7XEFGX": {
+  "name": "Polar bear",
+  "works": [
+   "OFFLINE"
+  ]
+ },
+ "01HF7GVRN8HT29JVF648YVZHFF": {
+  "name": "Wonderchef",
+  "works": [
+   "ONLINE"
+  ]
+ },
+ "01HF7GXYM9RWD53H22FGPA8YJW": {
+  "name": "Lawrence & Mayo",
+  "works": [
+   "OFFLINE"
+  ]
+ },
+ "01HF7H0376N6MY3QQKT82G057Q": {
+  "name": "Mia",
+  "works": [
+   "OFFLINE"
+  ]
+ },
+ "01HFBM14YKNVRB92S8AP79ZFRZ": {
+  "name": "Amazon Prime",
+  "works": [
+   "ONLINE"
+  ]
+ },
+ "01HFBM1T0MW7WVM7PDRWRA8TKE": {
+  "name": "SonyLiv",
+  "works": [
+   "ONLINE"
+  ]
+ },
+ "01HFBM1T0MW7WVN8PDRWRA8TKE": {
+  "name": "JioHotstar",
+  "works": [
+   "ONLINE"
+  ]
+ },
+ "01HFBM1T0MZ8C4M7PDRWRA8TKE": {
+  "name": "Hoichoi",
+  "works": [
+   "ONLINE"
+  ]
+ },
+ "01HFBM1T0MZ8C5M7PDRWRA8TKE": {
+  "name": "Times Prime Lite",
+  "works": [
+   "ONLINE"
+  ]
+ },
+ "01HG0CKQ6HXC4B2G4Y2RRFWYTC": {
+  "name": "Steam wallet",
+  "works": [
+   "ONLINE"
+  ]
+ },
+ "01HG8M346MS53F1SR3JVAW4W6R": {
+  "max_cards": 5,
+  "name": "Absolute Barbecues"
+ },
+ "01HG8M34ZKCZR3XFYSFPG5WDHT": {
+  "max_cards": 5,
+  "name": "Aeropostale"
+ },
+ "01HG8M35CS82W9QPCKCKD93W7K": {
+  "name": "Asia Seven Express",
+  "works": [
+   "OFFLINE"
+  ]
+ },
+ "01HG8M35TF6A76KRZ71BR6YBCD": {
+  "max_cards": 1,
+  "name": "Bikanervala"
+ },
+ "01HGATG5S35NMPWC44R13GJQ35": {
+  "name": "Cafe Coffee Day",
+  "works": [
+   "OFFLINE"
+  ]
+ },
+ "01HGATG6AAK39E115RMFRX8NED": {
+  "max_cards": 5,
+  "name": "Cloud tailor"
+ },
+ "01HGATG6SYD77WPMY9HVCV06WX": {
+  "max_cards": 1,
+  "name": "Dpauls"
+ },
+ "01HGATG7VV2Q1XR2BS3X1PCKDY": {
+  "name": "FreshMenu",
+  "works": [
+   "ONLINE"
+  ]
+ },
+ "01HGATG8XW7SA2CC0K0WZ1AH2K": {
+  "name": "Gupta Distributors",
+  "works": [
+   "OFFLINE"
+  ]
+ },
+ "01HGATG9DMWSZJXHHPCTVHY4YZ": {
+  "max_cards": 1,
+  "name": "Imagine Apple Premium",
+  "works": [
+   "OFFLINE",
+   "ONLINE"
+  ]
+ },
+ "01HGATG9XF2JDBDRET8HKQG1YG": {
+  "name": "Linen Club",
+  "works": [
+   "OFFLINE"
+  ]
+ },
+ "01HGATGAE01ZD66SKQ7HNYPCCQ": {
+  "max_cards": 1,
+  "name": "Lite Bite Food"
+ },
+ "01HGATGAXK83THACRS7SRMBCDT": {
+  "excluded": true,
+  "name": "Lulu Hypermarket"
+ },
+ "01HGATGCJN2HAGN5F8CA312RJ3": {
+  "name": "Prestige",
+  "works": [
+   "OFFLINE",
+   "ONLINE"
+  ]
+ },
+ "01HGATGD3607DC245J73SAV99C": {
+  "max_cards": 1,
+  "name": "Punjab Grill"
+ },
+ "01HGATGE3BAJ7Y62SZFEDRJKW6": {
+  "max_cards": 1,
+  "name": "Resonate"
+ },
+ "01HGATGEJWKPMJ7ND9ENYY5AJA": {
+  "name": "Simon Carter",
+  "works": [
+   "OFFLINE"
+  ]
+ },
+ "01HGATGHMWEFHKAHE50KYKR46G": {
+  "max_cards": 1,
+  "name": "Unlimited"
+ },
+ "01HGATGJPMWN312HEMYGBT0GZZ": {
+  "name": "YouMee",
+  "works": [
+   "OFFLINE"
+  ]
+ },
+ "01HGATGKGMXE19S4PSNAN8FD1Y": {
+  "name": "Zambar",
+  "works": [
+   "OFFLINE"
+  ]
+ },
+ "01HGDE4EY1PK49N5KJ36DVRR83": {
+  "name": "Archies",
+  "works": [
+   "OFFLINE",
+   "ONLINE"
+  ]
+ },
+ "01HGDE4F8Q8MT18KSQBJRTR6NN": {
+  "max_cards": 1,
+  "name": "Auric"
+ },
+ "01HGDE4G3ZHNBJM8C58V6J06N4": {
+  "name": "Costa Coffee",
+  "works": [
+   "OFFLINE"
+  ]
+ },
+ "01HGDE4GY1126XQF69RDWGCJ5C": {
+  "max_cards": 1,
+  "name": "Freecultr"
+ },
+ "01HGDE4HFKKZ2X5X6TX7GFXN32": {
+  "name": "Machaan",
+  "works": [
+   "OFFLINE"
+  ]
+ },
+ "01HGDE4HS9SPWQWYZZ3T5NYRJD": {
+  "name": "Mainland China",
+  "works": [
+   "OFFLINE"
+  ]
+ },
+ "01HGDE4J1TXBYNAPHT2P2WK802": {
+  "name": "myUpchar Medicines",
+  "works": [
+   "ONLINE"
+  ]
+ },
+ "01HGDE4JA4TNK8ERB6W6NEZK8S": {
+  "name": "Oh! Calcutta",
+  "works": [
+   "OFFLINE"
+  ]
+ },
+ "01HGDE4JKZYRWQXEBXQNZ53XTH": {
+  "name": "Organic India",
+  "works": [
+   "OFFLINE"
+  ]
+ },
+ "01HGDE4M08FPFJRVDWHPZQ018Q": {
+  "name": "Sweet Bengal",
+  "works": [
+   "OFFLINE"
+  ]
+ },
+ "01HGDE4M8WQ0GW1YN8X3DT8E2W": {
+  "max_cards": 5,
+  "name": "Titan Minimals"
+ },
+ "01HGDE4MJ0F8VQR7BFXKEFT0YD": {
+  "name": "TrueFitt & Hill",
+  "works": [
+   "OFFLINE"
+  ]
+ },
+ "01HGDE4MT5CVDQ7983ZHX2SEYR": {
+  "max_cards": 1,
+  "name": "Veridicus"
+ },
+ "01HGDE4N2N4BKTXR3BKQ3ENBT5": {
+  "name": "TimeZone",
+  "works": [
+   "OFFLINE"
+  ]
+ },
+ "01HHHWZY881RH97MP6JRKHKD4K": {
+  "name": "Marks & Spencer",
+  "works": [
+   "OFFLINE"
+  ]
+ },
+ "01HHHX1BYMPN1ZCM9X5BJNQBP5": {
+  "name": "Wildcraft",
+  "works": [
+   "OFFLINE"
+  ]
+ },
+ "01HKYV7GY1WZ5X4XHSCTHAW6BT": {
+  "name": "Candere Gold Coin",
+  "works": [
+   "ONLINE"
+  ]
+ },
+ "01HKYV7GZT307QC045VHHESWTA": {
+  "name": "DANUBE BUILDMART",
+  "works": [
+   "OFFLINE",
+   "ONLINE"
+  ]
+ },
+ "01HKYV7H346TK669MFNN104ZSQ": {
+  "max_cards": 1,
+  "name": "Donatekart"
+ },
+ "01HKYV7HA7X37K6S0KM0QCJD8S": {
+  "name": "Finusmart",
+  "works": [
+   "ONLINE"
+  ]
+ },
+ "01HKYV7HBY8G4PJRG6Q5HDMXAS": {
+  "name": "Giva Gold Voucher",
+  "works": [
+   "OFFLINE",
+   "ONLINE"
+  ]
+ },
+ "01HKYV7HFHC3ESA58MAA2F82HV": {
+  "name": "HopInTown Plus",
+  "works": [
+   "ONLINE"
+  ]
+ },
+ "01HKYV7HPR8SSEKKXPV1HP5Z9K": {
+  "name": "Jos Alukkas Coin",
+  "works": [
+   "OFFLINE"
+  ]
+ },
+ "01HKYV7HRJY3KN37155J6YZBDY": {
+  "name": "Jos Alukkas Jewellery",
+  "works": [
+   "OFFLINE"
+  ]
+ },
+ "01HKYV7HWKCH9RKZ7M5GQN0RG1": {
+  "name": "Kalyan Diamond",
+  "works": [
+   "OFFLINE"
+  ]
+ },
+ "01HKYV7HYFWY3YGXGBGWK9NVC4": {
+  "name": "Kalyan Gold Coin",
+  "works": [
+   "OFFLINE"
+  ]
+ },
+ "01HKYV7J0TV2AMJYWWMDMNT4E2": {
+  "max_cards": 3,
+  "name": "Ornaz"
+ },
+ "01HKYV7J2J0X3HYTR847KKXGYF": {
+  "name": "PCJ Diamond Jewellery",
+  "works": [
+   "OFFLINE",
+   "ONLINE"
+  ]
+ },
+ "01HKYV7J9M5JXXK1DP216GD6V8": {
+  "name": "Points for Good",
+  "works": [
+   "ONLINE"
+  ]
+ },
+ "01HKYV7JFRENRNRG5CXNQXT09J": {
+  "name": "SOTC",
+  "works": [
+   "OFFLINE"
+  ]
+ },
+ "01HKYV7JS0CEK1PSKHBBQC32MR": {
+  "name": "Tanishq Gold Coin",
+  "works": [
+   "OFFLINE"
+  ]
+ },
+ "01HKYV7JT9EQXPXMSYXYMQX73G": {
+  "name": "Tanishq Studded",
+  "works": [
+   "OFFLINE"
+  ]
+ },
+ "01HKYV7JYZ0Q5DKST41H04KJND": {
+  "max_cards": 1,
+  "name": "Moments by The Leela"
+ },
+ "01HKYV7K5ENR1KBXZT42ZJ41WJ": {
+  "name": "Trends Footwear",
+  "works": [
+   "OFFLINE"
+  ]
+ },
+ "01HKYV7K6X29Y80070AW8FVAD3": {
+  "name": "UniPin",
+  "works": [
+   "ONLINE"
+  ]
+ },
+ "01HKYVS6K7W5AQ837GZAECTB6Z": {
+  "name": "Cafe Delhi Heights",
+  "works": [
+   "OFFLINE"
+  ]
+ },
+ "01HKYVS6Q57RRWGEXM81NR1GTC": {
+  "max_cards": 1,
+  "name": "Fab Hotels"
+ },
+ "01HKYVS6X5RBM1F4HSDWT8P4RF": {
+  "max_cards": 1,
+  "name": "Hammer"
+ },
+ "01HKYVS71AFZC3PD1EAFAY46DT": {
+  "max_cards": 1,
+  "name": "Shiv Naresh"
+ },
+ "01HKYVS73AKF7R5PMMJ12JT8HQ": {
+  "max_cards": 1,
+  "name": "Skullcandy"
+ },
+ "01HKYVS759T3MM8EF1VGYJXR85": {
+  "name": "Smile Foundation",
+  "works": [
+   "ONLINE"
+  ]
+ },
+ "01HKYVS77BTX90FTQQT553ECHV": {
+  "name": "TEGO",
+  "works": [
+   "ONLINE"
+  ]
+ },
+ "01HKYVS798ADG223FC4KKH2A6C": {
+  "name": "TGI Friday's",
+  "works": [
+   "OFFLINE"
+  ]
+ },
+ "01HKYVS7D1EKKJ9W9GGEG88TM8": {
+  "name": "William Penn",
+  "works": [
+   "OFFLINE"
+  ]
+ },
+ "01HQ5YRT493GVCYAQ6W37PHGD2": {
+  "max_cards": 1,
+  "name": "Assembly"
+ },
+ "01HQ5YRT89PZEYTPKBYFS2DA3E": {
+  "name": "Beer Cafe",
+  "works": [
+   "OFFLINE"
+  ]
+ },
+ "01HQ5YRTBKPSDDE0B57HYAZMPD": {
+  "name": "Black + Decker",
+  "works": [
+   "ONLINE"
+  ]
+ },
+ "01HQ5YRTFBA67MP4ECETSHZD46": {
+  "max_cards": 3,
+  "name": "Campus"
+ },
+ "01HQ5YRTHRDMXF60ZK2YRXZ6HP": {
+  "name": "Ketan Diamonds Diamond Only",
+  "works": [
+   "ONLINE"
+  ]
+ },
+ "01HQ5YRTKV2THQCWKBNHY9H66E": {
+  "name": "Ketan Diamonds Gold Coin",
+  "works": [
+   "OFFLINE"
+  ]
+ },
+ "01HQ5YRV1QZ7XRFG37J2Z5HDHK": {
+  "max_cards": 1,
+  "name": "Superbottoms"
+ },
+ "01HQ5YX4TFMTWBX8R6CS3RHR2T": {
+  "name": "Euphoria Gold Coin",
+  "works": [
+   "ONLINE"
+  ]
+ },
+ "01HQ5YX4YYG60K3GTE2PQ6F3MS": {
+  "name": "GRT Jewellers",
+  "works": [
+   "OFFLINE"
+  ]
+ },
+ "01HQ5YX50PWCMBBMD54RYQKB26": {
+  "name": "W",
+  "works": [
+   "OFFLINE"
+  ]
+ },
+ "01HSBD494BMXNNP9HA9CTXAQ16": {
+  "name": "IKEA",
+  "works": [
+   "OFFLINE",
+   "ONLINE"
+  ]
+ },
+ "01HYN6G8FGT1K7Z40WV2HKNSBF": {
+  "max_cards": 6,
+  "name": "Jhari Eco Stay"
+ },
+ "01HYN76DED5Z52MZH16HBSC202": {
+  "name": "NU Ayurveda",
+  "works": [
+   "OFFLINE"
+  ]
+ },
+ "01HYN7YTCX4NG3FFFB5WMN3V96": {
+  "max_cards": 1,
+  "name": "Photojaanic"
+ },
+ "01HYN89NGRB2V90JXMJ550E6GE": {
+  "max_cards": 6,
+  "name": "Shilhaandara"
+ },
+ "01HYN8C2EWEDHW3XW0DVEFD313": {
+  "max_cards": 6,
+  "name": "Siri Nature Roost"
+ },
+ "01HYN8EW13RVDSKXVXV8AYPWBQ": {
+  "name": "Tattva Spa",
+  "works": [
+   "ONLINE"
+  ]
+ },
+ "01HYN8FZCT46GFN9NTY94T1CJF": {
+  "max_cards": 1,
+  "name": "Things2Do"
+ },
+ "01HYN8PD5FJ668FA0YCQDXW51N": {
+  "max_cards": 1,
+  "name": "Cosmus"
+ },
+ "01HYN8R8HB1E22FV3CM2AM68KV": {
+  "name": "SOCH",
+  "works": [
+   "OFFLINE"
+  ]
+ },
+ "01HYN8Y2R3J0CG38BNXVW6X17H": {
+  "max_cards": 1,
+  "name": "Wow Momo"
+ },
+ "01HYNABX4VKB0H5K6WJDC3R12R": {
+  "max_cards": 2,
+  "name": "Vitamin Haat"
+ },
+ "01HZQ0SC8K9SSJ4KR5Q8QSG672": {
+  "max_cards": 1,
+  "name": "Aliste"
+ },
+ "01HZQ0TF2QZEF2K1KFXT3VRJMD": {
+  "max_cards": 1,
+  "name": "Bakingo"
+ },
+ "01HZQ0TFARG23GCPB1J0P3B7MJ": {
+  "max_cards": 5,
+  "name": "Estele"
+ },
+ "01HZQ0TFDGRC93QJ9EWS7R8PXG": {
+  "name": "Fashion Factory",
+  "works": [
+   "OFFLINE"
+  ]
+ },
+ "01HZQ0TFGPP36RW1T825EM8P0G": {
+  "max_cards": 1,
+  "name": "Flower Aura"
+ },
+ "01HZQ0TFKR7JK5S3C0S8TDY3D3": {
+  "name": "Forever 21",
+  "works": [
+   "OFFLINE"
+  ]
+ },
+ "01HZQ0TFRRQMGTVWG6EBFSD76G": {
+  "name": "IGP",
+  "works": [
+   "ONLINE"
+  ]
+ },
+ "01HZQ0TFVQT2DVP57BBVHDSDHY": {
+  "max_cards": 1,
+  "name": "Live Mint"
+ },
+ "01HZQ0TGCR88R9DS1HC5KP6JEQ": {
+  "max_cards": 1,
+  "name": "VROTT"
+ },
+ "01J0QQE72CHY3ME2NJD2T62XN1": {
+  "max_cards": 1,
+  "name": "Glam Studio"
+ },
+ "01J0QQNCT9FPJKDFF07TDYS8BF": {
+  "name": "Femmella",
+  "works": [
+   "ONLINE"
+  ]
+ },
+ "01J2BDEW9WD2XM1T9595HD4GD5": {
+  "max_cards": 1,
+  "name": "Ixigo"
+ },
+ "01J2BDEW9WP05YADQXDMTB61P7": {
+  "max_cards": 9,
+  "name": "Malabar Jewellery"
+ },
+ "01J2BDEW9WWK93AZ7C403SHD9R": {
+  "max_cards": 9,
+  "name": "Malabar Diamonds"
+ },
+ "01J2BDEW9WYSZT17M2N7XR97QK": {
+  "max_cards": 9,
+  "name": "Malabar Gold Coin"
+ },
+ "01J52NRVZQ1S2CAD49WS520CAE": {
+  "name": "Bath & Body Works",
+  "works": [
+   "OFFLINE"
+  ]
+ },
+ "01J52NRVZQ3VHZF89J74GJ793S": {
+  "name": "Victoria's Secret Beauty",
+  "works": [
+   "OFFLINE"
+  ]
+ },
+ "01J52NRVZQ56NF4HJTN6WKXJ25": {
+  "name": "CHARLES & KEITH",
+  "works": [
+   "OFFLINE"
+  ]
+ },
+ "01J52NRVZQ6BTVT27KGRBA9EKG": {
+  "name": "Inglot",
+  "works": [
+   "OFFLINE"
+  ]
+ },
+ "01J52NRVZQ9WZST5T083CFVAXQ": {
+  "name": "Call It Spring",
+  "works": [
+   "OFFLINE"
+  ]
+ },
+ "01J52NRVZQAQ12CFYE4ZRFGMMC": {
+  "name": "R&B",
+  "works": [
+   "OFFLINE"
+  ]
+ },
+ "01J52NRVZQCPB1PA2E3W806FEJ": {
+  "name": "ALDO",
+  "works": [
+   "OFFLINE"
+  ]
+ },
+ "01J52NRVZQMK2N18A97C8YYZXP": {
+  "name": "Victoria's Secret",
+  "works": [
+   "OFFLINE"
+  ]
+ },
+ "01JA10D7KDRMME37HAYY97BAYX": {
+  "name": "Lenskart",
+  "works": [
+   "OFFLINE",
+   "ONLINE"
+  ]
+ },
+ "01JA10EN4GZ3ECMXN987B15MMK": {
+  "name": "Subway",
+  "works": [
+   "OFFLINE"
+  ]
+ },
+ "01JA10EN4H65JGZ3J7TYA30ZF7": {
+  "name": "MakeMyTrip Rail",
+  "works": [
+   "ONLINE"
+  ]
+ },
+ "01JA10EN4HRY6V95H09A50H5ZW": {
+  "name": "easybuy",
+  "works": [
+   "OFFLINE"
+  ]
+ },
+ "01JCZQPAYCFJA57X9X0VTGA876": {
+  "max_cards": 3,
+  "name": "Air India"
+ },
+ "01JEN52A66QS2G2JNNEHRS6PPG": {
+  "max_cards": 1,
+  "name": "Shopy Vision"
+ },
+ "01JGTQ4JMGMEAHKZVQSKYPJYZ7": {
+  "name": "Reliance Trends",
+  "works": [
+   "OFFLINE"
+  ]
+ },
+ "01JHJ4AT3KQG9DC37CK4NWHKGQ": {
+  "name": "Cello",
+  "works": [
+   "ONLINE"
+  ]
+ },
+ "01JHJ4D7DWJM39JTJXQ6B2BT48": {
+  "name": "Foxtale",
+  "works": [
+   "ONLINE"
+  ]
+ },
+ "01JHJ4D7DWJVJB06GHJKKQ9T4P": {
+  "name": "Future World",
+  "works": [
+   "OFFLINE",
+   "ONLINE"
+  ]
+ },
+ "01JHJ4EXWZCMNAN8T9YZRY8YJH": {
+  "name": "Rangriti",
+  "works": [
+   "ONLINE"
+  ]
+ },
+ "01JHJ4EXWZNXRF7CFN3HHKP0CE": {
+  "name": "Pigeon",
+  "works": [
+   "OFFLINE"
+  ]
+ },
+ "01JHJ4EXWZVNHEBNCE6G8BA8WH": {
+  "max_cards": 1,
+  "name": "Mediwheel"
+ },
+ "01JHJ4G4QC4FN8BK85840G913N": {
+  "name": "Wow China",
+  "works": [
+   "OFFLINE"
+  ]
+ },
+ "01JHJ4G4QCDD9T6JD3ERMVY8B6": {
+  "name": "Wow Chicken",
+  "works": [
+   "OFFLINE"
+  ]
+ },
+ "01JHJ5FCQWP5HMD7N8KFKCDFN1": {
+  "name": "Muro",
+  "works": [
+   "OFFLINE"
+  ]
+ },
+ "01JJCGH3HGWKED0D1FCH41NVAC": {
+  "name": "Gaana",
+  "works": [
+   "ONLINE"
+  ]
+ },
+ "01JSY2RXM85D5A6H4DGEEC42R8": {
+  "name": "Tira",
+  "works": [
+   "OFFLINE",
+   "ONLINE"
+  ]
+ },
+ "01JSY2S5HEAWJKZVDG3N4MFDJA": {
+  "name": "Milton",
+  "works": [
+   "ONLINE"
+  ]
+ },
+ "01JXWAJ8QR9JK6RFG9KAA9F57R": {
+  "name": "Frido",
+  "works": [
+   "ONLINE"
+  ]
+ },
+ "01JXWHWSJ34FJY1B39ZRCTK6NV": {
+  "max_cards": 1,
+  "name": "Fricken"
+ },
+ "01JXWHWSJ3EKEZ5MWTCBVTW76E": {
+  "max_cards": 3,
+  "name": "Goibibo Hotel"
+ },
+ "01JXWHWSJ3JGZTASCHSSM20B63": {
+  "name": "Shell Fuel",
+  "works": [
+   "OFFLINE"
+  ]
+ },
+ "01JY18WTYDBTDZS06RR30QKQZY": {
+  "name": "Zomato",
+  "works": [
+   "ONLINE"
+  ]
+ },
+ "01K1APG41GAZ3EB4ME2DHCF6S1": {
+  "max_cards": 1,
+  "name": "Cinepolis"
+ },
+ "01K1B4ZV9Y6S8KK25G34WBZS9Y": {
+  "max_cards": 3,
+  "name": "EaseMyTrip Holiday",
+  "works": [
+   "ONLINE"
+  ]
+ },
+ "01K1JCF6VFGVX4D2CSMG8XV888": {
+  "max_cards": 3,
+  "name": "EaseMyTrip Hotel"
+ },
+ "01K1JPX6B44DZBGZ2J54CRHEX0": {
+  "max_cards": 3,
+  "name": "Yatra Hotels & Holidays"
+ },
+ "01K1QP5P3Q58QVQ46Q0QQ47D11": {
+  "name": "Giva Silver Coin",
+  "works": [
+   "OFFLINE",
+   "ONLINE"
+  ]
+ },
+ "01K1QZRGG7Y2PF3H2CPGAHPHXM": {
+  "name": "Nat Habit ",
+  "works": [
+   "ONLINE"
+  ]
+ },
+ "01K31PF8TPJ5TY4T12B33QVASM": {
+  "name": "Mokobara",
+  "works": [
+   "OFFLINE",
+   "ONLINE"
+  ]
+ },
+ "01K31PF8TPQ6SX2HBY6Z00KYS5": {
+  "name": "Funcity",
+  "works": [
+   "OFFLINE"
+  ]
+ },
+ "01K31PFY8VRFHCPEQFRJEDWSJG": {
+  "name": "Crossword",
+  "works": [
+   "OFFLINE",
+   "ONLINE"
+  ]
+ },
+ "01K4Z032VM6CXG6QRA5YJE2QDH": {
+  "max_cards": 1,
+  "name": "Dominos Fixed"
+ },
+ "01K4Z115XD6SEXV8RDEK0ZWF6D": {
+  "name": "Pizza Hut (Offline)",
+  "works": [
+   "OFFLINE"
+  ]
+ },
+ "01K9C3B3N4Z651EKQ4D2K03NZB": {
+  "name": "Apple Premium Reseller",
+  "works": [
+   "OFFLINE"
+  ]
+ },
+ "01K9D3HH3YKDCW4E9KAP2V0MBQ": {
+  "name": "Tinder",
+  "works": [
+   "ONLINE"
+  ]
+ },
+ "01K9D3HH3YZ7NZE4NVZM1H1D4J": {
+  "name": "Liberty Online",
+  "works": [
+   "ONLINE"
+  ]
+ },
+ "01KDAVEBFV96HD25DA4QGTCM56": {
+  "name": "Snitch",
+  "works": [
+   "OFFLINE",
+   "ONLINE"
+  ]
+ },
+ "01KEBWGDZGHWJPZP9DVQ9G5VV5": {
+  "max_cards": 1,
+  "name": "Le Creuset"
+ },
+ "01KEHG58B6A03XER433DSTJQP6": {
+  "name": "Lionsgate Play",
+  "works": [
+   "ONLINE"
+  ]
+ },
+ "01KEKYE0TFK2Y9RVCETHCZJG2S": {
+  "max_cards": 1,
+  "name": "Apollo Diagnostics"
+ },
+ "01KEM1TAN1559EHG6JBHDNSNB7": {
+  "name": "Bear House",
+  "works": [
+   "ONLINE"
+  ]
+ },
+ "01KEY8Z4VGH71EPGQ05P47RNRD": {
+  "max_cards": 1,
+  "name": "Klook"
+ },
+ "01KF0KHQE1ZEEQP9QEZC423K7T": {
+  "max_cards": 1,
+  "name": "Ixigo Hotels"
+ },
+ "01KFDJFH0W9T5N2Z5E8CB1SKHS": {
+  "name": "Duroflex",
+  "works": [
+   "ONLINE"
+  ]
+ },
+ "01KFJNPR5ERPZMXA2QGEF9MSG1": {
+  "name": "District",
+  "works": [
+   "ONLINE"
+  ]
+ },
+ "01KG4RNH991S2MSW6F988XYDVC": {
+  "name": "Urban Space",
+  "works": [
+   "ONLINE"
+  ]
+ },
+ "01KG4VH32A2Y98Q79HQR9EKE9N": {
+  "name": "Instafab Plus",
+  "works": [
+   "ONLINE"
+  ]
+ },
+ "01KG4Y0RFP9E5SBYZSCW2TRB9D": {
+  "name": "French Accent",
+  "works": [
+   "ONLINE"
+  ]
+ },
+ "01KG536NHHD69C85Z9329QGST4": {
+  "name": "Haute Sauce",
+  "works": [
+   "ONLINE"
+  ]
+ },
+ "01KG9TGG742PF7JME1N9CR1ATX": {
+  "name": "Pure Home+Living",
+  "works": [
+   "OFFLINE",
+   "ONLINE"
+  ]
+ },
+ "01KGM63VWCYAPZYSQD7AE9KZ20": {
+  "name": "Neemans",
+  "works": [
+   "OFFLINE",
+   "ONLINE"
+  ]
+ },
+ "01KGMKJ26VY1Y792SGNC3EQ5X3": {
+  "name": "Boditive",
+  "works": [
+   "ONLINE"
+  ]
+ },
+ "01KGQ7A313EAZTRMWVCWFB3715": {
+  "name": "tripXOXO",
+  "works": [
+   "ONLINE"
+  ]
+ },
+ "01KGW2JA055MA0Y7JYF9SXN94Y": {
+  "name": "PMJ Jewellers",
+  "works": [
+   "OFFLINE"
+  ]
+ },
+ "01KGW416F9F4KN8V0PMEBQTHM5": {
+  "name": "Vaango",
+  "works": [
+   "OFFLINE"
+  ]
+ },
+ "01KGYTGV4XHEGVAWN6AVEAN7FK": {
+  "name": "Tim Hortons",
+  "works": [
+   "OFFLINE"
+  ]
+ },
+ "01KHDVBEZEQWPJS7T8KGZJHE1S": {
+  "name": "ITC Hotels Spa",
+  "works": [
+   "OFFLINE"
+  ]
+ },
+ "01KHDXA5DYKBJ4P3E6NYQBRZZZ": {
+  "name": "ITC Hotels Fabelle Chocolates",
+  "works": [
+   "OFFLINE"
+  ]
+ },
+ "01KHG1MDPJQ7Q5M3F1E5X24R79": {
+  "name": "CGH Earth",
+  "works": [
+   "ONLINE"
+  ]
+ },
+ "01KHG3GKDKTSPXKCAJ1K7MYXM2": {
+  "name": "Philips",
+  "works": [
+   "ONLINE"
+  ]
+ },
+ "01KJ0CH0K3EC2HS9Y6P1B0EZ2G": {
+  "name": "BGMI UniPin",
+  "works": [
+   "ONLINE"
+  ]
+ },
+ "01KJ2SJJG0NZVXWKYQSAZZ9TVS": {
+  "name": "Street Foods By Punjab Grill",
+  "works": [
+   "OFFLINE"
+  ]
+ },
+ "01KJ2TFE2VWWY7K0NBEZZG0PMC": {
+  "max_cards": 1,
+  "name": "Dabba & Co"
+ },
+ "01KJ2W00TCD9W5TM5FS4829YVJ": {
+  "max_cards": 1,
+  "name": "Firangi Bake"
+ },
+ "01KJ2WT0MPC0VQ92FNYR7TQYJ6": {
+  "max_cards": 1,
+  "name": "The Biryani Life"
+ },
+ "01KJ2X5PDYP0ZGSBM4R4T3AJRR": {
+  "max_cards": 1,
+  "name": "Honest Bowl"
+ },
+ "01KJ2XQV55J0WNTQ6YRPARJEQG": {
+  "max_cards": 1,
+  "name": "Thalaiva Biryani"
+ },
+ "01KJ2Y2B12W5S6C13YC1QHK7FY": {
+  "max_cards": 1,
+  "name": "Thinsane Pizza"
+ },
+ "01KJ2YGTAXFK0C9BZ165VKMJ9H": {
+  "max_cards": 1,
+  "name": "Makhani Darbar"
+ },
+ "01KJAC5221XX0QN0M2SAGYGZMF": {
+  "name": "BuyWithEMI",
+  "works": [
+   "ONLINE"
+  ]
+ },
+ "01KJCXYTZV9KTPR7YBM6WGRHFP": {
+  "max_cards": 3,
+  "name": "MakeMyTrip Bus"
+ },
+ "01KJEZERHAT9790T8853E9W5VY": {
+  "excluded": true,
+  "name": "Lulu Daily"
+ },
+ "01KJF2E51KMP885VDFQT417F7Y": {
+  "excluded": true,
+  "name": "Lulu Fashion Store"
+ },
+ "01KJSBXCTSY0XSG3EDZ9K3PFT3": {
+  "name": "Chicco",
+  "works": [
+   "OFFLINE",
+   "ONLINE"
+  ]
+ },
+ "01KJW85B1DHFQCC1VV8G3MHKHK": {
+  "name": "ZEE5 Regional",
+  "works": [
+   "ONLINE"
+  ]
+ },
+ "01KKBZF7J15TH42PRAEC1SCNEB": {
+  "name": "Sri Jagdamba Pearls",
+  "works": [
+   "ONLINE"
+  ]
+ },
+ "01KKNTKE8TQ22ZRXX0S01TZ2Z1": {
+  "name": "Liberty Shoes",
+  "works": [
+   "OFFLINE"
+  ]
+ },
+ "01KM0FCZ4Q0K76AMW1EG7GTN09": {
+  "name": "Euphoria Silver Coin",
+  "works": [
+   "ONLINE"
+  ]
+ },
+ "01KM30PHPK1HADZ2ASR93GJW8W": {
+  "name": "Candere Gold Jewellery",
+  "works": [
+   "ONLINE"
+  ]
+ },
+ "01KM32V3KNN9VWT11NP0CV662S": {
+  "name": "Candere Diamond Jewellery",
+  "works": [
+   "ONLINE"
+  ]
+ },
+ "01KM341MFWS35YFHFS3YE3ED6D": {
+  "max_cards": 5,
+  "name": "Fastrack Bags"
+ },
+ "01KM36FBVJ2AFQZKY8Z4WY17YN": {
+  "name": "Kimirica",
+  "works": [
+   "ONLINE"
+  ]
+ },
+ "01KM7XS9NP2C4GC0Q83F6CBZD0": {
+  "max_cards": 3,
+  "name": "Shiva Organic"
+ },
+ "01KMDAB85XKC15ZH2K62PMP8VE": {
+  "max_cards": 3,
+  "name": "Goibibo"
+ },
+ "01KMJBK9KVM0D1P3K1VYAWDSFA": {
+  "name": "Versace-Luxe Gift Card",
+  "works": [
+   "OFFLINE"
+  ]
+ },
+ "01KMJBK9KWMZJNGNF4Z7ZJFY8H": {
+  "name": "Tory Burch-Luxe Gift Card",
+  "works": [
+   "OFFLINE"
+  ]
+ },
+ "01KMPWFJ3Q4KXXVW026FPWS3E9": {
+  "name": "Pret A Manger-Luxe Gift Card",
+  "works": [
+   "OFFLINE"
+  ]
+ },
+ "01KMPWFJ3RDM1SE9JG8BVHBGCY": {
+  "name": "Ritu Kumar-Luxe Gift Card",
+  "works": [
+   "OFFLINE",
+   "ONLINE"
+  ]
+ },
+ "01KMZGFKENJS42P6GSGDBMFD7B": {
+  "name": "Wellbeing Nutrition",
+  "works": [
+   "ONLINE"
+  ]
+ },
+ "01KN1TPKDMVSAZS8H8DQS248K0": {
+  "name": "Minecraft Minecoins",
+  "works": [
+   "ONLINE"
+  ]
+ },
+ "01KN46TYA20K73N1M0GHFDDCV4": {
+  "name": "Xbox Premium Game Pass",
+  "works": [
+   "ONLINE"
+  ]
+ },
+ "01KN499RAA6FZB2DQZJDXZVQQ8": {
+  "name": "Xbox Essential Game Pass ",
+  "works": [
+   "ONLINE"
+  ]
+ },
+ "01KN4D5QNHTJWFQXQ143DVYE9Q": {
+  "name": "Xbox Ultimate Game Pass",
+  "works": [
+   "ONLINE"
+  ]
+ },
+ "01KN725WHCA8DK9J43NBNG783F": {
+  "excluded": true,
+  "name": "HP Pay"
+ },
+ "01KN74VHHR1E5VJSXH5FPJ8M4B": {
+  "name": "IOCL",
+  "works": [
+   "OFFLINE"
+  ]
+ },
+ "01KN757G4AY6Y0ACDQRDV16J18": {
+  "excluded": true,
+  "name": "Adidas Kids Luxe Gift Card"
+ },
+ "01KN757G4BDCS43ZV69RSNCQSW": {
+  "name": "AK OK Luxe Gift Card",
+  "works": [
+   "OFFLINE"
+  ]
+ },
+ "01KN77PRVAQJEHKC6Z169STW44": {
+  "name": "Abraham & Thakore Luxe Gift Card",
+  "works": [
+   "OFFLINE"
+  ]
+ },
+ "01KN77PRVB71WRFRJJGFKW7HDM": {
+  "name": "Charles Tyrwhitt Luxe Gift Card",
+  "works": [
+   "OFFLINE"
+  ]
+ },
+ "01KN7ADTSXMEQYHVM9XGDPSAJS": {
+  "name": "Muji Luxe Gift Card",
+  "works": [
+   "OFFLINE",
+   "ONLINE"
+  ]
+ },
+ "01KN7ADTSXYBRZJEVJB70SK2SP": {
+  "name": "West Elm Luxe Gift Card",
+  "works": [
+   "OFFLINE",
+   "ONLINE"
+  ]
+ },
+ "01KN9B5Y42RHC2D15M7ST5GWXE": {
+  "excluded": true,
+  "name": "BPCL"
+ },
+ "01KNBNSRHQTD95PE35K33R8NWC": {
+  "max_cards": 1,
+  "name": "Matrix"
+ },
+ "01KNBQCKC8692V9MDE1WF9N2TE": {
+  "name": "Nua Women",
+  "works": [
+   "ONLINE"
+  ]
+ },
+ "01KNC29RV1MNQGF6E8HFDCXCQ4": {
+  "name": "Maje Luxe Gift Card",
+  "works": [
+   "OFFLINE"
+  ]
+ },
+ "01KNC29RV1YQ69QP445V1Q7GBK": {
+  "name": "Pottery Barn Luxe Gift Card",
+  "works": [
+   "OFFLINE",
+   "ONLINE"
+  ]
+ },
+ "01KNC56YJMVPMCDEGK5MC2HRSV": {
+  "name": "Zoom Car",
+  "works": [
+   "ONLINE"
+  ]
+ },
+ "01KNVNXQRM0KY0G9QMAXSRM3XQ": {
+  "name": "EA7",
+  "works": [
+   "OFFLINE"
+  ]
+ },
+ "01KNY1KR15PBYC3V4SP3HRWJWK": {
+  "name": "Rowan Luxe Gift Card",
+  "works": [
+   "OFFLINE"
+  ]
+ },
+ "01KNY1KR16493GBWZ9ZTGTG5C4": {
+  "name": "Tods Luxe Gift Card",
+  "works": [
+   "OFFLINE"
+  ]
+ },
+ "01KNY1KR16CESKK7GJRSH2FKGC": {
+  "name": "Sunglass Hut",
+  "works": [
+   "OFFLINE",
+   "ONLINE"
+  ]
+ },
+ "01KP5SV66BXJ1MH4N7RBW6KFWC": {
+  "name": "NEXT",
+  "works": [
+   "OFFLINE"
+  ]
+ },
+ "01KP8A6477S4YXD9WPBGZFW80E": {
+  "name": "Mango",
+  "works": [
+   "OFFLINE"
+  ]
+ },
+ "01KP8C2J5C289R5EH9X2QCQZW3": {
+  "name": "Soulflower",
+  "works": [
+   "ONLINE"
+  ]
+ },
+ "01KPD1AA92HV7MVVCT167V0G1J": {
+  "name": "Sandro-Luxe Gift Card",
+  "works": [
+   "OFFLINE"
+  ]
+ },
+ "01KPD1AA9300DY7FBJTXAHYAXH": {
+  "name": "Valentino Luxe Gift Card",
+  "works": [
+   "OFFLINE"
+  ]
+ },
+ "01KPN56K9544GF25A2T8SMQQ1Q": {
+  "name": "Style Bazaar",
+  "works": [
+   "OFFLINE"
+  ]
+ },
+ "01KPQS86PDM3EP5P9W034JVQX2": {
+  "name": "Milkbasket",
+  "works": [
+   "ONLINE"
+  ]
+ },
+ "01KPTCDDPYPMR60HJ93T1C6223": {
+  "name": "CaratLane",
+  "works": [
+   "OFFLINE",
+   "ONLINE"
+  ]
+ },
+ "01KQWJR833SC1SAVXRNMP52PKA": {
+  "name": "GoBaby Travel",
+  "works": [
+   "ONLINE"
+  ]
+ },
+ "01KR1372P0RP3XRDZ8BHK0853C": {
+  "name": "Times Prime Power",
+  "works": [
+   "ONLINE"
+  ]
+ },
+ "01KR1372P40VTGZTVXKMDYYD5F": {
+  "name": "Times Prime Prive",
+  "works": [
+   "ONLINE"
+  ]
+ },
+ "01KRXC30PD9JYV01G7DF783EEY": {
+  "name": "Balenciaga Luxe Gift Card",
+  "works": [
+   "OFFLINE"
+  ]
+ },
+ "01KTGB20GMC4EVFR4B4V27ZM3F": {
+  "max_cards": 1,
+  "name": "Xfused"
+ },
+ "01KTH867N3K0Z1BZJKTTX9RVTT": {
+  "name": "MPJ jewellery ",
+  "works": [
+   "OFFLINE"
+  ]
+ },
+ "01KV01CZQN2EBBYA6Z66XKCNTP": {
+  "name": "Hopscotch",
+  "works": [
+   "ONLINE"
+  ]
+ },
+ "01KV2DKJ5NN01P9B8G6PGGXXSQ": {
+  "name": "Naturals Salons",
+  "works": [
+   "OFFLINE",
+   "ONLINE"
+  ]
+ },
+ "01KV2H847EXH3F5K36QYTJK7D3": {
+  "name": "INDRIYA",
+  "works": [
+   "OFFLINE"
+  ]
+ },
+ "01KV394HSNP6KDXSJ5YDAENWGQ": {
+  "name": "Cordelia",
+  "works": [
+   "ONLINE"
+  ]
+ },
+ "01KV3B7E0Y2T9MNJPXZ4926GYA": {
+  "name": "Adventra Sports",
+  "works": [
+   "ONLINE"
+  ]
+ },
+ "01KVAGMRTK3KCQWMBGKWF1ZK8V": {
+  "name": "Luzo",
+  "works": [
+   "ONLINE"
+  ]
+ },
+ "01KVAS9RHWH51VE9C2DB6SNWJJ": {
+  "max_cards": 1,
+  "name": "BGMI UC OFFICIAL VOUCHER"
+ },
+ "01KXJN863GEP4PHERK3N7BCHCA": {
+  "name": "Kalki",
+  "works": [
+   "OFFLINE",
+   "ONLINE"
+  ]
+ },
+ "01KXWS3SB0WZ09NX6TB888B4EG": {
+  "name": "Nautica",
+  "works": [
+   "OFFLINE"
+  ]
+ },
+ "01KXWW2NTCMH1ZZ6A6JM5ZGA8X": {
+  "name": "EA SPORTS FC 26",
+  "works": [
+   "ONLINE"
+  ]
+ },
+ "01KXX7QKQ7H596FKT0TNQNK0AA": {
+  "name": "Rainbow Six Mobile",
+  "works": [
+   "ONLINE"
+  ]
+ },
+ "01KXX90MXNSSN91603786CYTKK": {
+  "name": "ExitLag",
+  "works": [
+   "ONLINE"
+  ]
+ },
+ "01KXXAABF4QJNK0KWA4GN1EQTS": {
+  "name": "Tasva",
+  "works": [
+   "OFFLINE"
+  ]
+ },
+ "01KZKP9J7BF7E2FGCQKTMT2P04": {
+  "max_cards": 1,
+  "name": "Hoora"
+ },
+ "01KZKQNT3DYD8WAHR9HQ2FWQFK": {
+  "name": "What's Up Wellness",
+  "works": [
+   "ONLINE"
+  ]
+ },
+ "01KZKS07KKKZ5Z22DYDDMKSP2J": {
+  "name": "Powersutra",
+  "works": [
+   "ONLINE"
+  ]
+ },
+ "01KZKT76V8HZN9AWGCDKARHDEK": {
+  "name": "GIVA Jewellery Men",
+  "works": [
+   "OFFLINE",
+   "ONLINE"
+  ]
+ },
+ "01M06PT17066FZWHDXFS3QVW78": {
+  "name": "Redbus",
+  "works": [
+   "ONLINE"
+  ]
+ },
+ "01M06R73BFC6EFP6R3RQWK21JD": {
+  "name": "Jio Starter Pack",
+  "works": [
+   "ONLINE"
+  ]
+ },
+ "01M19NEEXTNDP1GW4AX67AB0XM": {
+  "name": "INDRIYA - Gold Jewellery",
+  "works": [
+   "OFFLINE"
+  ]
+ },
+ "01M19Q2SSXXGPFCKE3GPKC85HV": {
+  "name": "INDRIYA - Studded Jewellery",
+  "works": [
+   "OFFLINE"
+  ]
+ },
+ "01M19S2125PTAJ1XE4SWRDZATW": {
+  "max_cards": 1,
+  "name": "Porter"
+ },
+ "01M1GETSVNJM2J2915BEY2081X": {
+  "max_cards": 1,
+  "name": "Rare Rabbit"
+ },
+ "01M1ZSPSESGC9Z7VE9AYJB7PM5": {
+  "name": "Pronto",
+  "works": [
+   "ONLINE"
+  ]
+ },
+ "01M22XRNJ8GN4P2M77THQSCFE2": {
+  "max_cards": 1,
+  "name": "Auricel"
+ },
+ "01M2Q04331YYANRBSMS7927HY0": {
+  "name": "Lego",
+  "works": [
+   "OFFLINE",
+   "ONLINE"
+  ]
+ },
+ "01M2Q35W8KHJS803M26WMDQ3MA": {
+  "max_cards": 1,
+  "name": "Blossoms & extracts"
+ },
+ "01M3HTCKF7JC3NJMND52H9YCZ0": {
+  "name": "Columbia",
+  "works": [
+   "OFFLINE",
+   "ONLINE"
+  ]
+ },
+ "01M3HVZCS9EK846AJJE85J7RDT": {
+  "max_cards": 1,
+  "name": "Axora Life"
+ },
+ "01M43XRW55M7XBRBMJE76P5P6J": {
+  "name": "New Balance",
+  "works": [
+   "OFFLINE"
+  ]
+ },
+ "01M5SJH2ZHC1G2X7S4Z6QJVV6S": {
+  "name": "The House of Rare",
+  "works": [
+   "OFFLINE",
+   "ONLINE"
+  ]
+ },
+ "01M5SMBADH4HX70SCXT9HSX7JX": {
+  "name": "Rareism",
+  "works": [
+   "OFFLINE",
+   "ONLINE"
+  ]
+ },
+ "01M5SN84BP2XJ402TD9SDNT65B": {
+  "name": "Rare Ones",
+  "works": [
+   "OFFLINE",
+   "ONLINE"
+  ]
+ },
+ "01M5SP9QN7Q4WJ6N4EEH7KC9NP": {
+  "name": "Rare'z",
+  "works": [
+   "OFFLINE",
+   "ONLINE"
+  ]
+ },
+ "01M6BQ75C1CFPZ20970XX5V213": {
+  "name": "Urban Company",
+  "works": [
+   "ONLINE"
+  ]
+ },
+ "01M81WDY6W35KSZZRCVBEWPR5T": {
+  "max_cards": 3,
+  "name": "MMT_International"
+ }
+}
