@@ -1,11 +1,13 @@
 {
  "01GMAVS2CHXR0XP1BZSTA9A44K": {
+  "logo": "https://cdn.myhubble.money/voucher-products/amazon/square-logo/active.webp",
   "name": "Amazon shopping",
   "works": [
    "ONLINE"
   ]
  },
  "01GMAW2QBCBF1A41G1P2XQ4ZGE": {
+  "logo": "https://cdn.myhubble.money/voucher-products/nykaa/square-logo/active.webp",
   "name": "Nykaa",
   "works": [
    "OFFLINE",
@@ -13,10 +15,12 @@
   ]
  },
  "01GMAW2QBCBF1A41G1P3XQ5ZGE": {
+  "logo": "https://cdn.myhubble.money/voucher-products/nykaa-men/square-logo/active.webp",
   "max_cards": 1,
   "name": "Nykaa Man"
  },
  "01GMAW2QBCBF1A41G1P4XQ61GE": {
+  "logo": "https://cdn.myhubble.money/voucher-products/nykaa-fashion/square-logo/active.webp",
   "name": "Nykaa Fashion",
   "works": [
    "OFFLINE",
@@ -24,55 +28,69 @@
   ]
  },
  "01GMAW7305MKR542CD4D218D0M": {
+  "logo": "https://cdn.myhubble.money/voucher-products/uber/square-logo/active.webp",
   "name": "Uber.",
   "works": [
    "ONLINE"
   ]
  },
  "01GMAW822RPDJ5C50XK24QC2C4": {
+  "logo": "https://cdn.myhubble.money/voucher-products/zomato-fixed/square-logo/active.webp",
   "name": "Zomato Fixed",
   "works": [
    "ONLINE"
   ]
  },
  "01GMAW9HTBB70C8WQQTHW6R8SR": {
+  "logo": "https://cdn.myhubble.money/voucher-products/myntra/square-logo/active.webp",
   "name": "Myntra",
   "works": [
    "ONLINE"
   ]
  },
  "01GMAWCAYTZS0D81H82AGJW7Y2": {
+  "logo": "https://cdn.myhubble.money/voucher-products/decathlon/square-logo/active.webp",
   "max_cards": 3,
   "name": "Decathlon"
  },
  "01GMAWDQS384CX0GAEPN01V3QE": {
+  "logo": "https://cdn.myhubble.money/voucher-products/pvr/square-logo/active.webp",
   "name": "PVR",
   "works": [
    "OFFLINE",
    "ONLINE"
   ]
  },
+ "01GMB2SS3ZBQXW2X3K1KW9B9XR": {
+  "logo": "https://cdn.myhubble.money/voucher-products/swiggy/square-logo/active.webp",
+  "name": "Swiggy"
+ },
  "01GMMNJECTDZAG2YS61K58HVG8": {
+  "logo": "https://cdn.myhubble.money/voucher-products/flipkart/square-logo/active.webp",
   "name": "Flipkart",
   "works": [
    "ONLINE"
   ]
  },
  "01GMMNSW8N40837GEZWKD1VY4G": {
+  "logo": "https://cdn.myhubble.money/voucher-products/westside/square-logo/active.webp",
   "name": "Westside",
   "works": [
    "OFFLINE"
   ]
  },
  "01GMMNW4PS7VCAYPJY1Z1HKTS6": {
+  "logo": "https://cdn.myhubble.money/voucher-products/yatra/square-logo/active.webp",
   "max_cards": 3,
   "name": "Yatra"
  },
  "01GMMNY2PGJVHCSFRSCX3R6G8C": {
+  "logo": "https://cdn.myhubble.money/voucher-products/croma/square-logo/active.webp",
   "max_cards": 5,
   "name": "Croma"
  },
  "01GMMNZ4SYXVMCEMXG04KK2454": {
+  "logo": "https://cdn.myhubble.money/voucher-products/the-body-shop/square-logo/active.webp",
   "name": "The Body Shop",
   "works": [
    "OFFLINE",
@@ -80,12 +98,14 @@
   ]
  },
  "01GMMP0C5Y6AFHSQ6AR897CDNG": {
+  "logo": "https://cdn.myhubble.money/voucher-products/titaneyeplus/square-logo/active.webp",
   "name": "Titan Eye+",
   "works": [
    "OFFLINE"
   ]
  },
  "01GMMP2VYWVK9GC9XK790Q5Y7X": {
+  "logo": "https://cdn.myhubble.money/voucher-products/blue-tokai/square-logo/active.webp",
   "name": "Blue Tokai",
   "works": [
    "OFFLINE",
@@ -93,46 +113,66 @@
   ]
  },
  "01GMMP3TMSYCPN3FYWHHM6XFJC": {
+  "logo": "https://cdn.myhubble.money/voucher-products/urban-ladder/square-logo/active.webp",
   "max_cards": 5,
   "name": "Urban Ladder"
  },
+ "01GMMP6E0P3ZHBMWB6GHABVZJH": {
+  "logo": "https://cdn.myhubble.money/voucher-products/louis-philippe/square-logo/active.webp",
+  "name": "Louis Philippe"
+ },
  "01GN6PPGBAV5MR36TV4KSMZSTY": {
+  "logo": "https://cdn.myhubble.money/voucher-products/tata-cliq/square-logo/active.webp",
   "name": "Tata Cliq",
   "works": [
    "ONLINE"
   ]
  },
  "01GN6QENQPA50CP3DJ5Y0J4KWB": {
+  "logo": "https://cdn.myhubble.money/voucher-products/bigbasket/square-logo/active.webp",
   "name": "BigBasket",
   "works": [
    "ONLINE"
   ]
  },
  "01GN6QQJFZ244GN6XWE3TY82EC": {
+  "logo": "https://cdn.myhubble.money/voucher-products/starbucks/square-logo/active.webp",
   "name": "Starbucks",
   "works": [
    "OFFLINE"
   ]
  },
+ "01GN6R324Y7JYYC5RKDWW0RPTD": {
+  "logo": "https://cdn.myhubble.money/voucher-products/pantaloons/square-logo/active.webp",
+  "name": "Pantaloons"
+ },
  "01GN6RVQDM8PR9V459Y9TBY2AT": {
+  "logo": "https://cdn.myhubble.money/voucher-products/bookmyshow/square-logo/active.webp",
   "name": "BookMyShow",
   "works": [
    "ONLINE"
   ]
  },
  "01GQJE15M8P9YDHNJCJ1VQYPGT": {
+  "logo": "https://cdn.myhubble.money/voucher-products/third-wave-coffee/square-logo/active.webp",
   "name": "Third Wave Coffee",
   "works": [
    "OFFLINE"
   ]
  },
  "01GQJEA6K30DK27H1PKA77WFYT": {
+  "logo": "https://cdn.myhubble.money/voucher-products/pepperfry/square-logo/active.webp",
   "name": "Pepperfry",
   "works": [
    "ONLINE"
   ]
  },
+ "01GRY40FFF0C7PCYJ1T80JKHZ5": {
+  "logo": "https://cdn.myhubble.money/voucher-products/tata-cliq-luxury/square-logo/active.webp",
+  "name": "Tata Cliq Luxury"
+ },
  "01GTXQKWM3ZQNFH0TGXK8GKNHQ": {
+  "logo": "https://cdn.myhubble.money/voucher-products/makemytrip/square-logo/active.webp",
   "max_cards": 3,
   "name": "MakeMyTrip",
   "works": [
@@ -141,23 +181,31 @@
   ]
  },
  "01GTXR3DGXS21JY869HVC64096": {
+  "logo": "https://cdn.myhubble.money/voucher-products/ajio/square-logo/active.webp",
   "max_cards": 4,
   "name": "AJIO",
   "works": [
    "ONLINE"
   ]
  },
+ "01GXRBH7FQ51411KFQS07AJ1DM": {
+  "logo": "https://cdn.myhubble.money/voucher-products/the-man-company/square-logo/active.webp",
+  "name": "The Man Company"
+ },
  "01GXT8RXXMPKJQ744VSV4KJTGC": {
+  "logo": "https://cdn.myhubble.money/voucher-products/health-and-glow/square-logo/active.webp",
   "name": "Health & Glow",
   "works": [
    "OFFLINE"
   ]
  },
  "01GXT9EEPJ4W78J12WBPXXA5Z2": {
+  "logo": "https://cdn.myhubble.money/voucher-products/ease-my-trip/square-logo/active.webp",
   "max_cards": 3,
   "name": "EaseMyTrip"
  },
  "01GXTA1DK09MWEHKRHT5K53CYF": {
+  "logo": "https://cdn.myhubble.money/voucher-products/forever-new/square-logo/active.webp",
   "name": "Forever New",
   "works": [
    "OFFLINE",
@@ -165,52 +213,85 @@
   ]
  },
  "01GYW7GQHCRCCRCH6YT9ZDVXQH": {
+  "logo": "https://cdn.myhubble.money/voucher-products/amazon-fresh/square-logo/active.webp",
   "name": "Amazon Fresh",
   "works": [
    "ONLINE"
   ]
  },
  "01H1VVFFAQ52F3E3SGEXEMNC84": {
+  "logo": "https://cdn.myhubble.money/voucher-products/blinkit/square-logo/active.webp",
   "name": "Blinkit",
   "works": [
    "ONLINE"
   ]
  },
+ "01H1XK4QSDG4NWQDE7SVNG27XJ": {
+  "logo": "https://cdn.myhubble.money/voucher-products/bata/square-logo/active.webp",
+  "name": "Bata"
+ },
  "01H1XKY26N13898TV295GC8ZWB": {
+  "logo": "https://cdn.myhubble.money/voucher-products/reliance-digital/square-logo/active.webp",
   "name": "Reliance Digital",
   "works": [
    "OFFLINE"
   ]
  },
  "01H1XM2QR9NYBND33HF0FFHHKX": {
+  "logo": "https://cdn.myhubble.money/voucher-products/reliance-jewels/square-logo/active.webp",
   "name": "Reliance Jewels",
   "works": [
    "OFFLINE"
   ]
  },
+ "01H1XMAPJMZ3E12PGH6B9HBZ6R": {
+  "logo": "https://cdn.myhubble.money/voucher-products/taj-spa-experiences-2/square-logo/active.webp",
+  "name": "Taj Dining"
+ },
+ "01H1XMAPJMZ3E12PPW6B7HXA6R": {
+  "logo": "https://cdn.myhubble.money/voucher-products/taj-experiences/square-logo/active.webp",
+  "name": "Taj Experiences"
+ },
+ "01H1XMAPJMZ3E12PPW6B9HBZ6R": {
+  "logo": "https://cdn.myhubble.money/voucher-products/taj-spa-experiences/square-logo/active.webp",
+  "name": "Taj Spa"
+ },
  "01H25GVXC5G0X2PAAMQP6QMEWK": {
+  "logo": "https://cdn.myhubble.money/voucher-products/birkenstock/square-logo/active.webp",
   "max_cards": 5,
   "name": "Birkenstock"
  },
  "01H25HGERX6CAXY6Q0BP1SJHJJ": {
+  "logo": "https://cdn.myhubble.money/voucher-products/cleartrip/square-logo/active.webp",
   "name": "Cleartrip",
   "works": [
    "ONLINE"
   ]
  },
+ "01H25JNT8Q5KBRPWZC1YK4T9QM": {
+  "logo": "https://cdn.myhubble.money/voucher-products/home-center-online/square-logo/active.webp",
+  "name": "Home Center"
+ },
+ "01H25YY2206HKAG3GDC6QSXNRP": {
+  "logo": "https://cdn.myhubble.money/voucher-products/joyalukkas/square-logo/active.webp",
+  "name": "Joyalukkas"
+ },
  "01H25ZHW0YWW58E18Z4SZDV06P": {
+  "logo": "https://cdn.myhubble.money/voucher-products/kalyan-jewellers/square-logo/active.webp",
   "name": "Kalyan Jewellers",
   "works": [
    "OFFLINE"
   ]
  },
  "01H26096X3MES3V42TVPFB6JHA": {
+  "logo": "https://cdn.myhubble.money/voucher-products/lifestyle-online/square-logo/active.webp",
   "name": "Lifestyle",
   "works": [
    "ONLINE"
   ]
  },
  "01H260T8SKJMRQCTCGTEYJ3AF9": {
+  "logo": "https://cdn.myhubble.money/voucher-products/max-fashion-online/square-logo/active.webp",
   "max_cards": 1,
   "name": "Max Fashion",
   "works": [
@@ -218,50 +299,60 @@
   ]
  },
  "01H2E9A0P9Q702ER5BHWNAYVNW": {
+  "logo": "https://cdn.myhubble.money/voucher-products/reliancesmart_test1/square-logo/active.webp",
   "name": "Reliance Smart",
   "works": [
    "OFFLINE"
   ]
  },
  "01H2E9T73K2F1ZNEYGGAF3AJF5": {
+  "logo": "https://cdn.myhubble.money/voucher-products/vijay-sales/square-logo/active.webp",
   "max_cards": 5,
   "name": "Vijay Sales"
  },
  "01H3VE2P9K9VM7JQZQ9QDJDYEM": {
+  "logo": "https://cdn.myhubble.money/voucher-products/amazon-prime-12-months/square-logo/active.webp",
   "name": "Amazon Prime 12 Months",
   "works": [
    "ONLINE"
   ]
  },
  "01H5024DFRQJHJ3SY7W2ZN658G": {
+  "logo": "https://cdn.myhubble.money/voucher-products/dominos/square-logo/active.webp",
   "max_cards": 1,
   "name": "Dominos"
  },
  "01H52ASZZ2R3272AHZE1TTZC8E": {
+  "logo": "https://cdn.myhubble.money/voucher-products/firstcry/square-logo/active.webp",
   "max_cards": 1,
   "name": "Firstcry"
  },
  "01H52CJCNQ967JSPZCA7X493ZB": {
+  "logo": "https://cdn.myhubble.money/voucher-products/himalaya/square-logo/active.webp",
   "max_cards": 1,
   "name": "Himalaya"
  },
  "01H54N4SYZVFX7GCGPQPK9DJQE": {
+  "logo": "https://cdn.myhubble.money/voucher-products/barbeque-nation/square-logo/active.webp",
   "max_cards": 5,
   "name": "Barbeque Nation"
  },
  "01H5520GK8C9RTRN0XFMVAMT4N": {
+  "logo": "https://cdn.myhubble.money/voucher-products/baskin-robbins/square-logo/active.webp",
   "name": "Baskin Robbins",
   "works": [
    "OFFLINE"
   ]
  },
  "01H5580TXS0C8FVDD3P0BYV4A5": {
+  "logo": "https://cdn.myhubble.money/voucher-products/chumbak/square-logo/active.webp",
   "name": "Chumbak",
   "works": [
    "OFFLINE"
   ]
  },
  "01H558940T2N40W4QHV3N09Q6Q": {
+  "logo": "https://cdn.myhubble.money/voucher-products/giva/square-logo/active.webp",
   "name": "Giva",
   "works": [
    "OFFLINE",
@@ -269,20 +360,24 @@
   ]
  },
  "01H558QVNZBHXYZ68D4KDX2R2W": {
+  "logo": "https://cdn.myhubble.money/voucher-products/hush-puppies/square-logo/active.webp",
   "max_cards": 7,
   "name": "Hush Puppies"
  },
  "01H5QS8H65593Q60VBW5KQWFDB": {
+  "logo": "https://cdn.myhubble.money/voucher-products/lakme/square-logo/active.webp",
   "max_cards": 1,
   "name": "Lakmé Salon"
  },
  "01H5SYXNAA269J0NRM62X9H1E0": {
+  "logo": "https://cdn.myhubble.money/voucher-products/lifestyle-offline/square-logo/active.webp",
   "name": "Lifestyle",
   "works": [
    "OFFLINE"
   ]
  },
  "01H5SZ3TGMHKHFATTFT64E8FBC": {
+  "logo": "https://cdn.myhubble.money/voucher-products/max-fashion-offline/square-logo/active.webp",
   "max_cards": 1,
   "name": "Max Fashion",
   "works": [
@@ -290,12 +385,14 @@
   ]
  },
  "01H5SZADZ8RX2S2NV2B3Z9QXKK": {
+  "logo": "https://cdn.myhubble.money/voucher-products/home-center-offline/square-logo/active.webp",
   "name": "Home Center",
   "works": [
    "OFFLINE"
   ]
  },
  "01H5VWQYA696TSX0FRYPF4ZY0B": {
+  "logo": "https://cdn.myhubble.money/voucher-products/kfc/square-logo/active.webp",
   "name": "KFC",
   "works": [
    "OFFLINE",
@@ -303,24 +400,28 @@
   ]
  },
  "01H5Z3AENC8RH99KDJZF9HT2AA": {
+  "logo": "https://cdn.myhubble.money/voucher-products/the-raymond-shop/square-logo/active.webp",
   "name": "The Raymond Shop",
   "works": [
    "OFFLINE"
   ]
  },
  "01H60W8ERJGKFKP869EPMRTZFY": {
+  "logo": "https://cdn.myhubble.money/voucher-products/biba/square-logo/active.webp",
   "name": "BIBA",
   "works": [
    "ONLINE"
   ]
  },
  "01H60WWBPK61W78F2DY6GZRKGP": {
+  "logo": "https://cdn.myhubble.money/voucher-products/daliy-objects/square-logo/active.webp",
   "name": "Daily Objects",
   "works": [
    "ONLINE"
   ]
  },
  "01H60XEJSTDHVCJ19DB92CF531": {
+  "logo": "https://cdn.myhubble.money/voucher-products/hidesign/square-logo/active.webp",
   "name": "Hidesign",
   "works": [
    "OFFLINE",
@@ -328,14 +429,17 @@
   ]
  },
  "01H6DRCD4SGGY0DGSKQC71XCCB": {
+  "logo": "https://cdn.myhubble.money/voucher-products/helios/square-logo/active.webp",
   "max_cards": 5,
   "name": "Helios"
  },
  "01H6DRJSY13ZRR3DP9CRVC6K4X": {
+  "logo": "https://cdn.myhubble.money/voucher-products/indian-terrian/square-logo/active.webp",
   "max_cards": 1,
   "name": "Indian Terrain"
  },
  "01H6H616P225XY8HGBE332G6FP": {
+  "logo": "https://cdn.myhubble.money/voucher-products/world-of-titan/square-logo/active.webp",
   "max_cards": 5,
   "name": "World of Titan",
   "works": [
@@ -344,20 +448,24 @@
   ]
  },
  "01H6H6W7DAW5EK1RDBZ2GFN91P": {
+  "logo": "https://cdn.myhubble.money/voucher-products/fastrack/square-logo/active.webp",
   "max_cards": 5,
   "name": "Fastrack"
  },
  "01H6H7X2857KMEH1YD0F8MAGK9": {
+  "logo": "https://cdn.myhubble.money/voucher-products/bhima-jewellers/square-logo/active.webp",
   "name": "Bhima Jewellers",
   "works": [
    "OFFLINE"
   ]
  },
  "01H6H8754VS4S5RP1H6PZF42AS": {
+  "logo": "https://cdn.myhubble.money/voucher-products/speedo/square-logo/active.webp",
   "max_cards": 3,
   "name": "Speedo"
  },
  "01H6H8CJR498FA8NSDDARZW15X": {
+  "logo": "https://cdn.myhubble.money/voucher-products/natures-basket/square-logo/active.webp",
   "name": "Nature's Basket",
   "works": [
    "OFFLINE",
@@ -365,6 +473,7 @@
   ]
  },
  "01H6H8J97TB29PF60MMC83J7YD": {
+  "logo": "https://cdn.myhubble.money/voucher-products/the-collective/square-logo/active.webp",
   "name": "The Collective",
   "works": [
    "OFFLINE",
@@ -372,6 +481,7 @@
   ]
  },
  "01H6H9VA3TNS4S3GBCB9XP98GM": {
+  "logo": "https://cdn.myhubble.money/voucher-products/pizza-hut/square-logo/active.webp",
   "name": "Pizza Hut",
   "works": [
    "OFFLINE",
@@ -379,10 +489,12 @@
   ]
  },
  "01H6HE3W2ADAM7KQPWY0DNTRVS": {
+  "logo": "https://cdn.myhubble.money/voucher-products/mmt-hotel/square-logo/active.webp",
   "max_cards": 3,
   "name": "MakeMyTrip Hotel"
  },
  "01H6HETVMFRB2HEM3E14Z7FZW6": {
+  "logo": "https://cdn.myhubble.money/voucher-products/sketchers/square-logo/active.webp",
   "name": "Skechers",
   "works": [
    "OFFLINE",
@@ -390,10 +502,12 @@
   ]
  },
  "01H6HFDB5ABS72YNADFEQBSG54": {
+  "logo": "https://cdn.myhubble.money/voucher-products/relaxo/square-logo/active.webp",
   "max_cards": 3,
   "name": "Relaxo"
  },
  "01H6HFYFAFE196SP82YNJE1H70": {
+  "logo": "https://cdn.myhubble.money/voucher-products/kama-ayurveda/square-logo/active.webp",
   "max_cards": 1,
   "name": "Kama Ayurveda",
   "works": [
@@ -402,10 +516,12 @@
   ]
  },
  "01H6HG3DQ0B87WXRQ7RQQRGG90": {
+  "logo": "https://cdn.myhubble.money/voucher-products/skinn/square-logo/active.webp",
   "max_cards": 5,
   "name": "Skinn"
  },
  "01H7787FZCNGN3MYHKAG71BPPH": {
+  "logo": "https://cdn.myhubble.money/voucher-products/diesel/square-logo/active.webp",
   "name": "DIESEL-Luxe Gift Card",
   "works": [
    "OFFLINE",
@@ -413,6 +529,7 @@
   ]
  },
  "01H778CDA4FFM16CH57MK2XMSH": {
+  "logo": "https://cdn.myhubble.money/voucher-products/armani-exchange/square-logo/active.webp",
   "name": "Armani Exchange-Luxe Gift Card",
   "works": [
    "OFFLINE",
@@ -420,36 +537,42 @@
   ]
  },
  "01H778E1TAKCSZ5XX2TGDNSE0Y": {
+  "logo": "https://cdn.myhubble.money/voucher-products/coach/square-logo/active.webp",
   "name": "Coach-Luxe Gift Card",
   "works": [
    "OFFLINE"
   ]
  },
  "01H778FMZ40QZFW2T3NCG7HJJH": {
+  "logo": "https://cdn.myhubble.money/voucher-products/micheal-kors/square-logo/active.webp",
   "name": "Michael Kors-Luxe Gift Card",
   "works": [
    "OFFLINE"
   ]
  },
  "01H778HBDPYP7MJWQDAAMAC4V8": {
+  "logo": "https://cdn.myhubble.money/voucher-products/emporio-armani/square-logo/active.webp",
   "name": "Emporio Armani-Luxe Gift Card",
   "works": [
    "OFFLINE"
   ]
  },
  "01H782FT2T0XBHSDKA2QARMJZ7": {
+  "logo": "https://cdn.myhubble.money/voucher-products/swiggy-one-lite/square-logo/active.webp",
   "name": "Swiggy One",
   "works": [
    "ONLINE"
   ]
  },
  "01H843KZF8M0EJ01TBAN5FCNKG": {
+  "logo": "https://cdn.myhubble.money/voucher-products/netmeds/square-logo/active.webp",
   "name": "Netmeds",
   "works": [
    "ONLINE"
   ]
  },
  "01H846XCZRZYTKA39N1BPZ3WDW": {
+  "logo": "https://cdn.myhubble.money/voucher-products/apollo/square-logo/active.webp",
   "name": "Apollo",
   "works": [
    "OFFLINE",
@@ -457,24 +580,28 @@
   ]
  },
  "01H8BSFA1NP07CQMGA8J5VX2WA": {
+  "logo": "https://cdn.myhubble.money/voucher-products/bally/square-logo/active.webp",
   "name": "Bally-Luxe Gift Card",
   "works": [
    "OFFLINE"
   ]
  },
  "01H8BSJM4SNW4TP9PD2BE9WJ02": {
+  "logo": "https://cdn.myhubble.money/voucher-products/bottega-veneta/square-logo/active.webp",
   "name": "Bottega Veneta-Luxe Gift Card",
   "works": [
    "OFFLINE"
   ]
  },
  "01H8BSJMAYEN5R290H13FTEJEN": {
+  "logo": "https://cdn.myhubble.money/voucher-products/canali/square-logo/active.webp",
   "name": "Canali-Luxe Gift Card",
   "works": [
    "OFFLINE"
   ]
  },
  "01H8BSJMFW61TCEAP1R83F6JG0": {
+  "logo": "https://cdn.myhubble.money/voucher-products/brooks-brothers/square-logo/active.webp",
   "name": "Brooks Brothers-Luxe Gift Card",
   "works": [
    "OFFLINE",
@@ -482,12 +609,14 @@
   ]
  },
  "01H8BSJMSPCZ38EEZK5N8BG1JS": {
+  "logo": "https://cdn.myhubble.money/voucher-products/dune-london/square-logo/active.webp",
   "name": "Dune London-Luxe Gift Card",
   "works": [
    "OFFLINE"
   ]
  },
  "01H8BSJMY9CYCAYT0Q5235NWSY": {
+  "logo": "https://cdn.myhubble.money/voucher-products/gas-jeans/square-logo/active.webp",
   "name": "Gas-Luxe Gift Card",
   "works": [
    "OFFLINE",
@@ -495,30 +624,35 @@
   ]
  },
  "01H8BSJN8BKKE5NMMKXHD37DW6": {
+  "logo": "https://cdn.myhubble.money/voucher-products/g-star-raw/square-logo/active.webp",
   "name": "G-Star Raw",
   "works": [
    "OFFLINE"
   ]
  },
  "01H8BSJNCEK4FF1V1R05EPG8PX": {
+  "logo": "https://cdn.myhubble.money/voucher-products/ferragamo/square-logo/active.webp",
   "name": "Ferragamo",
   "works": [
    "OFFLINE"
   ]
  },
  "01H8BSJNGHE9HJ2EJFX4DQ2MW4": {
+  "logo": "https://cdn.myhubble.money/voucher-products/giorgio-armani/square-logo/active.webp",
   "name": "Giorgio Armani-Luxe Gift Card",
   "works": [
    "OFFLINE"
   ]
  },
  "01H8BSJNSPP3Y2RQH15K4Z3HHS": {
+  "logo": "https://cdn.myhubble.money/voucher-products/hugo-boss/square-logo/active.webp",
   "name": "Hugo Boss-Luxe Gift Card",
   "works": [
    "OFFLINE"
   ]
  },
  "01H8BSJNYT80NJAZ53MH643TRF": {
+  "logo": "https://cdn.myhubble.money/voucher-products/hunkemoller/square-logo/active.webp",
   "name": "Hunkemoller",
   "works": [
    "OFFLINE",
@@ -526,12 +660,14 @@
   ]
  },
  "01H8BSJP954VMEJB53W8NQTT6H": {
+  "logo": "https://cdn.myhubble.money/voucher-products/jimmy-choo/square-logo/active.webp",
   "name": "Jimmy Choo-Luxe Gift Card",
   "works": [
    "OFFLINE"
   ]
  },
  "01H8BSJPE7B0VV59NYYPAMQHN0": {
+  "logo": "https://cdn.myhubble.money/voucher-products/mothercare/square-logo/active.webp",
   "name": "Mothercare-Luxe Gift Card",
   "works": [
    "OFFLINE",
@@ -539,6 +675,7 @@
   ]
  },
  "01H8BSJPKRJH0EHS0TJNBK0DYK": {
+  "logo": "https://cdn.myhubble.money/voucher-products/hamleys/square-logo/active.webp",
   "name": "Hamleys-Luxe Gift Card",
   "works": [
    "OFFLINE",
@@ -546,30 +683,35 @@
   ]
  },
  "01H8BSTDW8XWQA263J8G60RNDN": {
+  "logo": "https://cdn.myhubble.money/voucher-products/kate-spade/square-logo/active.webp",
   "name": "Kate Spade-Luxe Gift Card",
   "works": [
    "OFFLINE"
   ]
  },
  "01H8BSTE6VCCDFADJJW1ADT0QR": {
+  "logo": "https://cdn.myhubble.money/voucher-products/paul-and-shark/square-logo/active.webp",
   "name": "Paul & Shark-Luxe Gift Card",
   "works": [
    "OFFLINE"
   ]
  },
  "01H8BSTEB7DRY908YJ9SXS565Y": {
+  "logo": "https://cdn.myhubble.money/voucher-products/paul-smith/square-logo/active.webp",
   "name": "Paul Smith",
   "works": [
    "OFFLINE"
   ]
  },
  "01H8BSTEN05J75D0E2NT8AWV6W": {
+  "logo": "https://cdn.myhubble.money/voucher-products/replay/square-logo/active.webp",
   "name": "Replay",
   "works": [
    "OFFLINE"
   ]
  },
  "01H8BSTET0GXZ2GYXB8PHXEXYB": {
+  "logo": "https://cdn.myhubble.money/voucher-products/satya-paul/square-logo/active.webp",
   "name": "Satya Paul-Luxe Gift Card",
   "works": [
    "OFFLINE",
@@ -577,12 +719,14 @@
   ]
  },
  "01H8BSTF62AN77TZ1EKSY1Y3BH": {
+  "logo": "https://cdn.myhubble.money/voucher-products/scotch-and-soda/square-logo/active.webp",
   "name": "Scotch & Soda-Luxe Gift Card",
   "works": [
    "OFFLINE"
   ]
  },
  "01H8BSTFBV1KGY0E3XD99BJ0G4": {
+  "logo": "https://cdn.myhubble.money/voucher-products/steve-madden/square-logo/active.webp",
   "name": "Steve Madden-Luxe Gift Card",
   "works": [
    "OFFLINE",
@@ -590,6 +734,7 @@
   ]
  },
  "01H8BSTFNVEEVJ5W3P0FYP5B34": {
+  "logo": "https://cdn.myhubble.money/voucher-products/super-dry/square-logo/active.webp",
   "name": "Superdry-Luxe Gift Card",
   "works": [
    "OFFLINE",
@@ -597,6 +742,7 @@
   ]
  },
  "01H8BSTFV86V4NT3R8NWZ1SE9R": {
+  "logo": "https://cdn.myhubble.money/voucher-products/tumi/square-logo/active.webp",
   "name": "Tumi-Luxe Brand Card",
   "works": [
    "OFFLINE",
@@ -604,30 +750,35 @@
   ]
  },
  "01H8BSTG66ZH88FJEB4QTYP238": {
+  "logo": "https://cdn.myhubble.money/voucher-products/villeroy-and-boch/square-logo/active.webp",
   "name": "Villeroy & Boch-Luxe Gift Card",
   "works": [
    "OFFLINE"
   ]
  },
  "01H8BSTGBHV1WSJ1T2XYXWTMH6": {
+  "logo": "https://cdn.myhubble.money/voucher-products/white-crow/square-logo/active.webp",
   "name": "White Crow",
   "works": [
    "OFFLINE"
   ]
  },
  "01H91AVC6MVN1XSPEJZY4FEY8D": {
+  "logo": "https://cdn.myhubble.money/voucher-products/zee5-1-year/square-logo/active.webp",
   "name": "ZEE5",
   "works": [
    "ONLINE"
   ]
  },
  "01H9G17D1SM9XFERHWQMHB7363": {
+  "logo": "https://cdn.myhubble.money/voucher-products/ajio-luxe/square-logo/active.webp",
   "name": "AJIO LUXE",
   "works": [
    "ONLINE"
   ]
  },
  "01H9G18JZMVK2M6EK6FWZTBR9G": {
+  "logo": "https://cdn.myhubble.money/voucher-products/nykaa-luxe/square-logo/active.webp",
   "name": "Nykaa LUXE",
   "works": [
    "OFFLINE",
@@ -635,52 +786,70 @@
   ]
  },
  "01H9G8YA7M97VCGPF94BGVZXK8": {
+  "logo": "https://cdn.myhubble.money/voucher-products/woodland/square-logo/active.webp",
   "max_cards": 3,
   "name": "Woodland"
  },
  "01H9G9AWZW9DQ2NG854ZN2Z4S0": {
+  "logo": "https://cdn.myhubble.money/voucher-products/fnp/square-logo/active.webp",
   "name": "Ferns N Petals",
   "works": [
    "ONLINE"
   ]
  },
  "01H9G9V1Z0GMVMZCFE3VABRXBM": {
+  "logo": "https://cdn.myhubble.money/voucher-products/aurelia/square-logo/active.webp",
   "name": "Aurelia",
   "works": [
    "OFFLINE"
   ]
  },
  "01H9HTEE8S753R0T6SHAB8A35H": {
+  "logo": "https://cdn.myhubble.money/voucher-products/tanishq/square-logo/active.webp",
   "name": "Tanishq",
   "works": [
    "OFFLINE"
   ]
  },
+ "01H9HVS489JQX6J324606MX0PK": {
+  "logo": "https://cdn.myhubble.money/voucher-products/ratnadeep/square-logo/active.webp",
+  "name": "Ratnadeep"
+ },
  "01H9HW09NEBE5GY1T82ETM0D71": {
+  "logo": "https://cdn.myhubble.money/voucher-products/vmart/square-logo/active.webp",
   "max_cards": 1,
   "name": "VMart"
  },
  "01H9HZPTDJPYNWRPX0Q0K6ER6F": {
+  "logo": "https://cdn.myhubble.money/voucher-products/spar/square-logo/active.webp",
   "name": "Spar Hypermart",
   "works": [
    "OFFLINE"
   ]
  },
  "01H9J0173FWAN9WA5RN9C8HDG6": {
+  "logo": "https://cdn.myhubble.money/voucher-products/cleartrip-hotel/square-logo/active.webp",
   "name": "ClearTrip Hotel",
   "works": [
    "ONLINE"
   ]
  },
+ "01HCC9WRR65BBHSND98YTW0R9S": {
+  "logo": "https://cdn.myhubble.money/voucher-products/bb-now/square-logo/active.webp",
+  "name": "BB Now"
+ },
  "01HCWZTXHYBYPRT948PNWTWVTT": {
+  "logo": "https://cdn.myhubble.money/voucher-products/bliss/square-logo/active.webp",
   "max_cards": 1,
   "name": "Blissclub"
  },
  "01HCX0RY4FVJ7FQWS2J62H477F": {
+  "logo": "https://cdn.myhubble.money/voucher-products/ray-ban/square-logo/active.webp",
   "max_cards": 5,
   "name": "Ray-Ban"
  },
  "01HCX10T7TGVDGNCB3Z6S27EAX": {
+  "logo": "https://cdn.myhubble.money/voucher-products/miniklub/square-logo/active.webp",
   "name": "MiniKlub",
   "works": [
    "OFFLINE",
@@ -688,220 +857,278 @@
   ]
  },
  "01HCX1A9PF3F76726D5VH812M8": {
+  "logo": "https://cdn.myhubble.money/voucher-products/healthians/square-logo/active.webp",
   "max_cards": 1,
   "name": "Healthians"
  },
  "01HCX36RDZE98Z9C3JBYP7SBAV": {
+  "logo": "https://cdn.myhubble.money/voucher-products/pcj-gold-jewellery/square-logo/active.webp",
   "name": "PCJ Gold Jewellery",
   "works": [
    "OFFLINE"
   ]
  },
  "01HDEN704TNG5R05K5NDPFP563": {
+  "logo": "https://cdn.myhubble.money/voucher-products/reliance-smart-point/square-logo/active.webp",
   "name": "Reliance Smart Point",
   "works": [
    "OFFLINE"
   ]
  },
  "01HDEN9VCWE7PM52RNY71NYMQK": {
+  "logo": "https://cdn.myhubble.money/voucher-products/reliance-smart-bazaar/square-logo/active.webp",
   "name": "Reliance Smart Bazaar",
   "works": [
    "OFFLINE"
   ]
  },
+ "01HDENCPMC2BBARHMPGFGCKHH6": {
+  "logo": "https://cdn.myhubble.money/voucher-products/my-jio-store/square-logo/active.webp",
+  "name": "My Jio Store"
+ },
  "01HDRPKWFE2SMVM54TWD8S1927": {
+  "logo": "https://cdn.myhubble.money/voucher-products/amazon-pay/square-logo/active.webp",
   "name": "Amazon Pay",
   "works": [
    "ONLINE"
   ]
  },
  "01HE213J14JP117BDB2XNFTET1": {
+  "logo": "https://cdn.myhubble.money/voucher-products/myntra-luxe/square-logo/active.webp",
   "name": "Myntra LUXE",
   "works": [
    "ONLINE"
   ]
  },
  "01HE2BQF43VGNAHM51G8K66YRD": {
+  "logo": "https://cdn.myhubble.money/voucher-products/easydiner/square-logo/active.webp",
   "name": "EazyDiner",
   "works": [
    "ONLINE"
   ]
  },
  "01HEDYKNAS3BAB11EEA3AT5P6H": {
+  "logo": "https://cdn.myhubble.money/voucher-products/eatsure1/square-logo/active.webp",
   "max_cards": 1,
   "name": "Wendy's"
  },
  "01HEDYKNAS3BAB12EEA3AT5P6H": {
+  "logo": "https://cdn.myhubble.money/voucher-products/eatsure2/square-logo/active.webp",
   "max_cards": 1,
   "name": "Sweet Truth"
  },
  "01HEDYKNAS3BAB13EEA3AT5P6H": {
+  "logo": "https://cdn.myhubble.money/voucher-products/eatsure3/square-logo/active.webp",
   "max_cards": 1,
   "name": "Lunch Box"
  },
  "01HEDYKNAS3BAB14EEA3AT5P6H": {
+  "logo": "https://cdn.myhubble.money/voucher-products/eatsure4/square-logo/active.webp",
   "max_cards": 1,
   "name": "The Good Bowl"
  },
  "01HEDYKNAS3BAZT0EEA3AT5P6H": {
+  "logo": "https://cdn.myhubble.money/voucher-products/eatsure/square-logo/active.webp",
   "max_cards": 1,
   "name": "EatSure"
  },
  "01HEDYKNAS3BCB2GEEA3AT5P6H": {
+  "logo": "https://cdn.myhubble.money/voucher-products/toscano/square-logo/active.webp",
   "name": "Toscano",
   "works": [
    "OFFLINE"
   ]
  },
  "01HEDYTNQMT25ERNNFKTR7DAFS": {
+  "logo": "https://cdn.myhubble.money/voucher-products/faasos/square-logo/active.webp",
   "max_cards": 1,
   "name": "Faasos"
  },
  "01HEDZ4GZNQR2MXMK337VKVTQ1": {
+  "logo": "https://cdn.myhubble.money/voucher-products/mmt-holidays/square-logo/active.webp",
   "max_cards": 3,
   "name": "MakeMyTrip Holidays"
  },
  "01HEDZ895FA2J2BNE9A3FR98RC": {
+  "logo": "https://cdn.myhubble.money/voucher-products/bodycraft/square-logo/active.webp",
   "name": "BodyCraft",
   "works": [
    "OFFLINE"
   ]
  },
  "01HEDZTMRAB7BH97VNMNZDB746": {
+  "logo": "https://cdn.myhubble.money/voucher-products/marriot-spa/square-logo/active.webp",
   "name": "Marriot Spa",
   "works": [
    "OFFLINE"
   ]
  },
  "01HEDZTMRAB7BH97XNMJZDB646": {
+  "logo": "https://cdn.myhubble.money/voucher-products/marriot-hotels/square-logo/active.webp",
   "name": "Marriot Hotels",
   "works": [
    "OFFLINE"
   ]
  },
+ "01HEDZTMRAB7CU97VNMNZDB746": {
+  "logo": "https://cdn.myhubble.money/voucher-products/marriot-spa-2/square-logo/active.webp",
+  "name": "Marriot Dining"
+ },
  "01HEE01AX4NSP7XF0C30F5HJMX": {
+  "logo": "https://cdn.myhubble.money/voucher-products/itc-hotels/square-logo/active.webp",
   "name": "ITC Hotels",
   "works": [
    "OFFLINE"
   ]
  },
  "01HEMYMRN6GQMKN11R7NMWDDRB": {
+  "logo": "https://cdn.myhubble.money/voucher-products/behrouz-biryani/square-logo/active.webp",
   "max_cards": 1,
   "name": "Behrouz Biryani"
  },
  "01HEMYMRN7NB02WVS91AF3TAW9": {
+  "logo": "https://cdn.myhubble.money/voucher-products/ovenstory/square-logo/active.webp",
   "max_cards": 1,
   "name": "Ovenstory"
  },
  "01HEQZS680SWTWBNXYMC8AZKST": {
+  "logo": "https://cdn.myhubble.money/voucher-products/o2-spa-salon/square-logo/active.webp",
   "max_cards": 5,
   "name": "O2 Spa Salon"
  },
+ "01HER1ZJDBP0W7MCWZXTTCNECY": {
+  "logo": "https://cdn.myhubble.money/voucher-products/american-eagle/square-logo/active.webp",
+  "name": "American Eagle"
+ },
  "01HF7GDJ4HHZTH4TBRHC7XEFGX": {
+  "logo": "https://cdn.myhubble.money/voucher-products/polar-bear/square-logo/active.webp",
   "name": "Polar bear",
   "works": [
    "OFFLINE"
   ]
  },
  "01HF7GVRN8HT29JVF648YVZHFF": {
+  "logo": "https://cdn.myhubble.money/voucher-products/wonderchef/square-logo/active.webp",
   "name": "Wonderchef",
   "works": [
    "ONLINE"
   ]
  },
  "01HF7GXYM9RWD53H22FGPA8YJW": {
+  "logo": "https://cdn.myhubble.money/voucher-products/lawrence-and-mayo/square-logo/active.webp",
   "name": "Lawrence & Mayo",
   "works": [
    "OFFLINE"
   ]
  },
  "01HF7H0376N6MY3QQKT82G057Q": {
+  "logo": "https://cdn.myhubble.money/voucher-products/mia/square-logo/active.webp",
   "name": "Mia",
   "works": [
    "OFFLINE"
   ]
  },
  "01HFBM14YKNVRB92S8AP79ZFRZ": {
+  "logo": "https://cdn.myhubble.money/voucher-products/amazon-prime/square-logo/active.webp",
   "name": "Amazon Prime",
   "works": [
    "ONLINE"
   ]
  },
  "01HFBM1T0MW7WVM7PDRWRA8TKE": {
+  "logo": "https://cdn.myhubble.money/voucher-products/sonyliv/square-logo/active.webp",
   "name": "SonyLiv",
   "works": [
    "ONLINE"
   ]
  },
  "01HFBM1T0MW7WVN8PDRWRA8TKE": {
+  "logo": "https://cdn.myhubble.money/voucher-products/hotstar/square-logo/active.webp",
   "name": "JioHotstar",
   "works": [
    "ONLINE"
   ]
  },
  "01HFBM1T0MZ8C4M7PDRWRA8TKE": {
+  "logo": "https://cdn.myhubble.money/voucher-products/hoichoi/square-logo/active.webp",
   "name": "Hoichoi",
   "works": [
    "ONLINE"
   ]
  },
  "01HFBM1T0MZ8C5M7PDRWRA8TKE": {
+  "logo": "https://cdn.myhubble.money/voucher-products/times-prime/square-logo/active.webp",
   "name": "Times Prime Lite",
   "works": [
    "ONLINE"
   ]
  },
  "01HG0CKQ6HXC4B2G4Y2RRFWYTC": {
+  "logo": "https://cdn.myhubble.money/voucher-products/steam-wallet/square-logo/active.webp",
   "name": "Steam wallet",
   "works": [
    "ONLINE"
   ]
  },
+ "01HG8M33F9WB9JT5XEQEX4B6Z3": {
+  "logo": "https://cdn.myhubble.money/voucher-products/athome/square-logo/active.webp",
+  "name": "@Home"
+ },
  "01HG8M346MS53F1SR3JVAW4W6R": {
+  "logo": "https://cdn.myhubble.money/voucher-products/absolute-barbecues/square-logo/active.webp",
   "max_cards": 5,
   "name": "Absolute Barbecues"
  },
  "01HG8M34ZKCZR3XFYSFPG5WDHT": {
+  "logo": "https://cdn.myhubble.money/voucher-products/aeropostale/square-logo/active.webp",
   "max_cards": 5,
   "name": "Aeropostale"
  },
  "01HG8M35CS82W9QPCKCKD93W7K": {
+  "logo": "https://cdn.myhubble.money/voucher-products/asia-seven-express/square-logo/active.webp",
   "name": "Asia Seven Express",
   "works": [
    "OFFLINE"
   ]
  },
  "01HG8M35TF6A76KRZ71BR6YBCD": {
+  "logo": "https://cdn.myhubble.money/voucher-products/bikanervala/square-logo/active.webp",
   "max_cards": 1,
   "name": "Bikanervala"
  },
  "01HGATG5S35NMPWC44R13GJQ35": {
+  "logo": "https://cdn.myhubble.money/voucher-products/cafe-coffee-day/square-logo/active.webp",
   "name": "Cafe Coffee Day",
   "works": [
    "OFFLINE"
   ]
  },
  "01HGATG6AAK39E115RMFRX8NED": {
+  "logo": "https://cdn.myhubble.money/voucher-products/cloud-tailor/square-logo/active.webp",
   "max_cards": 5,
   "name": "Cloud tailor"
  },
  "01HGATG6SYD77WPMY9HVCV06WX": {
+  "logo": "https://cdn.myhubble.money/voucher-products/dpauls/square-logo/active.webp",
   "max_cards": 1,
   "name": "Dpauls"
  },
  "01HGATG7VV2Q1XR2BS3X1PCKDY": {
+  "logo": "https://cdn.myhubble.money/voucher-products/freshmenu/square-logo/active.webp",
   "name": "FreshMenu",
   "works": [
    "ONLINE"
   ]
  },
  "01HGATG8XW7SA2CC0K0WZ1AH2K": {
+  "logo": "https://cdn.myhubble.money/voucher-products/gupta-distributors/square-logo/active.webp",
   "name": "Gupta Distributors",
   "works": [
    "OFFLINE"
   ]
  },
  "01HGATG9DMWSZJXHHPCTVHY4YZ": {
+  "logo": "https://cdn.myhubble.money/voucher-products/imagine_apple_premium/square-logo/active.webp",
   "max_cards": 1,
   "name": "Imagine Apple Premium",
   "works": [
@@ -910,12 +1137,14 @@
   ]
  },
  "01HGATG9XF2JDBDRET8HKQG1YG": {
+  "logo": "https://cdn.myhubble.money/voucher-products/linen-club/square-logo/active.webp",
   "name": "Linen Club",
   "works": [
    "OFFLINE"
   ]
  },
  "01HGATGAE01ZD66SKQ7HNYPCCQ": {
+  "logo": "https://cdn.myhubble.money/voucher-products/lite-bite-food/square-logo/active.webp",
   "max_cards": 1,
   "name": "Lite Bite Food"
  },
@@ -923,7 +1152,12 @@
   "excluded": true,
   "name": "Lulu Hypermarket"
  },
+ "01HGATGBDY87ZN36BXACWW97MN": {
+  "logo": "https://cdn.myhubble.money/voucher-products/planetfashion/square-logo/active.webp",
+  "name": "Planet Fashion"
+ },
  "01HGATGCJN2HAGN5F8CA312RJ3": {
+  "logo": "https://cdn.myhubble.money/voucher-products/prestige-smart-kitchen/square-logo/active.webp",
   "name": "Prestige",
   "works": [
    "OFFLINE",
@@ -931,36 +1165,51 @@
   ]
  },
  "01HGATGD3607DC245J73SAV99C": {
+  "logo": "https://cdn.myhubble.money/voucher-products/punjab-grill/square-logo/active.webp",
   "max_cards": 1,
   "name": "Punjab Grill"
  },
  "01HGATGE3BAJ7Y62SZFEDRJKW6": {
+  "logo": "https://cdn.myhubble.money/voucher-products/resonate/square-logo/active.webp",
   "max_cards": 1,
   "name": "Resonate"
  },
  "01HGATGEJWKPMJ7ND9ENYY5AJA": {
+  "logo": "https://cdn.myhubble.money/voucher-products/simon-carter/square-logo/active.webp",
   "name": "Simon Carter",
   "works": [
    "OFFLINE"
   ]
  },
+ "01HGATGFKMPMFZQC8JCAG2YPXN": {
+  "logo": "https://cdn.myhubble.money/voucher-products/sterling-holiday-resorts/square-logo/active.webp",
+  "name": "Sterling Holiday Resorts"
+ },
+ "01HGATGGM9EWH6XRJNS38WB1C6": {
+  "logo": "https://cdn.myhubble.money/voucher-products/taneira/square-logo/active.webp",
+  "name": "Taneira"
+ },
  "01HGATGHMWEFHKAHE50KYKR46G": {
+  "logo": "https://cdn.myhubble.money/voucher-products/unlimited/square-logo/active.webp",
   "max_cards": 1,
   "name": "Unlimited"
  },
  "01HGATGJPMWN312HEMYGBT0GZZ": {
+  "logo": "https://cdn.myhubble.money/voucher-products/yyoumee/square-logo/active.webp",
   "name": "YouMee",
   "works": [
    "OFFLINE"
   ]
  },
  "01HGATGKGMXE19S4PSNAN8FD1Y": {
+  "logo": "https://cdn.myhubble.money/voucher-products/zambar/square-logo/active.webp",
   "name": "Zambar",
   "works": [
    "OFFLINE"
   ]
  },
  "01HGDE4EY1PK49N5KJ36DVRR83": {
+  "logo": "https://cdn.myhubble.money/voucher-products/archies/square-logo/active.webp",
   "name": "Archies",
   "works": [
    "OFFLINE",
@@ -968,94 +1217,115 @@
   ]
  },
  "01HGDE4F8Q8MT18KSQBJRTR6NN": {
+  "logo": "https://cdn.myhubble.money/voucher-products/auric/square-logo/active.webp",
   "max_cards": 1,
   "name": "Auric"
  },
+ "01HGDE4FHCV0PS28KJV0G2FKDE": {
+  "logo": "https://cdn.myhubble.money/voucher-products/beyoung/square-logo/active.webp",
+  "name": "Beyoung"
+ },
  "01HGDE4G3ZHNBJM8C58V6J06N4": {
+  "logo": "https://cdn.myhubble.money/voucher-products/costa-coffee/square-logo/active.webp",
   "name": "Costa Coffee",
   "works": [
    "OFFLINE"
   ]
  },
  "01HGDE4GY1126XQF69RDWGCJ5C": {
+  "logo": "https://cdn.myhubble.money/voucher-products/freecultr/square-logo/active.webp",
   "max_cards": 1,
   "name": "Freecultr"
  },
  "01HGDE4HFKKZ2X5X6TX7GFXN32": {
+  "logo": "https://cdn.myhubble.money/voucher-products/machaan/square-logo/active.webp",
   "name": "Machaan",
   "works": [
    "OFFLINE"
   ]
  },
  "01HGDE4HS9SPWQWYZZ3T5NYRJD": {
+  "logo": "https://cdn.myhubble.money/voucher-products/mainland-china/square-logo/active.webp",
   "name": "Mainland China",
   "works": [
    "OFFLINE"
   ]
  },
  "01HGDE4J1TXBYNAPHT2P2WK802": {
+  "logo": "https://cdn.myhubble.money/voucher-products/myupchar-medicines/square-logo/active.webp",
   "name": "myUpchar Medicines",
   "works": [
    "ONLINE"
   ]
  },
  "01HGDE4JA4TNK8ERB6W6NEZK8S": {
+  "logo": "https://cdn.myhubble.money/voucher-products/oh-calcutta/square-logo/active.webp",
   "name": "Oh! Calcutta",
   "works": [
    "OFFLINE"
   ]
  },
  "01HGDE4JKZYRWQXEBXQNZ53XTH": {
+  "logo": "https://cdn.myhubble.money/voucher-products/organic-india/square-logo/active.webp",
   "name": "Organic India",
   "works": [
    "OFFLINE"
   ]
  },
  "01HGDE4M08FPFJRVDWHPZQ018Q": {
+  "logo": "https://cdn.myhubble.money/voucher-products/sweet-bengal/square-logo/active.webp",
   "name": "Sweet Bengal",
   "works": [
    "OFFLINE"
   ]
  },
  "01HGDE4M8WQ0GW1YN8X3DT8E2W": {
+  "logo": "https://cdn.myhubble.money/voucher-products/titan-minimals/square-logo/active.webp",
   "max_cards": 5,
   "name": "Titan Minimals"
  },
  "01HGDE4MJ0F8VQR7BFXKEFT0YD": {
+  "logo": "https://cdn.myhubble.money/voucher-products/truefitt-and-hill/square-logo/active.webp",
   "name": "TrueFitt & Hill",
   "works": [
    "OFFLINE"
   ]
  },
  "01HGDE4MT5CVDQ7983ZHX2SEYR": {
+  "logo": "https://cdn.myhubble.money/voucher-products/veridicus/square-logo/active.webp",
   "max_cards": 1,
   "name": "Veridicus"
  },
  "01HGDE4N2N4BKTXR3BKQ3ENBT5": {
+  "logo": "https://cdn.myhubble.money/voucher-products/time-zone/square-logo/active.webp",
   "name": "TimeZone",
   "works": [
    "OFFLINE"
   ]
  },
  "01HHHWZY881RH97MP6JRKHKD4K": {
+  "logo": "https://cdn.myhubble.money/voucher-products/marks-and-spencer/square-logo/active.webp",
   "name": "Marks & Spencer",
   "works": [
    "OFFLINE"
   ]
  },
  "01HHHX1BYMPN1ZCM9X5BJNQBP5": {
+  "logo": "https://cdn.myhubble.money/voucher-products/wildcraft/square-logo/active.webp",
   "name": "Wildcraft",
   "works": [
    "OFFLINE"
   ]
  },
  "01HKYV7GY1WZ5X4XHSCTHAW6BT": {
+  "logo": "https://cdn.myhubble.money/voucher-products/candere-gold-coin/square-logo/active.webp",
   "name": "Candere Gold Coin",
   "works": [
    "ONLINE"
   ]
  },
  "01HKYV7GZT307QC045VHHESWTA": {
+  "logo": "https://cdn.myhubble.money/voucher-products/danube-buildmart/square-logo/active.webp",
   "name": "DANUBE BUILDMART",
   "works": [
    "OFFLINE",
@@ -1063,16 +1333,23 @@
   ]
  },
  "01HKYV7H346TK669MFNN104ZSQ": {
+  "logo": "https://cdn.myhubble.money/voucher-products/donatekart/square-logo/active.webp",
   "max_cards": 1,
   "name": "Donatekart"
  },
+ "01HKYV7H74GT9PNGZKCHK6MXVV": {
+  "logo": "https://cdn.myhubble.money/voucher-products/epic-on/square-logo/active.webp",
+  "name": "Epic On"
+ },
  "01HKYV7HA7X37K6S0KM0QCJD8S": {
+  "logo": "https://cdn.myhubble.money/voucher-products/finusmart/square-logo/active.webp",
   "name": "Finusmart",
   "works": [
    "ONLINE"
   ]
  },
  "01HKYV7HBY8G4PJRG6Q5HDMXAS": {
+  "logo": "https://cdn.myhubble.money/voucher-products/giva-gold-voucher/square-logo/active.webp",
   "name": "Giva Gold Voucher",
   "works": [
    "OFFLINE",
@@ -1080,40 +1357,51 @@
   ]
  },
  "01HKYV7HFHC3ESA58MAA2F82HV": {
+  "logo": "https://cdn.myhubble.money/voucher-products/hopintown-plus/square-logo/active.webp",
   "name": "HopInTown Plus",
   "works": [
    "ONLINE"
   ]
  },
  "01HKYV7HPR8SSEKKXPV1HP5Z9K": {
+  "logo": "https://cdn.myhubble.money/voucher-products/jos-alukkas-coin/square-logo/active.webp",
   "name": "Jos Alukkas Coin",
   "works": [
    "OFFLINE"
   ]
  },
  "01HKYV7HRJY3KN37155J6YZBDY": {
+  "logo": "https://cdn.myhubble.money/voucher-products/jos-alukkas-jewellery/square-logo/active.webp",
   "name": "Jos Alukkas Jewellery",
   "works": [
    "OFFLINE"
   ]
  },
+ "01HKYV7HTTV80XPSTJQJFH5YPK": {
+  "logo": "https://cdn.myhubble.money/voucher-products/joyalukkas-diamond/square-logo/active.webp",
+  "name": "Joyalukkas Diamond"
+ },
  "01HKYV7HWKCH9RKZ7M5GQN0RG1": {
+  "logo": "https://cdn.myhubble.money/voucher-products/kalyan-diamond/square-logo/active.webp",
   "name": "Kalyan Diamond",
   "works": [
    "OFFLINE"
   ]
  },
  "01HKYV7HYFWY3YGXGBGWK9NVC4": {
+  "logo": "https://cdn.myhubble.money/voucher-products/kalyan-gold-coin/square-logo/active.webp",
   "name": "Kalyan Gold Coin",
   "works": [
    "OFFLINE"
   ]
  },
  "01HKYV7J0TV2AMJYWWMDMNT4E2": {
+  "logo": "https://cdn.myhubble.money/voucher-products/ornaz/square-logo/active.webp",
   "max_cards": 3,
   "name": "Ornaz"
  },
  "01HKYV7J2J0X3HYTR847KKXGYF": {
+  "logo": "https://cdn.myhubble.money/voucher-products/pcj-diamond-jewellery/square-logo/active.webp",
   "name": "PCJ Diamond Jewellery",
   "works": [
    "OFFLINE",
@@ -1121,146 +1409,193 @@
   ]
  },
  "01HKYV7J9M5JXXK1DP216GD6V8": {
+  "logo": "https://cdn.myhubble.money/voucher-products/points-for-good/square-logo/active.webp",
   "name": "Points for Good",
   "works": [
    "ONLINE"
   ]
  },
  "01HKYV7JFRENRNRG5CXNQXT09J": {
+  "logo": "https://cdn.myhubble.money/voucher-products/sotc/square-logo/active.webp",
   "name": "SOTC",
   "works": [
    "OFFLINE"
   ]
  },
  "01HKYV7JS0CEK1PSKHBBQC32MR": {
+  "logo": "https://cdn.myhubble.money/voucher-products/tanishq-gold-coin/square-logo/active.webp",
   "name": "Tanishq Gold Coin",
   "works": [
    "OFFLINE"
   ]
  },
  "01HKYV7JT9EQXPXMSYXYMQX73G": {
+  "logo": "https://cdn.myhubble.money/voucher-products/tanishq-studded/square-logo/active.webp",
   "name": "Tanishq Studded",
   "works": [
    "OFFLINE"
   ]
  },
  "01HKYV7JYZ0Q5DKST41H04KJND": {
+  "logo": "https://cdn.myhubble.money/voucher-products/the-leela/square-logo/active.webp",
   "max_cards": 1,
   "name": "Moments by The Leela"
  },
+ "01HKYV7K0R448G8PRP03FHZ5FN": {
+  "logo": "https://cdn.myhubble.money/voucher-products/trends-junior/square-logo/active.webp",
+  "name": "Trends Junior"
+ },
+ "01HKYV7K3QKGX8Y098772VTDGZ": {
+  "logo": "https://cdn.myhubble.money/voucher-products/trends-women/square-logo/active.webp",
+  "name": "Trends Women"
+ },
  "01HKYV7K5ENR1KBXZT42ZJ41WJ": {
+  "logo": "https://cdn.myhubble.money/voucher-products/trends-footwear/square-logo/active.webp",
   "name": "Trends Footwear",
   "works": [
    "OFFLINE"
   ]
  },
  "01HKYV7K6X29Y80070AW8FVAD3": {
+  "logo": "https://cdn.myhubble.money/voucher-products/unipin-e-gift/square-logo/active.webp",
   "name": "UniPin",
   "works": [
    "ONLINE"
   ]
  },
  "01HKYVS6K7W5AQ837GZAECTB6Z": {
+  "logo": "https://cdn.myhubble.money/voucher-products/cafe-delhi-heights/square-logo/active.webp",
   "name": "Cafe Delhi Heights",
   "works": [
    "OFFLINE"
   ]
  },
  "01HKYVS6Q57RRWGEXM81NR1GTC": {
+  "logo": "https://cdn.myhubble.money/voucher-products/fab-hotels/square-logo/active.webp",
   "max_cards": 1,
   "name": "Fab Hotels"
  },
+ "01HKYVS6S5WKD25RF98R6WNP7Z": {
+  "logo": "https://cdn.myhubble.money/voucher-products/fitpass/square-logo/active.webp",
+  "name": "FitPass"
+ },
  "01HKYVS6X5RBM1F4HSDWT8P4RF": {
+  "logo": "https://cdn.myhubble.money/voucher-products/hammer/square-logo/active.webp",
   "max_cards": 1,
   "name": "Hammer"
  },
  "01HKYVS71AFZC3PD1EAFAY46DT": {
+  "logo": "https://cdn.myhubble.money/voucher-products/shiv-naresh/square-logo/active.webp",
   "max_cards": 1,
   "name": "Shiv Naresh"
  },
  "01HKYVS73AKF7R5PMMJ12JT8HQ": {
+  "logo": "https://cdn.myhubble.money/voucher-products/skullcandy/square-logo/active.webp",
   "max_cards": 1,
   "name": "Skullcandy"
  },
  "01HKYVS759T3MM8EF1VGYJXR85": {
+  "logo": "https://cdn.myhubble.money/voucher-products/smile-foundation/square-logo/active.webp",
   "name": "Smile Foundation",
   "works": [
    "ONLINE"
   ]
  },
  "01HKYVS77BTX90FTQQT553ECHV": {
+  "logo": "https://cdn.myhubble.money/voucher-products/tego/square-logo/active.webp",
   "name": "TEGO",
   "works": [
    "ONLINE"
   ]
  },
  "01HKYVS798ADG223FC4KKH2A6C": {
+  "logo": "https://cdn.myhubble.money/voucher-products/tgi-fridays/square-logo/active.webp",
   "name": "TGI Friday's",
   "works": [
    "OFFLINE"
   ]
  },
  "01HKYVS7D1EKKJ9W9GGEG88TM8": {
+  "logo": "https://cdn.myhubble.money/voucher-products/willian-pen/square-logo/active.webp",
   "name": "William Penn",
   "works": [
    "OFFLINE"
   ]
  },
  "01HQ5YRT493GVCYAQ6W37PHGD2": {
+  "logo": "https://cdn.myhubble.money/voucher-products/assembly/square-logo/active.webp",
   "max_cards": 1,
   "name": "Assembly"
  },
  "01HQ5YRT89PZEYTPKBYFS2DA3E": {
+  "logo": "https://cdn.myhubble.money/voucher-products/beer-cafe/square-logo/active.webp",
   "name": "Beer Cafe",
   "works": [
    "OFFLINE"
   ]
  },
  "01HQ5YRTBKPSDDE0B57HYAZMPD": {
+  "logo": "https://cdn.myhubble.money/voucher-products/black-plus-decker/square-logo/active.webp",
   "name": "Black + Decker",
   "works": [
    "ONLINE"
   ]
  },
  "01HQ5YRTFBA67MP4ECETSHZD46": {
+  "logo": "https://cdn.myhubble.money/voucher-products/campus/square-logo/active.webp",
   "max_cards": 3,
   "name": "Campus"
  },
  "01HQ5YRTHRDMXF60ZK2YRXZ6HP": {
+  "logo": "https://cdn.myhubble.money/voucher-products/ketan-diamonds-diamond-only/square-logo/active.webp",
   "name": "Ketan Diamonds Diamond Only",
   "works": [
    "ONLINE"
   ]
  },
  "01HQ5YRTKV2THQCWKBNHY9H66E": {
+  "logo": "https://cdn.myhubble.money/voucher-products/ketan_diamonds_gold_coin/square-logo/active.webp",
   "name": "Ketan Diamonds Gold Coin",
   "works": [
    "OFFLINE"
   ]
  },
+ "01HQ5YRTNTWY4J7WJ68FC40S1C": {
+  "logo": "https://cdn.myhubble.money/voucher-products/ketan-diamonds-gold-jewellery/square-logo/active.webp",
+  "name": "Ketan Diamonds Gold Jewellery"
+ },
+ "01HQ5YRTTRKW1A6WWPGVASE3MA": {
+  "logo": "https://cdn.myhubble.money/voucher-products/muthoot-gold-voucher/square-logo/active.webp",
+  "name": "Muthoot Gold"
+ },
  "01HQ5YRV1QZ7XRFG37J2Z5HDHK": {
+  "logo": "https://cdn.myhubble.money/voucher-products/superbottoms/square-logo/active.webp",
   "max_cards": 1,
   "name": "Superbottoms"
  },
  "01HQ5YX4TFMTWBX8R6CS3RHR2T": {
+  "logo": "https://cdn.myhubble.money/voucher-products/euphoria-jewellery-e/square-logo/active.webp",
   "name": "Euphoria Gold Coin",
   "works": [
    "ONLINE"
   ]
  },
  "01HQ5YX4YYG60K3GTE2PQ6F3MS": {
+  "logo": "https://cdn.myhubble.money/voucher-products/grt-jwel-card/square-logo/active.webp",
   "name": "GRT Jewellers",
   "works": [
    "OFFLINE"
   ]
  },
  "01HQ5YX50PWCMBBMD54RYQKB26": {
+  "logo": "https://cdn.myhubble.money/voucher-products/tcns-w-egift-cards/square-logo/active.webp",
   "name": "W",
   "works": [
    "OFFLINE"
   ]
  },
  "01HSBD494BMXNNP9HA9CTXAQ16": {
+  "logo": "https://cdn.myhubble.money/voucher-products/ikea/square-logo/active.webp",
   "name": "IKEA",
   "works": [
    "OFFLINE",
@@ -1268,172 +1603,211 @@
   ]
  },
  "01HYN6G8FGT1K7Z40WV2HKNSBF": {
+  "logo": "https://cdn.myhubble.money/voucher-products/jhari-eco-stay/square-logo/active.webp",
   "max_cards": 6,
   "name": "Jhari Eco Stay"
  },
  "01HYN76DED5Z52MZH16HBSC202": {
+  "logo": "https://cdn.myhubble.money/voucher-products/nu-ayurveda/square-logo/active.webp",
   "name": "NU Ayurveda",
   "works": [
    "OFFLINE"
   ]
  },
  "01HYN7YTCX4NG3FFFB5WMN3V96": {
+  "logo": "https://cdn.myhubble.money/voucher-products/photojaanic/square-logo/active.webp",
   "max_cards": 1,
   "name": "Photojaanic"
  },
  "01HYN89NGRB2V90JXMJ550E6GE": {
+  "logo": "https://cdn.myhubble.money/voucher-products/shilhaandara/square-logo/active.webp",
   "max_cards": 6,
   "name": "Shilhaandara"
  },
  "01HYN8C2EWEDHW3XW0DVEFD313": {
+  "logo": "https://cdn.myhubble.money/voucher-products/siri-nature-roost/square-logo/active.webp",
   "max_cards": 6,
   "name": "Siri Nature Roost"
  },
  "01HYN8EW13RVDSKXVXV8AYPWBQ": {
+  "logo": "https://cdn.myhubble.money/voucher-products/tattva-spa/square-logo/active.webp",
   "name": "Tattva Spa",
   "works": [
    "ONLINE"
   ]
  },
  "01HYN8FZCT46GFN9NTY94T1CJF": {
+  "logo": "https://cdn.myhubble.money/voucher-products/things2do/square-logo/active.webp",
   "max_cards": 1,
   "name": "Things2Do"
  },
  "01HYN8PD5FJ668FA0YCQDXW51N": {
+  "logo": "https://cdn.myhubble.money/voucher-products/cosmus/square-logo/active.webp",
   "max_cards": 1,
   "name": "Cosmus"
  },
  "01HYN8R8HB1E22FV3CM2AM68KV": {
+  "logo": "https://cdn.myhubble.money/voucher-products/soch/square-logo/active.webp",
   "name": "SOCH",
   "works": [
    "OFFLINE"
   ]
  },
  "01HYN8Y2R3J0CG38BNXVW6X17H": {
+  "logo": "https://cdn.myhubble.money/voucher-products/wow-momo/square-logo/active.webp",
   "max_cards": 1,
   "name": "Wow Momo"
  },
  "01HYNABX4VKB0H5K6WJDC3R12R": {
+  "logo": "https://cdn.myhubble.money/voucher-products/vitamin-haat/square-logo/active.webp",
   "max_cards": 2,
   "name": "Vitamin Haat"
  },
  "01HZQ0SC8K9SSJ4KR5Q8QSG672": {
+  "logo": "https://cdn.myhubble.money/voucher-products/aliste/square-logo/active.webp",
   "max_cards": 1,
   "name": "Aliste"
  },
  "01HZQ0TF2QZEF2K1KFXT3VRJMD": {
+  "logo": "https://cdn.myhubble.money/voucher-products/bakingo/square-logo/active.webp",
   "max_cards": 1,
   "name": "Bakingo"
  },
  "01HZQ0TFARG23GCPB1J0P3B7MJ": {
+  "logo": "https://cdn.myhubble.money/voucher-products/estele/square-logo/active.webp",
   "max_cards": 5,
   "name": "Estele"
  },
  "01HZQ0TFDGRC93QJ9EWS7R8PXG": {
+  "logo": "https://cdn.myhubble.money/voucher-products/fashion-factory/square-logo/active.webp",
   "name": "Fashion Factory",
   "works": [
    "OFFLINE"
   ]
  },
  "01HZQ0TFGPP36RW1T825EM8P0G": {
+  "logo": "https://cdn.myhubble.money/voucher-products/flower-aura/square-logo/active.webp",
   "max_cards": 1,
   "name": "Flower Aura"
  },
  "01HZQ0TFKR7JK5S3C0S8TDY3D3": {
+  "logo": "https://cdn.myhubble.money/voucher-products/forever-21/square-logo/active.webp",
   "name": "Forever 21",
   "works": [
    "OFFLINE"
   ]
  },
  "01HZQ0TFRRQMGTVWG6EBFSD76G": {
+  "logo": "https://cdn.myhubble.money/voucher-products/igp/square-logo/active.webp",
   "name": "IGP",
   "works": [
    "ONLINE"
   ]
  },
  "01HZQ0TFVQT2DVP57BBVHDSDHY": {
+  "logo": "https://cdn.myhubble.money/voucher-products/live-mint/square-logo/active.webp",
   "max_cards": 1,
   "name": "Live Mint"
  },
  "01HZQ0TGCR88R9DS1HC5KP6JEQ": {
+  "logo": "https://cdn.myhubble.money/voucher-products/vrott/square-logo/active.webp",
   "max_cards": 1,
   "name": "VROTT"
  },
  "01J0QQE72CHY3ME2NJD2T62XN1": {
+  "logo": "https://cdn.myhubble.money/voucher-products/glam-studios/square-logo/active.webp",
   "max_cards": 1,
   "name": "Glam Studio"
  },
  "01J0QQNCT9FPJKDFF07TDYS8BF": {
+  "logo": "https://cdn.myhubble.money/voucher-products/femmella/square-logo/active.webp",
   "name": "Femmella",
   "works": [
    "ONLINE"
   ]
  },
+ "01J1W4D2KRHMJZKPAQWXCEMF4M": {
+  "logo": "https://cdn.myhubble.money/voucher-products/jio-mart/square-logo/active.webp",
+  "name": "Jio Mart"
+ },
  "01J2BDEW9WD2XM1T9595HD4GD5": {
+  "logo": "https://cdn.myhubble.money/voucher-products/ixigo/square-logo/active.webp",
   "max_cards": 1,
   "name": "Ixigo"
  },
  "01J2BDEW9WP05YADQXDMTB61P7": {
+  "logo": "https://cdn.myhubble.money/voucher-products/malabar-jewellery/square-logo/active.webp",
   "max_cards": 9,
   "name": "Malabar Jewellery"
  },
  "01J2BDEW9WWK93AZ7C403SHD9R": {
+  "logo": "https://cdn.myhubble.money/voucher-products/malabar-diamonds/square-logo/active.webp",
   "max_cards": 9,
   "name": "Malabar Diamonds"
  },
  "01J2BDEW9WYSZT17M2N7XR97QK": {
+  "logo": "https://cdn.myhubble.money/voucher-products/malabar-gold-coin/square-logo/active.webp",
   "max_cards": 9,
   "name": "Malabar Gold Coin"
  },
  "01J52NRVZQ1S2CAD49WS520CAE": {
+  "logo": "https://cdn.myhubble.money/voucher-products/bath-and-body-works/square-logo/active.webp",
   "name": "Bath & Body Works",
   "works": [
    "OFFLINE"
   ]
  },
  "01J52NRVZQ3VHZF89J74GJ793S": {
+  "logo": "https://cdn.myhubble.money/voucher-products/victorias-secret-beauty/square-logo/active.webp",
   "name": "Victoria's Secret Beauty",
   "works": [
    "OFFLINE"
   ]
  },
  "01J52NRVZQ56NF4HJTN6WKXJ25": {
+  "logo": "https://cdn.myhubble.money/voucher-products/charles-and-keith/square-logo/active.webp",
   "name": "CHARLES & KEITH",
   "works": [
    "OFFLINE"
   ]
  },
  "01J52NRVZQ6BTVT27KGRBA9EKG": {
+  "logo": "https://cdn.myhubble.money/voucher-products/inglot/square-logo/active.webp",
   "name": "Inglot",
   "works": [
    "OFFLINE"
   ]
  },
  "01J52NRVZQ9WZST5T083CFVAXQ": {
+  "logo": "https://cdn.myhubble.money/voucher-products/call-it-spring/square-logo/active.webp",
   "name": "Call It Spring",
   "works": [
    "OFFLINE"
   ]
  },
  "01J52NRVZQAQ12CFYE4ZRFGMMC": {
+  "logo": "https://cdn.myhubble.money/voucher-products/r-and-b/square-logo/active.webp",
   "name": "R&B",
   "works": [
    "OFFLINE"
   ]
  },
  "01J52NRVZQCPB1PA2E3W806FEJ": {
+  "logo": "https://cdn.myhubble.money/voucher-products/aldo/square-logo/active.webp",
   "name": "ALDO",
   "works": [
    "OFFLINE"
   ]
  },
  "01J52NRVZQMK2N18A97C8YYZXP": {
+  "logo": "https://cdn.myhubble.money/voucher-products/victorias-secret/square-logo/active.webp",
   "name": "Victoria's Secret",
   "works": [
    "OFFLINE"
   ]
  },
  "01JA10D7KDRMME37HAYY97BAYX": {
+  "logo": "https://cdn.myhubble.money/voucher-products/lenskart/square-logo/active.webp",
   "name": "Lenskart",
   "works": [
    "OFFLINE",
@@ -1441,50 +1815,63 @@
   ]
  },
  "01JA10EN4GZ3ECMXN987B15MMK": {
+  "logo": "https://cdn.myhubble.money/voucher-products/subway/square-logo/active.webp",
   "name": "Subway",
   "works": [
    "OFFLINE"
   ]
  },
  "01JA10EN4H65JGZ3J7TYA30ZF7": {
+  "logo": "https://cdn.myhubble.money/voucher-products/mmt-rail/square-logo/active.webp",
   "name": "MakeMyTrip Rail",
   "works": [
    "ONLINE"
   ]
  },
  "01JA10EN4HRY6V95H09A50H5ZW": {
+  "logo": "https://cdn.myhubble.money/voucher-products/easybuy/square-logo/active.webp",
   "name": "easybuy",
   "works": [
    "OFFLINE"
   ]
  },
  "01JCZQPAYCFJA57X9X0VTGA876": {
+  "logo": "https://cdn.myhubble.money/voucher-products/air-india/square-logo/active.webp",
   "max_cards": 3,
   "name": "Air India"
  },
  "01JEN52A66QS2G2JNNEHRS6PPG": {
+  "logo": "https://cdn.myhubble.money/voucher-products/shopy-vision/square-logo/active.webp",
   "max_cards": 1,
   "name": "Shopy Vision"
  },
  "01JGTQ4JMGMEAHKZVQSKYPJYZ7": {
+  "logo": "https://cdn.myhubble.money/voucher-products/brand1/square-logo/active.webp",
   "name": "Reliance Trends",
   "works": [
    "OFFLINE"
   ]
  },
  "01JHJ4AT3KQG9DC37CK4NWHKGQ": {
+  "logo": "https://cdn.myhubble.money/voucher-products/cello/square-logo/active.webp",
   "name": "Cello",
   "works": [
    "ONLINE"
   ]
  },
+ "01JHJ4AT3KRQB07ZQMF1HGCDSA": {
+  "logo": "https://cdn.myhubble.money/voucher-products/campus-sutra_2/square-logo/active.webp",
+  "name": "Cahoot"
+ },
  "01JHJ4D7DWJM39JTJXQ6B2BT48": {
+  "logo": "https://cdn.myhubble.money/voucher-products/foxtale/square-logo/active.webp",
   "name": "Foxtale",
   "works": [
    "ONLINE"
   ]
  },
  "01JHJ4D7DWJVJB06GHJKKQ9T4P": {
+  "logo": "https://cdn.myhubble.money/voucher-products/future-world/square-logo/active.webp",
   "name": "Future World",
   "works": [
    "OFFLINE",
@@ -1492,46 +1879,58 @@
   ]
  },
  "01JHJ4EXWZCMNAN8T9YZRY8YJH": {
+  "logo": "https://cdn.myhubble.money/voucher-products/rangriti/square-logo/active.webp",
   "name": "Rangriti",
   "works": [
    "ONLINE"
   ]
  },
  "01JHJ4EXWZNXRF7CFN3HHKP0CE": {
+  "logo": "https://cdn.myhubble.money/voucher-products/pegion/square-logo/active.webp",
   "name": "Pigeon",
   "works": [
    "OFFLINE"
   ]
  },
  "01JHJ4EXWZVNHEBNCE6G8BA8WH": {
+  "logo": "https://cdn.myhubble.money/voucher-products/mediwheel/square-logo/active.webp",
   "max_cards": 1,
   "name": "Mediwheel"
  },
  "01JHJ4G4QC4FN8BK85840G913N": {
+  "logo": "https://cdn.myhubble.money/voucher-products/wow-china/square-logo/active.webp",
   "name": "Wow China",
   "works": [
    "OFFLINE"
   ]
  },
  "01JHJ4G4QCDD9T6JD3ERMVY8B6": {
+  "logo": "https://cdn.myhubble.money/voucher-products/wow-chicken/square-logo/active.webp",
   "name": "Wow Chicken",
   "works": [
    "OFFLINE"
   ]
  },
+ "01JHJ5FCQVK5PGRK15VA62YMM7": {
+  "logo": "https://cdn.myhubble.money/voucher-products/just-lil-things/square-logo/active.webp",
+  "name": "Just Lil Things"
+ },
  "01JHJ5FCQWP5HMD7N8KFKCDFN1": {
+  "logo": "https://cdn.myhubble.money/voucher-products/muro/square-logo/active.webp",
   "name": "Muro",
   "works": [
    "OFFLINE"
   ]
  },
  "01JJCGH3HGWKED0D1FCH41NVAC": {
+  "logo": "https://cdn.myhubble.money/voucher-products/gaana/square-logo/active.webp",
   "name": "Gaana",
   "works": [
    "ONLINE"
   ]
  },
  "01JSY2RXM85D5A6H4DGEEC42R8": {
+  "logo": "https://cdn.myhubble.money/voucher-products/tira/square-logo/active.webp",
   "name": "Tira",
   "works": [
    "OFFLINE",
@@ -1539,42 +1938,54 @@
   ]
  },
  "01JSY2S5HEAWJKZVDG3N4MFDJA": {
+  "logo": "https://cdn.myhubble.money/voucher-products/milton/square-logo/active.webp",
   "name": "Milton",
   "works": [
    "ONLINE"
   ]
  },
  "01JXWAJ8QR9JK6RFG9KAA9F57R": {
+  "logo": "https://cdn.myhubble.money/voucher-products/frido/square-logo/active.webp",
   "name": "Frido",
   "works": [
    "ONLINE"
   ]
  },
  "01JXWHWSJ34FJY1B39ZRCTK6NV": {
+  "logo": "https://cdn.myhubble.money/voucher-products/fricken/square-logo/active.webp",
   "max_cards": 1,
   "name": "Fricken"
  },
  "01JXWHWSJ3EKEZ5MWTCBVTW76E": {
+  "logo": "https://cdn.myhubble.money/voucher-products/goibibo/square-logo/active.webp",
   "max_cards": 3,
   "name": "Goibibo Hotel"
  },
  "01JXWHWSJ3JGZTASCHSSM20B63": {
+  "logo": "https://cdn.myhubble.money/voucher-products/shellfuel/square-logo/active.webp",
   "name": "Shell Fuel",
   "works": [
    "OFFLINE"
   ]
  },
+ "01JXWHWSJ3SMZ2J7CV3CX1QJQS": {
+  "logo": "https://cdn.myhubble.money/voucher-products/boat/square-logo/active.webp",
+  "name": "Boat"
+ },
  "01JY18WTYDBTDZS06RR30QKQZY": {
+  "logo": "https://cdn.myhubble.money/voucher-products/zomato/square-logo/active.webp",
   "name": "Zomato",
   "works": [
    "ONLINE"
   ]
  },
  "01K1APG41GAZ3EB4ME2DHCF6S1": {
+  "logo": "https://cdn.myhubble.money/voucher-products/cinepolis/square-logo/active.webp",
   "max_cards": 1,
   "name": "Cinepolis"
  },
  "01K1B4ZV9Y6S8KK25G34WBZS9Y": {
+  "logo": "https://cdn.myhubble.money/voucher-products/easemytripholiday/square-logo/active.webp",
   "max_cards": 3,
   "name": "EaseMyTrip Holiday",
   "works": [
@@ -1582,27 +1993,36 @@
   ]
  },
  "01K1JCF6VFGVX4D2CSMG8XV888": {
+  "logo": "https://cdn.myhubble.money/voucher-products/easemytriphotel/square-logo/active.webp",
   "max_cards": 3,
   "name": "EaseMyTrip Hotel"
  },
  "01K1JPX6B44DZBGZ2J54CRHEX0": {
+  "logo": "https://cdn.myhubble.money/voucher-products/yatrahotelandholiday/square-logo/active.webp",
   "max_cards": 3,
   "name": "Yatra Hotels & Holidays"
  },
  "01K1QP5P3Q58QVQ46Q0QQ47D11": {
+  "logo": "https://cdn.myhubble.money/voucher-products/givasilvercoin/square-logo/active.webp",
   "name": "Giva Silver Coin",
   "works": [
    "OFFLINE",
    "ONLINE"
   ]
  },
+ "01K1QQNP32HS12E77EK1GGR054": {
+  "logo": "https://cdn.myhubble.money/voucher-products/joyalukkaspuregold/square-logo/active.webp",
+  "name": "Joyalukkas Pure Gold"
+ },
  "01K1QZRGG7Y2PF3H2CPGAHPHXM": {
+  "logo": "https://cdn.myhubble.money/voucher-products/nat-habit/square-logo/active.webp",
   "name": "Nat Habit ",
   "works": [
    "ONLINE"
   ]
  },
  "01K31PF8TPJ5TY4T12B33QVASM": {
+  "logo": "https://cdn.myhubble.money/voucher-products/mokobara/square-logo/active.webp",
   "name": "Mokobara",
   "works": [
    "OFFLINE",
@@ -1610,12 +2030,14 @@
   ]
  },
  "01K31PF8TPQ6SX2HBY6Z00KYS5": {
+  "logo": "https://cdn.myhubble.money/voucher-products/funcity/square-logo/active.webp",
   "name": "Funcity",
   "works": [
    "OFFLINE"
   ]
  },
  "01K31PFY8VRFHCPEQFRJEDWSJG": {
+  "logo": "https://cdn.myhubble.money/voucher-products/crossword/square-logo/active.webp",
   "name": "Crossword",
   "works": [
    "OFFLINE",
@@ -1623,34 +2045,40 @@
   ]
  },
  "01K4Z032VM6CXG6QRA5YJE2QDH": {
+  "logo": "https://cdn.myhubble.money/voucher-products/dominosfixed/square-logo/active.webp",
   "max_cards": 1,
   "name": "Dominos Fixed"
  },
  "01K4Z115XD6SEXV8RDEK0ZWF6D": {
+  "logo": "https://cdn.myhubble.money/voucher-products/pizzahutoffline/square-logo/active.webp",
   "name": "Pizza Hut (Offline)",
   "works": [
    "OFFLINE"
   ]
  },
  "01K9C3B3N4Z651EKQ4D2K03NZB": {
+  "logo": "https://cdn.myhubble.money/voucher-products/appleresller/square-logo/active.webp",
   "name": "Apple Premium Reseller",
   "works": [
    "OFFLINE"
   ]
  },
  "01K9D3HH3YKDCW4E9KAP2V0MBQ": {
+  "logo": "https://cdn.myhubble.money/voucher-products/tinder/square-logo/active.webp",
   "name": "Tinder",
   "works": [
    "ONLINE"
   ]
  },
  "01K9D3HH3YZ7NZE4NVZM1H1D4J": {
+  "logo": "https://cdn.myhubble.money/voucher-products/libertyonline/square-logo/active.webp",
   "name": "Liberty Online",
   "works": [
    "ONLINE"
   ]
  },
  "01KDAVEBFV96HD25DA4QGTCM56": {
+  "logo": "https://cdn.myhubble.money/voucher-products/snitch/square-logo/active.webp",
   "name": "Snitch",
   "works": [
    "OFFLINE",
@@ -1658,70 +2086,83 @@
   ]
  },
  "01KEBWGDZGHWJPZP9DVQ9G5VV5": {
+  "logo": "https://cdn.myhubble.money/voucher-products/le_creuset/square-logo/active.webp",
   "max_cards": 1,
   "name": "Le Creuset"
  },
  "01KEHG58B6A03XER433DSTJQP6": {
+  "logo": "https://cdn.myhubble.money/voucher-products/lionsgate_play/square-logo/active.webp",
   "name": "Lionsgate Play",
   "works": [
    "ONLINE"
   ]
  },
  "01KEKYE0TFK2Y9RVCETHCZJG2S": {
+  "logo": "https://cdn.myhubble.money/voucher-products/apollo-diagnostics/square-logo/active.webp",
   "max_cards": 1,
   "name": "Apollo Diagnostics"
  },
  "01KEM1TAN1559EHG6JBHDNSNB7": {
+  "logo": "https://cdn.myhubble.money/voucher-products/bear_house/square-logo/active.webp",
   "name": "Bear House",
   "works": [
    "ONLINE"
   ]
  },
  "01KEY8Z4VGH71EPGQ05P47RNRD": {
+  "logo": "https://cdn.myhubble.money/voucher-products/klook_1/square-logo/active.webp",
   "max_cards": 1,
   "name": "Klook"
  },
  "01KF0KHQE1ZEEQP9QEZC423K7T": {
+  "logo": "https://cdn.myhubble.money/voucher-products/ixigo_hotel/square-logo/active.webp",
   "max_cards": 1,
   "name": "Ixigo Hotels"
  },
  "01KFDJFH0W9T5N2Z5E8CB1SKHS": {
+  "logo": "https://cdn.myhubble.money/voucher-products/duroflex/square-logo/active.webp",
   "name": "Duroflex",
   "works": [
    "ONLINE"
   ]
  },
  "01KFJNPR5ERPZMXA2QGEF9MSG1": {
+  "logo": "https://cdn.myhubble.money/voucher-products/district_1/square-logo/active.webp",
   "name": "District",
   "works": [
    "ONLINE"
   ]
  },
  "01KG4RNH991S2MSW6F988XYDVC": {
+  "logo": "https://cdn.myhubble.money/voucher-products/urban_space/square-logo/active.webp",
   "name": "Urban Space",
   "works": [
    "ONLINE"
   ]
  },
  "01KG4VH32A2Y98Q79HQR9EKE9N": {
+  "logo": "https://cdn.myhubble.money/voucher-products/instafab_plus/square-logo/active.webp",
   "name": "Instafab Plus",
   "works": [
    "ONLINE"
   ]
  },
  "01KG4Y0RFP9E5SBYZSCW2TRB9D": {
+  "logo": "https://cdn.myhubble.money/voucher-products/french_accent/square-logo/active.webp",
   "name": "French Accent",
   "works": [
    "ONLINE"
   ]
  },
  "01KG536NHHD69C85Z9329QGST4": {
+  "logo": "https://cdn.myhubble.money/voucher-products/haute_sauce/square-logo/active.webp",
   "name": "Haute Sauce",
   "works": [
    "ONLINE"
   ]
  },
  "01KG9TGG742PF7JME1N9CR1ATX": {
+  "logo": "https://cdn.myhubble.money/voucher-products/pure_home_living/square-logo/active.webp",
   "name": "Pure Home+Living",
   "works": [
    "OFFLINE",
@@ -1729,6 +2170,7 @@
   ]
  },
  "01KGM63VWCYAPZYSQD7AE9KZ20": {
+  "logo": "https://cdn.myhubble.money/voucher-products/neemans/square-logo/active.webp",
   "name": "Neemans",
   "works": [
    "OFFLINE",
@@ -1736,106 +2178,134 @@
   ]
  },
  "01KGMKJ26VY1Y792SGNC3EQ5X3": {
+  "logo": "https://cdn.myhubble.money/voucher-products/boditive/square-logo/active.webp",
   "name": "Boditive",
   "works": [
    "ONLINE"
   ]
  },
  "01KGQ7A313EAZTRMWVCWFB3715": {
+  "logo": "https://cdn.myhubble.money/voucher-products/tripxoxo/square-logo/active.webp",
   "name": "tripXOXO",
   "works": [
    "ONLINE"
   ]
  },
  "01KGW2JA055MA0Y7JYF9SXN94Y": {
+  "logo": "https://cdn.myhubble.money/voucher-products/pmj_jewellers/square-logo/active.webp",
   "name": "PMJ Jewellers",
   "works": [
    "OFFLINE"
   ]
  },
  "01KGW416F9F4KN8V0PMEBQTHM5": {
+  "logo": "https://cdn.myhubble.money/voucher-products/vaango/square-logo/active.webp",
   "name": "Vaango",
   "works": [
    "OFFLINE"
   ]
  },
  "01KGYTGV4XHEGVAWN6AVEAN7FK": {
+  "logo": "https://cdn.myhubble.money/voucher-products/tim_hortons/square-logo/active.webp",
   "name": "Tim Hortons",
   "works": [
    "OFFLINE"
   ]
  },
  "01KHDVBEZEQWPJS7T8KGZJHE1S": {
+  "logo": "https://cdn.myhubble.money/voucher-products/itc-hotel-spa/square-logo/active.webp",
   "name": "ITC Hotels Spa",
   "works": [
    "OFFLINE"
   ]
  },
  "01KHDXA5DYKBJ4P3E6NYQBRZZZ": {
+  "logo": "https://cdn.myhubble.money/voucher-products/itc-hotel-fabelle/square-logo/active.webp",
   "name": "ITC Hotels Fabelle Chocolates",
   "works": [
    "OFFLINE"
   ]
  },
  "01KHG1MDPJQ7Q5M3F1E5X24R79": {
+  "logo": "https://cdn.myhubble.money/voucher-products/cgh_earth/square-logo/active.webp",
   "name": "CGH Earth",
   "works": [
    "ONLINE"
   ]
  },
  "01KHG3GKDKTSPXKCAJ1K7MYXM2": {
+  "logo": "https://cdn.myhubble.money/voucher-products/philips/square-logo/active.webp",
   "name": "Philips",
   "works": [
    "ONLINE"
   ]
  },
  "01KJ0CH0K3EC2HS9Y6P1B0EZ2G": {
+  "logo": "https://cdn.myhubble.money/voucher-products/bgmi_unipin/square-logo/active.webp",
   "name": "BGMI UniPin",
   "works": [
    "ONLINE"
   ]
  },
  "01KJ2SJJG0NZVXWKYQSAZZ9TVS": {
+  "logo": "https://cdn.myhubble.money/voucher-products/streetfoods-by-punjab-grill/square-logo/active.webp",
   "name": "Street Foods By Punjab Grill",
   "works": [
    "OFFLINE"
   ]
  },
  "01KJ2TFE2VWWY7K0NBEZZG0PMC": {
+  "logo": "https://cdn.myhubble.money/voucher-products/dabba_co/square-logo/active.webp",
   "max_cards": 1,
   "name": "Dabba & Co"
  },
  "01KJ2W00TCD9W5TM5FS4829YVJ": {
+  "logo": "https://cdn.myhubble.money/voucher-products/firangibake/square-logo/active.webp",
   "max_cards": 1,
   "name": "Firangi Bake"
  },
  "01KJ2WT0MPC0VQ92FNYR7TQYJ6": {
+  "logo": "https://cdn.myhubble.money/voucher-products/the_biryani_life/square-logo/active.webp",
   "max_cards": 1,
   "name": "The Biryani Life"
  },
  "01KJ2X5PDYP0ZGSBM4R4T3AJRR": {
+  "logo": "https://cdn.myhubble.money/voucher-products/honest_bowl/square-logo/active.webp",
   "max_cards": 1,
   "name": "Honest Bowl"
  },
  "01KJ2XQV55J0WNTQ6YRPARJEQG": {
+  "logo": "https://cdn.myhubble.money/voucher-products/thalaiva_biryani/square-logo/active.webp",
   "max_cards": 1,
   "name": "Thalaiva Biryani"
  },
  "01KJ2Y2B12W5S6C13YC1QHK7FY": {
+  "logo": "https://cdn.myhubble.money/voucher-products/thinsane_pizza/square-logo/active.webp",
   "max_cards": 1,
   "name": "Thinsane Pizza"
  },
  "01KJ2YGTAXFK0C9BZ165VKMJ9H": {
+  "logo": "https://cdn.myhubble.money/voucher-products/makhani_darbar/square-logo/active.webp",
   "max_cards": 1,
   "name": "Makhani Darbar"
  },
+ "01KJ30B1P96ZGNC9RHSBJZ7XRJ": {
+  "logo": "https://cdn.myhubble.money/voucher-products/funblock/square-logo/active.webp",
+  "name": "Funblock"
+ },
  "01KJAC5221XX0QN0M2SAGYGZMF": {
+  "logo": "https://cdn.myhubble.money/voucher-products/buywithemi/square-logo/active.webp",
   "name": "BuyWithEMI",
   "works": [
    "ONLINE"
   ]
  },
+ "01KJAM08RGP0TMQVTKEDD2M9V5": {
+  "logo": "https://cdn.myhubble.money/voucher-products/tridom/square-logo/active.webp",
+  "name": "Tridom"
+ },
  "01KJCXYTZV9KTPR7YBM6WGRHFP": {
+  "logo": "https://cdn.myhubble.money/voucher-products/mmtbus/square-logo/active.webp",
   "max_cards": 3,
   "name": "MakeMyTrip Bus"
  },
@@ -1848,6 +2318,7 @@
   "name": "Lulu Fashion Store"
  },
  "01KJSBXCTSY0XSG3EDZ9K3PFT3": {
+  "logo": "https://cdn.myhubble.money/voucher-products/chicoo/square-logo/active.webp",
   "name": "Chicco",
   "works": [
    "OFFLINE",
@@ -1855,78 +2326,100 @@
   ]
  },
  "01KJW85B1DHFQCC1VV8G3MHKHK": {
+  "logo": "https://cdn.myhubble.money/voucher-products/zee5regional/square-logo/active.webp",
   "name": "ZEE5 Regional",
   "works": [
    "ONLINE"
   ]
  },
+ "01KK3SSJEHJZZ42DCJEDJ88P5T": {
+  "logo": "https://cdn.myhubble.money/voucher-products/miraggio/square-logo/active.webp",
+  "name": "Miraggio"
+ },
  "01KKBZF7J15TH42PRAEC1SCNEB": {
+  "logo": "https://cdn.myhubble.money/voucher-products/jagadamba-pearls/square-logo/active.webp",
   "name": "Sri Jagdamba Pearls",
   "works": [
    "ONLINE"
   ]
  },
+ "01KKH200GDKE0V917QTY39V3MW": {
+  "logo": "https://cdn.myhubble.money/voucher-products/typsybeauty/square-logo/active.webp",
+  "name": "Typsy Beauty"
+ },
  "01KKNTKE8TQ22ZRXX0S01TZ2Z1": {
+  "logo": "https://cdn.myhubble.money/voucher-products/liberty_shoes/square-logo/active.webp",
   "name": "Liberty Shoes",
   "works": [
    "OFFLINE"
   ]
  },
  "01KM0FCZ4Q0K76AMW1EG7GTN09": {
+  "logo": "https://cdn.myhubble.money/voucher-products/euphoria_silvercoin/square-logo/active.webp",
   "name": "Euphoria Silver Coin",
   "works": [
    "ONLINE"
   ]
  },
  "01KM30PHPK1HADZ2ASR93GJW8W": {
+  "logo": "https://cdn.myhubble.money/voucher-products/candere_goldjwellery/square-logo/active.webp",
   "name": "Candere Gold Jewellery",
   "works": [
    "ONLINE"
   ]
  },
  "01KM32V3KNN9VWT11NP0CV662S": {
+  "logo": "https://cdn.myhubble.money/voucher-products/candere_diamondjwellery/square-logo/active.webp",
   "name": "Candere Diamond Jewellery",
   "works": [
    "ONLINE"
   ]
  },
  "01KM341MFWS35YFHFS3YE3ED6D": {
+  "logo": "https://cdn.myhubble.money/voucher-products/fastrack_bags/square-logo/active.webp",
   "max_cards": 5,
   "name": "Fastrack Bags"
  },
  "01KM36FBVJ2AFQZKY8Z4WY17YN": {
+  "logo": "https://cdn.myhubble.money/voucher-products/kimirica/square-logo/active.webp",
   "name": "Kimirica",
   "works": [
    "ONLINE"
   ]
  },
  "01KM7XS9NP2C4GC0Q83F6CBZD0": {
+  "logo": "https://cdn.myhubble.money/voucher-products/shiva_organic/square-logo/active.webp",
   "max_cards": 3,
   "name": "Shiva Organic"
  },
  "01KMDAB85XKC15ZH2K62PMP8VE": {
+  "logo": "https://cdn.myhubble.money/voucher-products/goibibo_generic/square-logo/active.webp",
   "max_cards": 3,
   "name": "Goibibo"
  },
  "01KMJBK9KVM0D1P3K1VYAWDSFA": {
+  "logo": "https://cdn.myhubble.money/voucher-products/versace/square-logo/active.webp",
   "name": "Versace-Luxe Gift Card",
   "works": [
    "OFFLINE"
   ]
  },
  "01KMJBK9KWMZJNGNF4Z7ZJFY8H": {
+  "logo": "https://cdn.myhubble.money/voucher-products/tory_burch/square-logo/active.webp",
   "name": "Tory Burch-Luxe Gift Card",
   "works": [
    "OFFLINE"
   ]
  },
  "01KMPWFJ3Q4KXXVW026FPWS3E9": {
+  "logo": "https://cdn.myhubble.money/voucher-products/pret_a_manger/square-logo/active.webp",
   "name": "Pret A Manger-Luxe Gift Card",
   "works": [
    "OFFLINE"
   ]
  },
  "01KMPWFJ3RDM1SE9JG8BVHBGCY": {
+  "logo": "https://cdn.myhubble.money/voucher-products/ritu_kumar/square-logo/active.webp",
   "name": "Ritu Kumar-Luxe Gift Card",
   "works": [
    "OFFLINE",
@@ -1934,30 +2427,35 @@
   ]
  },
  "01KMZGFKENJS42P6GSGDBMFD7B": {
+  "logo": "https://cdn.myhubble.money/voucher-products/wellbeing_nutrients/square-logo/active.webp",
   "name": "Wellbeing Nutrition",
   "works": [
    "ONLINE"
   ]
  },
  "01KN1TPKDMVSAZS8H8DQS248K0": {
+  "logo": "https://cdn.myhubble.money/voucher-products/minecraft_minecoins/square-logo/active.webp",
   "name": "Minecraft Minecoins",
   "works": [
    "ONLINE"
   ]
  },
  "01KN46TYA20K73N1M0GHFDDCV4": {
+  "logo": "https://cdn.myhubble.money/voucher-products/xbox_premium/square-logo/active.webp",
   "name": "Xbox Premium Game Pass",
   "works": [
    "ONLINE"
   ]
  },
  "01KN499RAA6FZB2DQZJDXZVQQ8": {
+  "logo": "https://cdn.myhubble.money/voucher-products/xbox_game_core/square-logo/active.webp",
   "name": "Xbox Essential Game Pass ",
   "works": [
    "ONLINE"
   ]
  },
  "01KN4D5QNHTJWFQXQ143DVYE9Q": {
+  "logo": "https://cdn.myhubble.money/voucher-products/xbox_ultimate/square-logo/active.webp",
   "name": "Xbox Ultimate Game Pass",
   "works": [
    "ONLINE"
@@ -1968,6 +2466,7 @@
   "name": "HP Pay"
  },
  "01KN74VHHR1E5VJSXH5FPJ8M4B": {
+  "logo": "https://cdn.myhubble.money/voucher-products/iocl/square-logo/active.webp",
   "name": "IOCL",
   "works": [
    "OFFLINE"
@@ -1978,24 +2477,28 @@
   "name": "Adidas Kids Luxe Gift Card"
  },
  "01KN757G4BDCS43ZV69RSNCQSW": {
+  "logo": "https://cdn.myhubble.money/voucher-products/ak_ok/square-logo/active.webp",
   "name": "AK OK Luxe Gift Card",
   "works": [
    "OFFLINE"
   ]
  },
  "01KN77PRVAQJEHKC6Z169STW44": {
+  "logo": "https://cdn.myhubble.money/voucher-products/abraham_and_thakore/square-logo/active.webp",
   "name": "Abraham & Thakore Luxe Gift Card",
   "works": [
    "OFFLINE"
   ]
  },
  "01KN77PRVB71WRFRJJGFKW7HDM": {
+  "logo": "https://cdn.myhubble.money/voucher-products/charles_tyrwhitt/square-logo/active.webp",
   "name": "Charles Tyrwhitt Luxe Gift Card",
   "works": [
    "OFFLINE"
   ]
  },
  "01KN7ADTSXMEQYHVM9XGDPSAJS": {
+  "logo": "https://cdn.myhubble.money/voucher-products/muji/square-logo/active.webp",
   "name": "Muji Luxe Gift Card",
   "works": [
    "OFFLINE",
@@ -2003,6 +2506,7 @@
   ]
  },
  "01KN7ADTSXYBRZJEVJB70SK2SP": {
+  "logo": "https://cdn.myhubble.money/voucher-products/west_elm/square-logo/active.webp",
   "name": "West Elm Luxe Gift Card",
   "works": [
    "OFFLINE",
@@ -2014,22 +2518,26 @@
   "name": "BPCL"
  },
  "01KNBNSRHQTD95PE35K33R8NWC": {
+  "logo": "https://cdn.myhubble.money/voucher-products/matrix/square-logo/active.webp",
   "max_cards": 1,
   "name": "Matrix"
  },
  "01KNBQCKC8692V9MDE1WF9N2TE": {
+  "logo": "https://cdn.myhubble.money/voucher-products/nua_woman/square-logo/active.webp",
   "name": "Nua Women",
   "works": [
    "ONLINE"
   ]
  },
  "01KNC29RV1MNQGF6E8HFDCXCQ4": {
+  "logo": "https://cdn.myhubble.money/voucher-products/maje/square-logo/active.webp",
   "name": "Maje Luxe Gift Card",
   "works": [
    "OFFLINE"
   ]
  },
  "01KNC29RV1YQ69QP445V1Q7GBK": {
+  "logo": "https://cdn.myhubble.money/voucher-products/pottery_barn/square-logo/active.webp",
   "name": "Pottery Barn Luxe Gift Card",
   "works": [
    "OFFLINE",
@@ -2037,30 +2545,35 @@
   ]
  },
  "01KNC56YJMVPMCDEGK5MC2HRSV": {
+  "logo": "https://cdn.myhubble.money/voucher-products/zoom_car/square-logo/active.webp",
   "name": "Zoom Car",
   "works": [
    "ONLINE"
   ]
  },
  "01KNVNXQRM0KY0G9QMAXSRM3XQ": {
+  "logo": "https://cdn.myhubble.money/voucher-products/ea7/square-logo/active.webp",
   "name": "EA7",
   "works": [
    "OFFLINE"
   ]
  },
  "01KNY1KR15PBYC3V4SP3HRWJWK": {
+  "logo": "https://cdn.myhubble.money/voucher-products/rowan/square-logo/active.webp",
   "name": "Rowan Luxe Gift Card",
   "works": [
    "OFFLINE"
   ]
  },
  "01KNY1KR16493GBWZ9ZTGTG5C4": {
+  "logo": "https://cdn.myhubble.money/voucher-products/tods/square-logo/active.webp",
   "name": "Tods Luxe Gift Card",
   "works": [
    "OFFLINE"
   ]
  },
  "01KNY1KR16CESKK7GJRSH2FKGC": {
+  "logo": "https://cdn.myhubble.money/voucher-products/sunglass_hut/square-logo/active.webp",
   "name": "Sunglass Hut",
   "works": [
    "OFFLINE",
@@ -2068,95 +2581,115 @@
   ]
  },
  "01KP5SV66BXJ1MH4N7RBW6KFWC": {
+  "logo": "https://cdn.myhubble.money/voucher-products/next/square-logo/active.webp",
   "name": "NEXT",
   "works": [
    "OFFLINE"
   ]
  },
  "01KP8A6477S4YXD9WPBGZFW80E": {
+  "logo": "https://cdn.myhubble.money/voucher-products/mango/square-logo/active.webp",
   "name": "Mango",
   "works": [
    "OFFLINE"
   ]
  },
  "01KP8C2J5C289R5EH9X2QCQZW3": {
+  "logo": "https://cdn.myhubble.money/voucher-products/soulflower/square-logo/active.webp",
   "name": "Soulflower",
   "works": [
    "ONLINE"
   ]
  },
  "01KPD1AA92HV7MVVCT167V0G1J": {
+  "logo": "https://cdn.myhubble.money/voucher-products/sandro/square-logo/active.webp",
   "name": "Sandro-Luxe Gift Card",
   "works": [
    "OFFLINE"
   ]
  },
  "01KPD1AA9300DY7FBJTXAHYAXH": {
+  "logo": "https://cdn.myhubble.money/voucher-products/valentino/square-logo/active.webp",
   "name": "Valentino Luxe Gift Card",
   "works": [
    "OFFLINE"
   ]
  },
  "01KPN56K9544GF25A2T8SMQQ1Q": {
+  "logo": "https://cdn.myhubble.money/voucher-products/style_bazaar/square-logo/active.webp",
   "name": "Style Bazaar",
   "works": [
    "OFFLINE"
   ]
  },
  "01KPQS86PDM3EP5P9W034JVQX2": {
+  "logo": "https://cdn.myhubble.money/voucher-products/milkbasket/square-logo/active.webp",
   "name": "Milkbasket",
   "works": [
    "ONLINE"
   ]
  },
  "01KPTCDDPYPMR60HJ93T1C6223": {
+  "logo": "https://cdn.myhubble.money/voucher-products/caratlane/square-logo/active.webp",
   "name": "CaratLane",
   "works": [
    "OFFLINE",
    "ONLINE"
   ]
  },
+ "01KQKZAB8WJ2EC7EC80010B1T3": {
+  "logo": "https://cdn.myhubble.money/voucher-products/lohono_stays/square-logo/active.webp",
+  "name": "Lohono Stays"
+ },
  "01KQWJR833SC1SAVXRNMP52PKA": {
+  "logo": "https://cdn.myhubble.money/voucher-products/gobaby_travel/square-logo/active.webp",
   "name": "GoBaby Travel",
   "works": [
    "ONLINE"
   ]
  },
  "01KR1372P0RP3XRDZ8BHK0853C": {
+  "logo": "https://cdn.myhubble.money/voucher-products/timesprime_power/square-logo/active.webp",
   "name": "Times Prime Power",
   "works": [
    "ONLINE"
   ]
  },
  "01KR1372P40VTGZTVXKMDYYD5F": {
+  "logo": "https://cdn.myhubble.money/voucher-products/timesprime_prive/square-logo/active.webp",
   "name": "Times Prime Prive",
   "works": [
    "ONLINE"
   ]
  },
  "01KRXC30PD9JYV01G7DF783EEY": {
+  "logo": "https://cdn.myhubble.money/voucher-products/balenciaga/square-logo/active.webp",
   "name": "Balenciaga Luxe Gift Card",
   "works": [
    "OFFLINE"
   ]
  },
  "01KTGB20GMC4EVFR4B4V27ZM3F": {
+  "logo": "https://cdn.myhubble.money/voucher-products/xfused/square-logo/active.webp",
   "max_cards": 1,
   "name": "Xfused"
  },
  "01KTH867N3K0Z1BZJKTTX9RVTT": {
+  "logo": "https://cdn.myhubble.money/voucher-products/mpj_jwellers/square-logo/active.webp",
   "name": "MPJ jewellery ",
   "works": [
    "OFFLINE"
   ]
  },
  "01KV01CZQN2EBBYA6Z66XKCNTP": {
+  "logo": "https://cdn.myhubble.money/voucher-products/hopscotch/square-logo/active.webp",
   "name": "Hopscotch",
   "works": [
    "ONLINE"
   ]
  },
  "01KV2DKJ5NN01P9B8G6PGGXXSQ": {
+  "logo": "https://cdn.myhubble.money/voucher-products/naturals/square-logo/active.webp",
   "name": "Naturals Salons",
   "works": [
    "OFFLINE",
@@ -2164,34 +2697,44 @@
   ]
  },
  "01KV2H847EXH3F5K36QYTJK7D3": {
+  "logo": "https://cdn.myhubble.money/voucher-products/indriya/square-logo/active.webp",
   "name": "INDRIYA",
   "works": [
    "OFFLINE"
   ]
  },
  "01KV394HSNP6KDXSJ5YDAENWGQ": {
+  "logo": "https://cdn.myhubble.money/voucher-products/cordelia/square-logo/active.webp",
   "name": "Cordelia",
   "works": [
    "ONLINE"
   ]
  },
  "01KV3B7E0Y2T9MNJPXZ4926GYA": {
+  "logo": "https://cdn.myhubble.money/voucher-products/adventra/square-logo/active.webp",
   "name": "Adventra Sports",
   "works": [
    "ONLINE"
   ]
  },
+ "01KV3CJ2YGA364NEV6S0JZY7K5": {
+  "logo": "https://cdn.myhubble.money/voucher-products/playo/square-logo/active.webp",
+  "name": "Playo"
+ },
  "01KVAGMRTK3KCQWMBGKWF1ZK8V": {
+  "logo": "https://cdn.myhubble.money/voucher-products/luzo/square-logo/active.webp",
   "name": "Luzo",
   "works": [
    "ONLINE"
   ]
  },
  "01KVAS9RHWH51VE9C2DB6SNWJJ": {
+  "logo": "https://cdn.myhubble.money/voucher-products/bgmi/square-logo/active.webp",
   "max_cards": 1,
   "name": "BGMI UC OFFICIAL VOUCHER"
  },
  "01KXJN863GEP4PHERK3N7BCHCA": {
+  "logo": "https://cdn.myhubble.money/voucher-products/kalki_fashion/square-logo/active.webp",
   "name": "Kalki",
   "works": [
    "OFFLINE",
@@ -2199,101 +2742,131 @@
   ]
  },
  "01KXWS3SB0WZ09NX6TB888B4EG": {
+  "logo": "https://cdn.myhubble.money/voucher-products/nautica/square-logo/active.webp",
   "name": "Nautica",
   "works": [
    "OFFLINE"
   ]
  },
  "01KXWW2NTCMH1ZZ6A6JM5ZGA8X": {
+  "logo": "https://cdn.myhubble.money/voucher-products/ea_sports/square-logo/active.webp",
   "name": "EA SPORTS FC 26",
   "works": [
    "ONLINE"
   ]
  },
  "01KXX7QKQ7H596FKT0TNQNK0AA": {
+  "logo": "https://cdn.myhubble.money/voucher-products/rainbow_6mobile/square-logo/active.webp",
   "name": "Rainbow Six Mobile",
   "works": [
    "ONLINE"
   ]
  },
  "01KXX90MXNSSN91603786CYTKK": {
+  "logo": "https://cdn.myhubble.money/voucher-products/exitlag/square-logo/active.webp",
   "name": "ExitLag",
   "works": [
    "ONLINE"
   ]
  },
  "01KXXAABF4QJNK0KWA4GN1EQTS": {
+  "logo": "https://cdn.myhubble.money/voucher-products/tasva/square-logo/active.webp",
   "name": "Tasva",
   "works": [
    "OFFLINE"
   ]
  },
  "01KZKP9J7BF7E2FGCQKTMT2P04": {
+  "logo": "https://cdn.myhubble.money/voucher-products/hoora/square-logo/active.webp",
   "max_cards": 1,
   "name": "Hoora"
  },
  "01KZKQNT3DYD8WAHR9HQ2FWQFK": {
+  "logo": "https://cdn.myhubble.money/voucher-products/whatsup_wellness/square-logo/active.webp",
   "name": "What's Up Wellness",
   "works": [
    "ONLINE"
   ]
  },
  "01KZKS07KKKZ5Z22DYDDMKSP2J": {
+  "logo": "https://cdn.myhubble.money/voucher-products/powersutra/square-logo/active.webp",
   "name": "Powersutra",
   "works": [
    "ONLINE"
   ]
  },
  "01KZKT76V8HZN9AWGCDKARHDEK": {
+  "logo": "https://cdn.myhubble.money/voucher-products/giva_men/square-logo/active.webp",
   "name": "GIVA Jewellery Men",
   "works": [
    "OFFLINE",
    "ONLINE"
   ]
  },
+ "01KZKV8PDC3ASP1DV0H66RG3R1": {
+  "logo": "https://cdn.myhubble.money/voucher-products/airinidia_addons/square-logo/active.webp",
+  "name": "Air India Add-ons"
+ },
  "01M06PT17066FZWHDXFS3QVW78": {
+  "logo": "https://cdn.myhubble.money/voucher-products/redbus/square-logo/active.webp",
   "name": "Redbus",
   "works": [
    "ONLINE"
   ]
  },
  "01M06R73BFC6EFP6R3RQWK21JD": {
+  "logo": "https://cdn.myhubble.money/voucher-products/jiostarterpack/square-logo/active.webp",
   "name": "Jio Starter Pack",
   "works": [
    "ONLINE"
   ]
  },
+ "01M0QGP82Y7T9QZE45VXN6VF6T": {
+  "logo": "https://cdn.myhubble.money/voucher-products/libas/square-logo/active.webp",
+  "name": "Libas"
+ },
+ "01M18SB1FR7TCCEDYMBW7CFFWX": {
+  "logo": "https://cdn.myhubble.money/voucher-products/solara/square-logo/active.webp",
+  "name": "Solara"
+ },
  "01M19NEEXTNDP1GW4AX67AB0XM": {
+  "logo": "https://cdn.myhubble.money/voucher-products/indriya_gold/square-logo/active.webp",
   "name": "INDRIYA - Gold Jewellery",
   "works": [
    "OFFLINE"
   ]
  },
  "01M19Q2SSXXGPFCKE3GPKC85HV": {
+  "logo": "https://cdn.myhubble.money/voucher-products/indriya_studded/square-logo/active.webp",
   "name": "INDRIYA - Studded Jewellery",
   "works": [
    "OFFLINE"
   ]
  },
  "01M19S2125PTAJ1XE4SWRDZATW": {
+  "logo": "https://cdn.myhubble.money/voucher-products/porter/square-logo/active.webp",
   "max_cards": 1,
   "name": "Porter"
  },
  "01M1GETSVNJM2J2915BEY2081X": {
+  "logo": "https://cdn.myhubble.money/voucher-products/rare_rabit/square-logo/active.webp",
   "max_cards": 1,
   "name": "Rare Rabbit"
  },
  "01M1ZSPSESGC9Z7VE9AYJB7PM5": {
+  "logo": "https://cdn.myhubble.money/voucher-products/pronto/square-logo/active.webp",
   "name": "Pronto",
   "works": [
    "ONLINE"
   ]
  },
  "01M22XRNJ8GN4P2M77THQSCFE2": {
+  "logo": "https://cdn.myhubble.money/voucher-products/auricel/square-logo/active.webp",
   "max_cards": 1,
   "name": "Auricel"
  },
  "01M2Q04331YYANRBSMS7927HY0": {
+  "logo": "https://cdn.myhubble.money/voucher-products/lego/square-logo/active.webp",
   "name": "Lego",
   "works": [
    "OFFLINE",
@@ -2301,10 +2874,16 @@
   ]
  },
  "01M2Q35W8KHJS803M26WMDQ3MA": {
+  "logo": "https://cdn.myhubble.money/voucher-products/blossom_extracts/square-logo/active.webp",
   "max_cards": 1,
   "name": "Blossoms & extracts"
  },
+ "01M2Q7JAQBD8NYZQT6H8FF5WC2": {
+  "logo": "https://cdn.myhubble.money/voucher-products/menmoms/square-logo/active.webp",
+  "name": "Me N Moms"
+ },
  "01M3HTCKF7JC3NJMND52H9YCZ0": {
+  "logo": "https://cdn.myhubble.money/voucher-products/columbia/square-logo/active.webp",
   "name": "Columbia",
   "works": [
    "OFFLINE",
@@ -2312,16 +2891,19 @@
   ]
  },
  "01M3HVZCS9EK846AJJE85J7RDT": {
+  "logo": "https://cdn.myhubble.money/voucher-products/axora/square-logo/active.webp",
   "max_cards": 1,
   "name": "Axora Life"
  },
  "01M43XRW55M7XBRBMJE76P5P6J": {
+  "logo": "https://cdn.myhubble.money/voucher-products/new_balance/square-logo/active.webp",
   "name": "New Balance",
   "works": [
    "OFFLINE"
   ]
  },
  "01M5SJH2ZHC1G2X7S4Z6QJVV6S": {
+  "logo": "https://cdn.myhubble.money/voucher-products/house_of_rare/square-logo/active.webp",
   "name": "The House of Rare",
   "works": [
    "OFFLINE",
@@ -2329,6 +2911,7 @@
   ]
  },
  "01M5SMBADH4HX70SCXT9HSX7JX": {
+  "logo": "https://cdn.myhubble.money/voucher-products/rareism/square-logo/active.webp",
   "name": "Rareism",
   "works": [
    "OFFLINE",
@@ -2336,6 +2919,7 @@
   ]
  },
  "01M5SN84BP2XJ402TD9SDNT65B": {
+  "logo": "https://cdn.myhubble.money/voucher-products/rare_ones/square-logo/active.webp",
   "name": "Rare Ones",
   "works": [
    "OFFLINE",
@@ -2343,6 +2927,7 @@
   ]
  },
  "01M5SP9QN7Q4WJ6N4EEH7KC9NP": {
+  "logo": "https://cdn.myhubble.money/voucher-products/rarez/square-logo/active.webp",
   "name": "Rare'z",
   "works": [
    "OFFLINE",
@@ -2350,12 +2935,18 @@
   ]
  },
  "01M6BQ75C1CFPZ20970XX5V213": {
+  "logo": "https://cdn.myhubble.money/voucher-products/urban_company/square-logo/active.webp",
   "name": "Urban Company",
   "works": [
    "ONLINE"
   ]
  },
+ "01M7N5SZY9H607DR4TTVHSPX19": {
+  "logo": "https://cdn.myhubble.money/voucher-products/bose/square-logo/active.webp",
+  "name": "BOSE"
+ },
  "01M81WDY6W35KSZZRCVBEWPR5T": {
+  "logo": "https://cdn.myhubble.money/voucher-products/mmt_inyternational/square-logo/active.webp",
   "max_cards": 3,
   "name": "MMT_International"
  }
