@@ -512,9 +512,15 @@ DEALO_CARD_USE = {
         "tattva-spa", "hoora", "estele", "cello", "cafe-delhi-heights", "absolute-barbecues", "barbeque-nation",
         "wow-momo", "wow-china", "wow-chicken", "hidesign", "tasva", "skinn", "the-body-shop",
     )},
-    **{slug: True for slug in ("croma", "bigbasket", "third-wave-coffee")},
+    **{slug: True for slug in ("croma", "bigbasket", "third-wave-coffee", "ajio")},
     "pvr": "Multiple times online, once in person",
 }
+
+
+# Whether brand offers combine with Dealo's card, where a partner's listing
+# says otherwise. AJIO (owner, 2 Dec 2026): "Brand offers can be clubbed with
+# voucher", matching Dealo's own AJIO card terms; a partner had said no.
+DEALO_CARD_CLUB = {"ajio": True}
 
 
 def pick_terms(brands: list[dict]) -> dict:
@@ -580,6 +586,8 @@ def main() -> None:
         terms = pick_terms(matched_brands)
         if h and slug in DEALO_CARD_USE:
             terms["multiUse"] = DEALO_CARD_USE[slug]
+        if h and slug in DEALO_CARD_CLUB:
+            terms["canClub"] = DEALO_CARD_CLUB[slug]
         limits = [int(r["stack_limit"]) for r in sellers if r.get("stack_limit")]
         stack = None
         # Where Dealo sells the voucher the page describes Dealo's card, so a

@@ -99,6 +99,7 @@ export const SHOP_QUESTIONS = {
     replaces: ['club'],
     questions: [
       { q: "Where can I use an AJIO gift card?", a: "Online, on AJIO. AJIO's terms say it does not apply to H&M branded products." },
+      { q: "Does an AJIO gift card work with AJIO's sale and offers?", a: "Yes. AJIO's terms say all brand-funded offers can be clubbed during purchase." },
       { q: "What can't I buy with an AJIO gift card?", a: "Fine jewellery, gold and silver coins, H&M products and other gift cards. Delivery and platform fees also can't be paid with it." },
       { q: "How many AJIO gift cards can I use in one order?", a: "Up to 4 in one order." },
       { q: "Can I use an AJIO gift card more than once?", a: "Yes. AJIO's terms say a gift card can be used to make multiple purchases." },
