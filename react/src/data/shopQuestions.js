@@ -4534,6 +4534,10 @@ export const SHOP_QUESTIONS = {
     ],
     "questions": [
       {
+        "q": "Where can I use a Starbucks gift card?",
+        "a": "In Starbucks stores in India, by ordering and paying through the Starbucks India app while you are at the store."
+      },
+      {
         "q": "Does a Starbucks gift card work with Starbucks' offers?",
         "a": "Yes. Starbucks' terms say all brand-funded offers can be clubbed during purchase."
       },
