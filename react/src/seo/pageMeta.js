@@ -283,6 +283,13 @@ export function quickAnswer(shop) {
 // Only shops with this evidence belong here; do not add shops on a guess.
 const CODE_WORD = { playo: 'coupon code', birkenstock: 'discount code' };
 
+// Search Console, 2 Dec 2026: Myntra's biggest search by views is "myntra
+// voucher" (38 views, position 24.7) and the title never says "voucher".
+// One-page test: the title carries both words. Judge it around 16 Dec 2026
+// against Myntra's 28-day figures before this week (220 views, 11 clicks,
+// position 17.4); only add shops here with this kind of evidence.
+const VOUCHER_TITLE = new Set(['myntra']);
+
 function shopDescription(shop, compare) {
   const rate = shownPct(shop);
   const word = CODE_WORD[shop.slug];
@@ -307,7 +314,9 @@ export function shopPageMeta(shop) {
     // Search Console, 18 Nov 2026: people type "<shop> gift card discount",
     // and the pages with a plain number in the result got the clicks. So the
     // title uses their words and today's rate (the same one the page shows).
-    title: shownPct(shop) ? `${shop.name} gift card discount: ${pct(shownPct(shop))} off today` : `${shop.name} gift card discount today`,
+    title: shownPct(shop)
+      ? `${shop.name} gift card${VOUCHER_TITLE.has(shop.slug) ? ' & voucher' : ''} discount: ${pct(shownPct(shop))} off today`
+      : `${shop.name} gift card discount today`,
     // Kept short so Google shows the "Checked" date instead of cutting it off.
     // The rupee figure goes in only when the whole line still fits.
     description: shopDescription(shop, compare),
