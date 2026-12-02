@@ -49,7 +49,72 @@ function Pic({ n, children }) {
   );
 }
 
-const miniCard = { bg: 'surface', borderRadius: '10px', w: '84%', px: '4px', py: '8px', direction: 'column', align: 'center', gap: '4px', fontSize: '10px', fontWeight: 700, textAlign: 'center', lineHeight: 1.1 };
+
+// Drawn lookalikes of the iPhone Settings pictures (Apple's own artwork is not
+// ours to ship): grey Settings tile with the silver gear, blue iCloud tile
+// with the white cloud, and the green/grey iOS switch.
+function SettingsIcon({ size = 46 }) {
+  return (
+    <svg width={size} height={size} viewBox="0 0 48 48" aria-hidden="true">
+      <defs>
+        <linearGradient id="relay-set-bg" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0" stopColor="#b3b6bd" />
+          <stop offset="1" stopColor="#7d8189" />
+        </linearGradient>
+        <linearGradient id="relay-set-gear" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0" stopColor="#f4f5f7" />
+          <stop offset="1" stopColor="#c3c6cc" />
+        </linearGradient>
+      </defs>
+      <rect width="48" height="48" rx="11" fill="url(#relay-set-bg)" />
+      <g stroke="#6b6f77" strokeWidth="0.5">
+        {[0, 45, 90, 135, 180, 225, 270, 315].map((deg) => (
+          <rect key={deg} x="20.500" y="4.500" width="7" height="9" rx="1.800" fill="url(#relay-set-gear)" transform={`rotate(${deg} 24 24)`} />
+        ))}
+        <circle cx="24" cy="24" r="15.500" fill="url(#relay-set-gear)" />
+      </g>
+      <circle cx="24" cy="24" r="8.500" fill="#8a8e96" />
+      <circle cx="24" cy="24" r="6.200" fill="url(#relay-set-gear)" />
+      <circle cx="24" cy="24" r="2.800" fill="#7d8189" />
+    </svg>
+  );
+}
+
+function CloudIcon({ size = 18 }) {
+  return (
+    <svg width={size} height={size} viewBox="0 0 48 48" aria-hidden="true">
+      <defs>
+        <linearGradient id="relay-cloud-bg" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0" stopColor="#4aa8ff" />
+          <stop offset="1" stopColor="#1a73e8" />
+        </linearGradient>
+      </defs>
+      <rect width="48" height="48" rx="11" fill="url(#relay-cloud-bg)" />
+      <path d="M17 34c-4.4 0-8-3.2-8-7.300 0-3.600 2.800-6.600 6.500-7.200C16.700 15.400 20 13 24 13c4.600 0 8.300 3.300 8.800 7.600C36.200 21.300 39 24 39 27.700 39 31.300 36 34 32.300 34z" fill="#fff" />
+    </svg>
+  );
+}
+
+function RelayIcon({ size = 18 }) {
+  return (
+    <svg width={size} height={size} viewBox="0 0 48 48" aria-hidden="true">
+      <rect width="48" height="48" rx="11" fill="#8e8e93" />
+      <circle cx="24" cy="24" r="11" fill="none" stroke="#fff" strokeWidth="3" />
+      <circle cx="24" cy="24" r="3.600" fill="#fff" />
+      <path d="M24 13v-4M24 39v-4M13 24H9M39 24h-4" stroke="#fff" strokeWidth="3" strokeLinecap="round" />
+    </svg>
+  );
+}
+
+function Switch({ on }) {
+  return (
+    <Box position="relative" w="30px" h="18px" borderRadius="pill" bg={on ? '#34c759' : '#e5e5ea'} flex="0 0 auto" boxShadow="inset 0 0 0 1px rgba(0,0,0,.06)">
+      <Box position="absolute" top="2px" left={on ? '14px' : '2px'} w="14px" h="14px" borderRadius="50%" bg="white" boxShadow="0 1px 2px rgba(0,0,0,.3)" />
+    </Box>
+  );
+}
+
+const rowCard = { bg: 'surface', borderRadius: '9px', w: '92%', px: '6px', py: '5px', align: 'center', gap: '5px', fontSize: '9.5px', fontWeight: 700, lineHeight: 1.1 };
 
 function Step({ n, label, children }) {
   return (
@@ -98,36 +163,45 @@ export function RelayHelp({ busy, onTryAgain, onNotNow }) {
 
           <Flex align="stretch" gap="2px">
             <Step n={1} label="Open Settings">
-              <Flex w="44px" h="44px" borderRadius="11px" bg="linear-gradient(#9da3ad,#6c727d)" align="center" justify="center" color="white">
-                <svg width="28" height="28" viewBox="0 0 28 28" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" aria-hidden="true">
-                  <circle cx="14" cy="14" r="5" />
-                  <path d="M14 2v4M14 22v4M2 14h4M22 14h4M5.5 5.5l2.8 2.8M19.7 19.7l2.8 2.8M5.5 22.5l2.8-2.8M19.7 8.3l2.8-2.8" />
-                </svg>
-              </Flex>
+              <SettingsIcon />
             </Step>
             <Arrow />
             <Step n={2} label="Tap your name">
-              <Flex {...miniCard}>
-                <Box w="22px" h="22px" borderRadius="50%" bg="borderStrong" />
-                Your name
+              <Flex {...rowCard} direction="column" py="7px" gap="3px">
+                <Flex w="22px" h="22px" borderRadius="50%" bg="#c7c7cc" align="center" justify="center">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="#fff" aria-hidden="true">
+                    <circle cx="12" cy="8" r="4.200" />
+                    <path d="M3.500 21c.6-4.600 4-7 8.500-7s7.900 2.400 8.500 7z" />
+                  </svg>
+                </Flex>
+                <Text fontSize="10px">Your name</Text>
+                <Text fontSize="7.500px" fontWeight={500} color="text2">
+                  Apple Account
+                </Text>
               </Flex>
             </Step>
             <Arrow />
             <Step n={3} label="iCloud, then Private Relay">
-              <Flex {...miniCard}>
-                <Box w="18px" h="18px" borderRadius="5px" bg="#3b9bff" />
-                iCloud
+              <Flex direction="column" w="100%" align="center" gap="4px">
+                <Flex {...rowCard}>
+                  <CloudIcon size={16} />
+                  iCloud
+                </Flex>
+                <Flex {...rowCard}>
+                  <RelayIcon size={16} />
+                  <Text flex="1" fontSize="8.500px">
+                    Private Relay
+                  </Text>
+                </Flex>
               </Flex>
             </Step>
             <Arrow />
             <Step n={4} label="Switch it off">
-              <Flex {...miniCard}>
-                Private Relay
-                <Box position="relative" w="34px" h="20px" borderRadius="pill" bg="borderStrong">
-                  <Box position="absolute" left="2px" top="2px" w="16px" h="16px" borderRadius="50%" bg="white" />
-                </Box>
+              <Flex {...rowCard} direction="column" py="7px" gap="5px">
+                <Text fontSize="9.500px">Private Relay</Text>
+                <Switch on={false} />
               </Flex>
-              <Box position="absolute" right="12px" bottom="6px" w="20px" h="20px" borderRadius="50%" border="2px solid" borderColor="amber" bg="amberSoft" opacity={0.9} />
+              <Box position="absolute" right="14px" bottom="9px" w="20px" h="20px" borderRadius="50%" border="2px solid" borderColor="amber" bg="amberSoft" opacity={0.9} />
             </Step>
           </Flex>
 
