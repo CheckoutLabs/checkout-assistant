@@ -14,6 +14,8 @@
  * know Vite's `@/` alias.
  */
 
+import { SHOP_QUESTIONS } from '../data/shopQuestions.js';
+
 export const SITE_URL = 'https://getdealo.in';
 export const SITE_NAME = 'Dealo';
 
@@ -485,7 +487,22 @@ export function cardFacts(shop) {
   return rows;
 }
 
+/**
+ * A shop's own questions (data/shopQuestions.js) come first: the questions
+ * people type into Google about this one shop, answered from its card's
+ * terms. They are what makes each page different from the next. The general
+ * questions follow, minus any the shop's own answers replace.
+ */
 export function shopFaqs(shop) {
+  const own = SHOP_QUESTIONS[shop.slug];
+  const general = generalFaqs(shop).filter((f) => !(own?.replaces || []).includes(f.id));
+  const seen = new Set();
+  return [...(own?.questions || []), ...general]
+    .filter((f) => !seen.has(f.q) && seen.add(f.q))
+    .map(({ q, a }) => ({ q, a }));
+}
+
+function generalFaqs(shop) {
   if (isSubscription(shop)) return subscriptionFaqs(shop);
   const best = shop.best ? bestLine(shop) : 'the rate shown above';
   const validity = validityOf(shop);
@@ -511,6 +528,7 @@ export function shopFaqs(shop) {
         : `Pick a seller on this page, buy the ${shop.name} gift card for the amount you plan to spend, and enter the code at ${shop.name}’s checkout as a gift card.`,
     },
     {
+      id: 'club',
       q: `Does the ${shop.name} gift card work with sale prices and coupon codes?`,
       a: shop.canClub === false
         ? `No. ${shop.name} does not let a gift voucher be combined with other offers; the voucher pays the final price only.`

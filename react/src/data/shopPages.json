@@ -263,8 +263,8 @@
       "other Gift Cards on Ajio or related platforms",
       "E-Gift Card is not applicable for H&M branded products"
     ],
-    "multiUse": false,
-    "canClub": false,
+    "multiUse": true,
+    "canClub": true,
     "history": {
       "dealo": {
         "2026-11-18": 7.0
