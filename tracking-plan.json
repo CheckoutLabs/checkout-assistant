@@ -147,6 +147,58 @@
         "closed_by": "dealo_button | hubble_screen"
       }
     },
+    "Private Relay Tip Shown": {
+      "description": "Safari on iPhone/iPad/Mac: the 'switch off Private Relay' line was shown above Hubble's payment screen.",
+      "surfaces": [
+        "web"
+      ],
+      "properties": {
+        "seller": "hubble (the one seller today; Maximize would be a second value)",
+        "merchant": "shop the voucher is for",
+        "brand": "Hubble's voucher title",
+        "amount": "voucher value in rupees (null before an amount is chosen)",
+        "discount_pct": "Dealo's rate on this voucher, in %",
+        "best_pct": "best public rate (Gyftr/Maximize/BuyHatke) it was compared with, in %; null when unknown",
+        "placement": "journey (cart result) | shop_card (shop-name search, or a buy link)",
+        "src": "the buy link that brought the shopper: wa | ext | chat | link; null when they searched on the site",
+        "in_store": "true when the voucher is for paying at the counter"
+      }
+    },
+    "Private Relay Help Opened": {
+      "description": "The how-to-switch-off-Private-Relay sheet opened.",
+      "surfaces": [
+        "web"
+      ],
+      "properties": {
+        "seller": "hubble (the one seller today; Maximize would be a second value)",
+        "merchant": "shop the voucher is for",
+        "brand": "Hubble's voucher title",
+        "amount": "voucher value in rupees (null before an amount is chosen)",
+        "discount_pct": "Dealo's rate on this voucher, in %",
+        "best_pct": "best public rate (Gyftr/Maximize/BuyHatke) it was compared with, in %; null when unknown",
+        "placement": "journey (cart result) | shop_card (shop-name search, or a buy link)",
+        "src": "the buy link that brought the shopper: wa | ext | chat | link; null when they searched on the site",
+        "in_store": "true when the voucher is for paying at the counter",
+        "trigger": "tip (tapped 'Show me') | auto (payment screen closed within a minute without paying)"
+      }
+    },
+    "Private Relay Retry Tapped": {
+      "description": "Shopper tapped Try again on the Private Relay sheet; a fresh payment screen opens.",
+      "surfaces": [
+        "web"
+      ],
+      "properties": {
+        "seller": "hubble (the one seller today; Maximize would be a second value)",
+        "merchant": "shop the voucher is for",
+        "brand": "Hubble's voucher title",
+        "amount": "voucher value in rupees (null before an amount is chosen)",
+        "discount_pct": "Dealo's rate on this voucher, in %",
+        "best_pct": "best public rate (Gyftr/Maximize/BuyHatke) it was compared with, in %; null when unknown",
+        "placement": "journey (cart result) | shop_card (shop-name search, or a buy link)",
+        "src": "the buy link that brought the shopper: wa | ext | chat | link; null when they searched on the site",
+        "in_store": "true when the voucher is for paying at the counter"
+      }
+    },
     "Hubble Payment Success": {
       "description": "Hubble reported the shopper's UPI payment went through. Buy funnel step 4. Counted without cookie consent too (no personal detail is carried).",
       "surfaces": [

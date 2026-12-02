@@ -12,6 +12,8 @@ import CodeRow from './CodeRow';
 import HeardFrom from './HeardFrom';
 import PhoneLogin from './PhoneLogin';
 import HowToRedeem from './HowToRedeem';
+import isAppleSafari from '@/utils/isAppleSafari';
+import { RelayHelp, RelayTip } from './PrivateRelayHelp';
 
 // Web pages open in a new tab; app links (upi://, phonepe://, myntra://) are
 // handed to the phone, which opens the app.
@@ -53,6 +55,26 @@ export default function BuyFlow({ offer, merchant, storeLink, price, shopLink, p
   const session = useRef(null);
   // The server says when this buyer has not yet told us how they heard of Dealo.
   const [askHeardFrom, setAskHeardFrom] = useState(false);
+  // Safari on iPhone/Mac: Hubble's fraud check can read iCloud Private Relay
+  // as a VPN and block the payment. A tip shows above the payment screen, and
+  // the how-to-switch-it-off sheet opens from it, or once if the shopper
+  // closes the payment screen within a minute without paying.
+  const apple = useRef(isAppleSafari()).current;
+  const [relayHelp, setRelayHelp] = useState(false);
+  const storeOpenedAt = useRef(0);
+  const relayAutoShown = useRef(false);
+  const showRelayHelp = (trigger) => {
+    track('Private Relay Help Opened', { ...ev, trigger });
+    setRelayHelp(true);
+  };
+  // True when this close should open the help instead of closing (once).
+  const relayHelpInstead = () => {
+    if (!apple || paid.current || relayAutoShown.current) return false;
+    if (Date.now() - storeOpenedAt.current > 60000) return false;
+    relayAutoShown.current = true;
+    showRelayHelp('auto');
+    return true;
+  };
 
   const openStore = async (token, buyerName = name) => {
     setBusy(true);
@@ -82,6 +104,7 @@ export default function BuyFlow({ offer, merchant, storeLink, price, shopLink, p
       setAskHeardFrom(Boolean(ask));
       setSignedIn(true);
       track('Hubble Store Opened', ev);
+      storeOpenedAt.current = Date.now();
       setStoreUrl(url);
       setStep('store');
     } catch {
@@ -153,13 +176,19 @@ export default function BuyFlow({ offer, merchant, storeLink, price, shopLink, p
       }
       if (kind === 'close') {
         if (!paid.current) track('Store Closed Without Payment', { ...ev, closed_by: 'hubble_screen' });
-        paid.current ? setStep('done') : onClose();
+        if (paid.current) setStep('done');
+        else if (!relayHelpInstead()) onClose();
       }
     };
     window.addEventListener('message', onMessage);
     return () => window.removeEventListener('message', onMessage);
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [step, merchant, offer.voucher_total, onClose]);
+
+  useEffect(() => {
+    if (step === 'store' && apple) track('Private Relay Tip Shown', ev);
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [step === 'store']);
 
   // Dealo's own close button on the payment screen, before paying.
   const closeStore = () => {
@@ -168,7 +197,7 @@ export default function BuyFlow({ offer, merchant, storeLink, price, shopLink, p
       return;
     }
     track('Store Closed Without Payment', { ...ev, closed_by: 'dealo_button' });
-    onClose();
+    if (!relayHelpInstead()) onClose();
   };
 
   // The voucher code reaches Dealo through Hubble's order webhook a moment
@@ -241,9 +270,24 @@ export default function BuyFlow({ offer, merchant, storeLink, price, shopLink, p
                 <I.x size={18} />
               </Button>
             </Flex>
+            {apple && !paid.current && <RelayTip onShow={() => showRelayHelp('tip')} />}
             <Box as="iframe" title="Hubble payment" src={storeUrl} allow="payment; clipboard-write" flex="1" w="100%" border={0} />
           </Flex>
         </Box>
+        {relayHelp && (
+          <RelayHelp
+            busy={busy}
+            onTryAgain={async () => {
+              track('Private Relay Retry Tapped', ev);
+              setRelayHelp(false);
+              await retry();
+            }}
+            onNotNow={() => {
+              setRelayHelp(false);
+              if (relayAutoShown.current) onClose();
+            }}
+          />
+        )}
       </Portal>
     );
   }
