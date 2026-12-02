@@ -206,7 +206,7 @@ export function RelayHelp({ busy, onTryAgain, onNotNow }) {
           </Flex>
 
           <Text fontSize="12.5px" color="text2">
-            Then come back and tap Try again. If you pay on Wi-Fi, also turn off any VPN app.
+            Seeing “Looks like you’re using a VPN”? That’s usually Private Relay. Then come back and tap Try again. If you pay on Wi-Fi, also turn off any VPN app.
           </Text>
 
           <Button onClick={onTryAgain} isLoading={busy} h="52px" borderRadius="pill" bg="text" color="white" fontWeight={800} _hover={{ bg: 'text' }}>
