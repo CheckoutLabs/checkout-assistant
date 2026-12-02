@@ -13,98 +13,261 @@
  * the general question in seo/pageMeta.js.
  *
  * 'replaces' names a general question (by id) this shop's own answer takes
- * the place of. Kept apart from shopPages.json so a rates rebuild never wipes it.
+ * the place of.
+ *
+ * Where a card works and how many cards one bill takes follow the owner's
+ * reviewed Hubble sheet (data/hubble_reviewed.json, 1 Dec 2026) when it
+ * differs from the terms (2 Dec 2026). Kept apart from shopPages.json so a rates rebuild never wipes it.
  */
 export const SHOP_QUESTIONS = {
-  dominos: {
-    replaces: ['club'],
-    questions: [
-      { q: "Where can I use a Domino's gift card?", a: "Only on the Domino's India mobile app. Domino's terms say it cannot be redeemed directly at Domino's outlets." },
-      { q: "Does a Domino's gift card work with Domino's offers?", a: "Yes. Domino's terms say the gift card can be clubbed with existing offers, except on block-out dates Domino's announces on its website." },
-      { q: "How many Domino's gift cards can I use in one order?", a: "One. Domino's terms say one gift card can be used in a single transaction, so buy a single card for the full amount." },
-      { q: "Can I use a Domino's gift card more than once?", a: "The card is activated once, for its full value, into Domino's e-Pay, and that balance pays your orders. Partial activation is not allowed and the card cannot be reloaded." },
-      { q: "Which amounts can I buy?", a: "Any amount from ₹100 to ₹10,000 on Dealo." },
-      { q: "Why is my Domino's gift card not working?", a: "Check three things from Domino's terms: you are paying in the Domino's India app, not at an outlet; the card has not already been activated into e-Pay; and today is not a block-out date Domino's has announced." },
-      { q: "Can a Domino's gift card be converted to cash?", a: "No. The balance cannot be exchanged for cash or moved to another e-Pay account." }
+  "dominos": {
+    "replaces": [
+      "club"
+    ],
+    "questions": [
+      {
+        "q": "Where can I use a Domino's gift card?",
+        "a": "Only on the Domino's India mobile app. Domino's terms say it cannot be redeemed directly at Domino's outlets."
+      },
+      {
+        "q": "Does a Domino's gift card work with Domino's offers?",
+        "a": "Yes. Domino's terms say the gift card can be clubbed with existing offers, except on block-out dates Domino's announces on its website."
+      },
+      {
+        "q": "How many Domino's gift cards can I use in one order?",
+        "a": "One. Domino's terms say one gift card can be used in a single transaction, so buy a single card for the full amount."
+      },
+      {
+        "q": "Can I use a Domino's gift card more than once?",
+        "a": "The card is activated once, for its full value, into Domino's e-Pay, and that balance pays your orders. Partial activation is not allowed and the card cannot be reloaded."
+      },
+      {
+        "q": "Which amounts can I buy?",
+        "a": "Any amount from ₹100 to ₹10,000 on Dealo."
+      },
+      {
+        "q": "Why is my Domino's gift card not working?",
+        "a": "Check three things from Domino's terms: you are paying in the Domino's India app, not at an outlet; the card has not already been activated into e-Pay; and today is not a block-out date Domino's has announced."
+      },
+      {
+        "q": "Can a Domino's gift card be converted to cash?",
+        "a": "No. The balance cannot be exchanged for cash or moved to another e-Pay account."
+      }
     ]
   },
-  myntra: {
-    replaces: ['club'],
-    questions: [
-      { q: "Where can I use a Myntra gift card?", a: "Online, on the Myntra app or website. Add it under Payments & Currencies → Gift cards, then pick it at checkout." },
-      { q: "Does a Myntra gift card work with Myntra's sale and offers?", a: "Yes. Myntra's terms say all brand-funded offers can be clubbed during purchase." },
-      { q: "What can't I buy with a Myntra gift card?", a: "Gold and silver coins, fine jewellery, and other gift cards." },
-      { q: "How many Myntra gift cards can I use in one order?", a: "Up to 15. Myntra's terms say up to 15 virtual cards can be clubbed in a single order." },
-      { q: "Can I use a Myntra gift card more than once?", a: "Yes, on several orders, as long as it still has a balance." },
-      { q: "Which amounts can I buy?", a: "Any amount from ₹10 to ₹10,000 on Dealo." },
-      { q: "Can I pay the rest of a Myntra order with cash on delivery?", a: "No. If the order costs more than the card, Myntra's terms say the rest must be paid by credit card, debit card or net banking." }
+  "myntra": {
+    "replaces": [
+      "club"
+    ],
+    "questions": [
+      {
+        "q": "Where can I use a Myntra gift card?",
+        "a": "Online, on the Myntra app or website. Add it under Payments & Currencies → Gift cards, then pick it at checkout."
+      },
+      {
+        "q": "Does a Myntra gift card work with Myntra's sale and offers?",
+        "a": "Yes. Myntra's terms say all brand-funded offers can be clubbed during purchase."
+      },
+      {
+        "q": "What can't I buy with a Myntra gift card?",
+        "a": "Gold and silver coins, fine jewellery, and other gift cards."
+      },
+      {
+        "q": "How many Myntra gift cards can I use in one order?",
+        "a": "Up to 15. Myntra's terms say up to 15 virtual cards can be clubbed in a single order."
+      },
+      {
+        "q": "Can I use a Myntra gift card more than once?",
+        "a": "Yes, on several orders, as long as it still has a balance."
+      },
+      {
+        "q": "Which amounts can I buy?",
+        "a": "Any amount from ₹10 to ₹10,000 on Dealo."
+      },
+      {
+        "q": "Can I pay the rest of a Myntra order with cash on delivery?",
+        "a": "No. If the order costs more than the card, Myntra's terms say the rest must be paid by credit card, debit card or net banking."
+      }
     ]
   },
-  swiggy: {
-    questions: [
-      { q: "Where can I use a Swiggy gift card?", a: "Online, on Swiggy orders. Several gift cards can be added to one Swiggy account." },
-      { q: "Can I use a Swiggy gift card more than once?", a: "Yes, on several orders, as long as it still has a balance." },
-      { q: "Does a Swiggy gift card pay delivery fees and taxes?", a: "Yes. Swiggy's terms say the amount covers taxes, packing charges and delivery fees." }
+  "swiggy": {
+    "questions": [
+      {
+        "q": "Where can I use a Swiggy gift card?",
+        "a": "Online, on Swiggy orders. Several gift cards can be added to one Swiggy account."
+      },
+      {
+        "q": "Can I use a Swiggy gift card more than once?",
+        "a": "Yes, on several orders, as long as it still has a balance."
+      },
+      {
+        "q": "Does a Swiggy gift card pay delivery fees and taxes?",
+        "a": "Yes. Swiggy's terms say the amount covers taxes, packing charges and delivery fees."
+      }
     ]
   },
-  nykaa: {
-    questions: [
-      { q: "Where can I use a Nykaa gift card?", a: "Online and in Nykaa stores. In a store, Nykaa's terms say the card is not applied if the bill is smaller than the card's value, so pick a card no bigger than your bill." },
-      { q: "What can't I buy with a Nykaa gift card?", a: "Gold and silver coins and bars, jewellery, cross-border products and other gift cards." },
-      { q: "How many Nykaa gift cards can I use in one order?", a: "One per order, so buy a single card for the amount you plan to spend." },
-      { q: "Can I use a Nykaa gift card more than once?", a: "Yes. Nykaa's terms say the gift card can be used multiple times." },
-      { q: "Which amounts can I buy?", a: "Any amount from ₹250 to ₹10,000 on Dealo." }
+  "nykaa": {
+    "questions": [
+      {
+        "q": "Where can I use a Nykaa gift card?",
+        "a": "Online and in Nykaa stores. In a store, Nykaa's terms say the card is not applied if the bill is smaller than the card's value, so pick a card no bigger than your bill."
+      },
+      {
+        "q": "What can't I buy with a Nykaa gift card?",
+        "a": "Gold and silver coins and bars, jewellery, cross-border products and other gift cards."
+      },
+      {
+        "q": "How many Nykaa gift cards can I use in one order?",
+        "a": "One per order, so buy a single card for the amount you plan to spend."
+      },
+      {
+        "q": "Can I use a Nykaa gift card more than once?",
+        "a": "Yes. Nykaa's terms say the gift card can be used multiple times."
+      },
+      {
+        "q": "Which amounts can I buy?",
+        "a": "Any amount from ₹250 to ₹10,000 on Dealo."
+      }
     ]
   },
-  'amazon-prime': {
-    questions: [
-      { q: "What can I use an Amazon Prime gift card for?", a: "Only the Amazon Prime membership. It is a one-time-use card, and it does not work on the Amazon Business marketplace." },
-      { q: "How many Amazon Prime gift cards can I use at once?", a: "One. The terms say only one gift card can be used in one transaction." },
-      { q: "Why can't I add my Amazon Prime gift card?", a: "If your Amazon account already has Prime voucher balance, the terms say you cannot add the annual membership card until that balance is used up." },
-      { q: "Can an Amazon Prime gift card be cancelled or refunded?", a: "No. Once bought, it cannot be cancelled or refunded." }
+  "amazon-prime": {
+    "questions": [
+      {
+        "q": "What can I use an Amazon Prime gift card for?",
+        "a": "Only the Amazon Prime membership. It is a one-time-use card, and it does not work on the Amazon Business marketplace."
+      },
+      {
+        "q": "How many Amazon Prime gift cards can I use at once?",
+        "a": "One. The terms say only one gift card can be used in one transaction."
+      },
+      {
+        "q": "Why can't I add my Amazon Prime gift card?",
+        "a": "If your Amazon account already has Prime voucher balance, the terms say you cannot add the annual membership card until that balance is used up."
+      },
+      {
+        "q": "Can an Amazon Prime gift card be cancelled or refunded?",
+        "a": "No. Once bought, it cannot be cancelled or refunded."
+      }
     ]
   },
-  flipkart: {
-    replaces: ['club'],
-    questions: [
-      { q: "Where can I use a Flipkart gift card?", a: "Online, on Flipkart. Flipkart's terms say it can't be used on flights." },
-      { q: "Does a Flipkart gift card work with Flipkart's sale and offers?", a: "Yes. Flipkart's terms say all brand-funded offers can be clubbed during purchase." },
-      { q: "What can't I buy with a Flipkart gift card?", a: "Flights, other Flipkart gift cards and Flipkart First subscriptions." },
-      { q: "Which amounts can I buy?", a: "Any amount from ₹50 to ₹10,000 in one card. Across 30 days, Flipkart allows up to 100 gift cards worth up to ₹1,00,000 in total; anything beyond that is cancelled." }
+  "flipkart": {
+    "replaces": [
+      "club"
+    ],
+    "questions": [
+      {
+        "q": "Where can I use a Flipkart gift card?",
+        "a": "Online, on Flipkart. Flipkart's terms say it can't be used on flights."
+      },
+      {
+        "q": "Does a Flipkart gift card work with Flipkart's sale and offers?",
+        "a": "Yes. Flipkart's terms say all brand-funded offers can be clubbed during purchase."
+      },
+      {
+        "q": "What can't I buy with a Flipkart gift card?",
+        "a": "Flights, other Flipkart gift cards and Flipkart First subscriptions."
+      },
+      {
+        "q": "Which amounts can I buy?",
+        "a": "Any amount from ₹50 to ₹10,000 in one card. Across 30 days, Flipkart allows up to 100 gift cards worth up to ₹1,00,000 in total; anything beyond that is cancelled."
+      }
     ]
   },
-  croma: {
-    replaces: ['club'],
-    questions: [
-      { q: "Where can I use a Croma gift card?", a: "On croma.com and in Croma stores." },
-      { q: "Does a Croma gift card work with Croma's offers?", a: "Yes, Croma's terms say all brand-funded offers can be clubbed. It cannot be used along with Tata Neu coins." },
-      { q: "How many Croma gift cards can I use in one order?", a: "Up to 5. Croma's terms say up to 5 virtual cards can be clubbed in a single order." },
-      { q: "Can I use a Croma gift card more than once?", a: "Yes, as long as it still has a balance. Croma suggests buying a card for about the amount you plan to spend." },
-      { q: "Which amounts can I buy?", a: "Any amount from ₹500 to ₹10,000 on Dealo." },
-      { q: "What happens to the gift card money if I return something?", a: "The refund matches what the gift card contributed to the sale." }
+  "croma": {
+    "replaces": [
+      "club"
+    ],
+    "questions": [
+      {
+        "q": "Where can I use a Croma gift card?",
+        "a": "On croma.com and in Croma stores."
+      },
+      {
+        "q": "Does a Croma gift card work with Croma's offers?",
+        "a": "Yes, Croma's terms say all brand-funded offers can be clubbed. It cannot be used along with Tata Neu coins."
+      },
+      {
+        "q": "How many Croma gift cards can I use in one order?",
+        "a": "Up to 5. Croma's terms say up to 5 virtual cards can be clubbed in a single order."
+      },
+      {
+        "q": "Can I use a Croma gift card more than once?",
+        "a": "Yes, as long as it still has a balance. Croma suggests buying a card for about the amount you plan to spend."
+      },
+      {
+        "q": "Which amounts can I buy?",
+        "a": "Any amount from ₹500 to ₹10,000 on Dealo."
+      },
+      {
+        "q": "What happens to the gift card money if I return something?",
+        "a": "The refund matches what the gift card contributed to the sale."
+      }
     ]
   },
-  zomato: {
-    replaces: ['club'],
-    questions: [
-      { q: "Where can I use a Zomato gift card?", a: "On Zomato delivery orders. Zomato's terms say it cannot be used for dineout, meaning paying at a restaurant." },
-      { q: "Does a Zomato gift card work with Zomato's offers?", a: "Brand-funded offers, yes. Zomato's terms say offers tied to a credit card, debit card or other payment mode cannot be clubbed." },
-      { q: "How many Zomato gift cards can I add?", a: "Several at once. Zomato spends the card that expires first, and up to ₹25,000 a month can be loaded into Zomato Money." },
-      { q: "Can I use a Zomato gift card more than once?", a: "Yes, on several orders until the balance runs out." },
-      { q: "Which amounts can I buy?", a: "Any amount from ₹1,001 to ₹50,000 on Dealo." },
-      { q: "Why is my Zomato gift card not working?", a: "Zomato's terms say a card can take up to 24 hours to activate, and it does not work for paying at a restaurant." }
+  "zomato": {
+    "replaces": [
+      "club"
+    ],
+    "questions": [
+      {
+        "q": "Where can I use a Zomato gift card?",
+        "a": "On Zomato delivery orders. Zomato's terms say it cannot be used for dineout, meaning paying at a restaurant."
+      },
+      {
+        "q": "Does a Zomato gift card work with Zomato's offers?",
+        "a": "Brand-funded offers, yes. Zomato's terms say offers tied to a credit card, debit card or other payment mode cannot be clubbed."
+      },
+      {
+        "q": "How many Zomato gift cards can I add?",
+        "a": "Several at once. Zomato spends the card that expires first, and up to ₹25,000 a month can be loaded into Zomato Money."
+      },
+      {
+        "q": "Can I use a Zomato gift card more than once?",
+        "a": "Yes, on several orders until the balance runs out."
+      },
+      {
+        "q": "Which amounts can I buy?",
+        "a": "Any amount from ₹1,001 to ₹50,000 on Dealo."
+      },
+      {
+        "q": "Why is my Zomato gift card not working?",
+        "a": "Zomato's terms say a card can take up to 24 hours to activate, and it does not work for paying at a restaurant."
+      }
     ]
   },
-  ajio: {
-    replaces: ['club'],
-    questions: [
-      { q: "Where can I use an AJIO gift card?", a: "Online, on AJIO. AJIO's terms say it does not apply to H&M branded products." },
-      { q: "Does an AJIO gift card work with AJIO's sale and offers?", a: "Yes. AJIO's terms say all brand-funded offers can be clubbed during purchase." },
-      { q: "What can't I buy with an AJIO gift card?", a: "Fine jewellery, gold and silver coins, H&M products and other gift cards. Delivery and platform fees also can't be paid with it." },
-      { q: "How many AJIO gift cards can I use in one order?", a: "Up to 4 in one order." },
-      { q: "Can I use an AJIO gift card more than once?", a: "Yes. AJIO's terms say a gift card can be used to make multiple purchases." },
-      { q: "Which amounts can I buy?", a: "Any amount from ₹50 to ₹50,000 on Dealo." },
-      { q: "Can an AJIO gift card be cancelled or refunded?", a: "No. Once bought, it cannot be cancelled or refunded." }
+  "ajio": {
+    "replaces": [
+      "club"
+    ],
+    "questions": [
+      {
+        "q": "Where can I use an AJIO gift card?",
+        "a": "Online, on AJIO. AJIO's terms say it does not apply to H&M branded products."
+      },
+      {
+        "q": "Does an AJIO gift card work with AJIO's sale and offers?",
+        "a": "Yes. AJIO's terms say all brand-funded offers can be clubbed during purchase."
+      },
+      {
+        "q": "What can't I buy with an AJIO gift card?",
+        "a": "Fine jewellery, gold and silver coins, H&M products and other gift cards. Delivery and platform fees also can't be paid with it."
+      },
+      {
+        "q": "How many AJIO gift cards can I use in one order?",
+        "a": "Up to 4 in one order."
+      },
+      {
+        "q": "Can I use an AJIO gift card more than once?",
+        "a": "Yes. AJIO's terms say a gift card can be used to make multiple purchases."
+      },
+      {
+        "q": "Which amounts can I buy?",
+        "a": "Any amount from ₹50 to ₹50,000 on Dealo."
+      },
+      {
+        "q": "Can an AJIO gift card be cancelled or refunded?",
+        "a": "No. Once bought, it cannot be cancelled or refunded."
+      }
     ]
   },
   "absolute-barbecues": {
@@ -278,6 +441,10 @@ export const SHOP_QUESTIONS = {
   },
   "armani-exchange": {
     "questions": [
+      {
+        "q": "Where can I use an Armani Exchange gift card?",
+        "a": "Online and in Armani Exchange stores."
+      },
       {
         "q": "What can't I buy with an Armani Exchange gift card?",
         "a": "Anything that is not full price. The terms say the card can only be used on full-priced merchandise."
@@ -717,6 +884,10 @@ export const SHOP_QUESTIONS = {
         "a": "No. Blissclub's terms say it cannot be combined or used alongside brand-funded offers or promos."
       },
       {
+        "q": "How many Blissclub gift cards can I use in one order?",
+        "a": "One per bill, so buy a single card for the amount you plan to spend."
+      },
+      {
         "q": "Can I use a Blissclub gift card more than once?",
         "a": "No. Blissclub's terms say it is a one-time use code."
       }
@@ -849,6 +1020,10 @@ export const SHOP_QUESTIONS = {
   "brooks-brothers": {
     "questions": [
       {
+        "q": "Where can I use a Brooks Brothers gift card?",
+        "a": "Online and in Brooks Brothers stores."
+      },
+      {
         "q": "What can't I buy with a Brooks Brothers gift card?",
         "a": "Anything that is not full price. The terms say the card can only be used on full-priced merchandise."
       },
@@ -934,7 +1109,7 @@ export const SHOP_QUESTIONS = {
       },
       {
         "q": "How many Campus gift cards can I use in one order?",
-        "a": "Several. Campus's terms say multiple gift cards can be combined."
+        "a": "Up to 3 in one bill."
       },
       {
         "q": "Which amounts can I buy?",
@@ -1256,6 +1431,10 @@ export const SHOP_QUESTIONS = {
         "a": "Online, only on cosmus.in."
       },
       {
+        "q": "How many Cosmus gift cards can I use in one order?",
+        "a": "One per bill, so buy a single card for the amount you plan to spend."
+      },
+      {
         "q": "Can I use a Cosmus gift card more than once?",
         "a": "No. It is a one-time-use card, and any unused balance lapses."
       }
@@ -1308,7 +1487,7 @@ export const SHOP_QUESTIONS = {
       },
       {
         "q": "How many Decathlon gift cards can I use in one order?",
-        "a": "Up to 10 in one order."
+        "a": "Up to 3 in one bill."
       },
       {
         "q": "Can I use a Decathlon gift card more than once?",
@@ -1322,6 +1501,10 @@ export const SHOP_QUESTIONS = {
   },
   "diesel": {
     "questions": [
+      {
+        "q": "Where can I use a Diesel gift card?",
+        "a": "Online and in Diesel stores."
+      },
       {
         "q": "What can't I buy with a Diesel gift card?",
         "a": "Anything that is not full price. The terms say the card can only be used on full-priced merchandise."
@@ -1932,6 +2115,10 @@ export const SHOP_QUESTIONS = {
     ],
     "questions": [
       {
+        "q": "Where can I use a GAS gift card?",
+        "a": "Online and in GAS stores."
+      },
+      {
         "q": "Does a GAS gift card work with GAS's sale and offers?",
         "a": "No. GAS's terms say the card can only be redeemed against full-priced merchandise."
       },
@@ -2067,6 +2254,10 @@ export const SHOP_QUESTIONS = {
   },
   "hamleys": {
     "questions": [
+      {
+        "q": "Where can I use a Hamleys gift card?",
+        "a": "Online and in Hamleys stores."
+      },
       {
         "q": "How many Hamleys gift cards can I use in one order?",
         "a": "More than one. Hamleys' terms say multiple cards can be used in one transaction."
@@ -2292,6 +2483,10 @@ export const SHOP_QUESTIONS = {
       "club"
     ],
     "questions": [
+      {
+        "q": "Where can I use a Hunkemöller gift card?",
+        "a": "Online and in Hunkemöller stores."
+      },
       {
         "q": "Does a Hunkemöller gift card work with Hunkemöller's sale and offers?",
         "a": "No. Hunkemöller's terms say the card can only be redeemed against full-priced merchandise."
@@ -2779,6 +2974,10 @@ export const SHOP_QUESTIONS = {
         "a": "No. Mint's terms say it cannot be clubbed with the offer running on the plan page, and it won't apply during a Mint sale period."
       },
       {
+        "q": "How many Mint gift cards can I use in one order?",
+        "a": "One per bill, so buy a single card for the amount you plan to spend."
+      },
+      {
         "q": "Can I use a Mint gift card more than once?",
         "a": "No. Mint's terms say the offer can be availed only once per user."
       },
@@ -2977,7 +3176,7 @@ export const SHOP_QUESTIONS = {
       },
       {
         "q": "How many Max Fashion gift cards can I use in one order?",
-        "a": "Up to 10 in one order."
+        "a": "One per bill, so buy a single card for the amount you plan to spend."
       },
       {
         "q": "Can I use a Max Fashion gift card more than once?",
@@ -3126,6 +3325,10 @@ export const SHOP_QUESTIONS = {
   "mothercare": {
     "questions": [
       {
+        "q": "Where can I use a Mothercare gift card?",
+        "a": "Online and in Mothercare stores."
+      },
+      {
         "q": "What can't I buy with a Mothercare gift card?",
         "a": "Anything that is not full price. The terms say the card can only be used on full-priced merchandise."
       },
@@ -3145,6 +3348,10 @@ export const SHOP_QUESTIONS = {
   },
   "muji": {
     "questions": [
+      {
+        "q": "Where can I use a Muji gift card?",
+        "a": "Online and in Muji stores."
+      },
       {
         "q": "What can't I buy with a Muji gift card?",
         "a": "Anything that is not full price. The terms say the card can only be used on full-priced merchandise."
@@ -3702,6 +3909,10 @@ export const SHOP_QUESTIONS = {
   "pottery-barn": {
     "questions": [
       {
+        "q": "Where can I use a Pottery Barn gift card?",
+        "a": "Online and in Pottery Barn stores."
+      },
+      {
         "q": "What can't I buy with a Pottery Barn gift card?",
         "a": "Anything that is not full price. The terms say the card can only be used on full-priced merchandise."
       },
@@ -3976,6 +4187,10 @@ export const SHOP_QUESTIONS = {
   "ritu-kumar": {
     "questions": [
       {
+        "q": "Where can I use a Ritu Kumar gift card?",
+        "a": "Online and in Ritu Kumar stores."
+      },
+      {
         "q": "What can't I buy with a Ritu Kumar gift card?",
         "a": "Anything that is not full price. The terms say the card can only be used on full-priced merchandise."
       },
@@ -4026,6 +4241,10 @@ export const SHOP_QUESTIONS = {
   },
   "satya-paul": {
     "questions": [
+      {
+        "q": "Where can I use a Satya Paul gift card?",
+        "a": "Online and in Satya Paul stores."
+      },
       {
         "q": "What can't I buy with a Satya Paul gift card?",
         "a": "Anything that is not full price. The terms say the card can only be used on full-priced merchandise."
@@ -4161,6 +4380,10 @@ export const SHOP_QUESTIONS = {
   "skullcandy": {
     "questions": [
       {
+        "q": "How many Skullcandy gift cards can I use in one order?",
+        "a": "One per bill, so buy a single card for the amount you plan to spend."
+      },
+      {
         "q": "Which amounts can I buy?",
         "a": "Any amount from ₹100 to ₹10,000 on Dealo."
       },
@@ -4172,6 +4395,10 @@ export const SHOP_QUESTIONS = {
   },
   "snitch": {
     "questions": [
+      {
+        "q": "Where can I use a Snitch gift card?",
+        "a": "Online and in Snitch stores."
+      },
       {
         "q": "Can I use a Snitch gift card more than once?",
         "a": "Snitch's terms say the card cannot be recharged or topped up, and cannot be reused once its balance is used up."
@@ -4307,10 +4534,6 @@ export const SHOP_QUESTIONS = {
     ],
     "questions": [
       {
-        "q": "Where can I use a Starbucks gift card?",
-        "a": "Starbucks' terms say it can only be redeemed through the Starbucks India mobile app."
-      },
-      {
         "q": "Does a Starbucks gift card work with Starbucks' offers?",
         "a": "Yes. Starbucks' terms say all brand-funded offers can be clubbed during purchase."
       },
@@ -4345,6 +4568,10 @@ export const SHOP_QUESTIONS = {
   },
   "steve-madden": {
     "questions": [
+      {
+        "q": "Where can I use a Steve Madden gift card?",
+        "a": "Online and in Steve Madden stores."
+      },
       {
         "q": "What can't I buy with a Steve Madden gift card?",
         "a": "Anything that is not full price. The terms say the card can only be used on full-priced merchandise."
@@ -4390,6 +4617,10 @@ export const SHOP_QUESTIONS = {
   "sunglass-hut": {
     "questions": [
       {
+        "q": "Where can I use a Sunglass Hut gift card?",
+        "a": "Online and in Sunglass Hut stores."
+      },
+      {
         "q": "What can't I buy with a Sunglass Hut gift card?",
         "a": "Anything that is not full price. The terms say the card can only be used on full-priced merchandise."
       },
@@ -4409,6 +4640,10 @@ export const SHOP_QUESTIONS = {
   },
   "superdry": {
     "questions": [
+      {
+        "q": "Where can I use a Superdry gift card?",
+        "a": "Online and in Superdry stores."
+      },
       {
         "q": "What can't I buy with a Superdry gift card?",
         "a": "Anything that is not full price. The terms say the card can only be used on full-priced merchandise."
@@ -4801,6 +5036,10 @@ export const SHOP_QUESTIONS = {
   "tumi": {
     "questions": [
       {
+        "q": "Where can I use a Tumi gift card?",
+        "a": "Online and in Tumi stores."
+      },
+      {
         "q": "What can't I buy with a Tumi gift card?",
         "a": "Anything that is not full price. The terms say the card can only be used on full-priced merchandise."
       },
@@ -5108,6 +5347,10 @@ export const SHOP_QUESTIONS = {
   "west-elm": {
     "questions": [
       {
+        "q": "Where can I use a West Elm gift card?",
+        "a": "Online and in West Elm stores."
+      },
+      {
         "q": "What can't I buy with a West Elm gift card?",
         "a": "Anything that is not full price. The terms say the card can only be used on full-priced merchandise."
       },
@@ -5216,7 +5459,7 @@ export const SHOP_QUESTIONS = {
       },
       {
         "q": "How many Woodland gift cards can I use?",
-        "a": "Several. Woodland's terms say multiple cards can be combined and added to the e-Pay balance."
+        "a": "Up to 3 in one bill."
       },
       {
         "q": "Can I use a Woodland gift card more than once?",
@@ -5314,6 +5557,10 @@ export const SHOP_QUESTIONS = {
       {
         "q": "What can't I buy with a Yatra gift card?",
         "a": "Bus, rail, homestay and visa bookings."
+      },
+      {
+        "q": "How many Yatra gift cards can I use in one order?",
+        "a": "Up to 3 in one bill."
       }
     ]
   },
@@ -5325,7 +5572,7 @@ export const SHOP_QUESTIONS = {
       },
       {
         "q": "How many Yatra Hotels & Holidays gift cards can I use in one order?",
-        "a": "Up to 10 in one order."
+        "a": "Up to 3 in one bill."
       },
       {
         "q": "Which amounts can I buy?",
