@@ -102,6 +102,9 @@ function saleFigures(shopPages) {
     fashion: pick('fashion', 8),
     electronics: pick('electronics', 8),
     beauty: pick('beauty-jewellery', 8),
+    food: pick('food', 8),
+    gifts: pick('gifts-kids-health', 8),
+    home: pick('home', 8),
   };
 }
 
@@ -545,6 +548,92 @@ export function buildGuides(shopPages) {
         {
           q: 'Do gift card discounts go up on Black Friday?',
           a: `Not as a rule. Gift card prices change through the year for their own reasons. The numbers on this page are the prices on ${f.checked}.`,
+        },
+      ],
+    },
+    {
+      // Christmas guide (2 Dec 2026). Search Console showed the Black Friday
+      // guide at position 5.6 with 239 views and 4 clicks: that sale is over,
+      // so this page takes the same job for the next three weeks. Like the
+      // Black Friday guide it names no sale and no sale prices, only Dealo's
+      // own checked gift card rates. The year works itself out.
+      slug: 'christmas-gift-card-discounts-india',
+      title: `Christmas ${f.year} gift card discounts in India: extra savings at ${sale.online.length} shops`,
+      description: `Buying Christmas gifts? Pay the shop with its own discounted gift card and it costs less again. A ₹5,000 ${ex.shop.name} order costs ${inr(payOn(ex.rate, 5000))}. ${sale.online.length} Indian online shops, checked ${f.checked}.`,
+      heading: `Christmas ${f.year} in India: the extra discount on your gifts`,
+      intro: 'You pick the gift at the shop’s price. Then you pay with that shop’s gift card, which you bought for less than its value.',
+      sections: [
+        {
+          h: 'The short answer',
+          p: [
+            `Christmas is on 25 December ${f.year}. For the gifts you buy online, a discounted gift card for that shop takes a little more off, because you buy the card for less than its value and pay the shop with it.`,
+            `Dealo checked the gift card price at ${sale.online.length} Indian shops whose card works online, on ${f.checked}. At ${sale.five} of them the card costs at least 5% less than its value. Today a ₹5,000 ${ex.shop.name} order paid with a gift card costs ${inr(payOn(ex.rate, 5000))}. Among the gift shops below, a ₹3,000 ${(sale.beauty[0] || sale.online[0]).name} order costs ${inr(payOn(shownPct(sale.beauty[0] || sale.online[0]), 3000))}.`,
+          ],
+        },
+        {
+          h: 'How to use it for your Christmas shopping',
+          ol: [
+            'Pick the gift in the shop’s own cart and note the total.',
+            'Search the shop on getdealo.in and buy its gift card for that amount. You pay less than the card’s value.',
+            'Go back to the shop’s checkout, choose “gift card” as the payment method and enter the code.',
+          ],
+        },
+        {
+          h: 'Fashion gifts: biggest gift card discounts today',
+          shops: sale.fashion.map((s) => s.slug),
+        },
+        {
+          h: 'Beauty and jewellery gifts: biggest gift card discounts today',
+          shops: sale.beauty.map((s) => s.slug),
+        },
+        {
+          h: 'Electronics gifts: biggest gift card discounts today',
+          shops: sale.electronics.map((s) => s.slug),
+        },
+        {
+          h: 'Kids, health and other gifts: biggest gift card discounts today',
+          shops: sale.gifts.map((s) => s.slug),
+        },
+        {
+          h: 'Food and treats: biggest gift card discounts today',
+          shops: sale.food.map((s) => s.slug),
+        },
+        {
+          h: 'Home and decor: biggest gift card discounts today',
+          shops: sale.home.map((s) => s.slug),
+        },
+        {
+          h: 'Check this before you buy the card',
+          p: [
+            `Not every shop lets you use a gift card together with another offer. Of the ${sale.online.length} online shops, ${sale.withOffers.length} say the card works with other offers and ${sale.noOffers} say it does not. The rest do not say. Each shop page shows which.`,
+            'A coupon code or a bank card offer may switch off when you pay with a gift card. If the bank offer is bigger than the gift card discount, take the bank offer.',
+            'A gift card usually cannot be returned or turned back into money, and a refund for a returned order usually comes back as store credit. If you think the person may swap the gift, remember that the swap may come back as store credit too. Buy the card only for an order you are about to place.',
+          ],
+        },
+        {
+          h: 'Where a gift card adds very little',
+          p: [
+            `The biggest shops give the least: ${names(f.low)}. For those, the bank offer on their own payment page is often worth more.`,
+          ],
+        },
+      ],
+      note: `Disclosure: Dealo sells gift cards itself, issued through Hubble, an official gift card issuer. This page shows gift card prices only, read on ${f.checked}. It does not say which shops are running a sale or what their sale prices are. Rates change often, so check the shop’s page before you pay.`,
+      faqs: [
+        {
+          q: `Can I use a gift card to pay for Christmas gifts ${f.year}?`,
+          a: `At many shops, yes: the gift card is a way to pay, so it pays whatever price the shop shows. Of ${sale.online.length} online shops checked, ${sale.withOffers.length} say the card works with other offers and ${sale.noOffers} say it does not. Check the shop’s page first.`,
+        },
+        {
+          q: 'Which shops give the biggest extra discount with a gift card?',
+          a: `Among shops whose card works online, today’s biggest are ${names(sale.online.slice(0, 5))}.`,
+        },
+        {
+          q: 'Is a gift card or a bank card offer better for gift shopping?',
+          a: 'Compare the two for your order. A gift card discount is the same on any amount and with any bank. A bank offer is often bigger but has a minimum spend and a cap, and may not work together with a gift card.',
+        },
+        {
+          q: 'Do gift card discounts go up at Christmas?',
+          a: `Gift card prices change through the year for their own reasons, so do not count on a Christmas rise or fall. The numbers on this page are the prices on ${f.checked}.`,
         },
       ],
     },
