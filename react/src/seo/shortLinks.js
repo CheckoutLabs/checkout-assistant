@@ -38,7 +38,9 @@ export const CHANNELS = {
  * link answers properly for link previews (WhatsApp, LinkedIn); a name that
  * is not listed still opens and is still counted. Add one line per new post.
  */
-export const CAMPAIGNS = [];
+export const CAMPAIGNS = [
+  'wa/friends', // owner's dad's WhatsApp broadcast, Dec 2026
+];
 
 const NAME = /^[a-z0-9][a-z0-9-]{0,39}$/;
 
