@@ -10,7 +10,7 @@
  * Read by GuidePage.jsx and scripts/prerender.mjs (relative imports only).
  * Rates come from shopPages.json, so they move with every rebuild.
  */
-import { SITE_NAME, SITE_URL, isSubscription, pct, shownPct } from './pageMeta.js';
+import { SITE_NAME, SITE_URL, isSubscription, pct, planPrices, shownPct } from './pageMeta.js';
 import { CATEGORIES, categoryShops, inr, payOn } from './categories.js';
 import { MIN_MOVE, rateChanges } from './rateChanges.js';
 
@@ -85,6 +85,8 @@ function blackFriday(year) {
 }
 
 /** Today's figures for the Black Friday guide: shops whose card works online. */
+const STREAMING = ['amazon-prime', 'sonyliv', 'zee5', 'hoichoi', 'gaana', 'lionsgate-play'];
+
 function saleFigures(shopPages) {
   const online = shopPages
     .filter((s) => s.online && shownPct(s) && !isSubscription(s))
@@ -105,6 +107,16 @@ function saleFigures(shopPages) {
     food: pick('food', 8),
     gifts: pick('gifts-kids-health', 8),
     home: pick('home', 8),
+    // Added 5 Dec 2026 for Christmas: movie tickets and streaming plans are
+    // gifts too. Streaming plans are left out of `online` on purpose (they
+    // buy a plan, not shopping), so they are picked here on their own.
+    movies: pick('movies', 6),
+    // Entertainment plans only (not Swiggy One or Mint), Prime first: the
+    // gift people think of, then the rest by size of discount.
+    streaming: shopPages
+      .filter((s) => s.online && s.hubble && isSubscription(s) && s.hubble.pct >= 3 && STREAMING.includes(s.slug))
+      .sort((a, b) => (b.slug === 'amazon-prime') - (a.slug === 'amazon-prime') || b.hubble.pct - a.hubble.pct)
+      .slice(0, 6),
   };
 }
 
@@ -602,6 +614,27 @@ export function buildGuides(shopPages) {
           h: 'Home and decor: biggest gift card discounts today',
           shops: sale.home.map((s) => s.slug),
         },
+        ...(sale.movies.length
+          ? [
+              {
+                h: 'Movie night gifts: cinema gift cards',
+                p: [`A cinema gift card pays for tickets at the box office or in the app. Today the biggest discount among them is ${names(sale.movies.slice(0, 3))}.`],
+                shops: sale.movies.map((s) => s.slug),
+              },
+            ]
+          : []),
+        ...(sale.streaming.length
+          ? [
+              {
+                h: 'Streaming gifts: memberships for less',
+                p: [
+                  `A streaming membership is a gift that needs no wrapping and no delivery. ${sale.streaming[0].name} costs ${inr(planPrices(sale.streaming[0]).slice(-1)[0].pay)} for its ${inr(planPrices(sale.streaming[0]).slice(-1)[0].face)} plan today.`,
+                  'Check the plan’s own rules before you buy. Some plans cannot be added to an account that already has balance on it.',
+                ],
+                shops: sale.streaming.map((s) => s.slug),
+              },
+            ]
+          : []),
         {
           h: 'Check this before you buy the card',
           p: [
