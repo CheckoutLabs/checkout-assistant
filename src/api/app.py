@@ -5,6 +5,6 @@ that ``uvicorn src.api.app:app`` keeps working. Prefer ``src.application:app``.
 """
 from __future__ import annotations
 
-from ..application import app
+from application import app
 
 __all__ = ["app"]

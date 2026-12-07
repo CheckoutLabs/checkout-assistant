@@ -8,7 +8,7 @@ from __future__ import annotations
 
 import json
 
-from ..constants import DATA_DIR
+from constants import DATA_DIR
 from . import _corrections
 from ._brand_matching import find_best_match
 

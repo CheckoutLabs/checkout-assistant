@@ -14,10 +14,10 @@ from urllib.parse import quote_plus
 from functools import lru_cache
 from pathlib import Path
 
-from ..category_classifier import classify_product, restriction_mentions_category
-from ..repositories import buyhatke_repository, maximize_repository, voucher_repository
-from ..repositories import platform_rules_repository as platform_rules
-from ..repositories._brand_matching import find_matches
+from category_classifier import classify_product, restriction_mentions_category
+from repositories import buyhatke_repository, maximize_repository, voucher_repository
+from repositories import platform_rules_repository as platform_rules
+from repositories._brand_matching import find_matches
 from . import hubble_service
 
 # Maps the caller-facing payment_method argument to the keys used in the
@@ -2060,7 +2060,7 @@ def pending_review() -> dict:
     """What a refresh added that the owner hasn't reviewed yet: listings filed
     under a reviewed name (held out of the data at load), and new voucher
     names at shops whose choices were reviewed (left out of the question)."""
-    from ..repositories import _corrections
+    from repositories import _corrections
     for load in (maximize_repository.all_brands, buyhatke_repository.all_brands):
         load()  # make sure both platforms have been through the load-time check
     review = _choice_review()

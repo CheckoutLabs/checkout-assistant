@@ -15,7 +15,7 @@ from __future__ import annotations
 
 import json
 
-from ..constants import DATA_DIR
+from constants import DATA_DIR
 
 _CORRECTIONS = DATA_DIR / "voucher_corrections.json"
 _REVIEW = DATA_DIR / "voucher_choice_review.json"

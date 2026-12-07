@@ -16,9 +16,9 @@ import threading
 
 import httpx
 
-from ..cache import search_cache
-from ..config import get_settings
-from ..constants import SEARCHAPI_BASE, SEARCHAPI_DEFAULTS
+from cache import search_cache
+from config import get_settings
+from constants import SEARCHAPI_BASE, SEARCHAPI_DEFAULTS
 
 # One persistent, connection-pooling client for the process instead of a
 # fresh httpx.Client() per call — the old per-call client paid a full new

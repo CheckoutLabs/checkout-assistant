@@ -34,9 +34,9 @@ from urllib.parse import quote, urlparse
 from fastapi import APIRouter, Request
 from fastapi.responses import JSONResponse, PlainTextResponse, Response
 
-from ...config import get_settings
-from ...repositories import buyhatke_repository, maximize_repository, voucher_repository
-from ...services import analytics_service, hubble_service
+from config import get_settings
+from repositories import buyhatke_repository, maximize_repository, voucher_repository
+from services import analytics_service, hubble_service
 from .voucher_check import voucher_check_with_dealo
 
 logger = logging.getLogger(__name__)

@@ -12,8 +12,8 @@ from __future__ import annotations
 
 from fastapi import APIRouter
 
-from ...schemas.search import CardOptionsResponse, RouteModel
-from ...services import card_service
+from schemas.search import CardOptionsResponse, RouteModel
+from services import card_service
 
 router = APIRouter(tags=["cards"])
 

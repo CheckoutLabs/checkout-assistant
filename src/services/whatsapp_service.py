@@ -22,10 +22,10 @@ from urllib.parse import quote
 import httpx
 from PIL import Image
 
-from .. import message_log
-from ..cache import RateLimiter, TTLCache, session_store
-from ..config import get_settings
-from ..constants import (
+import message_log
+from cache import RateLimiter, TTLCache, session_store
+from config import get_settings
+from constants import (
     KNOWN_BRANDS,
     WHATSAPP_ABOUT_MSG,
     WHATSAPP_BRAND_VOUCHER_NEXT_MSG,

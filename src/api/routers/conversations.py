@@ -19,8 +19,8 @@ from datetime import datetime, timezone
 from fastapi import APIRouter, HTTPException, Query
 from fastapi.responses import HTMLResponse
 
-from ... import message_log
-from ...config import get_settings
+import message_log
+from config import get_settings
 
 router = APIRouter(tags=["admin"])
 

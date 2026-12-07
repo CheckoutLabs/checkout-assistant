@@ -8,7 +8,7 @@ earn on Gyftr (earns_on_gyftr == True) qualify, and they earn at gyftr_rate.
 """
 from __future__ import annotations
 
-from ..repositories import card_repository
+from repositories import card_repository
 
 _MIN_SAVING_FLOOR = 0
 _MIN_SAVING_PCT = 0

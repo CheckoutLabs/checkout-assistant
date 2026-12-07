@@ -12,7 +12,7 @@ from functools import lru_cache
 from pydantic import field_validator
 from pydantic_settings import BaseSettings, SettingsConfigDict
 
-from .constants import CORS_ORIGINS as _DEFAULT_CORS_ORIGINS
+from constants import CORS_ORIGINS as _DEFAULT_CORS_ORIGINS
 
 
 class Settings(BaseSettings):

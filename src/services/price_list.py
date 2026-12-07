@@ -19,8 +19,8 @@ from urllib.parse import urlencode, urlparse
 import httpx
 from PIL import Image, ImageDraw, ImageFont, ImageOps
 
-from ..config import get_settings
-from ..constants import HYPERLOCAL_MERCHANTS
+from config import get_settings
+from constants import HYPERLOCAL_MERCHANTS
 
 # Below either limit the gift card saving is too small to lead with.
 MIN_GIFT_CARD_SAVING_RS = 100

@@ -27,8 +27,8 @@ import logging
 
 from fastapi import HTTPException, Request
 
-from ..cache import RateLimiter
-from ..config import get_settings
+from cache import RateLimiter
+from config import get_settings
 
 logger = logging.getLogger(__name__)
 

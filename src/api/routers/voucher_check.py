@@ -16,14 +16,14 @@ from functools import lru_cache
 
 from fastapi import APIRouter, Query
 
-from ...repositories import (
+from repositories import (
     buyhatke_repository,
     domain_brand_repository,
     maximize_repository,
     voucher_repository,
 )
-from ...schemas.voucher_check import VoucherCheckResponse
-from ...services import hubble_service, voucher_service
+from schemas.voucher_check import VoucherCheckResponse
+from services import hubble_service, voucher_service
 
 router = APIRouter(tags=["voucher-check"])
 
@@ -48,7 +48,7 @@ async def headline() -> dict:
     can say what shops usually take off and what the good ones do, both true
     on the day they are read.
     """
-    from ...repositories import buyhatke_repository, maximize_repository, voucher_repository
+    from repositories import buyhatke_repository, maximize_repository, voucher_repository
 
     rates = []
     listings = (

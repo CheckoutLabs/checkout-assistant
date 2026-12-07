@@ -20,8 +20,8 @@ import time
 
 import httpx
 
-from ..cache import search_cache
-from ..config import get_settings
+from cache import search_cache
+from config import get_settings
 
 logger = logging.getLogger("uvicorn.error")
 

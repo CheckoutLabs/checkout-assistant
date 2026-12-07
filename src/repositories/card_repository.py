@@ -3,7 +3,7 @@ from __future__ import annotations
 
 import json
 
-from ..constants import DATA_DIR
+from constants import DATA_DIR
 
 _CARDS_PATH = DATA_DIR / "cashback_cards.json"
 

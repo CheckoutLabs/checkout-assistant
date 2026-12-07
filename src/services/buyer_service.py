@@ -16,7 +16,7 @@ import httpx
 import jwt
 from cryptography.x509 import load_pem_x509_certificate
 
-from ..config import get_settings
+from config import get_settings
 from . import analytics_service
 
 _GOOGLE_CERTS = (

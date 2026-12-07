@@ -24,8 +24,8 @@ from datetime import datetime, timedelta, timezone
 
 from fastapi import APIRouter, HTTPException
 
-from ...config import get_settings
-from ...services import analytics_service
+from config import get_settings
+from services import analytics_service
 
 router = APIRouter(tags=["affiliate"])
 

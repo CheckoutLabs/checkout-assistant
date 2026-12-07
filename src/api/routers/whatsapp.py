@@ -12,8 +12,8 @@ from __future__ import annotations
 from fastapi import APIRouter, HTTPException, Query, Request
 from fastapi.responses import PlainTextResponse, Response
 
-from ...config import get_settings
-from ...services import price_list, whatsapp_service
+from config import get_settings
+from services import price_list, whatsapp_service
 
 router = APIRouter(tags=["whatsapp"])
 

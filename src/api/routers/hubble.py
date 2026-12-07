@@ -37,8 +37,8 @@ from fastapi import APIRouter, Header, HTTPException, Query, Request
 from fastapi.responses import HTMLResponse
 from pydantic import BaseModel
 
-from ...config import get_settings
-from ...services import buyer_service, hubble_service
+from config import get_settings
+from services import buyer_service, hubble_service
 
 router = APIRouter(prefix="/hubble", tags=["hubble"])
 

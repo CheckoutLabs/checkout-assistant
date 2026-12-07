@@ -7,8 +7,8 @@ from __future__ import annotations
 
 from fastapi import APIRouter, HTTPException
 
-from ...repositories import voucher_repository
-from ...schemas.vouchers import VoucherDetailOut, VoucherSummaryOut
+from repositories import voucher_repository
+from schemas.vouchers import VoucherDetailOut, VoucherSummaryOut
 
 router = APIRouter(tags=["vouchers"])
 

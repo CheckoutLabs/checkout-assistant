@@ -14,15 +14,15 @@ from typing import Any
 from fastapi import FastAPI
 from fastapi.middleware.cors import CORSMiddleware
 
-from .api.routers import affiliate_postback, cards, chat_app, conversations, health, hubble, redirect, search, voucher_check, vouchers, whatsapp
-from .config import get_settings
+from api.routers import affiliate_postback, cards, chat_app, conversations, health, hubble, redirect, search, voucher_check, vouchers, whatsapp
+from config import get_settings
 
 
 @asynccontextmanager
 async def _lifespan(app: FastAPI):
     # Keeps Hubble's list and popular vouchers' rates current beside the
     # server (see hubble_service.keep_current).
-    from .services import hubble_service
+    from services import hubble_service
 
     stop = asyncio.Event()
     task = asyncio.create_task(hubble_service.keep_current(stop))

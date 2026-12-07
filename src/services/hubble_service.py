@@ -27,10 +27,10 @@ from urllib.parse import urlencode
 import httpx
 import jwt
 
-from ..config import get_settings
-from ..repositories._brand_matching import _strip_generic_suffix_words
-from ..repositories import domain_brand_repository
-from ..repositories.domain_brand_repository import brand_for_domain
+from config import get_settings
+from repositories._brand_matching import _strip_generic_suffix_words
+from repositories import domain_brand_repository
+from repositories.domain_brand_repository import brand_for_domain
 
 
 def normalize(name: str) -> str:

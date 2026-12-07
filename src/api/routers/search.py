@@ -9,7 +9,7 @@ from __future__ import annotations
 from fastapi import APIRouter, Depends
 
 from ..rate_limit import enforce_search_rate_limit
-from ...schemas.search import (
+from schemas.search import (
     CardOffersResponse,
     CheckedRoutesResponse,
     ProductDetailResponse,
@@ -18,7 +18,7 @@ from ...schemas.search import (
     SearchRequest,
     SearchResultsResponse,
 )
-from ...services import search_service
+from services import search_service
 
 # Every endpoint below spends money to answer — SearchApi for the lookup, then
 # Context.dev/Crawlbase to read store pages — and none of them needs an account, so

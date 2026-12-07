@@ -28,13 +28,13 @@ from urllib.parse import quote, urlparse
 from fastapi import APIRouter, HTTPException, Query, Request
 from fastapi.responses import RedirectResponse
 
-from ...config import get_settings
+from config import get_settings
 from ..rate_limit import client_ip
-from ...constants import CUELINKS_BASE, INRDEALS_BASE, INRDEALS_EXTRA_HOSTS, OUTBOUND_ALLOWED_HOSTS
-from ...repositories.affiliate_coverage_repository import network_for_brand
-from ...repositories.domain_brand_repository import brand_for_domain
-from ...repositories import maximize_repository
-from ...services import analytics_service
+from constants import CUELINKS_BASE, INRDEALS_BASE, INRDEALS_EXTRA_HOSTS, OUTBOUND_ALLOWED_HOSTS
+from repositories.affiliate_coverage_repository import network_for_brand
+from repositories.domain_brand_repository import brand_for_domain
+from repositories import maximize_repository
+from services import analytics_service
 
 router = APIRouter(tags=["redirect"])
 

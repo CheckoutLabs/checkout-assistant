@@ -37,10 +37,10 @@ import httpx
 # console (the app defines no logging config of its own).
 logger = logging.getLogger("uvicorn.error")
 
-from ..cache import TTLCache
-from ..config import get_settings
-from ..constants import HYPERLOCAL_MERCHANTS, KNOWN_BRANDS, MANUAL_TRUSTED_MERCHANTS, PRIORITY_MERCHANTS
-from ..repositories import (
+from cache import TTLCache
+from config import get_settings
+from constants import HYPERLOCAL_MERCHANTS, KNOWN_BRANDS, MANUAL_TRUSTED_MERCHANTS, PRIORITY_MERCHANTS
+from repositories import (
     bank_offer_repository,
     buyhatke_repository,
     context_dev_repository,

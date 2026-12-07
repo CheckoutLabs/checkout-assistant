@@ -153,7 +153,7 @@ class SessionStore:
 
 # --- Module singletons (import and use directly) ---
 # TTLs are read once at import from settings; both default to the intended values.
-from .config import get_settings as _get_settings  # noqa: E402
+from config import get_settings as _get_settings  # noqa: E402
 
 _settings = _get_settings()
 search_cache = TTLCache(default_ttl=_settings.SEARCH_CACHE_TTL_SECONDS, max_size=None)

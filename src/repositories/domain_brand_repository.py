@@ -9,7 +9,7 @@ from __future__ import annotations
 
 import json
 
-from ..constants import DATA_DIR
+from constants import DATA_DIR
 
 _MAP_PATH = DATA_DIR / "domain_brand_map.json"
 

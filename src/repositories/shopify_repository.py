@@ -24,7 +24,7 @@ from urllib.parse import parse_qs, quote_plus, urlsplit
 
 import httpx
 
-from ..constants import DATA_DIR
+from constants import DATA_DIR
 from . import context_dev_repository
 
 logger = logging.getLogger(__name__)
