@@ -6,6 +6,10 @@ __pycache__/
 .DS_Store
 .env.save
 
+# wrangler
+.wrangler
+python_modules
+
 # impeccable-ignore-start
 # Ephemeral output, runtime state, and per-dev overrides.
 .impeccable/config.local.json
