@@ -437,13 +437,36 @@ export function categoryShops(cat, shopPages) {
     .sort((a, b) => shownPct(b) - shownPct(a));
 }
 
-/** Up to `n` other shops from the same category, for "more shops like this". */
+// Shops that actually sell on Dealo (Supabase, 60 days to 7 Dec 2026). Pages in
+// the same category link to them first, so Google and AI crawlers find them.
+const SELLING_SHOPS = ['dominos', 'myntra', 'amazon-prime', 'flipkart'];
+
+/**
+ * Up to `n` other shops from the same category, for "more shops like this".
+ * Mix, in order: selling shops (max 2), biggest discounts (up to 3 in all),
+ * then the next shops after this one in a fixed A-Z ring of the category.
+ * The ring is the point: it gives EVERY shop page a few links from other shop
+ * pages (before, all pages linked the same top six, so about 230 of 290 shop
+ * pages had no links from any other shop). The ring is sorted by name, not
+ * discount, so the links do not shuffle when a discount moves.
+ */
 export function similarShops(shop, shopPages, n = 6) {
   const cat = categoryOf(shop.slug);
   if (!cat) return [];
-  return categoryShops(cat, shopPages)
-    .filter((s) => s.slug !== shop.slug)
-    .slice(0, n);
+  const others = categoryShops(cat, shopPages).filter((s) => s.slug !== shop.slug);
+  const picked = [];
+  const add = (s) => {
+    if (s && picked.length < n && !picked.some((p) => p.slug === s.slug)) picked.push(s);
+  };
+  others.filter((s) => SELLING_SHOPS.includes(s.slug)).slice(0, 2).forEach(add);
+  others.forEach((s) => {
+    if (picked.length < 3) add(s);
+  });
+  const ring = categoryShops(cat, shopPages).sort((a, b) => a.slug.localeCompare(b.slug));
+  const at = ring.findIndex((s) => s.slug === shop.slug);
+  for (let i = 1; i < ring.length && picked.length < n; i++) add(ring[(at + i) % ring.length]);
+  others.forEach(add); // category smaller than n: fill with whatever is left
+  return picked;
 }
 
 export function categoryMeta(cat, shops) {
