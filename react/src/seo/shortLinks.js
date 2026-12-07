@@ -39,7 +39,11 @@ export const CHANNELS = {
  * link answers properly for link previews (WhatsApp, LinkedIn); a name that
  * is not listed still opens and is still counted. Add one line per new post.
  */
-export const CAMPAIGNS = [];
+export const CAMPAIGNS = [
+  // Shop-first Reddit and Quora replies (Dec 2026): one tag per niche, so the
+  // reports show which kind of community brings visitors and buyers.
+  ...['rd', 'qa'].flatMap((code) => ['parenting', 'hotels', 'home', 'fashion'].map((niche) => `${code}/${niche}`)),
+];
 
 const NAME = /^[a-z0-9][a-z0-9-]{0,39}$/;
 
