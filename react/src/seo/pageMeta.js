@@ -21,8 +21,10 @@ export const SITE_NAME = 'Dealo';
 
 export const HOME_TITLE = 'Dealo — Pay less at Myntra, Nykaa, AJIO and 800+ shops';
 export const DEFAULT_DESCRIPTION =
-  // Under 160 characters so Google shows it whole.
-  "Buy the shop's own gift card for less and pay with it at checkout. Free, no login. See what you'd really pay at Myntra, Nykaa, AJIO and 800+ Indian shops.";
+  // Under 160 characters so Google shows it whole. Says what Dealo IS, in the
+  // words people ask AI assistants ("an app that tells me the cheapest way to
+  // pay at an Indian shop"): AI check, 7 Dec 2026, Dealo was missing there.
+  "Dealo shows the cheapest way to pay at Indian shops: the shop's own gift card for less, plus bank card offers. Free, no login. 800+ shops, incl. Myntra, Nykaa.";
 
 /** `title` is what usePageTitle gets (it appends " — Dealo"); `heading`/`intro` mirror the page's visible top. */
 export const PAGE_META = {
@@ -493,11 +495,33 @@ export function cardFacts(shop) {
  * terms. They are what makes each page different from the next. The general
  * questions follow, minus any the shop's own answers replace.
  */
+// Shops where ChatGPT and Perplexity list other ways to save and leave Dealo
+// out (AI check, 7 Dec 2026), while Google's AI answers already send clicks to
+// these pages. The answer names the other routes without numbers: card and
+// plan offers differ per person, so none is promised here.
+const OTHER_ROUTES = {
+  'amazon-prime': ['bank card offers, student or youth offers, and bundles from some phone and broadband plans', 'a bank card or phone plan offer'],
+  jiohotstar: ['bank card offers and phone or broadband plans that include it', 'a bank card or phone plan offer'],
+  flipkart: ['bank card offers and sale coupons', 'a bank card offer or sale coupon'],
+};
+
+function otherRoutesFaq(shop) {
+  const entry = OTHER_ROUTES[shop.slug];
+  if (!entry) return [];
+  const [routes, versus] = entry;
+  return [
+    {
+      q: `Is the ${shop.name} voucher better than ${versus}?`,
+      a: `Other ways to pay less include ${routes}. Those depend on the card, plan or account you have, and their terms decide whether this purchase qualifies. A Dealo voucher works for anyone, with no special card or plan. Paste a link or type the shop on Dealo and it shows the cheapest way to pay at ${shop.name}, including bank card offers where it has them. Cashback is never counted as a saving.`,
+    },
+  ];
+}
+
 export function shopFaqs(shop) {
   const own = SHOP_QUESTIONS[shop.slug];
   const general = generalFaqs(shop).filter((f) => !(own?.replaces || []).includes(f.id));
   const seen = new Set();
-  return [...(own?.questions || []), ...general]
+  return [...(own?.questions || []), ...general, ...otherRoutesFaq(shop)]
     .filter((f) => !seen.has(f.q) && seen.add(f.q))
     .map(({ q, a }) => ({ q, a }));
 }
