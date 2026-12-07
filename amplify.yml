@@ -6,6 +6,8 @@ applications:
         preBuild:
           commands:
             - npm ci
+            # Preview branch only: point the frontend at the Cloudflare backend.
+            - export VITE_API_BASE_URL=https://api.getdealo.in
         build:
           commands:
             - npm run build
