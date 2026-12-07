@@ -12,6 +12,8 @@ import { botWhatsAppHref } from '@/utils/whatsappLink';
 // website") is a different product surface, not a support line.
 const SUPPORT_WHATSAPP_NUMBER = '919674400021';
 const SUPPORT_EMAIL = 'medhansh@getdealo.in';
+// Hubble sells and delivers the gift cards, so they handle order support.
+const ORDER_SUPPORT_EMAIL = 'support@myhubble.money';
 
 function ContactRow({ icon, label, value, href, isExternal, onClick }) {
   return (
@@ -66,13 +68,19 @@ export default function ContactPage() {
           value={SUPPORT_EMAIL}
           href={`mailto:${SUPPORT_EMAIL}`}
         />
+        <ContactRow
+          icon={<I.mail size={17} />}
+          label="Gift card order support (Hubble)"
+          value={ORDER_SUPPORT_EMAIL}
+          href={`mailto:${ORDER_SUPPORT_EMAIL}`}
+        />
       </Flex>
 
       <Text as="h2" m="0 0 8px" fontSize="16px" fontWeight={800} letterSpacing="-.01em">
         What to write to us about
       </Text>
       <Box as="ul" m="0 0 20px" pl="18px" fontSize="14px" color="text2" lineHeight={1.65}>
-        <li>A gift card code that is not working. Send the shop name and the amount.</li>
+        <li>A gift card code that is not working, or a payment or delivery problem with an order. Hubble handles these: email them with the shop name, the amount and your order details.</li>
         <li>A price on Dealo that does not match what the seller shows.</li>
         <li>A shop you want that Dealo does not have yet.</li>
         <li>A request to see or delete the data Dealo holds about you.</li>
