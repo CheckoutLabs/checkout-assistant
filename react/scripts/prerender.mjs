@@ -446,10 +446,10 @@ const ROUTES = [
     // analytics code, which needs a browser. Keep in step with ContactPage.jsx.
     body: () =>
       head(PAGE_META.contact) +
-      list(['WhatsApp support: +91 96744 00021', `Email support: ${link('mailto:medhansh@getdealo.in', 'medhansh@getdealo.in')}`]) +
+      list(['WhatsApp support: +91 96744 00021', `Email support: ${link('mailto:medhansh@getdealo.in', 'medhansh@getdealo.in')}`, `Gift card order support (Hubble): ${link('mailto:support@myhubble.money', 'support@myhubble.money')}`]) +
       '<h2>What to write to us about</h2>' +
       list([
-        'A gift card code that is not working. Send the shop name and the amount.',
+        'A gift card code that is not working, or a payment or delivery problem with an order. Hubble handles these: email them with the shop name, the amount and your order details.',
         'A price on Dealo that does not match what the seller shows.',
         'A shop you want that Dealo does not have yet.',
         'A request to see or delete the data Dealo holds about you.',
