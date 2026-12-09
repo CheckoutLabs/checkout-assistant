@@ -9,7 +9,7 @@ from pathlib import Path
 
 # --- Filesystem ---
 # data/ holds the bundled JSON knowledge bases (gyftr_master, cashback_cards).
-DATA_DIR = Path(__file__).resolve().parent.parent / "data"
+DATA_DIR = Path(__file__).resolve().parent / "data"
 
 # --- CORS allowed origins ---
 # The frontend is a static site; no cookies/auth are used, so "*" is safe.

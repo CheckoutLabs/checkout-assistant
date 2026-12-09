@@ -12,6 +12,15 @@
   // to allow for relative imports
   "main": "src/cf-workers-entrypoint.py",
 
+  // include json data files
+  "rules": [
+    {
+      "type": "Text",
+      "globs": ["data/*.json"],
+      "fallthrough": true,
+    },
+  ],
+
   // force using python 3.13
   // see: https://github.com/cloudflare/workers-py/issues/299
   "compatibility_date": "2026-09-07",
