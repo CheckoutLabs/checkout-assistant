@@ -282,6 +282,61 @@ async def purchases_for(uid: str, environment: str) -> list[dict]:
         raise
 
 
+async def log_event(event: str, environment: str, *, hubble_ref: str | None = None, uid: str | None = None,
+                    brand: str | None = None, amount: object = None, status: str | None = None,
+                    details: dict | None = None) -> None:
+    """One line in the order diary. Never raises (the diary must not break a
+    purchase) and never keeps voucher codes or PINs."""
+    s = get_settings()
+    if not s.SUPABASE_URL or not s.SUPABASE_SECRET_KEY:
+        return
+    clean = {k: v for k, v in (details or {}).items() if k != "vouchers"}
+    row = {"environment": environment, "event": event, "hubble_ref": hubble_ref, "firebase_uid": uid,
+           "brand": brand, "amount": amount, "status": status, "details": clean or None}
+    try:
+        async with httpx.AsyncClient(timeout=10) as client:
+            resp = await client.post(f"{s.SUPABASE_URL}/rest/v1/purchase_events",
+                                     headers={**_headers(), "Prefer": "return=minimal"}, json=row)
+            resp.raise_for_status()
+    except Exception as exc:  # noqa: BLE001
+        print(f"[buyers] could not write the order diary ({event} {hubble_ref}): {exc}")
+
+
+async def unfinished_for(uid: str, environment: str) -> list[dict]:
+    """Orders Hubble reported as anything but COMPLETED (failed, pending...).
+    A shopper can be charged on these, so "Your account" must not hide them:
+    it shows them as "we're checking this payment" (the 8-9 Dec 2026 orders
+    that were paid but never delivered were invisible there)."""
+    s = get_settings()
+    if not s.SUPABASE_URL or not s.SUPABASE_SECRET_KEY:
+        return []
+    params = {
+        "select": "brand,amount,status,created_at,hubble_ref",
+        "firebase_uid": f"eq.{uid}",
+        "environment": f"eq.{environment}",
+        "status": "neq.COMPLETED",
+        "order": "created_at.desc",
+        "limit": "50",
+    }
+    async with httpx.AsyncClient(timeout=10) as client:
+        resp = await client.get(f"{s.SUPABASE_URL}/rest/v1/purchases", headers=_headers(), params=params)
+        resp.raise_for_status()
+        return resp.json()
+
+
+async def _already_completed(client: httpx.AsyncClient, ref: str) -> bool:
+    """True when this order is already saved as COMPLETED."""
+    s = get_settings()
+    resp = await client.get(
+        f"{s.SUPABASE_URL}/rest/v1/purchases",
+        headers=_headers(),
+        params={"select": "status", "hubble_ref": f"eq.{ref}", "limit": "1"},
+    )
+    resp.raise_for_status()
+    rows = resp.json()
+    return bool(rows) and rows[0].get("status") == "COMPLETED"
+
+
 def _short(value: object) -> str | None:
     """A visit-source value from the browser, cut to a sane length: it is
     typed by nobody but still arrives from outside, so it is never trusted
@@ -370,6 +425,12 @@ async def save_purchase(order: dict, environment: str, attribution: dict | None 
     headers = {**_headers(), "Prefer": "resolution=merge-duplicates,return=minimal"}
     try:
         async with httpx.AsyncClient(timeout=10) as client:
+            # Hubble can send updates out of order or twice. A finished order
+            # must never go back to FAILED/PENDING: it would vanish from
+            # "Your account" while the shopper holds the voucher.
+            if row["status"] != "COMPLETED" and row["hubble_ref"] and await _already_completed(client, row["hubble_ref"]):
+                print(f"[buyers] ignored late {row['status']} for already COMPLETED order {row['hubble_ref']}")
+                return True
             resp = await client.post(url, headers=headers, json={**row, **source})
             if resp.status_code == 400 and source:
                 # The source columns are not in the database yet: the sale

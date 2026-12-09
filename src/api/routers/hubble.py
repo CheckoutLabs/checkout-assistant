@@ -210,6 +210,8 @@ async def session(body: SessionRequest) -> dict:
     _remember_attribution(login["uid"], body, internal)
     buyer_service.report_buyer_seen(login["uid"], "payment_screen", get_settings().HUBBLE_ENV, _visit_source(body),
                                     dealo_id=body.dealo_id, visit_id=body.visit_id, internal=internal)
+    await buyer_service.log_event("payment_opened", get_settings().HUBBLE_ENV, uid=login["uid"],
+                                  brand=found.get("brand_name"), amount=body.price)
     token = hubble_service.sso_token(login["uid"], login["phone"], name, email)
     return {"url": hubble_service.store_url(found, token), "offer": found,
             "session": _open_session(login["uid"], found["brand_name"]),
@@ -255,6 +257,14 @@ async def webhook(request: Request, x_verify: str = Header(default="")) -> dict:
         # record below fails to save.
         if order["orderStatus"] == "COMPLETED" and order.get("userId"):
             _remember_order(order["userId"], order)
+        await buyer_service.log_event(
+            f"hubble_{str(order['orderStatus']).lower()}", get_settings().HUBBLE_ENV,
+            hubble_ref=order.get("transactionReferenceId"), uid=order.get("userId"), brand=order.get("brandName"),
+            amount=order.get("amount"), status=order["orderStatus"], details=order)
+        if order["orderStatus"] != "COMPLETED":
+            # Leaves a trail in the server log for "paid but no voucher" cases.
+            print(f"[hubble] order {order.get('transactionReferenceId')} for {order.get('userId')} is {order['orderStatus']}"
+                  f" ({order.get('brandName')}, {order.get('amount')})")
         saved = await buyer_service.save_purchase(order, get_settings().HUBBLE_ENV, attribution=_attribution_for(order.get("userId")))
         if not saved:
             # Not "ok": Hubble can send it again, instead of the purchase
@@ -381,11 +391,29 @@ async def me(authorization: str = Header(default="")) -> dict:
         }
         for r in rows
     ]
+    # Orders that are not finished (failed, pending). Never a reason to fail
+    # the whole screen, so a lookup problem just leaves the list empty.
+    try:
+        unfinished_rows = await buyer_service.unfinished_for(login["uid"], get_settings().HUBBLE_ENV)
+    except Exception as exc:  # noqa: BLE001
+        print(f"[hubble] could not read unfinished orders: {exc}")
+        unfinished_rows = []
+    unfinished = [
+        {
+            "brand": r.get("brand"),
+            "amount": float(r["amount"]) if r.get("amount") is not None else None,
+            "status": r.get("status"),
+            "at": r.get("created_at"),
+            "ref": r.get("hubble_ref"),
+        }
+        for r in unfinished_rows
+    ]
     return {
         "phone": login["phone"],
         "total_saved": round(sum(p["saved"] for p in purchases), 2),
         "total_bought": round(sum(p["amount"] or 0 for p in purchases), 2),
         "purchases": purchases,
+        "unfinished": unfinished,
     }
 
 
