@@ -23,7 +23,7 @@ from pathlib import Path
 
 from constants import KNOWN_BRANDS
 
-_DATA = Path(__file__).resolve().parents[2] / "data"
+_DATA = Path(__file__).resolve().parents[1] / "data"
 
 # Same filler the shop-name match allows ("Myntra gift card").
 _SHOP_FILLER = frozenset({"gift", "card", "cards", "voucher", "vouchers", "gc", "egift", "epay"})

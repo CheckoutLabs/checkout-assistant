@@ -24,7 +24,7 @@ from pathlib import Path
 import anthropic
 
 REPO = Path(__file__).resolve().parent.parent
-OUT = REPO / "data" / "voucher_rules_read.json"
+OUT = REPO / "src" / "data" / "voucher_rules_read.json"
 MODEL = "claude-opus-5"
 
 SCHEMA = {
@@ -138,7 +138,7 @@ def main() -> None:
     out = json.loads(OUT.read_text()) if OUT.exists() else {}
     todo = []
     for src in ([args.source] if args.source else ["gyftr", "buyhatke", "maximize"]):
-        path = REPO / "data" / f"voucher_terms_raw_{src}.json"
+        path = REPO / "src" / "data" / f"voucher_terms_raw_{src}.json"
         for key, rec in json.loads(path.read_text()).items():
             if "error" in rec or key in out:
                 continue

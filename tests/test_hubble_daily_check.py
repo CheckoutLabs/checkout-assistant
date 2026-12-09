@@ -19,7 +19,7 @@ import hubble_daily_check as daily  # noqa: E402
 import hubble_name_candidates  # noqa: E402
 from src.services import hubble_service as h  # noqa: E402
 
-PROD = ROOT / "data" / "hubble_catalogue.json"
+PROD = ROOT / "src" / "data" / "hubble_catalogue.json"
 
 
 @pytest.fixture(autouse=True)
@@ -31,14 +31,14 @@ def _production(monkeypatch):
 def test_every_lookalike_partner_name_has_a_decision():
     """The Steam problem, caught before merge: a partner card whose name
     starts like a Hubble card's but doesn't reach it must be linked (alias)
-    or marked different in data/hubble_name_review.json."""
+    or marked different in src/data/hubble_name_review.json."""
     undecided = hubble_name_candidates.candidates(json.loads(PROD.read_text()))
     assert not undecided, "\n".join(f"{c['name']} -> {c['hubble']}" for c in undecided)
 
 
 def test_review_file_and_aliases_never_disagree():
     review = hubble_name_candidates.reviewed()
-    aliases = {k for k in json.loads((ROOT / "data" / "hubble_aliases.json").read_text()) if not k.startswith("_")}
+    aliases = {k for k in json.loads((ROOT / "src" / "data" / "hubble_aliases.json").read_text()) if not k.startswith("_")}
     assert not (set(review) & aliases)
     assert set(review.values()) <= {"different", "owner"}
 

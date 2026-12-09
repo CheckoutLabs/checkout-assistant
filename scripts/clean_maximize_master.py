@@ -1,5 +1,5 @@
-"""Turn db/maximize_master.json (raw scrape) into data/maximize_master.json
-(what the app actually reads), the way data/gyftr_master.json was hand-cleaned
+"""Turn db/maximize_master.json (raw scrape) into src/data/maximize_master.json
+(what the app actually reads), the way src/data/gyftr_master.json was hand-cleaned
 from the raw Gyftr scrape.
 
 This is a manually-verified override table, not runtime guessing — every
@@ -18,7 +18,7 @@ from urllib.parse import unquote
 
 ROOT = Path(__file__).resolve().parent.parent
 IN_PATH = ROOT / "db" / "maximize_master.json"
-OUT_PATH = ROOT / "data" / "maximize_master.json"
+OUT_PATH = ROOT / "src" / "data" / "maximize_master.json"
 
 
 def clean_name(name: str | None) -> str | None:

@@ -23,7 +23,7 @@ import json
 import pathlib
 import sys
 
-MASTER = pathlib.Path(__file__).resolve().parent.parent / "data" / "gyftr_master.json"
+MASTER = pathlib.Path(__file__).resolve().parent.parent / "src" / "data" / "gyftr_master.json"
 
 
 def main() -> int:

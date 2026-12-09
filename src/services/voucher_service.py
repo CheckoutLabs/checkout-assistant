@@ -150,7 +150,7 @@ MAX_CHECKOUTS = 1
 def _load_voucher_rules() -> dict:
     """Load standardized voucher rules extracted from T&Cs. Returns {source:slug: {rules}}.
     If file doesn't exist or is empty, returns empty dict (rules optional for now)."""
-    rules_path = Path(__file__).resolve().parent.parent.parent / "data" / "voucher_rules.json"
+    rules_path = Path(__file__).resolve().parent.parent / "data" / "voucher_rules.json"
     if not rules_path.exists():
         return {}
     try:
@@ -1306,7 +1306,7 @@ def _slug_by_listing_url() -> dict[tuple[str, str], str]:
     which is the join.
     """
     try:
-        offers_path = Path(__file__).resolve().parent.parent.parent / "data" / "voucher_offers.json"
+        offers_path = Path(__file__).resolve().parent.parent / "data" / "voucher_offers.json"
         with offers_path.open() as f:
             offers = json.load(f)
     except (OSError, json.JSONDecodeError):
@@ -2049,7 +2049,7 @@ def _choice_review() -> dict[str, dict]:
     """The owner's voucher-by-voucher answers for shops that sell a
     different voucher per kind of purchase — see
     data/voucher_choice_review.json. Keyed by the voucher's brand_name."""
-    path = Path(__file__).resolve().parent.parent.parent / "data" / "voucher_choice_review.json"
+    path = Path(__file__).resolve().parent.parent / "data" / "voucher_choice_review.json"
     try:
         return json.loads(path.read_text()).get("cards") or {}
     except (OSError, ValueError):

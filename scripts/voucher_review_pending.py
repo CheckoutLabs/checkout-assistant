@@ -1,7 +1,7 @@
 """Print what the last voucher refresh added that the owner hasn't reviewed.
 
 Run after every refresh (see VOUCHER_REFRESH.md); anything listed is held back
-from shoppers until it's added to data/voucher_choice_review.json.
+from shoppers until it's added to src/data/voucher_choice_review.json.
 
     /usr/local/bin/python3.11 scripts/voucher_review_pending.py
 """

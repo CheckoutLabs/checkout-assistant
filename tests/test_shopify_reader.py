@@ -1,6 +1,6 @@
 """A pasted link on a Shopify shop is read from the shop's own product data.
 
-87 of Dealo's 350 shop websites run on Shopify (data/shopify_shops.json,
+87 of Dealo's 350 shop websites run on Shopify (src/data/shopify_shops.json,
 2026-11-12). Their /products/<handle>.json states the exact name, brand and
 each variant's price, so Dealo reads that instead of guessing from the page.
 These tests use saved data and never touch the network.

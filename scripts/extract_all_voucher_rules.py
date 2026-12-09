@@ -7,8 +7,8 @@ import re
 from pathlib import Path
 
 REPO = Path(__file__).resolve().parent.parent
-TEMPLATE_PATH = REPO / "data" / "voucher_rules_template.json"
-OUT_PATH = REPO / "data" / "voucher_rules_complete.json"
+TEMPLATE_PATH = REPO / "src" / "data" / "voucher_rules_template.json"
+OUT_PATH = REPO / "src" / "data" / "voucher_rules_complete.json"
 
 def normalise(s: str | None) -> str:
     """Normalize text for comparison."""
@@ -142,7 +142,7 @@ def main() -> None:
     skipped = 0
     
     for source in ['gyftr', 'maximize', 'buyhatke']:
-        master_path = REPO / "data" / f"{source}_master.json"
+        master_path = REPO / "src" / "data" / f"{source}_master.json"
         master = json.loads(master_path.read_text())
         
         print(f"Extracting {source.upper()}...")

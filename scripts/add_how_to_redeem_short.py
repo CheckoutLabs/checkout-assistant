@@ -1,5 +1,5 @@
 """
-Generate `how_to_redeem_short` for every brand in data/gyftr_master.json using
+Generate `how_to_redeem_short` for every brand in src/data/gyftr_master.json using
 Claude Haiku 4.5, then mirror the result into db/gyftr_master.json and add a
 matching column to gyftr_full_database.xlsx.
 
@@ -23,7 +23,7 @@ from openpyxl import load_workbook
 from pydantic import BaseModel
 
 REPO_ROOT = Path(__file__).resolve().parent.parent
-DATA_PATH = REPO_ROOT / "data" / "gyftr_master.json"
+DATA_PATH = REPO_ROOT / "src" / "data" / "gyftr_master.json"
 DB_PATH = REPO_ROOT / "db" / "gyftr_master.json"
 XLSX_PATH = REPO_ROOT / "gyftr_full_database.xlsx"
 

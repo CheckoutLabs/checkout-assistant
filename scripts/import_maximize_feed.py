@@ -32,7 +32,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 from scrape_voucher_terms import maximize_targets, save_out, untag  # noqa: E402
 
 REPO = Path(__file__).resolve().parent.parent
-RAW = REPO / "data" / "voucher_terms_raw_maximize.json"
+RAW = REPO / "src" / "data" / "voucher_terms_raw_maximize.json"
 CATALOG = REPO / "db" / "maximize_catalog_raw.json"
 
 

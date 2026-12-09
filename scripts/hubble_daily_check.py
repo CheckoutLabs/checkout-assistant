@@ -9,7 +9,7 @@ Maximize because of a name; Hubble's list was three weeks old).
         python scripts/hubble_daily_check.py --out report.md
 
 Checks:
-1. Hubble's list today vs data/hubble_catalogue.json (new and gone vouchers;
+1. Hubble's list today vs src/data/hubble_catalogue.json (new and gone vouchers;
    the live server reads the list itself, so this is information).
 2. Every Hubble voucher on the live site (/hubble/brand). One Hubble itself
    sells today but Dealo can't is a Dealo problem; one Hubble isn't
@@ -63,7 +63,7 @@ async def _dealo_sells(client: httpx.AsyncClient, brand: dict) -> bool | None:
 
 
 async def run() -> dict:
-    file_list = json.loads((ROOT / "data" / "hubble_catalogue.json").read_text())
+    file_list = json.loads((ROOT / "src" / "data" / "hubble_catalogue.json").read_text())
     today = await h.fetch_catalogue(file_list)
     file_ids, today_ids = {b["id"] for b in file_list}, {b["id"] for b in today}
     added = sorted(b["name"] for b in today if b["id"] not in file_ids)
@@ -113,7 +113,7 @@ def report(r: dict) -> str:
                   "A partner sells a card whose name starts like a Hubble card, but Dealo doesn't link them. "
                   "If it's the same card, shoppers are being sent to the partner (the Steam problem).", ""]
         lines += [f"- [ ] **{c['name']}** ({', '.join(c['sellers'])}) → Hubble: {', '.join(c['hubble'])}" for c in r["names"]]
-        lines += ["", "Link it in `data/hubble_aliases.json`, or mark it `different` in `data/hubble_name_review.json`.", ""]
+        lines += ["", "Link it in `src/data/hubble_aliases.json`, or mark it `different` in `src/data/hubble_name_review.json`.", ""]
     if len(r["no_answer"]) > 10:
         lines += [f"### ⚠️ The live site didn't answer for {len(r['no_answer'])} vouchers (server down or slow?)", ""]
     if r["added"] or r["removed"]:
@@ -126,7 +126,7 @@ def report(r: dict) -> str:
                   ", ".join(r["hubble_not_selling"]), ""]
     if r["waiting"]:
         lines += [f"### ⏳ Waiting for the owner's call: {len(r['waiting'])} jewellery card names",
-                  "(gold vs diamond vs coin kinds; see `data/hubble_name_review.json`)", ""]
+                  "(gold vs diamond vs coin kinds; see `src/data/hubble_name_review.json`)", ""]
     if not needs_a_person(r):
         lines += ["✅ Nothing needs a person today."]
     return "\n".join(lines)

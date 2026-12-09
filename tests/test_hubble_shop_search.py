@@ -20,7 +20,7 @@ def _hubble_says(monkeypatch, on_sale: bool = True):
             return None
         return {"brand_name": b["name"], "discount_pct": 10.0, "cards": [1000, 2000]}
     monkeypatch.setattr(hubble_service, "brand_info", fake)
-    monkeypatch.setattr(hubble_service, "_catalogue_path", lambda: ROOT / "data/hubble_catalogue.json")
+    monkeypatch.setattr(hubble_service, "_catalogue_path", lambda: ROOT / "src/data/hubble_catalogue.json")
     # The partner indexes are cached with Hubble's catalogue baked in
     # (search_service._on_sale); rebuild them here and put the old ones back
     # afterwards, so this file's catalogue never leaks into other tests.
@@ -64,7 +64,7 @@ def test_a_product_search_naming_the_shop_is_not_a_shop_search(monkeypatch):
 
 def test_almost_every_hubble_shop_is_findable_by_name(monkeypatch):
     _hubble_says(monkeypatch)
-    catalogue = json.loads((ROOT / "data/hubble_catalogue.json").read_text())
+    catalogue = json.loads((ROOT / "src/data/hubble_catalogue.json").read_text())
     names = {(search_service._clean_brand_name(b["name"]) or b["name"]) for b in catalogue}
     missed = [n for n in names
               if search_service.search_candidates(n, exact=True, shops_only=True).get("mode") != "brand_voucher"]

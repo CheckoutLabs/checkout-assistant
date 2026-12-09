@@ -1,4 +1,4 @@
-"""The owner's voucher-by-voucher review (data/voucher_choice_review.json).
+"""The owner's voucher-by-voucher review (src/data/voucher_choice_review.json).
 
 Reviewed 2026-09-26 for every shop that asks "What are you buying?". The
 extension (/voucher-check), website and WhatsApp bot (search) all read it,
@@ -28,12 +28,12 @@ def _labels(choices):
 def test_every_reviewed_name_is_a_live_voucher():
     """A renamed or delisted voucher silently drops its review — catch it."""
     names = {c["name"] for c in voucher_service._online_cards()}
-    reviewed = json.loads((ROOT / "data/voucher_choice_review.json").read_text())["cards"]
+    reviewed = json.loads((ROOT / "src/data/voucher_choice_review.json").read_text())["cards"]
     # A card the platform has stopped selling keeps its review for when it
     # returns; only a name no platform has at all means a rename or a typo.
     known = set()
     for source in ("gyftr", "buyhatke", "maximize"):
-        master = json.loads((ROOT / f"data/{source}_master.json").read_text())
+        master = json.loads((ROOT / f"src/data/{source}_master.json").read_text())
         known.update(e.get("brand_name") for e in master.values())
     assert not [n for n in reviewed if n not in names and n not in known]
 
@@ -95,7 +95,7 @@ def test_times_prime_website_asks_which_membership():
 
 
 def test_amazon_pay_card_is_not_limited_to_one_voucher_per_bill():
-    """data/voucher_corrections.json: several Amazon Pay vouchers pay one bill,
+    """src/data/voucher_corrections.json: several Amazon Pay vouchers pay one bill,
     up to Rs 50,000 a month — survives a data refresh because it's applied on load."""
     from src.repositories import maximize_repository
     card = [p for p in maximize_repository.get_by_slug("amazon")["products"] if p["source_url"].endswith("/Amazon/1084")]
@@ -118,7 +118,7 @@ def test_a_refresh_cannot_file_new_listings_under_a_reviewed_name():
     Only the listings the owner reviewed may carry a reviewed name."""
     import json as _json
     from src.repositories import buyhatke_repository, maximize_repository
-    pinned = _json.loads((ROOT / "data/voucher_choice_review.json").read_text())["listings"]
+    pinned = _json.loads((ROOT / "src/data/voucher_choice_review.json").read_text())["listings"]
     for record in list(maximize_repository.all_brands()) + list(buyhatke_repository.all_brands()):
         allowed = pinned.get(record.get("brand_name"))
         if allowed:

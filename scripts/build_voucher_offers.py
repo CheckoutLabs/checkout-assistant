@@ -11,8 +11,8 @@ here.
 
 Rule names match scripts/extract_all_voucher_rules.py so the two agree.
 
-  data/voucher_terms_raw_*.json  ->  data/voucher_offers.json
-                                     data/voucher_offers_coverage.json
+  src/data/voucher_terms_raw_*.json  ->  src/data/voucher_offers.json
+                                     src/data/voucher_offers_coverage.json
 """
 import importlib.util
 import json
@@ -21,7 +21,7 @@ from collections import Counter
 from pathlib import Path
 
 REPO = Path(__file__).resolve().parent.parent
-RAW = REPO / "data"
+RAW = REPO / "src" / "data"
 OUT = RAW / "voucher_offers.json"
 COVERAGE = RAW / "voucher_offers_coverage.json"
 

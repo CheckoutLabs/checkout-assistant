@@ -1,4 +1,4 @@
-"""Builds data/domain_brand_map.json — which brand's voucher belongs to which shop.
+"""Builds src/data/domain_brand_map.json — which brand's voucher belongs to which shop.
 
 The Chrome extension can tell it is on a checkout; this map is how the backend
 knows which brand that checkout belongs to (`GET /voucher-check`).
@@ -49,7 +49,7 @@ AUDITS = REPO_ROOT / "audits"
 CONFIRMED_CSV = AUDITS / "brand_domains_confirmed.csv"
 OLDER_CSV = AUDITS / "brand_website_matching.csv"
 CORRECTIONS = AUDITS / "brand_domain_corrections.json"
-OUT_PATH = REPO_ROOT / "data" / "domain_brand_map.json"
+OUT_PATH = REPO_ROOT / "src" / "data" / "domain_brand_map.json"
 
 _TRUSTED_CONFIDENCE = {"Verified", "High"}
 
@@ -68,7 +68,7 @@ def _store_only_brands() -> set[str]:
     redeemable only in a physical store."""
     kinds: dict[str, set[str]] = {}
     for source in ("gyftr", "maximize", "buyhatke"):
-        path = REPO_ROOT / "data" / f"{source}_master.json"
+        path = REPO_ROOT / "src" / "data" / f"{source}_master.json"
         if not path.exists():
             continue
         data = json.loads(path.read_text())

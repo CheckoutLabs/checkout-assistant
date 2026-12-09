@@ -1,14 +1,14 @@
 """
 Generate `how_to_redeem_short` directly from Maximize's and BuyHatke's own
-`how_to_redeem_steps` data, in data/maximize_master.json and
-data/buyhatke_master.json.
+`how_to_redeem_steps` data, in src/data/maximize_master.json and
+src/data/buyhatke_master.json.
 
 Same extraction rules as scripts/add_how_to_redeem_short_rulebased.py
 (reused from there, not duplicated) -- this script only adapts the two
 things that differ about these sources' schema:
 
 1. Both files are read/written in place (unlike Gyftr, there's no separate
-   flat db/ source of truth for these two -- data/*.json already is the
+   flat db/ source of truth for these two -- src/data/*.json already is the
    canonical, cleaned schema; db/maximize_master.json is pre-normalization
    raw scrape data with an unrelated shape and has no equivalent for
    BuyHatke at all).
@@ -36,8 +36,8 @@ from add_how_to_redeem_short_rulebased import OFFLINE_FIXED, find_candidate, has
 
 REPO_ROOT = Path(__file__).resolve().parent.parent
 SOURCES = {
-    "Maximize": REPO_ROOT / "data" / "maximize_master.json",
-    "BuyHatke": REPO_ROOT / "data" / "buyhatke_master.json",
+    "Maximize": REPO_ROOT / "src" / "data" / "maximize_master.json",
+    "BuyHatke": REPO_ROOT / "src" / "data" / "buyhatke_master.json",
 }
 
 _TAG_RE = re.compile(r"<[^>]+>")

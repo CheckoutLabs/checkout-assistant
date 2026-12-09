@@ -22,8 +22,8 @@ import re
 from pathlib import Path
 
 REPO = Path(__file__).resolve().parent.parent
-OFFERS = REPO / "data" / "voucher_offers.json"
-RAW = REPO / "data"
+OFFERS = REPO / "src" / "data" / "voucher_offers.json"
+RAW = REPO / "src" / "data"
 
 # What each platform lets you buy in a single transaction. Gyftr takes any mix;
 # the other two take several vouchers only at one denomination, so a large

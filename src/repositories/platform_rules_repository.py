@@ -18,7 +18,7 @@ import json
 from functools import lru_cache
 from pathlib import Path
 
-_RULES_PATH = Path(__file__).resolve().parents[2] / "data" / "voucher_rules.json"
+_RULES_PATH = Path(__file__).resolve().parents[1] / "data" / "voucher_rules.json"
 
 # Used only if the rulebook is missing or unreadable — the most restrictive
 # reading of every platform, so a broken file makes Dealo quiet rather than

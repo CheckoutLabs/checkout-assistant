@@ -29,7 +29,7 @@ from collections import Counter
 from pathlib import Path
 
 REPO = Path(__file__).resolve().parent.parent
-DATA = REPO / "data"
+DATA = REPO / "src" / "data"
 OFFERS = DATA / "voucher_offers.json"
 LABEL = {"gyftr": "GyFTR", "buyhatke": "BuyHatke", "maximize": "Maximize"}
 

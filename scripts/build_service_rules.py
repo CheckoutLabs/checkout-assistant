@@ -1,4 +1,4 @@
-"""Write data/voucher_rules.json — what voucher_service.py actually reads.
+"""Write src/data/voucher_rules.json — what voucher_service.py actually reads.
 
 The service already has the right shape and the right distinctions; what it had
 was worse data, extracted by pattern matching. This regenerates that same file
@@ -23,8 +23,8 @@ import re
 from pathlib import Path
 
 REPO = Path(__file__).resolve().parent.parent
-OFFERS = REPO / "data" / "voucher_offers.json"
-OUT = REPO / "data" / "voucher_rules.json"
+OFFERS = REPO / "src" / "data" / "voucher_offers.json"
+OUT = REPO / "src" / "data" / "voucher_rules.json"
 
 # What each platform lets a shopper buy in one checkout. The service keys off
 # checkout_model; the extra fields carry the detail behind it.
@@ -331,7 +331,7 @@ def main() -> None:
     offers = json.loads(OFFERS.read_text())
     raw = {}
     for src in ("gyftr", "buyhatke", "maximize"):
-        raw.update(json.loads((REPO / "data" / f"voucher_terms_raw_{src}.json").read_text()))
+        raw.update(json.loads((REPO / "src" / "data" / f"voucher_terms_raw_{src}.json").read_text()))
     out = {"_platform_rules": PLATFORM_RULES}
     for key, offer in offers.items():
         if offer.get("hidden_reason"):

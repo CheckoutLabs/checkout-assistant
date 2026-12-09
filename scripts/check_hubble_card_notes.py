@@ -1,4 +1,4 @@
-"""Check data/hubble_card_notes.json against Hubble's live terms.
+"""Check src/data/hubble_card_notes.json against Hubble's live terms.
 
 Every 'can't pay for' item must quote its voucher's live terms word for word;
 the app drops an item whose quote is gone (hubble_service.card_details), so a
@@ -23,7 +23,7 @@ from src.services import hubble_service  # noqa: E402
 
 
 def main() -> int:
-    notes = {k: v for k, v in json.loads((ROOT / "data/hubble_card_notes.json").read_text()).items() if not k.startswith("_")}
+    notes = {k: v for k, v in json.loads((ROOT / "src/data/hubble_card_notes.json").read_text()).items() if not k.startswith("_")}
     exact, _ = hubble_service._catalogue(hubble_service._catalogue_path())
     s = get_settings()
     bad = 0

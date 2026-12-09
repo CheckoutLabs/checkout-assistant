@@ -195,7 +195,7 @@ def test_out_allows_partners_and_refuses_others(client):
 def test_every_voucher_and_card_link_in_data_is_allowed():
     from src.api.routers.redirect import _host_allowed
 
-    files = list((ROOT / "data").glob("*.json")) + list((ROOT / "db").glob("*.json")) + [ROOT / "react/src/data/allBrandDeals.json"]
+    files = list((ROOT / "src" / "data").glob("*.json")) + list((ROOT / "db").glob("*.json")) + [ROOT / "react/src/data/allBrandDeals.json"]
     link_re = re.compile(r'"(source_url|voucher_url|apply_url)"\s*:\s*"(https?://[^"]+)"')
     hosts = set()
     for f in files:

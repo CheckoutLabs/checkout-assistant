@@ -43,7 +43,7 @@ ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "scripts"))
 from shop_rate_history import add_history  # noqa: E402
 
-DATA = ROOT / "data"
+DATA = ROOT / "src" / "data"
 OUT = ROOT / "react" / "src" / "data" / "shopPages.json"
 API = "https://dealo-backend.onrender.com"
 MIN_PCT = 3.0

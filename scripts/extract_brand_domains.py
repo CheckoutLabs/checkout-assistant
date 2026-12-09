@@ -7,7 +7,7 @@ capped how often Dealo could appear at all.
 The product owner's observation, which turned out to be right: the sellers
 already publish the answer. A brand's redemption terms say where to spend the
 voucher — Pizza Hut's Gyftr page names pizzahut.co.in — so the domains can be
-read out of `data/voucher_terms_raw_*.json` rather than hunted for.
+read out of `src/data/voucher_terms_raw_*.json` rather than hunted for.
 
 Writes two review files, because a machine guessing at brand identity should
 be checked by a person:
@@ -60,7 +60,7 @@ def offline_only_listings() -> set[tuple[str, str]]:
     """(source, slug) pairs the masters say cannot be redeemed online."""
     out: set[tuple[str, str]] = set()
     for source in ("gyftr", "maximize", "buyhatke"):
-        path = REPO / "data" / f"{source}_master.json"
+        path = REPO / "src" / "data" / f"{source}_master.json"
         if not path.exists():
             continue
         data = json.loads(path.read_text())
@@ -106,7 +106,7 @@ def harvest() -> tuple[list[dict], list[dict], int]:
     skipped = 0
     by_brand: dict[tuple[str, str], dict] = {}
     for source in ("gyftr", "maximize", "buyhatke"):
-        path = REPO / "data" / f"voucher_terms_raw_{source}.json"
+        path = REPO / "src" / "data" / f"voucher_terms_raw_{source}.json"
         if not path.exists():
             continue
         data = json.loads(path.read_text())

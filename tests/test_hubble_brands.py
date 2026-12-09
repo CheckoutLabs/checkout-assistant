@@ -19,7 +19,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 
 from src.services import hubble_service as hs  # noqa: E402
 
-PROD = Path(__file__).resolve().parents[1] / "data" / "hubble_catalogue.json"
+PROD = Path(__file__).resolve().parents[1] / "src" / "data" / "hubble_catalogue.json"
 
 
 @pytest.fixture(autouse=True)
@@ -178,7 +178,7 @@ def test_every_catalogue_voucher_has_a_working_slug():
 # Google Shopping's shop names don't always match Hubble's ("Decathlon Sports
 # India" for decathlon.in, fishing rod search 17 Nov 2026). The result's buy
 # link — or a shop name that is itself a web address — is read through the
-# hand-checked website list (data/domain_brand_map.json) instead.
+# hand-checked website list (src/data/domain_brand_map.json) instead.
 @pytest.mark.parametrize("merchant,link,expected", [
     ("Lifestyle Stores", "https://www.lifestylestores.com/in/en/p/123", "Lifestyle"),
     ("Some Odd Shop Name", "https://www.decathlon.in/p/8739959/lure-rod", "Decathlon"),

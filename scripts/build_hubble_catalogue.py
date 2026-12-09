@@ -1,4 +1,4 @@
-"""Refresh data/hubble_catalogue.json: which vouchers Hubble sells us.
+"""Refresh src/data/hubble_catalogue.json: which vouchers Hubble sells us.
 
     python scripts/build_hubble_catalogue.py            # staging
     HUBBLE_ENV=production python scripts/build_hubble_catalogue.py
@@ -27,7 +27,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 from src.config import get_settings  # noqa: E402
 from src.services import hubble_service  # noqa: E402
 
-DATA = Path(__file__).resolve().parent.parent / "data"
+DATA = Path(__file__).resolve().parent.parent / "src" / "data"
 
 
 def out_path(env: str) -> Path:

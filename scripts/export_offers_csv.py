@@ -14,7 +14,7 @@ import json
 from pathlib import Path
 
 REPO = Path(__file__).resolve().parent.parent
-OFFERS = REPO / "data" / "voucher_offers.json"
+OFFERS = REPO / "src" / "data" / "voucher_offers.json"
 OUT = REPO / "voucher_offers.csv"
 
 RULE_COLS = [

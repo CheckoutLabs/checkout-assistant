@@ -28,7 +28,7 @@ from openpyxl import load_workbook
 
 REPO_ROOT = Path(__file__).resolve().parent.parent
 DB_PATH = REPO_ROOT / "db" / "gyftr_master.json"
-DATA_PATH = REPO_ROOT / "data" / "gyftr_master.json"
+DATA_PATH = REPO_ROOT / "src" / "data" / "gyftr_master.json"
 XLSX_PATH = REPO_ROOT / "gyftr_full_database.xlsx"
 
 OFFLINE_FIXED = "Show voucher code to cashier before billing"
