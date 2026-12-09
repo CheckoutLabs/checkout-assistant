@@ -150,6 +150,8 @@ MAX_CHECKOUTS = 1
 def _load_voucher_rules() -> dict:
     """Load standardized voucher rules extracted from T&Cs. Returns {source:slug: {rules}}.
     If file doesn't exist or is empty, returns empty dict (rules optional for now)."""
+    # TODO: use a proper db to prevent cpu timeout
+    return {}
     rules_path = Path(__file__).resolve().parent.parent / "data" / "voucher_rules.json"
     if not rules_path.exists():
         return {}
