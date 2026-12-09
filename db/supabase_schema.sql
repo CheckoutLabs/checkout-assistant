@@ -53,3 +53,25 @@ alter table public.purchases
   add column if not exists utm_campaign text,
   add column if not exists referrer_domain text,
   add column if not exists landing_page text;
+
+-- 9 Dec 2026: the order diary (one line per thing that happens on a voucher
+-- order; never codes or PINs) and a phone alert when Hubble reports an order
+-- that is not COMPLETED. Applied to production as migration
+-- "order_diary_and_problem_alert".
+create table if not exists public.purchase_events (
+  id uuid primary key default gen_random_uuid(),
+  created_at timestamptz not null default now(),
+  environment text not null,
+  event text not null,
+  hubble_ref text,
+  firebase_uid text,
+  brand text,
+  amount numeric,
+  status text,
+  details jsonb
+);
+create index if not exists purchase_events_ref_idx on public.purchase_events (hubble_ref);
+create index if not exists purchase_events_uid_idx on public.purchase_events (firebase_uid, created_at desc);
+alter table public.purchase_events enable row level security;
+-- plus function notify_order_problem_telegram() and triggers
+-- purchases_problem_alert_insert / purchases_problem_alert_update on public.purchases

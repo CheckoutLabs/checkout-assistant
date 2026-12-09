@@ -282,6 +282,26 @@ async def purchases_for(uid: str, environment: str) -> list[dict]:
         raise
 
 
+async def log_event(event: str, environment: str, *, hubble_ref: str | None = None, uid: str | None = None,
+                    brand: str | None = None, amount: object = None, status: str | None = None,
+                    details: dict | None = None) -> None:
+    """One line in the order diary. Never raises (the diary must not break a
+    purchase) and never keeps voucher codes or PINs."""
+    s = get_settings()
+    if not s.SUPABASE_URL or not s.SUPABASE_SECRET_KEY:
+        return
+    clean = {k: v for k, v in (details or {}).items() if k != "vouchers"}
+    row = {"environment": environment, "event": event, "hubble_ref": hubble_ref, "firebase_uid": uid,
+           "brand": brand, "amount": amount, "status": status, "details": clean or None}
+    try:
+        async with httpx.AsyncClient(timeout=10) as client:
+            resp = await client.post(f"{s.SUPABASE_URL}/rest/v1/purchase_events",
+                                     headers={**_headers(), "Prefer": "return=minimal"}, json=row)
+            resp.raise_for_status()
+    except Exception as exc:  # noqa: BLE001
+        print(f"[buyers] could not write the order diary ({event} {hubble_ref}): {exc}")
+
+
 async def unfinished_for(uid: str, environment: str) -> list[dict]:
     """Orders Hubble reported as anything but COMPLETED (failed, pending...).
     A shopper can be charged on these, so "Your account" must not hide them:
