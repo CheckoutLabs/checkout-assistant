@@ -4,8 +4,8 @@ directory behind the "Store deals" search/browse page (as opposed to
 react/src/data/brandDeals.js, the small hand-written set of flagship pages
 with full copy).
 
-Merges data/gyftr_master.json, data/maximize_master.json, and
-data/buyhatke_master.json into one row per brand: whichever source has the
+Merges src/data/gyftr_master.json, src/data/maximize_master.json, and
+src/data/buyhatke_master.json into one row per brand: whichever source has the
 higher `best_discount_pct` wins that brand's row. Brand identity is decided
 by an EXACT normalized-name match only (lowercase, punctuation/whitespace
 stripped) — the same rule voucher_service._norm_brand / is_exact_brand_match
@@ -35,7 +35,7 @@ from pathlib import Path
 from urllib.parse import quote
 
 REPO_ROOT = Path(__file__).resolve().parent.parent
-DATA_DIR = REPO_ROOT / "data"
+DATA_DIR = REPO_ROOT / "src" / "data"
 OUT_PATH = REPO_ROOT / "react" / "src" / "data" / "allBrandDeals.json"
 
 SOURCES = [

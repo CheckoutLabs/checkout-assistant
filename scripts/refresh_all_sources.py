@@ -9,7 +9,7 @@ Usage:
     /usr/local/bin/python3.11 scripts/refresh_all_sources.py
 
 What it does, in order:
-1. Snapshots the CURRENT data/buyhatke_master.json and data/gyftr_master.json
+1. Snapshots the CURRENT src/data/buyhatke_master.json and src/data/gyftr_master.json
    (brand count, per-brand best rate) as the "before" picture.
 2. Clears each scraper's own checkpoint file first — without this,
    scrape_buyhatke_details.py and scrape_all_gyftr.py would see every brand
@@ -41,7 +41,7 @@ from datetime import datetime, timezone
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-DATA_DIR = ROOT / "data"
+DATA_DIR = ROOT / "src" / "data"
 DB_DIR = ROOT / "db"
 
 SAFETY_MIN_RATIO = 0.7  # a source dropping below 70% of its prior brand count is treated as a scrape failure, not normal drift
@@ -154,7 +154,7 @@ def refresh_buyhatke() -> dict:
     report["diff"] = diff_snapshots(before, after)
 
     if before and len(after) < SAFETY_MIN_RATIO * len(before):
-        subprocess.run(["git", "checkout", "--", "data/buyhatke_master.json"], cwd=ROOT)
+        subprocess.run(["git", "checkout", "--", "src/data/buyhatke_master.json"], cwd=ROOT)
         report["status"] = "failed"
         report["reason"] = (
             f"safety check tripped: brand count dropped from {len(before)} to {len(after)} "
@@ -206,7 +206,7 @@ def refresh_gyftr() -> dict:
     report["diff"] = diff_snapshots(before, after)
 
     if before and len(after) < SAFETY_MIN_RATIO * len(before):
-        subprocess.run(["git", "checkout", "--", "data/gyftr_master.json"], cwd=ROOT)
+        subprocess.run(["git", "checkout", "--", "src/data/gyftr_master.json"], cwd=ROOT)
         report["status"] = "failed"
         report["reason"] = (
             f"safety check tripped: brand count dropped from {len(before)} to {len(after)} "
@@ -278,7 +278,7 @@ def main() -> None:
             "BuyHatke": ["db/buyhatke_brands.json", "db/buyhatke_scrape_progress.json", "db/buyhatke_scrape_failures.json"],
             "Gyftr": ["db/gyftr_full_scrape_progress.json", "db/gyftr_scrape_failures.json", "db/gyftr_vouchers.json"],
         }
-        add_paths = [f"data/{s.lower()}_master.json" for s in ok_sources]
+        add_paths = [f"src/data/{s.lower()}_master.json" for s in ok_sources]
         for s in ok_sources:
             add_paths += db_files.get(s, [])
         subprocess.run(["git", "add"] + add_paths, cwd=ROOT)

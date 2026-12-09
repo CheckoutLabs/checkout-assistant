@@ -9,8 +9,8 @@ are reconciled here rather than left as an inconsistency in the data.
 Every value keeps the sentence it came from. A rule with no quote is dropped:
 across the whole set the reading produced none, and it should stay that way.
 
-  data/rules_chunks/out_*.json + data/voucher_offers.json
-      -> data/voucher_offers.json (rules replaced)
+  src/data/rules_chunks/out_*.json + src/data/voucher_offers.json
+      -> src/data/voucher_offers.json (rules replaced)
 """
 import json
 import re
@@ -18,8 +18,8 @@ from collections import Counter
 from pathlib import Path
 
 REPO = Path(__file__).resolve().parent.parent
-CHUNKS = REPO / "data" / "rules_chunks"
-OFFERS = REPO / "data" / "voucher_offers.json"
+CHUNKS = REPO / "src" / "data" / "rules_chunks"
+OFFERS = REPO / "src" / "data" / "voucher_offers.json"
 
 # A cap sentence that talks about using, spending or redeeming is not a limit on
 # buying, whatever field the reader put it in.

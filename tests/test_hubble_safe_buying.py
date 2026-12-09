@@ -23,7 +23,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 from src.api.routers import hubble as router  # noqa: E402
 from src.services import buyer_service, hubble_service  # noqa: E402
 
-PROD = Path(__file__).resolve().parents[1] / "data" / "hubble_catalogue.json"
+PROD = Path(__file__).resolve().parents[1] / "src" / "data" / "hubble_catalogue.json"
 
 
 @pytest.fixture(autouse=True)

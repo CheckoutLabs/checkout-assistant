@@ -70,7 +70,7 @@ def test_air_india_add_ons_count_because_their_terms_say_airindia_com():
     """Gyftr labels the Add-ons card offline; its terms say airindia.com."""
     import json
     import pytest
-    offers = json.loads((Path(__file__).resolve().parents[1] / "data" / "voucher_offers.json").read_text())
+    offers = json.loads((Path(__file__).resolve().parents[1] / "src" / "data" / "voucher_offers.json").read_text())
     if not offers.get("gyftr:air-india-add-ons", {}).get("recommendable"):
         # Out of stock on Gyftr (no cards listed at the 2026-09-18 refresh) —
         # nothing to offer, so nothing to check until it is back on sale.

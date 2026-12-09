@@ -26,7 +26,7 @@ Usage:
     python3.11 scripts/scrape_voucher_terms.py --source gyftr   # one platform
     python3.11 scripts/scrape_voucher_terms.py --limit 5        # smoke test
 
-Writes data/voucher_terms_raw_{source}.json, keyed "{source}:{slug}" — one file
+Writes src/data/voucher_terms_raw_{source}.json, keyed "{source}:{slug}" — one file
 per source so the three runs can go in parallel without overwriting each other.
 Resumable: an entry already present is skipped unless --refresh.
 """
@@ -46,7 +46,7 @@ from pathlib import Path
 from playwright.async_api import async_playwright
 
 REPO = Path(__file__).resolve().parent.parent
-OUT_PATH = REPO / "data" / "voucher_terms_raw.json"
+OUT_PATH = REPO / "src" / "data" / "voucher_terms_raw.json"
 CHROME_PROFILE = Path.home() / ".maximize-scrape-profile"
 
 UA = ("Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 "
@@ -160,7 +160,7 @@ def maximize_targets() -> list[dict]:
 def master_targets(source: str) -> list[dict]:
     """Maximize/BuyHatke have no public catalogue endpoint; their own master
     files already carry a source_url for every listing."""
-    data = json.loads((REPO / "data" / f"{source}_master.json").read_text())
+    data = json.loads((REPO / "src" / "data" / f"{source}_master.json").read_text())
     out, seen = [], set()
     for slug, record in data.items():
         url = next((p.get("source_url") for p in (record.get("products") or []) if p.get("source_url")), None)

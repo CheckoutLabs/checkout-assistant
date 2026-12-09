@@ -26,7 +26,7 @@ import json
 import pathlib
 import sys
 
-MASTER = pathlib.Path(__file__).resolve().parent.parent / "data" / "buyhatke_master.json"
+MASTER = pathlib.Path(__file__).resolve().parent.parent / "src" / "data" / "buyhatke_master.json"
 
 
 def main() -> int:

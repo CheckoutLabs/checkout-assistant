@@ -32,7 +32,7 @@ REPO = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(REPO / "scripts"))
 from scrape_voucher_terms import strip_buyhatke_footer  # noqa: E402
 
-DATA = REPO / "data"
+DATA = REPO / "src" / "data"
 MANIFEST = DATA / "terms_manifest.json"
 CHUNKS = DATA / "rules_chunks"
 SOURCES = ("gyftr", "buyhatke", "maximize")

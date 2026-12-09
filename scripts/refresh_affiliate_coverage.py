@@ -1,7 +1,7 @@
-"""Builds data/affiliate_coverage.json — which network (Cuelinks vs INRDeals)
+"""Builds src/data/affiliate_coverage.json — which network (Cuelinks vs INRDeals)
 each brand should be affiliate-wrapped through, and why.
 
-Only brands that already have a verified domain in data/domain_brand_map.json
+Only brands that already have a verified domain in src/data/domain_brand_map.json
 are considered — those are the only ones /go can ever look up a brand for in
 the first place (see domain_brand_repository.brand_for_domain), so checking
 anything wider would just be dead data.
@@ -18,7 +18,7 @@ For each of those brands:
 Cuelinks side is live (cuelinks_repository calls their real API with
 CUELINKS_API_KEY). INRDeals side is NOT live yet — their publisher API
 access was requested 2026-08-31 and is still pending approval, so this reads
-a manually-exported CSV snapshot instead (data/inrdeals_snapshot_*.csv, the
+a manually-exported CSV snapshot instead (src/data/inrdeals_snapshot_*.csv, the
 newest one by filename date). Once an INRDEALS_API_KEY exists, replace
 _load_inrdeals_snapshot() with a real API call the same way Cuelinks' side
 works — everything downstream (matching, comparison, output shape) stays
@@ -42,8 +42,8 @@ sys.path.insert(0, str(REPO_ROOT))
 
 from src.repositories.cuelinks_repository import fetch_all_india_campaigns  # noqa: E402
 
-DOMAIN_BRAND_MAP_PATH = REPO_ROOT / "data" / "domain_brand_map.json"
-OUT_PATH = REPO_ROOT / "data" / "affiliate_coverage.json"
+DOMAIN_BRAND_MAP_PATH = REPO_ROOT / "src" / "data" / "domain_brand_map.json"
+OUT_PATH = REPO_ROOT / "src" / "data" / "affiliate_coverage.json"
 
 # Coincidental word-overlap false matches surfaced by hand during the
 # 2026-08-31 research pass (e.g. "Credit Masterclass" fuzzy-matching the
@@ -106,9 +106,9 @@ def _fuzzy_find(brand: str, catalog_by_norm: dict, bad: set[str]):
 
 
 def _load_inrdeals_snapshot() -> list[dict]:
-    snapshots = sorted(glob.glob(str(REPO_ROOT / "data" / "inrdeals_snapshot_*.csv")))
+    snapshots = sorted(glob.glob(str(REPO_ROOT / "src" / "data" / "inrdeals_snapshot_*.csv")))
     if not snapshots:
-        print("WARNING: no data/inrdeals_snapshot_*.csv found — INRDeals side will be empty.")
+        print("WARNING: no src/data/inrdeals_snapshot_*.csv found — INRDeals side will be empty.")
         return []
     path = snapshots[-1]
     print(f"Using INRDeals snapshot: {Path(path).name}")

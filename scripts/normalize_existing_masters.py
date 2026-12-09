@@ -110,10 +110,10 @@ def _extract_stated_voucher_limit(text):
 
 GYFTR_RAW = Path(__file__).parent.parent / "db" / "gyftr_master.json"
 MAXIMIZE_RAW = Path(__file__).parent.parent / "db" / "maximize_master.json"
-MAXIMIZE_CLEANED = Path(__file__).parent.parent / "data" / "maximize_master.json"
+MAXIMIZE_CLEANED = Path(__file__).parent.parent / "src" / "data" / "maximize_master.json"
 
-GYFTR_OUT = Path(__file__).parent.parent / "data" / "gyftr_master.json"
-MAXIMIZE_OUT = Path(__file__).parent.parent / "data" / "maximize_master.json"
+GYFTR_OUT = Path(__file__).parent.parent / "src" / "data" / "gyftr_master.json"
+MAXIMIZE_OUT = Path(__file__).parent.parent / "src" / "data" / "maximize_master.json"
 
 def normalize_gyftr(gyftr_data: dict) -> dict:
     """Normalize GyFTR data into canonical schema."""

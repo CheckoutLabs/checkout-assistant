@@ -1,7 +1,7 @@
 """The routing rules, written as examples anyone can read.
 
 This file is the executable half of the rulebook. The rules themselves live in
-`data/voucher_rules.json` under `_platform_rules`; the cases below pin down what
+`src/data/voucher_rules.json` under `_platform_rules`; the cases below pin down what
 those rules must produce for real shops at real order sizes.
 
 Every case names the rule it protects. If you change a rule, a case here should
@@ -109,7 +109,7 @@ def test_the_selling_platforms_own_terms_cap_the_plan():
     import json
     from pathlib import Path as _P
 
-    raw = json.loads((_P(__file__).resolve().parents[1] / "data" / "voucher_rules.json").read_text())
+    raw = json.loads((_P(__file__).resolve().parents[1] / "src" / "data" / "voucher_rules.json").read_text())
     limits = {}
     for key, entry in raw.items():
         if key.startswith("_"):
@@ -159,7 +159,7 @@ def test_gyftr_takes_ten_of_one_denomination_and_no_more():
 
     assert platform_rules.rules_for("gyftr")["vouchers_per_order"] == 10
 
-    raw = json.loads((_P(__file__).resolve().parents[1] / "data" / "gyftr_master.json").read_text())
+    raw = json.loads((_P(__file__).resolve().parents[1] / "src" / "data" / "gyftr_master.json").read_text())
     failures = []
     for record in raw.values():
         brand = record.get("brand_name")
@@ -184,7 +184,7 @@ def test_maximize_sells_one_custom_amount_voucher_per_order():
     import json
     from pathlib import Path as _P
 
-    raw = json.loads((_P(__file__).resolve().parents[1] / "data" / "maximize_master.json").read_text())
+    raw = json.loads((_P(__file__).resolve().parents[1] / "src" / "data" / "maximize_master.json").read_text())
     failures = []
     checked = 0
     for record in raw.values():
@@ -229,7 +229,7 @@ def test_gyftrs_invented_transaction_cap_decides_nothing():
     import json
     from pathlib import Path as _P
 
-    raw = json.loads((_P(__file__).resolve().parents[1] / "data" / "gyftr_master.json").read_text())
+    raw = json.loads((_P(__file__).resolve().parents[1] / "src" / "data" / "gyftr_master.json").read_text())
     subway = next(r for r in raw.values() if (r.get("brand_name") or "").lower() == "subway")
     product = subway["products"][0]
     assert product["purchase_cap_per_txn"] == 10 * sum(sorted(set(product["denominations"]))), (
@@ -257,7 +257,7 @@ def test_never_offers_a_listing_that_is_not_on_sale():
 
     inactive_rates = set()
     for src in ("gyftr", "maximize", "buyhatke"):
-        raw = json.loads((_P(__file__).resolve().parents[1] / "data" / f"{src}_master.json").read_text())
+        raw = json.loads((_P(__file__).resolve().parents[1] / "src" / "data" / f"{src}_master.json").read_text())
         for record in (raw if isinstance(raw, list) else list(raw.values())):
             for product in record.get("products", []):
                 if product.get("status") == "inactive" and product.get("best_discount_pct"):

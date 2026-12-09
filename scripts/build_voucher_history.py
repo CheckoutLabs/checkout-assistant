@@ -22,9 +22,9 @@ from pathlib import Path
 REPO = Path(__file__).resolve().parent.parent
 OUT = REPO / "voucher_history.csv"
 MASTERS = {  # platform -> paths it has lived at, oldest first
-    "gyftr": ["db/gyftr_master.json", "data/gyftr_master.json"],
-    "buyhatke": ["db/buyhatke_master.json", "data/buyhatke_master.json"],
-    "maximize": ["db/maximize_master.json", "data/maximize_master.json"],
+    "gyftr": ["db/gyftr_master.json", "src/data/gyftr_master.json"],
+    "buyhatke": ["db/buyhatke_master.json", "src/data/buyhatke_master.json"],
+    "maximize": ["db/maximize_master.json", "src/data/maximize_master.json"],
 }
 COLUMNS = ["Scrape Date", "Platform", "Brand", "Product", "Listing URL", "Status",
            "Best Saving %", "Best Method", "UPI Saving %", "Saving By Method",

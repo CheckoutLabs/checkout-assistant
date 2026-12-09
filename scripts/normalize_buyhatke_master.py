@@ -1,5 +1,5 @@
 """
-normalize_buyhatke_master.py — Build data/buyhatke_master.json from the raw
+normalize_buyhatke_master.py — Build src/data/buyhatke_master.json from the raw
 db/buyhatke_scrape_progress.json scrape, in the same canonical
 {brand_name, slug, source, products[...]} shape voucher_repository.py and
 maximize_repository.py already read (see normalize_existing_masters.py for
@@ -52,7 +52,7 @@ import re
 from pathlib import Path
 
 PROGRESS_FILE = Path(__file__).resolve().parent.parent / "db" / "buyhatke_scrape_progress.json"
-OUTPUT_PATH = Path(__file__).resolve().parent.parent / "data" / "buyhatke_master.json"
+OUTPUT_PATH = Path(__file__).resolve().parent.parent / "src" / "data" / "buyhatke_master.json"
 EXCLUDED_CASHBACK_LOG = Path(__file__).resolve().parent.parent / "db" / "buyhatke_excluded_cashback.json"
 EXCLUDED_INACTIVE_LOG = Path(__file__).resolve().parent.parent / "db" / "buyhatke_excluded_inactive.json"
 EXCLUDED_SUBSCRIPTION_LOG = Path(__file__).resolve().parent.parent / "db" / "buyhatke_excluded_subscription.json"

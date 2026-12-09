@@ -6,7 +6,7 @@ cheap confidence, and every disagreement is a specific sentence a human can
 settle in seconds — which is the whole point of making each answer carry its
 quote.
 
-    python3.11 scripts/compare_voucher_rules.py data/rules_a.json data/rules_b.json
+    python3.11 scripts/compare_voucher_rules.py src/data/rules_a.json src/data/rules_b.json
 """
 from __future__ import annotations
 

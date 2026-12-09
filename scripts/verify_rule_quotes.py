@@ -11,7 +11,7 @@ import sys
 import unicodedata
 from pathlib import Path
 
-CHUNKS = Path(__file__).resolve().parent.parent / "data" / "rules_chunks"
+CHUNKS = Path(__file__).resolve().parent.parent / "src" / "data" / "rules_chunks"
 PUNCT = {"‘": "'", "’": "'", "“": '"', "”": '"',
          "–": "-", "—": "-", " ": " "}
 

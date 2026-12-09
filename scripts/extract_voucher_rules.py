@@ -45,7 +45,7 @@ Usage
     python3.11 scripts/extract_voucher_rules.py --limit 20        # pilot
     python3.11 scripts/extract_voucher_rules.py                   # everything
 
-Writes data/voucher_rules.json, keyed "{source}:{slug}".
+Writes src/data/voucher_rules.json, keyed "{source}:{slug}".
 """
 from __future__ import annotations
 
@@ -60,7 +60,7 @@ import anthropic
 
 REPO = Path(__file__).resolve().parent.parent
 SOURCES = {"gyftr": "Gyftr", "maximize": "Maximize", "buyhatke": "BuyHatke"}
-OUT_PATH = REPO / "data" / "voucher_rules.json"
+OUT_PATH = REPO / "src" / "data" / "voucher_rules.json"
 
 # Trimmed hard, because terms run to thousands of characters of boilerplate
 # about issuing banks and RBI authorisation that answer none of our questions.
@@ -270,7 +270,7 @@ def main() -> None:
 
     jobs = []
     for source in ([args.source] if args.source else SOURCES):
-        data = json.loads((REPO / "data" / f"{source}_master.json").read_text())
+        data = json.loads((REPO / "src" / "data" / f"{source}_master.json").read_text())
         picked = 0
         for slug, record in data.items():
             name = (record.get("brand_name") or "").lower()

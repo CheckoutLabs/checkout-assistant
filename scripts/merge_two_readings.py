@@ -14,14 +14,14 @@ passes are combined rather than one being chosen:
                                   shopper nothing; the reverse strands them at
                                   the till.
 
-Writes data/rules_chunks/merged/ for merge_read_rules.py to consume.
+Writes src/data/rules_chunks/merged/ for merge_read_rules.py to consume.
 """
 import json
 import re
 from collections import Counter
 from pathlib import Path
 
-CHUNKS = Path(__file__).resolve().parent.parent / "data" / "rules_chunks"
+CHUNKS = Path(__file__).resolve().parent.parent / "src" / "data" / "rules_chunks"
 OUT = CHUNKS / "merged"
 
 # Which way each field gets stricter. A shopper refused at the counter is the

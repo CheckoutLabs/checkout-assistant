@@ -13,7 +13,7 @@ from src.services import hubble_service, search_service  # noqa: E402
 
 
 def test_no_retired_gyftr_card_is_offered_by_shop_search():
-    master = json.loads((ROOT / "data/gyftr_master.json").read_text())
+    master = json.loads((ROOT / "src/data/gyftr_master.json").read_text())
     retired = [e["brand_name"] for e in master.values()
                if e.get("products") and all(p.get("status") == "inactive" for p in e["products"])]
     assert retired

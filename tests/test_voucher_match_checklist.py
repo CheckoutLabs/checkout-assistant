@@ -59,7 +59,7 @@ def _listed() -> dict[str, dict[str, str]]:
 def _shop_names() -> list[tuple[str, str]]:
     """(shop name as a result would carry it, expected brand key)."""
     names: list[tuple[str, str]] = []
-    domains = json.loads((ROOT / "data" / "domain_brand_map.json").read_text())
+    domains = json.loads((ROOT / "src" / "data" / "domain_brand_map.json").read_text())
     for domain, brand in domains.items():
         # 1. the catalogue's own spelling
         names.append((brand, _key(brand)))

@@ -27,7 +27,7 @@ import pathlib
 import sys
 import urllib.request
 
-DATA = pathlib.Path(__file__).resolve().parent.parent / "data"
+DATA = pathlib.Path(__file__).resolve().parent.parent / "src" / "data"
 MASTER = DATA / "gyftr_master.json"
 OFFERS = DATA / "voucher_offers.json"
 DETAIL = "https://api.gyftr.com/gyftrapi/api/v1/brand/detail/{slug}"

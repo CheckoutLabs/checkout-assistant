@@ -52,7 +52,7 @@ def build_trigrams() -> list[str]:
         pass
     # Brand fragments a dictionary will not contain: nyk, jio, kfc.
     for src in ("gyftr", "buyhatke"):
-        path = REPO / "data" / f"voucher_terms_raw_{src}.json"
+        path = REPO / "src" / "data" / f"voucher_terms_raw_{src}.json"
         if not path.exists():
             continue
         for rec in json.loads(path.read_text()).values():

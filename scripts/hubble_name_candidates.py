@@ -1,8 +1,8 @@
 """Partner card names (Gyftr / Maximize / BuyHatke) that don't reach a Hubble
 card although Hubble sells a card whose name starts the same way: possible
 "Steam vs Steam wallet" misses (18 Nov 2026). Each one needs a person's
-decision, recorded once in data/hubble_name_review.json: link it (an alias
-in data/hubble_aliases.json) or mark it a different card or shop.
+decision, recorded once in src/data/hubble_name_review.json: link it (an alias
+in src/data/hubble_aliases.json) or mark it a different card or shop.
 
 Used by scripts/hubble_daily_check.py; run alone to list them:
     HUBBLE_ENV=production .venv/bin/python scripts/hubble_name_candidates.py
@@ -19,7 +19,7 @@ sys.path.insert(0, str(ROOT))
 
 from src.services import hubble_service as h  # noqa: E402
 
-REVIEW = ROOT / "data" / "hubble_name_review.json"
+REVIEW = ROOT / "src" / "data" / "hubble_name_review.json"
 MASTERS = ["gyftr_master", "maximize_master", "buyhatke_master"]
 # Names that are a seller's in-store copy of a card are judged by their
 # online twin; "Luxe" cards match by their own rule.
@@ -29,7 +29,7 @@ _SKIP = re.compile(r"in[\s-]?store|luxe", re.I)
 def partner_names() -> dict[str, set[str]]:
     names: dict[str, set[str]] = {}
     for f in MASTERS:
-        data = json.loads((ROOT / "data" / f"{f}.json").read_text())
+        data = json.loads((ROOT / "src" / "data" / f"{f}.json").read_text())
         items = data if isinstance(data, list) else list(data.values())
         for x in items:
             if isinstance(x, dict) and (x.get("brand_name") or x.get("name")):
