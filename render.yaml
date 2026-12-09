@@ -11,9 +11,9 @@ services:
     plan: free
     branch: main
     autoDeploy: true
-    buildCommand: "pip install -r requirements.txt"
+    buildCommand: "uv sync"
     # $PORT is injected by Render; uvicorn must bind to it and to 0.0.0.0.
-    startCommand: "uvicorn src.application:app --host 0.0.0.0 --port $PORT"
+    startCommand: "uvx uvicorn src.application:app --host 0.0.0.0 --port $PORT"
     healthCheckPath: /health
     envVars:
       # Project requires Python >=3.11 (pyproject.toml). Pin explicitly so
