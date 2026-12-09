@@ -15,6 +15,7 @@ from __future__ import annotations
 import threading
 
 import httpx
+from pyodide.ffi import run_sync
 
 from cache import search_cache
 from config import get_settings
@@ -28,16 +29,16 @@ from constants import SEARCHAPI_BASE, SEARCHAPI_DEFAULTS
 # which matters since build_routes_for_token fetches multiple product
 # details from a thread pool. Built lazily (not at import time) since it
 # needs the configured timeout from settings.
-_client: httpx.Client | None = None
+_client: httpx.AsyncClient | None = None
 _client_lock = threading.Lock()
 
 
-def _get_client(timeout: float) -> httpx.Client:
+def _get_client(timeout: float) -> httpx.AsyncClient:
     global _client
     if _client is None:
         with _client_lock:
             if _client is None:
-                _client = httpx.Client(timeout=timeout)
+                _client = httpx.AsyncClient(timeout=timeout)
     return _client
 
 
@@ -56,7 +57,7 @@ def _get(params: dict) -> dict:
 
     try:
         client = _get_client(float(settings.SEARCHAPI_TIMEOUT))
-        resp = client.get(SEARCHAPI_BASE, params=call_params)
+        resp = run_sync(client.get(SEARCHAPI_BASE, params=call_params))
         if resp.status_code != 200:
             return {"error": f"SearchApi returned HTTP {resp.status_code}"}
         data = resp.json()
