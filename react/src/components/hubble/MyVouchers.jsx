@@ -84,6 +84,40 @@ function VoucherCard({ v }) {
   );
 }
 
+const SUPPORT_WHATSAPP_NUMBER = '919674400021';
+
+// An order Hubble reported as not completed. Says nothing about whether the
+// shopper was charged: it only opens a chat with the order's details.
+function UnfinishedOrder({ o }) {
+  const text = `Hi, my ${o.brand || 'voucher'} order${o.amount ? ` of ${fmt(o.amount)}` : ''} did not complete. Order ref: ${o.ref || 'unknown'}. Money left my account.`;
+  return (
+    <Box borderRadius="14px" bg="surface2" border="1px solid" borderColor="border" p="12px 14px" mt="10px">
+      <Text fontWeight={700} fontSize="14px">
+        {o.brand}
+        {o.amount ? ` · ${fmt(o.amount)}` : ''} · {shortDate(o.at)}
+      </Text>
+      <Text fontSize="13px" color="text2" mt="2px">
+        This order didn’t complete. If money left your account, message us and we’ll sort it out.
+      </Text>
+      <Button
+        as="a"
+        href={`https://wa.me/${SUPPORT_WHATSAPP_NUMBER}?text=${encodeURIComponent(text)}`}
+        target="_blank"
+        rel="noopener"
+        onClick={() => track('Unfinished Order Help Tapped', { brand: o.brand || null })}
+        mt="8px"
+        size="sm"
+        h="36px"
+        borderRadius="pill"
+        variant="outline"
+        fontWeight={800}
+      >
+        Message us on WhatsApp
+      </Button>
+    </Box>
+  );
+}
+
 const shortDate = (iso) => new Date(iso).toLocaleDateString('en-IN', { day: 'numeric', month: 'short', year: 'numeric' });
 
 // Total saved + every purchase, from Dealo's server (any device). Codes are
@@ -105,7 +139,7 @@ function Savings({ account, onShowCode }) {
     );
   }
   if (account.status !== 'ready') return null;
-  const { total_saved: saved, total_bought: bought, purchases } = account.data;
+  const { total_saved: saved, total_bought: bought, purchases, unfinished = [] } = account.data;
   return (
     <Box mb="20px">
       <Box borderRadius="18px" bg="surface2" border="1px solid" borderColor="border" p="16px" textAlign="center">
@@ -119,6 +153,9 @@ function Savings({ account, onShowCode }) {
           {purchases.length} {purchases.length === 1 ? 'voucher' : 'vouchers'} · {fmt(bought)} bought
         </Text>
       </Box>
+      {unfinished.map((o) => (
+        <UnfinishedOrder key={o.ref || o.at} o={o} />
+      ))}
       {purchases.length > 0 && (
         <Flex direction="column" mt="10px">
           {purchases.map((p, i) => (
@@ -151,6 +188,18 @@ function Savings({ account, onShowCode }) {
           ))}
         </Flex>
       )}
+      <Button
+        mt="12px"
+        w="100%"
+        h="44px"
+        borderRadius="pill"
+        variant="outline"
+        fontWeight={800}
+        rightIcon={<I.external size={14} />}
+        onClick={() => onShowCode(null, null)}
+      >
+        Open all my gift cards on Hubble
+      </Button>
     </Box>
   );
 }
