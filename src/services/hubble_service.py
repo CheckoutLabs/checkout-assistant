@@ -48,7 +48,7 @@ API_HOST = {
     "staging": "https://api.dev.myhubble.money",
     "production": "https://api.myhubble.money",
 }
-_DATA = Path(__file__).resolve().parents[2] / "data"
+_DATA = Path(__file__).resolve().parents[1] / "data"
 _ALIASES = _DATA / "hubble_aliases.json"
 # Hubble titles ending like "Hugo Boss-Luxe Gift Card" are the shop's own
 # voucher under Gyftr's "Luxe" label; the shop is "Hugo Boss".
