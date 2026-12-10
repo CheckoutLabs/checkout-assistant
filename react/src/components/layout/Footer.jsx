@@ -4,6 +4,8 @@ import { Link as RouterLink } from 'react-router-dom';
 import Logo from '@/components/common/Logo';
 import { ROUTES } from '@/routes/paths';
 
+const COMMIT_HASH = import.meta.env.VITE_COMMIT_HASH;
+
 const COLUMNS = [
   {
     heading: 'Product',
@@ -108,6 +110,11 @@ export default function Footer() {
           color="text3"
         >
           © {new Date().getFullYear()} Dealo. Dealo never asks for your card number, UPI PIN or bank OTP.
+          {COMMIT_HASH && (
+            <Text as="span" ml="10px" fontFamily="mono" opacity={0.7}>
+              {COMMIT_HASH}
+            </Text>
+          )}
         </Text>
       </Box>
     </Box>
