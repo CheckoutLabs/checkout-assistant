@@ -72,7 +72,7 @@ import {
 import { buildGuides, guideJsonLd } from '../src/seo/guides.js';
 import { CAMPAIGNS, CHANNELS } from '../src/seo/shortLinks.js';
 
-const HERE = path.dirname(fileURLToPath(import.meta.url));
+const HERE = import.meta.dirname;
 const DIST = path.join(HERE, '..', 'dist');
 
 // Same live-rate lookup BrandPage.jsx does, so the prerendered "x% off"
@@ -86,7 +86,7 @@ const { renderStaticPage } = await import(path.join(HERE, '..', 'dist-ssr', 'sta
 // the app). Same slug rule as buy_slug() in src/services/hubble_service.py.
 // Out of the sitemap and disallowed in robots.txt: hand-off pages, not content.
 const HUBBLE_CATALOGUE = JSON.parse(
-  await readFile(path.join(HERE, '..', '..', 'data', 'hubble_catalogue.json'), 'utf8'),
+  await readFile(path.join(HERE, '..', '..', 'src', 'data', 'hubble_catalogue.json'), 'utf8'),
 );
 /** Rupees with paise when there are any: a 2.01% and a 2% card differ by 10 paise. */
 const inr2 = (n) => `₹${n.toLocaleString('en-IN', { minimumFractionDigits: Number.isInteger(Math.round(n * 100) / 100) ? 0 : 2, maximumFractionDigits: 2 })}`;
