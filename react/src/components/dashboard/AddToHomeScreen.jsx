@@ -22,7 +22,7 @@ import { track } from '@/utils/analytics';
 const SHOW_AFTER_MS = 1500;
 const MotionBox = motion(Box);
 
-export default function AddToHomeScreen() {
+export default function AddToHomeScreen({ spaceBelow = 0 }) {
   const kind = useInstallKind();
   const prefersReduced = useReducedMotion();
   const [ready, setReady] = useState(false);
@@ -141,6 +141,7 @@ export default function AddToHomeScreen() {
           <Flex
             align="center"
             gap="8px"
+            mb={spaceBelow}
             bg="brandSoft"
             border="1px solid"
             borderColor="border"

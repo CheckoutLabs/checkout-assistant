@@ -9,6 +9,7 @@ import ErrorBox from '@/components/common/ErrorBox';
 import LoadingCard from '@/components/common/LoadingCard';
 import SearchBox from '@/components/common/SearchBox';
 import { I } from '@/components/common/icons';
+import AddToHomeScreen from '@/components/dashboard/AddToHomeScreen';
 import BrandVoucherCard from '@/components/dashboard/BrandVoucherCard';
 import VoucherChoicePicker from '@/components/dashboard/VoucherChoicePicker';
 import VoucherGroupCards from '@/components/dashboard/VoucherGroupCards';
@@ -138,6 +139,12 @@ export default function ProductSelectPage() {
         </Box>
 
         {searchStatus === 'loading' && <LoadingCard tips={PICKER_TIPS} variant="products" />}
+
+        {/* The one-time "Add Dealo to your home screen" strip, once there is
+            something to look at: a shop-name result or a list of matches. */}
+        {searchStatus === 'success' && !(mode === 'products' && candidates.length === 0) && (
+          <AddToHomeScreen spaceBelow="16px" />
+        )}
 
         {searchStatus === 'error' && <ErrorBox message={error || 'Search failed.'} />}
 
