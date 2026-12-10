@@ -18,6 +18,7 @@ import Logo from '@/components/common/Logo';
 import { I } from '@/components/common/icons';
 import MyVouchers from '@/components/hubble/MyVouchers';
 import TutorialVideoModal from '@/components/onboarding/TutorialVideoModal';
+import { trackHomeScreenOpen } from '@/lib/installPrompt';
 import { setVouchersOpen } from '@/lib/myVouchers';
 import { PageHeaderContext } from '@/hooks/usePageHeader';
 import { ROUTES } from '@/routes/paths';
@@ -41,6 +42,9 @@ export default function AppLayout() {
   useEffect(() => {
     trackPageView(location.pathname);
   }, [location.pathname]);
+  useEffect(() => {
+    trackHomeScreenOpen();
+  }, []);
   const collapsed = useUiStore((s) => s.sidebarCollapsed);
   const toggleSidebar = useUiStore((s) => s.toggleSidebar);
   const tutorialOpen = useUiStore((s) => s.tutorialOpen);

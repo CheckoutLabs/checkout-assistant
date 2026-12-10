@@ -13,6 +13,7 @@ import ProductIdentity from '@/components/dashboard/ProductIdentity';
 import SavingsBar from '@/components/dashboard/SavingsBar';
 import RouteWire from '@/components/dashboard/RouteWire';
 import RouteCard from '@/components/dashboard/RouteCard';
+import AddToHomeScreen from '@/components/dashboard/AddToHomeScreen';
 import AlternativesToggle from '@/components/dashboard/AlternativesToggle';
 import DropOffQuestion from '@/components/dashboard/DropOffQuestion';
 import PriceList from '@/components/dashboard/PriceList';
@@ -259,6 +260,7 @@ export default function ResultsPage() {
           transition={{ duration: 0.35, ease: [0.16, 1, 0.3, 1] }}
         >
           <Flex direction="column" gap="14px">
+            <AddToHomeScreen />
             {cardPicker}
             <Box>
               <ProductIdentity name={productName} sourceUrl={sourceUrl} thumbnail={selectedThumbnail} />

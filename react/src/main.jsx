@@ -6,6 +6,9 @@ import theme from '@/theme';
 import App from './App';
 import '@/styles/fonts.css';
 import '@/styles/animations.css';
+// Registers the browser's one-time "you can install this" offer before the app
+// mounts; it fires early and is lost if nothing is listening yet.
+import '@/lib/installPrompt';
 
 // scripts/prerender.mjs bakes each page's JSON-LD into its static HTML for
 // crawlers; useJsonLd adds the live copy, so drop the baked one first or the
