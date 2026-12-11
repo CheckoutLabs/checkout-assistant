@@ -6,6 +6,7 @@ import InfoPageShell from '@/components/common/InfoPageShell';
 import { I } from '@/components/common/icons';
 import { ShopGrid, ShopLogo } from '@/components/common/ShopLinkRow';
 import SHOP_PAGES from '@/data/shopPages.json';
+import SHOP_EXTRAS from '@/data/shopExtras.json';
 import { getBrandDeal } from '@/data/brandDeals';
 import { hubbleApi } from '@/api/hubble.api';
 import { useJsonLd } from '@/hooks/useJsonLd';
@@ -242,6 +243,7 @@ export default function BrandPage() {
   // each plan costs and gives the service's own terms and steps, word for word.
   const sub = isSubscription(shop);
   const plans = planPrices(shop, hubble?.pct);
+  const extras = SHOP_EXTRAS[shop.slug];
   const subSteps = hubble?.steps?.length ? hubble.steps : shop.steps;
   const subTerms = hubble?.terms || [];
   // This shop's own rate history and the card's own terms: the parts of the
@@ -290,6 +292,39 @@ export default function BrandPage() {
             </Flex>
           ))}
         </Box>
+      )}
+      {sub && extras && (
+        <>
+          <H2>{extras.heading}</H2>
+          <Box px="14px" borderRadius="14px" bg="surface2" border="1px solid" borderColor="border" mb="8px">
+            {extras.plans.map((x) => {
+              const dealo = hubble && x.voucher ? plans.find((p) => p.face === x.price) : null;
+              return (
+                <Box key={x.name} py="10px" borderBottom="1px dashed" borderColor="border" _last={{ borderBottom: 'none' }}>
+                  <Flex justify="space-between" align="center" gap="10px">
+                    <Text m={0} fontSize="13.5px" fontWeight={700}>
+                      {x.name}
+                    </Text>
+                    <Text m={0} fontSize="13.5px" fontWeight={800} fontFamily="mono">
+                      {inr(x.price)} a year
+                    </Text>
+                  </Flex>
+                  <Text m="2px 0 0" fontSize="12.5px" color="text2" lineHeight={1.45}>
+                    {x.note}
+                  </Text>
+                  {dealo && (
+                    <Text m="4px 0 0" fontSize="12.5px" fontWeight={800} color="green">
+                      On Dealo you pay {inr(dealo.pay)}, save {inr(dealo.face - dealo.pay)}
+                    </Text>
+                  )}
+                </Box>
+              );
+            })}
+          </Box>
+          <Text fontSize="12px" color="text2" lineHeight={1.5} mb="22px">
+            {extras.after}
+          </Text>
+        </>
       )}
       {!sub && topPct > 0 && examples.length < 2 && (
         <Text fontSize="13.5px" fontWeight={700} mb="6px">
