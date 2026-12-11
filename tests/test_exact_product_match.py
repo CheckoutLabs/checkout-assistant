@@ -11,9 +11,9 @@ from __future__ import annotations
 import sys
 from pathlib import Path
 
-sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "src"))
 
-from src.services.product_identity import build_identity, identity_query, match_tier  # noqa: E402
+from services.product_identity import build_identity, identity_query, match_tier  # noqa: E402
 
 
 def tier(page_title, listing, url=None, source=""):
@@ -118,7 +118,7 @@ def test_storage_missing_from_the_pick_comes_from_the_link():
 
 
 def test_brand_websites_are_trusted_by_address_not_name():
-    from src.services.search_service import _is_brand_store
+    from services.search_service import _is_brand_store
     assert _is_brand_store("Sony Center", "https://www.sony.co.in/electronics/headband-headphones/wh-1000xm5", "sony")
     assert _is_brand_store("Bajaj", "https://shop.bajajelectricals.com/fans/frore", "bajaj")
     assert not _is_brand_store("Sony Store", "https://www.sonydealsindia.in/wh-1000xm5", "sony")
@@ -132,12 +132,12 @@ def test_spare_parts_combos_and_bluetooth_edition():
     assert tier(page, "Philips HL7756/00 Daily Collection Mixer Grinder 750W 3 Jars", url) == "exact"
     mouse = "Logitech MX Master 3S - Wireless Performance Mouse with Ultra-Fast Scrolling (Black)"
     assert tier(mouse, "Logitech MX Master 3S Bluetooth Edition Wireless Mouse, No USB Receiver") == "wrong"
-    from src.services.search_service import _SPARE_PART_RE
+    from services.search_service import _SPARE_PART_RE
     assert _SPARE_PART_RE.search("Buy SS JAR ASSLY 1.0LTR-HL7756-Dry jar")
 
 
 def test_quick_commerce_is_recognised():
-    from src.services.search_service import _is_hyperlocal
+    from services.search_service import _is_hyperlocal
     for store in ("Zepto", "blinkit.com", "Swiggy Instamart", "bigbasket.com", "Nykaa Now", "Myntra - MNow"):
         assert _is_hyperlocal(store), store
     for store in ("Nykaa", "Myntra", "Amazon.in", "Flipkart"):
@@ -158,7 +158,7 @@ def test_store_codes_are_bonus_proof_and_model_numbers_are_kept_whole():
 
 
 def test_price_decides_size_only_for_sized_products():
-    from src.services.search_service import _size_price_ok
+    from services.search_service import _size_price_ok
     nivea = build_identity("NIVEA Soft Moisturizing Cream, Lightweight Non-Sticky Daily Moisturizer with 72Hr Hydration")
     assert not _size_price_ok(nivea, "Nivea Soft Moisturizing Cream Vitamin E Face Cream & Body Moisturizer", 197, 310)
     assert _size_price_ok(nivea, "Nivea Soft Moisturizing Cream", 289, 310)
@@ -167,7 +167,7 @@ def test_price_decides_size_only_for_sized_products():
 
 
 def test_other_colourways_are_recognised():
-    from src.services.product_identity import other_colour
+    from services.product_identity import other_colour
     url = "https://www.tatacliq.com/casio-g-shock-ga-2100-1a1dr-black-analog-digital-dial-black-resin-strap-mens-watch-g987/p-mp000000007808877"
     ident = build_identity("Tata CLiQ Online Fashion & Lifestyle Shopping", url)
     # another colour code is not the same product, but nothing says it's a
@@ -178,7 +178,7 @@ def test_other_colourways_are_recognised():
 
 
 def test_typed_searches_name_the_product():
-    from src.services.search_service import _typed_identity
+    from services.search_service import _typed_identity
     assert _typed_identity("air fryer") is None and _typed_identity("running shoes for men") is None
     a = _typed_identity("boat airdopes 91")
     assert match_tier(a, "boAt Airdopes 91 TWS Earbuds")[0] == "exact"

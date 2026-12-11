@@ -27,6 +27,7 @@ scripts = [
     "lxml>=5.2.0",
     "requests>=2.34.2",
     "anthropic>=0.70.0",
+    "pytest>=9.2.0",
 ]
 
 [tool.setuptools.packages.find]

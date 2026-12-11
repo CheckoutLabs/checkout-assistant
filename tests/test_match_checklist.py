@@ -35,10 +35,10 @@ from collections import Counter, defaultdict
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-sys.path.insert(0, str(ROOT))
+sys.path.insert(0, str(ROOT / "src"))
 
-from src.services import product_identity  # noqa: E402
-from src.services.product_identity import build_identity, match_tier  # noqa: E402
+from services import product_identity  # noqa: E402
+from services.product_identity import build_identity, match_tier  # noqa: E402
 
 CHECKLIST = ROOT / "tests" / "fixtures" / "match_checklist.json"
 KNOWN = ROOT / "tests" / "fixtures" / "match_checklist_known.json"
@@ -64,7 +64,7 @@ def _key(m: dict) -> tuple:
 
 def _merchant_names() -> set[str]:
     try:
-        from src.services.search_service import _load_trusted_merchants
+        from services.search_service import _load_trusted_merchants
         return set(_load_trusted_merchants())
     except Exception:  # the matcher must stay testable without the catalogue
         return set()
