@@ -402,11 +402,11 @@ export const OTHERS_EXPLAINED =
 
 /** What a few round amounts cost on Dealo at this rate, within what the
  * card allows (Flipkart: up to ₹10,000 a card). */
-export function payExamples(shop, rate) {
+export function payExamples(shop, rate, amounts = [1000, 5000, 10000]) {
   if (!rate || isSubscription(shop)) return [];
   const max = shop.hubble?.max_amount || Infinity;
   const min = shop.hubble?.min_amount || 0;
-  return [1000, 5000, 10000]
+  return amounts
     .filter((face) => face >= min && face <= max)
     .map((face) => ({ face, pay: face * (1 - rate / 100), save: (face * rate) / 100 }));
 }

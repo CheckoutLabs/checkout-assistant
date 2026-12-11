@@ -235,7 +235,7 @@ export default function BrandPage() {
   const rows = sellerRows(shop, hubble);
   const compare = Boolean(hubble) && showsComparison(shop, hubble.pct);
   const topPct = rows[0]?.pct;
-  const examples = hubble ? payExamples(shop, hubble.pct) : [];
+  const examples = hubble ? payExamples(shop, hubble.pct, SHOP_EXTRAS[shop.slug]?.amounts) : [];
   const faqs = shopFaqs(shop);
   const cat = categoryOf(shop.slug);
   const similar = similarShops(shop, SHOP_PAGES);
@@ -332,9 +332,9 @@ export default function BrandPage() {
         </Text>
       )}
       {!sub && examples.length > 1 && (
-        <Flex gap="8px" mb="10px">
+        <Flex gap="8px" mb="10px" flexWrap="wrap">
           {examples.map((x) => (
-            <Box key={x.face} flex="1" minW={0} p="9px 10px" borderRadius="12px" bg="surface2" border="1px solid" borderColor="border">
+            <Box key={x.face} flex="1 1 90px" minW={0} p="9px 10px" borderRadius="12px" bg="surface2" border="1px solid" borderColor="border">
               <Text m={0} fontSize="11.5px" color="text2" textDecoration="line-through">
                 {inr(x.face)}
               </Text>
