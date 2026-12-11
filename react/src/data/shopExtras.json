@@ -21,5 +21,14 @@
    }
   ],
   "after": "Plan names and prices are from Amazon India’s own pages, read 11 Dec 2026. Dealo’s Amazon Prime vouchers come in ₹599 and ₹1,499 only, so the ₹1,499 voucher matches the annual Prime plan exactly. Check the plan price on Amazon before you buy: it can change."
+ },
+ "flipkart": {
+  "amounts": [
+   500,
+   1000,
+   2000,
+   5000,
+   10000
+  ]
  }
 }
