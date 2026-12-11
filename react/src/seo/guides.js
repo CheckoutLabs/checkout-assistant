@@ -440,6 +440,7 @@ export function buildGuides(shopPages) {
             'Check what the card cannot buy before you pay. Each Dealo shop page lists it.',
             'Use the card soon. Every card has an expiry date in its terms.',
           ],
+          next: { text: 'How long each shop’s gift card lasts', href: '/guides/do-gift-cards-expire-in-india/' },
         },
       ],
       faqs: [

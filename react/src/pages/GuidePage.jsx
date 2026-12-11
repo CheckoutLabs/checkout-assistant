@@ -270,6 +270,13 @@ export default function GuidePage() {
               ))}
             </Box>
           )}
+          {sec.next && (
+            <Text fontSize="14px" mb="10px">
+              <Text as={RouterLink} to={sec.next.href} color="brand" fontWeight={700}>
+                {sec.next.text} →
+              </Text>
+            </Text>
+          )}
           {sec.shops && (
             <>
               <ShopGrid shops={sec.shops.map((sl) => SHOP_BY_SLUG.get(sl)).filter(Boolean)} />

@@ -362,6 +362,7 @@ function guideBody(g) {
               .map((r) => `<tr><td>${link(r.href, r.label)}</td><td>${r.count}</td><td>${esc(r.best)}</td><td>${esc(r.least)}</td></tr>`)
               .join('')}</tbody></table>`
           : '') +
+        (sec.next ? p(link(sec.next.href, sec.next.text)) : '') +
         (sec.shops ? list(sec.shops.map((sl) => BY_SLUG.get(sl)).filter(Boolean).map(shopItem)) + p(`Rates checked ${shortDate(LAST_CHECKED)}.`) : ''),
     ),
     '<h2>Questions people ask</h2>',
