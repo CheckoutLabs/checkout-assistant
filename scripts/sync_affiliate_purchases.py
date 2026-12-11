@@ -34,11 +34,11 @@ from pathlib import Path
 
 import httpx
 
-sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "src"))
 
-from src.config import get_settings  # noqa: E402
-from src.repositories.cuelinks_repository import CUELINKS_API_BASE, _headers as cuelinks_headers  # noqa: E402
-from src.services.analytics_service import build_event  # noqa: E402
+from config import get_settings  # noqa: E402
+from repositories.cuelinks_repository import CUELINKS_API_BASE, _headers as cuelinks_headers  # noqa: E402
+from services.analytics_service import build_event  # noqa: E402
 
 LOOKBACK_DAYS = 90  # Cuelinks validation takes ~60 days; statuses keep moving until then.
 IMPORT_URL = "https://api-eu.mixpanel.com/import"
