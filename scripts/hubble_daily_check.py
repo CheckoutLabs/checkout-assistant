@@ -30,10 +30,10 @@ from pathlib import Path
 import httpx
 
 ROOT = Path(__file__).resolve().parent.parent
-sys.path.insert(0, str(ROOT))
+sys.path.insert(0, str(ROOT / "src"))
 sys.path.insert(0, str(ROOT / "scripts"))
 
-from src.services import hubble_service as h  # noqa: E402
+import services.hubble_service as h # noqa: E402
 import hubble_name_candidates  # noqa: E402
 
 LIVE_API = os.environ.get("DEALO_API", "https://dealo-backend.onrender.com").rstrip("/")

@@ -28,7 +28,7 @@ jobs:
         with:
           enable-cache: true
       - name: Install dependencies
-        run: uv sync --locked
+        run: uv sync --locked --extra scripts
       - name: Check
         env:
           HUBBLE_ENV: production
