@@ -1,0 +1,25 @@
+{
+ "amazon-prime": {
+  "verified": "2026-12-11",
+  "heading": "Amazon’s Prime plans and what you pay",
+  "plans": [
+   {
+    "name": "Prime Shopping Edition",
+    "price": 399,
+    "note": "A year of shopping and delivery benefits only. No Prime Video or Amazon Music."
+   },
+   {
+    "name": "Prime Lite",
+    "price": 799,
+    "note": "A year with Prime Video on one device, in HD, with ads. No monthly option."
+   },
+   {
+    "name": "Prime",
+    "price": 1499,
+    "note": "A year of full Prime. Ad-free Prime Video is an add-on on Amazon.",
+    "voucher": true
+   }
+  ],
+  "after": "Plan names and prices are from Amazon India’s own pages, read 11 Dec 2026. Dealo’s Amazon Prime vouchers come in ₹599 and ₹1,499 only, so the ₹1,499 voucher matches the annual Prime plan exactly. Check the plan price on Amazon before you buy: it can change."
+ }
+}

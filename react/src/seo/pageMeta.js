@@ -244,7 +244,7 @@ function subscriptionMeta(shop) {
     title: rate >= 50 && plan ? `${shop.name} ${noun} offer: ${plan} today` : rate ? `${shop.name} ${noun} offer: ${pct(rate)} off today` : `${shop.name} ${noun} offer today`,
     description: `${shop.name} ${noun}: ${bestLine(shop)}${plan ? `, ${plan}` : ''}. ${shop.hubble ? 'Sold by Dealo: pay from your bank app, code in seconds.' : 'Today’s rate from official sellers.'} Checked ${shortDate(shop.checked)}.`,
     heading: `${shop.name} ${noun} discount today`,
-    intro: `${bestLine(shop)}. Buy the voucher for the plan you want, then redeem the code on ${shop.name}.`,
+    intro: `${bestLine(shop)}${plan ? `: the ${plan}` : ''}. Checked ${shortDate(shop.checked)}. Buy the voucher for the plan you want, then redeem the code on ${shop.name}.`,
   };
 }
 
