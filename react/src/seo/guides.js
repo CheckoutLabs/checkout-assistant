@@ -128,6 +128,103 @@ const monthOf = (iso) => MONTHS[Number(String(iso).split('-')[1]) - 1];
  * the end of August. Every sentence is counted from rateChanges(), so it
  * stays true when the prices are re-read; none of it names a seller.
  */
+/**
+ * How long each shop's gift card lasts, read from the shop's own terms that
+ * the issuer lists for Dealo's card (shopPages[].hubble.terms). Only the
+ * sentence that says "valid"/"validity" counts; if a shop's terms give two
+ * different lengths, it goes under "not clear" instead of a guess.
+ */
+function validityOf(shop) {
+  const lengths = new Set();
+  for (const t of shop.hubble?.terms || []) {
+    if (!/\bvalid/i.test(t) || /invalid/i.test(t)) continue;
+    const m = t.match(/(\d+)[\s-]*(year|month|day)s?/i);
+    if (!m) continue;
+    const n = Number(m[1]);
+    // "180 days" is written by some shops for six months.
+    lengths.add(/year/i.test(m[2]) ? n * 12 : /day/i.test(m[2]) ? Math.round(n / 30) : n);
+  }
+  return lengths.size === 1 ? [...lengths][0] : null;
+}
+
+function expiryGuide(shopPages) {
+  const sold = shopPages.filter((s) => s.hubble && shownPct(s));
+  const groups = new Map();
+  const unclear = [];
+  for (const s of sold) {
+    const m = validityOf(s);
+    if (m === null) unclear.push(s);
+    else groups.set(m, [...(groups.get(m) || []), s]);
+  }
+  const label = (m) => (m % 12 === 0 ? `${m / 12} year${m === 12 ? '' : 's'}` : `${m} months`);
+  const order = [...groups.keys()].sort((a, b) => b - a);
+  const list = (shops) => shops.map((s) => s.name).sort((a, b) => a.localeCompare(b)).join(', ');
+  const checked = niceDate(shopPages.map((s) => s.checked).sort().pop());
+  const biggest = order.map((m) => `${groups.get(m).length} say ${label(m)}`).join(', ');
+  const longest = order[0];
+  return {
+    slug: 'do-gift-cards-expire-in-india',
+    title: 'Do gift cards expire in India? How long each shop’s card lasts',
+    description: `Yes, shop gift cards expire. Of ${sold.length} shops, ${biggest}. Each shop’s own wording, read ${checked}.`,
+    heading: 'Do gift cards expire in India?',
+    intro: 'Yes. Almost every shop’s gift card has an end date, and it is set by the shop, not by the seller. Here is what each shop’s own terms say.',
+    sections: [
+      {
+        h: 'The short answer',
+        p: [
+          `Gift cards do expire. Of the ${sold.length} shops whose card Dealo sells, ${biggest}. ${unclear.length ? `${unclear.length} do not give one clear length in the terms we read.` : ''}`.trim(),
+          'The length comes from the shop’s own terms for that card. Most terms do not say whether the count starts when the card is issued or when you first use it, so look for the end date shown with your code and use the card well before it.',
+        ],
+      },
+      ...order.map((m) => ({
+        h: `Valid for ${label(m)} (${groups.get(m).length} shops)`,
+        p: [list(groups.get(m))],
+      })),
+      ...(unclear.length
+        ? [
+            {
+              h: 'Not clear from the terms',
+              p: [`${list(unclear)}. For these, check the card’s own terms before you buy.`],
+            },
+          ]
+        : []),
+      {
+        h: 'What to do about it',
+        ol: [
+          'Buy the card close to when you will use it. A card for an order you are about to place never has time to expire.',
+          'Note the end date when the code arrives, and redeem it on the shop’s site or app soon after.',
+          'Use the whole amount in one go where you can. Some shops let you use the balance in parts and some do not; each shop page on Dealo says which.',
+        ],
+      },
+      {
+        h: 'Where the length comes from',
+        p: [
+          `Dealo reads each shop’s card terms as the issuer lists them and shows them on the shop’s page. The lengths above are those words, read on ${checked}. Shops can change their terms, so the shop’s own page and the card are the final word.`,
+        ],
+      },
+    ],
+    note: `Disclosure: Dealo sells gift cards itself, issued through Hubble, an official gift card issuer. This page reports each shop’s own terms as listed for the card, read on ${checked}. It is not legal advice.`,
+    faqs: [
+      {
+        q: 'Do gift cards expire in India?',
+        a: `Yes. Of the ${sold.length} shops whose card Dealo sells, ${biggest}${unclear.length ? `, and ${unclear.length} do not give one clear length` : ''}. The shop sets it.`,
+      },
+      {
+        q: 'How long are gift cards valid?',
+        a: `Most are valid for ${label(longest)} or ${label(order[order.length - 1])}. The exact length is in each shop’s terms and on its Dealo page.`,
+      },
+      {
+        q: 'What happens to the money on an expired gift card?',
+        a: 'That depends on the shop. Some shops say in their terms that an unused balance lapses. Use the card before the end date, and ask the shop in writing before it passes if you need more time.',
+      },
+      {
+        q: 'Does the validity start when I buy the card or when I first use it?',
+        a: 'Most shops’ terms do not say. Look for the end date shown with your code, and assume it counts from the day you buy.',
+      },
+    ],
+  };
+}
+
 function changesGuide(shopPages) {
   const c = rateChanges(shopPages);
   const year = String(c.lastDay).slice(0, 4);
@@ -343,6 +440,7 @@ export function buildGuides(shopPages) {
             'Check what the card cannot buy before you pay. Each Dealo shop page lists it.',
             'Use the card soon. Every card has an expiry date in its terms.',
           ],
+          next: { text: 'How long each shop’s gift card lasts', href: '/guides/do-gift-cards-expire-in-india/' },
         },
       ],
       faqs: [
@@ -670,6 +768,7 @@ export function buildGuides(shopPages) {
         },
       ],
     },
+    expiryGuide(shopPages),
     changesGuide(shopPages),
   ];
 }
