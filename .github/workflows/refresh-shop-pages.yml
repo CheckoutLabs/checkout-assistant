@@ -37,9 +37,10 @@ jobs:
       - uses: actions/checkout@v4
         with:
           ref: main
-      - uses: actions/setup-python@v5
+      - name: Setup python and uv
+        uses: astral-sh/setup-uv@v10.4.2
         with:
-          python-version: "3.12"
+          enable-cache: true
       - name: Wake the server (it sleeps when idle)
         run: |
           for i in $(seq 1 12); do
@@ -49,7 +50,7 @@ jobs:
           done
           echo "server did not wake"; exit 1
       - name: Read today's rates
-        run: python3 scripts/build_shop_pages.py
+        run: uv run scripts/build_shop_pages.py
       - name: Save to main (rebuilds the website)
         run: |
           if git diff --quiet -- react/src/data/shopPages.json; then

@@ -27,11 +27,13 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
+      - name: Setup python and uv
+        uses: astral-sh/setup-uv@v10.4.2
         with:
-          python-version: "3.12"
-      - run: pip install -r requirements.txt pytest
+          enable-cache: true
+      - name: Install dependencies
+        run: uv sync --locked
       - name: Scoreboard
-        run: python tests/test_match_checklist.py
+        run: uv run tests/test_match_checklist.py
       - name: Tests
-        run: python -m pytest -q tests/test_match_checklist.py tests/test_exact_product_match.py
+        run: uv run pytest -q tests/test_match_checklist.py tests/test_exact_product_match.py
