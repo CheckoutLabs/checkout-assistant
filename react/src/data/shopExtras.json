@@ -30,5 +30,29 @@
    5000,
    10000
   ]
+ },
+ "jiohotstar": {
+  "heading": "JioHotstar’s plans and what you pay",
+  "plans": [
+   {
+    "name": "Mobile",
+    "price": 499,
+    "note": "One mobile device at a time, with ads. Hollywood is a paid add-on.",
+    "voucher": true
+   },
+   {
+    "name": "Super",
+    "price": 1099,
+    "note": "Up to 2 devices at a time, with ads. Hollywood included.",
+    "voucher": true
+   },
+   {
+    "name": "Premium",
+    "price": 2199,
+    "note": "Up to 4 devices at a time. Ad-free, except live sports and other live shows.",
+    "voucher": true
+   }
+  ],
+  "after": "Annual plan prices for new subscribers, from JioStar’s own announcement of 19 Jan 2026 (prices from 28 Jan 2026), read 11 Dec 2026. Monthly and quarterly plans also exist, from ₹79 a month. Existing subscribers keep their current plans, and a Dealo voucher cannot be used on top of an existing subscription. Check the plan price on JioHotstar before you buy: it can change."
  }
 }

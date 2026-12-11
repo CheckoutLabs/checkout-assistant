@@ -242,7 +242,9 @@ function subscriptionMeta(shop) {
     // (Swiggy One, 26 Nov 2026: 130 showings, 1 click), so those lead with
     // the price instead.
     title: rate >= 50 && plan ? `${shop.name} ${noun} offer: ${plan} today` : rate ? `${shop.name} ${noun} offer: ${pct(rate)} off today` : `${shop.name} ${noun} offer today`,
-    description: `${shop.name} ${noun}: ${bestLine(shop)}${plan ? `, ${plan}` : ''}. ${shop.hubble ? 'Sold by Dealo: pay from your bank app, code in seconds.' : 'Today’s rate from official sellers.'} Checked ${shortDate(shop.checked)}.`,
+    description: CODE_WORD[shop.slug] && plan
+      ? `${shop.name} ${CODE_WORD[shop.slug]}? There is none: the voucher is the discount, ${plan}. Sold by Dealo. Checked ${shortDate(shop.checked)}.`
+      : `${shop.name} ${noun}: ${bestLine(shop)}${plan ? `, ${plan}` : ''}. ${shop.hubble ? 'Sold by Dealo: pay from your bank app, code in seconds.' : 'Today’s rate from official sellers.'} Checked ${shortDate(shop.checked)}.`,
     heading: `${shop.name} ${noun} discount today`,
     intro: `${bestLine(shop)}${plan ? `: the ${plan}` : ''}. Checked ${shortDate(shop.checked)}. Buy the voucher for the plan you want, then redeem the code on ${shop.name}.`,
   };
@@ -285,7 +287,10 @@ export function quickAnswer(shop) {
 // because the description never answered that word. For them the description
 // says plainly that there is no code and the gift card is the discount.
 // Only shops with this evidence belong here; do not add shops on a guess.
-const CODE_WORD = { playo: 'coupon code', birkenstock: 'discount code' };
+// 11 Dec 2026, 28 days to 10 Dec: Amazon Prime and JioHotstar. Prime ~100 of
+// ~330 views were "coupon / coupon code / promo code" searches at position 3
+// to 7 with 0 to 1 clicks each; JioHotstar ~150 of ~350 views the same way.
+const CODE_WORD = { playo: 'coupon code', birkenstock: 'discount code', 'amazon-prime': 'coupon code', jiohotstar: 'coupon code' };
 
 // Search Console, 2 Dec 2026: Myntra's biggest search by views is "myntra
 // voucher" (38 views, position 24.7) and the title never says "voucher".
