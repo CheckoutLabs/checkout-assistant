@@ -129,6 +129,81 @@ const monthOf = (iso) => MONTHS[Number(String(iso).split('-')[1]) - 1];
  * stays true when the prices are re-read; none of it names a seller.
  */
 /**
+ * Republic Day guide (12 Dec 2026), same job as the Christmas guide for the
+ * 26 January sales. Like it, it names no sale and no sale price: only Dealo's
+ * own checked gift card rates, which change every morning. The year is the
+ * next 26 January after the rates were read.
+ */
+function republicDayGuide(shopPages) {
+  const sale = saleFigures(shopPages);
+  const ex = example(shopPages);
+  const f = figures(shopPages);
+  const last = String(shopPages.map((s) => s.checked).sort().pop());
+  const year = Number(last.slice(0, 4)) + (Number(last.slice(5, 7)) === 12 ? 1 : 0);
+  return {
+    slug: 'republic-day-gift-card-discounts-india',
+    title: `Republic Day ${year} sale: pay less with a gift card at ${sale.online.length} Indian shops`,
+    description: `Republic Day sales: pay the shop with its own discounted gift card. A ₹5,000 ${ex.shop.name} order costs ${inr(payOn(ex.rate, 5000))}. ${sale.online.length} online shops, checked ${f.checked}.`,
+    heading: `Republic Day ${year} sales: take a little more off`,
+    intro: 'A sale lowers the price at the shop. A gift card lowers what you pay the shop. You can do both where the shop allows it.',
+    sections: [
+      {
+        h: 'The short answer',
+        p: [
+          `Republic Day is on 26 January ${year}. At the sale price, a discounted gift card for that shop takes a little more off, because you buy the card for less than its value and pay the shop with it.`,
+          `Dealo checked the gift card price at ${sale.online.length} Indian shops whose card works online, on ${f.checked}. At ${sale.five} of them the card costs at least 5% less than its value. Today a ₹5,000 ${ex.shop.name} order paid with a gift card costs ${inr(payOn(ex.rate, 5000))}.`,
+        ],
+      },
+      {
+        h: 'How to use it in a sale',
+        ol: [
+          'Add what you want to the shop’s cart at the sale price and note the total.',
+          'Search the shop on getdealo.in and buy its gift card for that amount. You pay less than the card’s value.',
+          'Go back to the shop’s checkout, choose “gift card” as the payment method and enter the code.',
+        ],
+      },
+      { h: 'Fashion: biggest gift card discounts today', shops: sale.fashion.map((s) => s.slug) },
+      { h: 'Electronics: biggest gift card discounts today', shops: sale.electronics.map((s) => s.slug) },
+      { h: 'Home and decor: biggest gift card discounts today', shops: sale.home.map((s) => s.slug) },
+      { h: 'Beauty and jewellery: biggest gift card discounts today', shops: sale.beauty.map((s) => s.slug) },
+      {
+        h: 'Check this before you buy the card',
+        p: [
+          `Not every shop lets you use a gift card together with a sale or another offer. Of the ${sale.online.length} online shops, ${sale.withOffers.length} say the card works with other offers and ${sale.noOffers} say it does not. The rest do not say. Each shop page shows which.`,
+          'A coupon code or a bank card offer may switch off when you pay with a gift card. If the bank offer is bigger than the gift card discount, take the bank offer.',
+          'A gift card usually cannot be returned or turned back into money, and a refund for a returned order usually comes back as store credit. Buy the card only for an order you are about to place.',
+          'Sale prices and sale dates are the shop’s to set and change. Look at the shop’s own page for them.',
+        ],
+        next: { text: 'How long each shop’s gift card lasts', href: '/guides/do-gift-cards-expire-in-india/' },
+      },
+      {
+        h: 'Where a gift card adds very little',
+        p: [`The biggest shops give the least: ${names(f.low)}. For those, the bank offer on their own payment page is often worth more.`],
+      },
+    ],
+    note: `Disclosure: Dealo sells gift cards itself, issued through Hubble, an official gift card issuer. This page shows gift card prices only, read on ${f.checked}. It does not say which shops are running a sale or what their sale prices are. Rates change often, so check the shop’s page before you pay.`,
+    faqs: [
+      {
+        q: `Can I use a gift card in the Republic Day ${year} sale?`,
+        a: `At many shops, yes: the gift card is a way to pay, so it pays whatever price the shop shows. Of ${sale.online.length} online shops checked, ${sale.withOffers.length} say the card works with other offers and ${sale.noOffers} say it does not. Check the shop’s page first.`,
+      },
+      {
+        q: 'Which shops give the biggest extra discount with a gift card?',
+        a: `Among shops whose card works online, today’s biggest are ${names(sale.online.slice(0, 5))}.`,
+      },
+      {
+        q: 'Is a gift card or a bank card offer better in a sale?',
+        a: 'Compare the two for your order. A gift card discount is the same on any amount and with any bank. A bank offer is often bigger but has a minimum spend and a cap, and may not work together with a gift card.',
+      },
+      {
+        q: 'Do gift card discounts go up during the Republic Day sale?',
+        a: `Gift card prices change through the year for their own reasons, so do not count on a rise or fall. The numbers on this page are the prices on ${f.checked}.`,
+      },
+    ],
+  };
+}
+
+/**
  * How long each shop's gift card lasts, read from the shop's own terms that
  * the issuer lists for Dealo's card (shopPages[].hubble.terms). Only the
  * sentence that says "valid"/"validity" counts; if a shop's terms give two
@@ -432,6 +507,30 @@ export function buildGuides(shopPages) {
           ],
         },
         {
+          h: 'Is it legal in India?',
+          p: [
+            'Official issuers sell shops’ gift cards below face value openly, and the shop accepts the card at checkout like any other gift card. Dealo has not found a rule that bars buying one.',
+            'A gift card that works only at the shop that issued it is what the Reserve Bank of India calls a closed system instrument. Section 2.1 of its Master Directions on Prepaid Payment Instruments (2021) says these are “not regulated or supervised by RBI”. So the rules that matter are the shop’s own terms: where the card works, what it cannot buy and how long it lasts.',
+            'What is unsafe is the scam side described above, such as paying a person directly for a code. This page is not legal advice.',
+          ],
+        },
+        {
+          h: 'Who sells the voucher?',
+          p: [
+            'A gift card has two sides: the shop that honours it, and the seller that issues it to you. For cards sold on Dealo, the seller is Hubble, an official gift card issuer. You pay from your bank app and the code arrives in seconds.',
+            'For some shops, Dealo shows the price of Gyftr, Maximize or BuyHatke, which are official gift voucher sellers. If you buy there, you pay that seller, not Dealo, and you ask that seller for help.',
+          ],
+        },
+        {
+          h: 'What if the code does not work?',
+          ol: [
+            'Check the code, and the PIN if there is one, character by character. Copy and paste it if you can.',
+            'Check where and how the card works. Each Dealo shop page says if it works online, in the shop or both, and what it cannot buy. Some cards can be redeemed on only one page of the shop’s site, and the shop page’s steps say which.',
+            'Check the end date. See how long each shop’s card lasts in the gift card expiry guide.',
+            'Do not share the code with anyone. Write to the seller you bought it from with your order details. For a card bought on Dealo, write on WhatsApp from the Contact page.',
+          ],
+        },
+        {
           h: 'Five rules to stay safe',
           ol: [
             'Buy only from official gift card sellers or issuers, never from a person.',
@@ -451,6 +550,10 @@ export function buildGuides(shopPages) {
         {
           q: 'What if the code does not work?',
           a: 'Contact the seller you bought it from with your order details. For a card bought on Dealo, write to Dealo on WhatsApp from the Contact page.',
+        },
+        {
+          q: 'Who sells the gift card when I buy on Dealo?',
+          a: 'Hubble, an official gift card issuer, for the cards Dealo sells. You pay from your bank app and the code arrives in seconds. For some shops Dealo shows Gyftr, Maximize or BuyHatke prices, and then you pay that seller.',
         },
         {
           q: 'Does Dealo handle my money?',
@@ -768,6 +871,7 @@ export function buildGuides(shopPages) {
         },
       ],
     },
+    republicDayGuide(shopPages),
     expiryGuide(shopPages),
     changesGuide(shopPages),
   ];
