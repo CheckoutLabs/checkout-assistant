@@ -56,6 +56,20 @@ export default function AboutPage() {
         in your own bank app.
       </Section>
 
+      <Section title="How Dealo checks prices">
+        Every morning Dealo re-reads the price of each shop’s gift card and shows the date next to it. If a price
+        cannot be read on a given day, the old date stays, so a date never claims a check that did not happen. The
+        guides explain the method:{' '}
+        <ChakraLink as={RouterLink} to="/guides/is-it-safe-to-buy-discounted-gift-cards/" fontWeight={700} textDecoration="underline" textUnderlineOffset="2px">
+          is it safe to buy discounted gift cards
+        </ChakraLink>{' '}
+        and{' '}
+        <ChakraLink as={RouterLink} to="/guides/do-gift-cards-expire-in-india/" fontWeight={700} textDecoration="underline" textUnderlineOffset="2px">
+          how long each shop’s card lasts
+        </ChakraLink>
+        .
+      </Section>
+
       <Section title="Who runs it">
         Dealo is built in India by Medhansh Kejriwal. Questions, a wrong price or a code that is not working:{' '}
         <ChakraLink as={RouterLink} to={ROUTES.contact} fontWeight={700} textDecoration="underline" textUnderlineOffset="2px">
