@@ -8517,7 +8517,28 @@
     "name": "Marks & Spencer",
     "website": "https://www.marksandspencer.in/",
     "checked": "2026-12-12",
-    "hubble": null,
+    "hubble": {
+      "pct": 9.0,
+      "brand_name": "Marks & Spencer",
+      "in_store": true,
+      "works": [
+        "OFFLINE"
+      ],
+      "cards": [],
+      "min_amount": 1000,
+      "max_amount": 10000,
+      "typed": true,
+      "steps": [
+        "To locate the nearest outlet please visit https://www.marksandspencer.in/store",
+        "Select your choice of product.",
+        "Share your Gift Voucher with the cashier at the time of billing & pay the remaining amount by cash or card if required."
+      ],
+      "terms": [
+        "Comes with 1 year validity and would be accepted on the listed outlets (https://www.marksandspencer.in/store)",
+        "This is a one-time use gift card, any unused balance after redemption will lapse",
+        "More than one GV / GC can be used in one bill and can be used during sale"
+      ]
+    },
     "sellers": [
       {
         "source": "gyftr",
@@ -8547,7 +8568,7 @@
       "source": "gyftr",
       "pct": 10.0
     },
-    "online": true,
+    "online": false,
     "offline": true,
     "stack": null,
     "steps": [
@@ -8557,7 +8578,7 @@
       "Manually add vouchers, view them under \"My Vouchers,\" redeem the desired amount, and pay any remaining balance."
     ],
     "restrictions": [],
-    "multiUse": true,
+    "multiUse": false,
     "canClub": null,
     "history": {
       "dealo": {
@@ -28691,6 +28712,85 @@
     "history": {
       "dealo": {
         "2026-12-11": 3.5
+      }
+    }
+  },
+  {
+    "slug": "joyalukkas",
+    "name": "Joyalukkas",
+    "website": "https://www.joyalukkas.in/",
+    "checked": "2026-12-12",
+    "hubble": {
+      "pct": 3.5,
+      "brand_name": "Joyalukkas",
+      "in_store": true,
+      "works": [
+        "OFFLINE"
+      ],
+      "cards": [],
+      "min_amount": 500,
+      "max_amount": 100000,
+      "typed": true,
+      "steps": [
+        "Please check the nearest joyalukkas store by visiting https://www.joyalukkas.in/store-locator",
+        "Select the applicable Joyalukkas product, based on the Gift card type (refer terms & conditions).",
+        "At the Billing Counter, inform the cashier about the choice of making payment using Gift Cards.",
+        "Cashier selects Gift Card as payment mode, submits Gift Card & PIN details in the system and completes the billing process."
+      ],
+      "terms": [
+        "Comes with 1 year validity. Can be used multiple times.",
+        "Multiple gift cards can be used in a single transaction",
+        "Only valid for offline purchases and is not valid for subscription schemes. The gift card can be used for the purchase of any gold and diamond jewellery except gold bullion/coin.",
+        "EGVs issued by Joyalukkas can be redeemed partially and used multiple times on the Joyalukkas India website or mobile app until the full value is exhausted or the card validity expires. However, EGVs cannot be redeemed partially in offline stores."
+      ]
+    },
+    "sellers": [
+      {
+        "source": "buyhatke",
+        "label": "BuyHatke",
+        "pct": 2.01,
+        "upi_pct": 2.01,
+        "card_pct": null,
+        "url": "https://buyhatke.com/gift-cards/joyalukkas-gift-card",
+        "online": true,
+        "offline": false,
+        "denominations": [
+          500,
+          1500,
+          5000,
+          100000
+        ],
+        "typed": false,
+        "typed_min": null,
+        "typed_max": null,
+        "stack_limit": null,
+        "value_cap": 100000.0,
+        "checked": "2026-11-05"
+      }
+    ],
+    "best": {
+      "source": "dealo",
+      "pct": 3.5
+    },
+    "online": false,
+    "offline": true,
+    "stack": null,
+    "steps": [
+      "Walk in-to Joyalukkas store.",
+      "Select the applicable Joyalukkas product, based on the Gift card type (refer terms & conditions).",
+      "At the Billing Counter, inform the cashier about the choice of making payment using Gift Cards.",
+      "Cashier selects Gift Card as payment mode, submits Gift Card & PIN details in the system and completes the billing process."
+    ],
+    "restrictions": [],
+    "multiUse": true,
+    "canClub": null,
+    "history": {
+      "dealo": {
+        "2026-12-12": 3.5
+      },
+      "buyhatke": {
+        "2026-08-13": 2.13,
+        "2026-10-19": 2.01
       }
     }
   }
