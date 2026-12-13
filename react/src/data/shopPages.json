@@ -2489,7 +2489,29 @@
     "name": "Zepto",
     "website": "https://www.zeptonow.com/",
     "checked": "2026-12-13",
-    "hubble": null,
+    "hubble": {
+      "pct": 1.0,
+      "brand_name": "Zepto",
+      "in_store": false,
+      "works": [
+        "ONLINE"
+      ],
+      "cards": [],
+      "min_amount": 100,
+      "max_amount": 10000,
+      "typed": true,
+      "steps": [
+        "Download the Zepto App",
+        "Visit My profile / Settings section",
+        "Go to Zepto Cash & Gift Card",
+        "Click on “Add Card” option to add the Gift card",
+        "Enter 16 Digit Card Number and 6 Digit PIN and Submit"
+      ],
+      "terms": [
+        "Comes with 12-month validity and can be redeemed online on website www.zeptonow.com and Zepto mobile application",
+        "Gift cards, once purchased, cannot be cancelled or refunded; Issued by Pinelabs"
+      ]
+    },
     "sellers": [
       {
         "source": "gyftr",
@@ -2565,7 +2587,7 @@
     },
     "online": true,
     "offline": false,
-    "stack": "One voucher per order",
+    "stack": null,
     "steps": [
       "Login to www.zeptonow.com or the Zepto Mobile App.",
       "Click on the icon on the top left select Zepto cash and Gift Card and choose “Add card” in the Have a Gift Card section",
@@ -2575,6 +2597,9 @@
     "multiUse": true,
     "canClub": false,
     "history": {
+      "dealo": {
+        "2026-12-13": 1.0
+      },
       "gyftr": {
         "2026-10-19": 2.0
       },
@@ -10276,7 +10301,34 @@
     "name": "Mint",
     "website": "https://www.livemint.com/",
     "checked": "2026-12-13",
-    "hubble": null,
+    "hubble": {
+      "pct": 60.0,
+      "brand_name": "Live Mint",
+      "in_store": false,
+      "works": [
+        "ONLINE"
+      ],
+      "cards": [
+        2949
+      ],
+      "min_amount": 2949,
+      "max_amount": 2949,
+      "typed": false,
+      "steps": [
+        "Go to https://www.livemint.com/lm/userplan?utm_source=adneto&utm_medium=adneto&utm_campaign=adneto",
+        "Click on apply code at the bottom of the page, and apply coupon code on the pop-up page.",
+        "Login/Sign-up on another pop-up page to complete the transaction.",
+        "Avail 1 Year free Subscription on your account and receive confirmation for the same."
+      ],
+      "terms": [
+        "Comes with the validity of 6 months.",
+        "Offer is valid for users in India only.",
+        "Offer is non-transferable or redeemed for cash.",
+        "This offer can be availed only once per user.",
+        "Offer cannot be clubbed with the existing offer running on the plan page.",
+        "Offer won’t be applicable during the sale period of Mint platform"
+      ]
+    },
     "sellers": [
       {
         "source": "buyhatke",
@@ -10299,8 +10351,8 @@
       }
     ],
     "best": {
-      "source": "buyhatke",
-      "pct": 58.76
+      "source": "dealo",
+      "pct": 60.0
     },
     "online": true,
     "offline": false,
