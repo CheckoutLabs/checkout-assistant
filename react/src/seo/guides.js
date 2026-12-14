@@ -300,6 +300,96 @@ function expiryGuide(shopPages) {
   };
 }
 
+/**
+ * /guides/use-gift-card-with-bank-card-offer/ (14 Dec 2026): the question "can I
+ * use a gift card and a bank card offer together?" Answered only from what the
+ * shops' own card terms say (canClub, and the "balance paid by card" line), plus
+ * today's gift card price. It never states a bank's offer: those are the bank's
+ * to set, and cashback is never counted as a saving.
+ */
+function bankOfferGuide(shopPages) {
+  const sale = saleFigures(shopPages);
+  const ex = example(shopPages);
+  const checked = niceDate(shopPages.map((s) => s.checked).sort().pop());
+  const online = sale.online;
+  const withOffers = online.filter((s) => s.canClub === true);
+  const noOffers = online.filter((s) => s.canClub === false);
+  const unsaid = online.length - withOffers.length - noOffers.length;
+  const partPay = online.filter((s) => (s.hubble?.terms || []).some((t) => /balance|remaining|shortfall|difference/i.test(t) && /(paid|pay)/i.test(t)));
+  // Well-known shops first, so the examples are ones readers recognise.
+  const KNOWN = ['myntra', 'ajio', 'nykaa', 'amazon', 'flipkart', 'croma', 'dominos', 'pvr', 'lenskart', 'tata-cliq', 'bigbasket', 'decathlon', 'makemytrip', 'yatra', 'cleartrip', 'jiomart', 'cinepolis', 'goibibo-hotels'];
+  const rank = (s) => (KNOWN.includes(s.slug) ? KNOWN.indexOf(s.slug) : 99);
+  const known = (shops) => [...shops].sort((a, b) => rank(a) - rank(b));
+  const list = (shops, n) => known(shops).slice(0, n).map((s) => s.name).join(', ');
+  const low = figures(shopPages).low;
+  return {
+    slug: 'use-gift-card-with-bank-card-offer',
+    title: 'Can you use a gift card with a bank card offer in India?',
+    description: `Of ${online.length} online shops, ${withOffers.length} say their gift card works with other offers and ${noOffers.length} say it does not. How to pick the cheaper way to pay, from the shops’ own terms, read ${checked}.`,
+    heading: 'Can you use a gift card with a bank card offer?',
+    intro: 'It depends on the shop, and the shop’s own card terms say which. Here is what they say, and how to work out which way costs you less.',
+    sections: [
+      {
+        h: 'The short answer',
+        p: [
+          `Dealo read the card terms for ${online.length} shops whose gift card works online. ${withOffers.length} say the card can be used together with other offers, ${noOffers.length} say no other offer can be clubbed with it, and ${unsaid} do not say.`,
+          'A bank card offer is a different thing from a shop offer. It is the bank’s offer, on a bank card payment. When a gift card pays the whole bill, no bank card is charged, so a bank card offer has nothing to attach to. The bank offer only has a chance when part of the bill is paid with the card.',
+        ],
+      },
+      {
+        h: 'Shops that say the gift card works with other offers',
+        p: [`Examples: ${list(withOffers, 12)}. The shop’s page on Dealo shows its own wording.`],
+        shops: known(withOffers).slice(0, 8).map((s) => s.slug),
+      },
+      {
+        h: 'Shops that say no other offer can be used with the gift card',
+        p: [`Examples: ${list(noOffers, 12)}. At these shops, choose either the gift card or the other offer for an order.`],
+      },
+      {
+        h: 'How to pick the cheaper way, step by step',
+        ol: [
+          'At the shop’s checkout, note the total you would pay with your usual card or UPI, and note any bank offer it shows for you (minimum order, maximum saving, dates).',
+          `Work out the gift card saving. Today a ₹5,000 ${ex.shop.name} order paid with a gift card costs ${inr(payOn(ex.rate, 5000))}, because the card costs less than its value. The saving is the same on any bank and any amount.`,
+          'Compare the two numbers in rupees, not percentages. Count only money off the price. Cashback that comes later is not a saving here.',
+          'If the bank offer is clearly bigger and has no conflict with your order, take it. If the gift card is bigger, or the shop allows both, buy the card.',
+        ],
+        next: { text: 'Is it safe to buy discounted gift cards online?', href: '/guides/is-it-safe-to-buy-discounted-gift-cards/' },
+      },
+      {
+        h: 'If the gift card covers only part of the bill',
+        p: [
+          `${partPay.length} of the ${online.length} shops say in their card terms that you pay the rest of the bill by another method. Which method (card, UPI, net banking) varies, and some shops rule out cash on delivery for the rest.`,
+          'Whether a bank offer still applies to the card part of such a payment is decided by the bank’s own terms for that offer, and Dealo has not checked bank terms. Read the offer’s conditions at checkout, or ask the bank, before you count on it.',
+        ],
+      },
+      {
+        h: 'Where the gift card is the smaller saving',
+        p: [`Where the card adds very little today: ${names(low.slice(0, 6))}. For those, a bank offer on the shop’s own payment page is often worth more. Each shop page on Dealo shows today’s gift card price next to the shop’s own terms.`],
+        next: { text: 'How long each shop’s gift card lasts', href: '/guides/do-gift-cards-expire-in-india/' },
+      },
+    ],
+    note: `Disclosure: Dealo sells gift cards itself, issued through Hubble, an official gift card issuer. This page reports each shop’s own card terms, read ${checked}. It does not state any bank’s offer. Rates change, so check the shop’s page before you pay.`,
+    faqs: [
+      {
+        q: 'Can I use a gift card and a bank card offer together?',
+        a: `Only when the shop allows it and some of the bill is paid with the bank card. Of ${online.length} online shops, ${withOffers.length} say their gift card works with other offers and ${noOffers.length} say it does not.`,
+      },
+      {
+        q: 'Does a bank offer still work if I pay part of the bill with a gift card?',
+        a: 'That is set by the bank’s own terms for the offer, so read them at checkout. The shop’s card terms only say that the rest is paid by another method.',
+      },
+      {
+        q: 'Is a gift card or a bank card offer cheaper?',
+        a: `Compare in rupees for your order. Today a ₹5,000 ${ex.shop.name} order paid with a gift card costs ${inr(payOn(ex.rate, 5000))} (read ${checked}). A bank offer is often bigger but has a minimum order and a maximum saving.`,
+      },
+      {
+        q: 'Do I get cashback on a gift card payment?',
+        a: 'That depends on the card or app you buy with. Dealo does not count cashback as a saving, because it arrives later and can be taken back.',
+      },
+    ],
+  };
+}
+
 function changesGuide(shopPages) {
   const c = rateChanges(shopPages);
   const year = String(c.lastDay).slice(0, 4);
@@ -873,6 +963,7 @@ export function buildGuides(shopPages) {
     },
     republicDayGuide(shopPages),
     expiryGuide(shopPages),
+    bankOfferGuide(shopPages),
     changesGuide(shopPages),
   ];
 }
