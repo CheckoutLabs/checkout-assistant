@@ -179,6 +179,16 @@ export default function GuidePage() {
 
   return (
     <InfoPageShell title={guide.heading} subtitle={guide.intro}>
+      {guide.answer && (
+        <Box border="1px solid" borderColor="brass" bg="brassSoft" borderRadius="12px" p="12px 14px" mb="14px">
+          <Text m={0} fontSize="15px" lineHeight={1.55}>
+            <Text as="span" fontWeight={800}>
+              Short answer:{' '}
+            </Text>
+            {guide.answer}
+          </Text>
+        </Box>
+      )}
       {guide.sections.map((sec) => (
         <Box key={sec.h}>
           <H2>{sec.h}</H2>

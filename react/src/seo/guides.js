@@ -328,9 +328,10 @@ function bankOfferGuide(shopPages) {
     description: `Of ${online.length} online shops, ${withOffers.length} say their gift card works with other offers and ${noOffers.length} say it does not. How to pick the cheaper way to pay, from the shops’ own terms, read ${checked}.`,
     heading: 'Can you use a gift card with a bank card offer?',
     intro: 'It depends on the shop, and the shop’s own card terms say which. Here is what they say, and how to work out which way costs you less.',
+    answer: `Usually no. A bank card offer needs the payment to be made with that bank card, and a gift card payment charges no card. Two exceptions: the shop’s own offers (${withOffers.length} of ${online.length} shops say their gift card works with other offers), and a bill where the gift card covers only part and the rest goes on a card.`,
     sections: [
       {
-        h: 'The short answer',
+        h: 'What the shops’ own terms say',
         p: [
           `Dealo read the card terms for ${online.length} shops whose gift card works online. ${withOffers.length} say the card can be used together with other offers, ${noOffers.length} say no other offer can be clubbed with it, and ${unsaid} do not say.`,
           'A bank card offer is a different thing from a shop offer. It is the bank’s offer, on a bank card payment. When a gift card pays the whole bill, no bank card is charged, so a bank card offer has nothing to attach to. The bank offer only has a chance when part of the bill is paid with the card.',
