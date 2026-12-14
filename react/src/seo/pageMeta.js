@@ -262,8 +262,18 @@ function subscriptionMeta(shop) {
  * "In person", not "in stores": the same line must be true of a hotel, a
  * spa and a shop.
  */
+// Search Console 90 days to 11 Dec 2026: these shops show on Google at position
+// 10 to 13 for words like "<shop> voucher", "<shop> offer", "<shop> gift voucher"
+// and get almost no clicks. Their opening answer now says in plain words that
+// the card is the voucher and how the code arrives. Only shops Dealo sells.
+// Judge about 28 Dec 2026 against their position and shows before this change.
+const VOUCHER_WORDS = new Set(['myntra', 'nykaa', 'flipkart', 'croma', 'amazon-pay', 'ajio', 'tata-cliq', 'goibibo', 'decathlon', 'firstcry']);
+
 export function quickAnswer(shop) {
   const rate = shownPct(shop);
+  const voucher = VOUCHER_WORDS.has(shop.slug) && shop.hubble && shop.online
+    ? `This is the ${shop.name} voucher: pay from your bank app and the ${shop.name} voucher code comes in seconds.`
+    : '';
   const where =
     shop.online && shop.offline
       ? `Use it online or in person at ${shop.name}.`
@@ -277,7 +287,7 @@ export function quickAnswer(shop) {
       ? 'It cannot be combined with other offers.'
       : '';
   const one = shop.stack === 'One voucher per order' ? 'One card per order, so buy one card for the full amount.' : '';
-  return [`${bestLine(shop)}${rate ? `: a ₹1,000 gift card costs ${rupees(1000 * (1 - rate / 100))}` : ''}.`, where, club, one]
+  return [`${bestLine(shop)}${rate ? `: a ₹1,000 gift card costs ${rupees(1000 * (1 - rate / 100))}` : ''}.`, voucher, where, club, one]
     .filter(Boolean)
     .join(' ');
 }
