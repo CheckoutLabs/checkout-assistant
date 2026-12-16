@@ -84,6 +84,90 @@
     "voucher": true
    }
   ],
-  "after": "Annual plan prices for new subscribers, from JioStar’s own announcement of 19 Jan 2026 (prices from 28 Jan 2026), read 11 Dec 2026. Monthly and quarterly plans also exist, from ₹79 a month. Existing subscribers keep their current plans, and a Dealo voucher cannot be used on top of an existing subscription. Check the plan price on JioHotstar before you buy: it can change."
+  "after": "Annual plan prices for new subscribers, from JioStar’s own announcement of 19 Jan 2026 (prices from 28 Jan 2026), re-read 16 Dec 2026. JioHotstar’s current plan page showed no prices when Dealo read it on 16 Dec 2026, so check the price in the JioHotstar app before you buy: it can change. Monthly plans start at ₹79 and quarterly plans at ₹149. Existing subscribers keep their current plans, and a Dealo voucher cannot be used on top of an existing subscription.",
+  "verified": "2026-12-16",
+  "routes": {
+   "heading": "Every way to pay for JioHotstar, cheapest first",
+   "answer": "Checked {date}. A year of JioHotstar Mobile ({face} plan) costs {pay} with a Dealo voucher today ({rate} off), so you save {save}. Anyone can use it, with no special card or phone plan. If you were going to recharge your Jio number with ₹349 or more anyway, Jio’s offer page says JioHotstar Mobile comes with that recharge. Airtel plans and bank card offers depend on your plan or card, so Dealo shows no price for them.",
+   "order": "Phone plans come first only if you were going to recharge anyway. For everyone else, the voucher is the lowest price Dealo could check today.",
+   "table": {
+    "cols": [
+     "Way to pay",
+     "What it costs",
+     "The catch"
+    ],
+    "rows": [
+     {
+      "name": "Jio recharge of ₹349 or more",
+      "cost": "Nothing extra on top of a recharge you would make anyway. JioHotstar Mobile comes with it, per Jio’s offer page read 16 Dec 2026.",
+      "catch": "A limited period offer from 1 Oct 2026, for Jio Prime members on eligible recharges. Log in to JioHotstar with the same Jio number. The page does not say how long the subscription lasts."
+     },
+     {
+      "name": "Airtel recharge",
+      "cost": "Dealo could not confirm today’s plan list or prices on Airtel’s own pages, so none is given.",
+      "catch": "Airtel has sold prepaid plans that include JioHotstar. Look in the Airtel Thanks app or on airtel.in for what your plan includes today."
+     },
+     {
+      "name": "Dealo voucher",
+      "kind": "dealo",
+      "cost": "{allplans} (voucher for each plan, {rate} off, checked {date}).",
+      "catch": "One voucher per order, one use only, and not valid on top of an existing subscription or offer. Use it within 3 months, as the card’s own terms say. Online only."
+     },
+     {
+      "name": "JioHotstar’s own plans",
+      "cost": "Mobile ₹499, Super ₹1,099, Premium ₹2,199 a year for new subscribers. Monthly plans start at ₹79 and quarterly at ₹149.",
+      "catch": "From JioStar’s own announcement of 19 Jan 2026, re-read 16 Dec 2026. The current plan page shows no prices to Dealo’s reader, so confirm in the app."
+     },
+     {
+      "name": "Bank card offer",
+      "cost": "Depends on your card. Dealo did not verify any card offer for JioHotstar today, so no price is given.",
+      "catch": "It helps only if the offer’s own terms list JioHotstar as covered. Cashback is not a saving, so Dealo does not count it.",
+      "link": {
+       "href": "/guides/use-gift-card-with-bank-card-offer/",
+       "text": "How card offers and gift cards fit together"
+      }
+     }
+    ]
+   },
+   "sections": [
+    {
+     "heading": "Which Jio and Airtel recharges include JioHotstar?",
+     "rows": [
+      {
+       "name": "Jio",
+       "text": "Jio’s own offer page, read 16 Dec 2026, says a recharge of ₹349 or above gets JioHotstar Mobile, and the ₹399 plan with 2.5GB a day or more gets JioHotstar Mobile plus Hollywood. The offer starts on 1 Oct 2026 and is a limited period offer. You must be on an eligible plan, and log in to JioHotstar with the same Jio number. If you are on a monthly or 2 month plan, recharge within 48 hours of the plan ending."
+      },
+      {
+       "name": "Airtel",
+       "text": "Airtel has sold prepaid plans that include JioHotstar. Airtel’s pages Dealo could read on 16 Dec 2026 were out of date or disagreed with themselves, so no plan or price is given here. Check your plan in the Airtel Thanks app."
+      },
+      {
+       "name": "Switching plans just for JioHotstar",
+       "text": "Only if you were going to recharge at that price anyway. Changing to a bigger plan just for JioHotstar can cost more than a voucher."
+      }
+     ]
+    },
+    {
+     "heading": "Why coupon codes fail",
+     "rows": [
+      {
+       "name": "There is no JioHotstar coupon code to find",
+       "text": "The discounts Dealo could verify are phone plan bundles, vouchers and some bank card offers. A code from a coupon site can fail because it has expired, belongs to another plan, or needs a particular card or phone number. Each offer’s own terms decide."
+      },
+      {
+       "name": "A voucher is not a coupon",
+       "text": "A voucher code is bought, not found. JioHotstar’s redeem page takes it as a one-time promo code, and the voucher’s terms say it cannot be used or clubbed with an existing subscription or offer."
+      }
+     ]
+    }
+   ],
+   "faq": {
+    "q": "Which Jio and Airtel recharges include JioHotstar?",
+    "rows": [
+     "Jio",
+     "Airtel"
+    ]
+   }
+  }
  }
 }

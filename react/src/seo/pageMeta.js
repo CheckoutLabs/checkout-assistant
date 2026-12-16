@@ -531,15 +531,31 @@ const OTHER_ROUTES = {
  */
 export function shopRoutes(shop) {
   const extras = SHOP_EXTRAS[shop.slug];
-  if (!extras?.routes || !shop.hubble) return null;
+  const R = extras?.routes;
+  if (!R || !shop.hubble) return null;
   const plan = extras.plans.find((p) => p.voucher);
-  const mine = planPrices(shop).find((p) => p.face === plan?.price);
+  const prices = planPrices(shop);
+  const mine = prices.find((p) => p.face === plan?.price);
   if (!mine) return null;
   const pay = rupees(mine.pay);
   const save = rupees(mine.face - mine.pay);
   const rate = pct(shop.hubble.pct);
-  const answer = `The ${rupees(mine.face)} annual ${shop.name} plan costs ${pay} with a Dealo voucher today (${rate} off, checked ${shortDate(shop.checked)}), so you save ${save}. Anyone can use it, with no special card or phone plan. Bank card offers, phone plans that include ${shop.name} and Amazon’s Youth offer depend on your card, plan or age, so Dealo shows no price for them.`;
-  const rows = extras.routes.rows.map((r) =>
+  // JioHotstar, 16 Dec 2026: routes that carry their own wording fill these
+  // tokens from today's live rate, so no price is typed by hand.
+  const tokens = {
+    face: rupees(mine.face),
+    pay,
+    save,
+    rate,
+    date: shortDate(shop.checked),
+    allplans: prices.map((x) => `${rupees(x.pay)} for the ${rupees(x.face)} plan`).join(', '),
+  };
+  const fill = (t) => t.replace(/\{(\w+)\}/g, (_, k) => tokens[k] ?? '');
+  const answer =
+    R.answer
+      ? fill(R.answer)
+      : `The ${rupees(mine.face)} annual ${shop.name} plan costs ${pay} with a Dealo voucher today (${rate} off, checked ${shortDate(shop.checked)}), so you save ${save}. Anyone can use it, with no special card or phone plan. Bank card offers, phone plans that include ${shop.name} and Amazon’s Youth offer depend on your card, plan or age, so Dealo shows no price for them.`;
+  const rows = (R.rows || []).map((r) =>
     r.kind === 'dealo'
       ? {
           name: r.name,
@@ -547,7 +563,13 @@ export function shopRoutes(shop) {
         }
       : r,
   );
-  return { heading: extras.routes.heading, answer, rows };
+  const table = R.table
+    ? {
+        cols: R.table.cols,
+        rows: R.table.rows.map((r) => ({ ...r, cost: fill(r.cost), catch: fill(r.catch) })),
+      }
+    : null;
+  return { heading: R.heading, answer, rows, order: R.order || '', table, sections: R.sections || [], faq: R.faq || null };
 }
 
 function otherRoutesFaq(shop) {
@@ -559,10 +581,15 @@ function otherRoutesFaq(shop) {
     ...(r
       ? [
           { q: `What is the cheapest way to get ${shop.name} in India?`, a: r.answer },
-          {
-            q: `Is there a Youth offer or a phone plan with ${shop.name}?`,
-            a: `${r.rows[2].text} ${r.rows[3].text}`,
-          },
+          r.faq
+            ? {
+                q: r.faq.q,
+                a: r.sections.flatMap((s) => s.rows).filter((x) => r.faq.rows.includes(x.name)).map((x) => x.text).join(' '),
+              }
+            : {
+                q: `Is there a Youth offer or a phone plan with ${shop.name}?`,
+                a: `${r.rows[2].text} ${r.rows[3].text}`,
+              },
         ]
       : []),
     {

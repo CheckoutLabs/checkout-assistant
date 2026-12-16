@@ -622,6 +622,34 @@ export function buildGuides(shopPages) {
           ],
         },
         {
+          h: 'If something goes wrong: report it',
+          p: ['Checked 16 Dec 2026. Do these in order, and do them fast: a code can be spent within minutes.'],
+          ol: [
+            'If you paid a scammer, call 1930, the national cyber crime helpline. The national cybercrime portal says any victim of financial cyber fraud can dial 1930.',
+            'File the complaint online at cybercrime.gov.in. Keep screenshots of the chat, the seller’s number or ID, and your payment receipt.',
+            'Tell your bank or UPI app straight away and ask how to dispute the payment.',
+            'Write to the gift card seller at once and ask for the transaction details. Delhi Police’s cyber cell says a victim should complain to the gift card company immediately, and that a complaint can also go to the nearest police station.',
+            'For a problem with a seller that is not a scam, such as a refused code, you can also complain to the National Consumer Helpline on 1915.',
+          ],
+          sources: [
+            { label: 'National Cyber Crime Reporting Portal (Ministry of Home Affairs)', href: 'https://cybercrime.gov.in/' },
+            { label: 'Delhi Police Cyber Crime Cell: gift card fraud', href: 'https://cyber.delhipolice.gov.in/Amazongiftcardfraud.html' },
+            { label: 'National Consumer Helpline (Department of Consumer Affairs)', href: 'https://consumerhelpline.gov.in/public/' },
+          ],
+        },
+        {
+          h: 'What the RBI rules say',
+          p: [
+            'Checked 16 Dec 2026. The Reserve Bank of India’s Master Directions on Prepaid Payment Instruments say a closed system instrument, one that buys goods or services only from the entity that issued it, is not regulated or supervised by RBI (paragraph 2.1). That is why a shop’s own gift card is governed by the shop’s terms.',
+            'The same directions have a separate rule for gift instruments issued under RBI’s rules (paragraph 10.1): each is capped at ₹10,000, cannot be reloaded, and allows no cash-out or fund transfer. RBI’s own FAQ on prepaid instruments says the same, and says issuers must give customers a 24x7 way to report an unauthorised transaction.',
+            'RBI updates these directions. Read the current text on its page before you rely on a detail. This page is not legal advice.',
+          ],
+          sources: [
+            { label: 'RBI: Master Directions on Prepaid Payment Instruments', href: 'https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=12156' },
+            { label: 'RBI: FAQ on Prepaid Payment Instruments', href: 'https://www.rbi.org.in/commonman/english/scripts/FAQs.aspx?Id=2812' },
+          ],
+        },
+        {
           h: 'Five rules to stay safe',
           ol: [
             'Buy only from official gift card sellers or issuers, never from a person.',
@@ -645,6 +673,10 @@ export function buildGuides(shopPages) {
         {
           q: 'Who sells the gift card when I buy on Dealo?',
           a: 'Hubble, an official gift card issuer, for the cards Dealo sells. You pay from your bank app and the code arrives in seconds. For some shops Dealo shows Gyftr, Maximize or BuyHatke prices, and then you pay that seller.',
+        },
+        {
+          q: 'What should I do if I was scammed buying a gift card?',
+          a: 'Call 1930, the national cyber crime helpline, as soon as you can, then file a complaint at cybercrime.gov.in. Tell your bank or UPI app, and write to the gift card seller for the transaction details. Checked 16 Dec 2026.',
         },
         {
           q: 'Does Dealo handle my money?',
