@@ -23,6 +23,7 @@ import { mkdir, readFile, writeFile } from 'node:fs/promises';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 
+import SHOP_EXTRAS from '../src/data/shopExtras.json' with { type: 'json' };
 import { BRAND_DEALS } from '../src/data/brandDeals.js';
 import {
   DEFAULT_DESCRIPTION,
@@ -40,6 +41,7 @@ import {
   pct,
   planPrices,
   shopFaqs,
+  shopRoutes,
   shopJsonLd,
   shopNoun,
   shopPageMeta,
@@ -127,12 +129,31 @@ function subscriptionBody(shop, meta, table) {
   const plans = planPrices(shop);
   const steps = shop.hubble?.steps?.length ? shop.hubble.steps : shop.steps;
   const terms = shop.hubble?.terms || [];
+  const extras = SHOP_EXTRAS[shop.slug];
+  const routes = shopRoutes(shop);
   return [
     head(meta),
+    routes ? `<p><strong>Short answer:</strong> ${esc(routes.answer)}</p>` : '',
     p(`Checked ${shortDate(shop.checked)}.`),
     `<h2>${shop.hubble ? 'Today’s rate' : 'Today’s rate, every seller'}</h2>`,
     table,
     plans.length ? '<h2>What each plan costs today</h2>' + list(plans.map((x) => `${inr(x.face)} plan: you pay ${inr(x.pay)}`)) : '',
+    // Same plan box BrandPage.jsx draws from data/shopExtras.json: Amazon's own plan
+    // prices, with what Dealo's voucher costs on the matching plan.
+    extras
+      ? `<h2>${esc(extras.heading)}</h2>` +
+        list(
+          extras.plans.map((x) => {
+            const mine = shop.hubble && x.voucher ? plans.find((q) => q.face === x.price) : null;
+            return `${esc(x.name)}: ${inr(x.price)} ${esc(x.unit || 'a year')}. ${esc(x.note)}${mine ? ` On Dealo you pay ${inr(mine.pay)}, save ${inr(mine.face - mine.pay)}.` : ''}`;
+          }),
+        ) +
+        p(extras.after)
+      : '',
+    routes
+      ? `<h2>${esc(routes.heading)}</h2>` +
+        list(routes.rows.map((r) => `<strong>${esc(r.name)}.</strong> ${esc(r.text)}${r.link ? ` ${link(r.link.href, r.link.text)}` : ''}`))
+      : '',
     p(shop.hubble ? `Issued through Hubble, an official gift voucher issuer. You redeem the code on ${esc(shop.name)} itself.` : SELLERS_EXPLAINED),
     terms.length ? `<h2>Good to know, in ${esc(shop.name)}’s words</h2>` + list(terms.map(esc)) : '',
     '<h2>How to redeem</h2>',

@@ -15,6 +15,7 @@
  */
 
 import { SHOP_QUESTIONS } from '../data/shopQuestions.js';
+import SHOP_EXTRAS from '../data/shopExtras.json' with { type: 'json' };
 
 export const SITE_URL = 'https://getdealo.in';
 export const SITE_NAME = 'Dealo';
@@ -520,11 +521,50 @@ const OTHER_ROUTES = {
   flipkart: ['bank card offers and sale coupons', 'a bank card offer or sale coupon'],
 };
 
+/**
+ * Amazon Prime, 16 Dec 2026: the plain comparison of ways to pay less for a
+ * membership (voucher, card offer, phone plan, Youth offer), built from the
+ * live Dealo rate plus text in data/shopExtras.json. Only the Dealo row and
+ * the short answer carry numbers, and both are computed from today's rate, so
+ * they cannot go stale. The other rows carry no price on purpose: none was
+ * checkable on the day. Returns null when the shop has no routes block.
+ */
+export function shopRoutes(shop) {
+  const extras = SHOP_EXTRAS[shop.slug];
+  if (!extras?.routes || !shop.hubble) return null;
+  const plan = extras.plans.find((p) => p.voucher);
+  const mine = planPrices(shop).find((p) => p.face === plan?.price);
+  if (!mine) return null;
+  const pay = rupees(mine.pay);
+  const save = rupees(mine.face - mine.pay);
+  const rate = pct(shop.hubble.pct);
+  const answer = `The ${rupees(mine.face)} annual ${shop.name} plan costs ${pay} with a Dealo voucher today (${rate} off, checked ${shortDate(shop.checked)}), so you save ${save}. Anyone can use it, with no special card or phone plan. Bank card offers, phone plans that include ${shop.name} and Amazon’s Youth offer depend on your card, plan or age, so Dealo shows no price for them.`;
+  const rows = extras.routes.rows.map((r) =>
+    r.kind === 'dealo'
+      ? {
+          name: r.name,
+          text: `The ${rupees(mine.face)} voucher costs ${pay} today (${rate} off), so you save ${save}. Pay from your bank app, the code comes in seconds, and you add it at amazon.in/vouchers. The card’s own terms: one voucher per order, no refund once bought, and you cannot add the annual card while an older Prime voucher balance is unused.`,
+        }
+      : r,
+  );
+  return { heading: extras.routes.heading, answer, rows };
+}
+
 function otherRoutesFaq(shop) {
   const entry = OTHER_ROUTES[shop.slug];
   if (!entry) return [];
   const [routes, versus] = entry;
+  const r = shopRoutes(shop);
   return [
+    ...(r
+      ? [
+          { q: `What is the cheapest way to get ${shop.name} in India?`, a: r.answer },
+          {
+            q: `Is there a Youth offer or a phone plan with ${shop.name}?`,
+            a: `${r.rows[2].text} ${r.rows[3].text}`,
+          },
+        ]
+      : []),
     {
       q: `Is the ${shop.name} voucher better than ${versus}?`,
       a: `Other ways to pay less include ${routes}. Those depend on the card, plan or account you have, and their terms decide whether this purchase qualifies. A Dealo voucher works for anyone, with no special card or plan. Paste a link or type the shop on Dealo and it shows the cheapest way to pay at ${shop.name}, including bank card offers where it has them. Cashback is never counted as a saving.`,

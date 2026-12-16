@@ -455,6 +455,13 @@ def partner_row(source: str, label: str, brand: dict, slug: str) -> dict | None:
     }
 
 
+# How many of a card's own terms a page keeps (6 unless listed). Myntra's card
+# has 10, and the 4 cut at 6 included the sellers it is not valid with
+# (Titan, Bluestone, Aditya Birla Fashion), found 16 Dec 2026. Other cards
+# with more than 6 terms were not checked: raise a shop here after reading it.
+TERMS_CAP = {"myntra": 12}
+
+
 def hubble_rate(name: str) -> dict | None:
     """Dealo's own rate from the live backend; None when Hubble doesn't sell it
     or the server can't be reached."""
@@ -479,7 +486,7 @@ def hubble_rate(name: str) -> dict | None:
         "typed": bool(b.get("typed")),
         # The service's own redeem steps and terms, word for word.
         "steps": [x for x in (b.get("card") or {}).get("steps") or [] if isinstance(x, str)][:6],
-        "terms": [x for x in (b.get("card") or {}).get("terms") or [] if isinstance(x, str)][:6],
+        "terms": [x for x in (b.get("card") or {}).get("terms") or [] if isinstance(x, str)][:TERMS_CAP.get((b.get("brand_name") or name).lower(), 6)],
     }
 
 

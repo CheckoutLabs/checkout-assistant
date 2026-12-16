@@ -70,7 +70,7 @@ export const SHOP_QUESTIONS = {
       },
       {
         "q": "What can't I buy with a Myntra gift card?",
-        "a": "Gold and silver coins, fine jewellery, and other gift cards."
+        "a": "Gold and silver coins, fine jewellery, and other gift cards. Myntra’s terms also say it does not apply to items from three sellers: Titan Company, Bluestone, and Aditya Birla Fashion & Retail."
       },
       {
         "q": "How many Myntra gift cards can I use in one order?",
