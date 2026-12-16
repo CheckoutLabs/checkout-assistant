@@ -28,6 +28,7 @@ import {
   shortDate,
   showsComparison,
   shopFaqs,
+  shopRoutes,
   shopJsonLd,
   shopPageMeta,
   whereToRedeemShop,
@@ -244,6 +245,7 @@ export default function BrandPage() {
   const sub = isSubscription(shop);
   const plans = planPrices(shop, hubble?.pct);
   const extras = SHOP_EXTRAS[shop.slug];
+  const routes = sub ? shopRoutes(shop) : null;
   const subSteps = hubble?.steps?.length ? hubble.steps : shop.steps;
   const subTerms = hubble?.terms || [];
   // This shop's own rate history and the card's own terms: the parts of the
@@ -272,6 +274,17 @@ export default function BrandPage() {
           <Badge>Checked {shortDate(shop.checked)}</Badge>
         </Flex>
       </Flex>
+
+      {routes && (
+        <Box border="1px solid" borderColor="brass" bg="brassSoft" borderRadius="12px" p="12px 14px" mb="18px">
+          <Text m={0} fontSize="15px" lineHeight={1.55}>
+            <Text as="span" fontWeight={800}>
+              Short answer:{' '}
+            </Text>
+            {routes.answer}
+          </Text>
+        </Box>
+      )}
 
       <H2>{compare ? 'Every seller Dealo checks' : hubble ? 'Today’s rate' : 'Today’s rate, every seller'}</H2>
       <Flex direction="column" gap="8px" mb="10px">
@@ -306,7 +319,7 @@ export default function BrandPage() {
                       {x.name}
                     </Text>
                     <Text m={0} fontSize="13.5px" fontWeight={800} fontFamily="mono">
-                      {inr(x.price)} a year
+                      {inr(x.price)} {x.unit || 'a year'}
                     </Text>
                   </Flex>
                   <Text m="2px 0 0" fontSize="12.5px" color="text2" lineHeight={1.45}>
@@ -324,6 +337,28 @@ export default function BrandPage() {
           <Text fontSize="12px" color="text2" lineHeight={1.5} mb="22px">
             {extras.after}
           </Text>
+        </>
+      )}
+      {routes && (
+        <>
+          <H2>{routes.heading}</H2>
+          <Box px="14px" borderRadius="14px" bg="surface2" border="1px solid" borderColor="border" mb="22px">
+            {routes.rows.map((r) => (
+              <Box key={r.name} py="10px" borderBottom="1px dashed" borderColor="border" _last={{ borderBottom: 'none' }}>
+                <Text m={0} fontSize="13.5px" fontWeight={800}>
+                  {r.name}
+                </Text>
+                <Text m="2px 0 0" fontSize="13px" color="text2" lineHeight={1.5}>
+                  {r.text}
+                </Text>
+                {r.link && (
+                  <Text as={RouterLink} to={r.link.href} display="inline-block" mt="4px" fontSize="13px" fontWeight={700} color="brand">
+                    {r.link.text}
+                  </Text>
+                )}
+              </Box>
+            ))}
+          </Box>
         </>
       )}
       {!sub && topPct > 0 && examples.length < 2 && (

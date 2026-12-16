@@ -1,7 +1,7 @@
 {
  "amazon-prime": {
-  "verified": "2026-12-11",
-  "heading": "Amazon’s Prime plans and what you pay",
+  "verified": "2026-12-16",
+  "heading": "How much does Amazon Prime cost in India today?",
   "plans": [
    {
     "name": "Prime Shopping Edition",
@@ -18,9 +18,40 @@
     "price": 1499,
     "note": "A year of full Prime. Ad-free Prime Video is an add-on on Amazon.",
     "voucher": true
+   },
+   {
+    "name": "Prime, month to month",
+    "price": 299,
+    "unit": "a month",
+    "note": "Full Prime paid monthly. Twelve months at this price is ₹3,588, so the annual plan costs less if you will keep Prime all year."
    }
   ],
-  "after": "Plan names and prices are from Amazon India’s own pages, read 11 Dec 2026. Dealo’s Amazon Prime vouchers come in ₹599 and ₹1,499 only, so the ₹1,499 voucher matches the annual Prime plan exactly. Check the plan price on Amazon before you buy: it can change."
+  "after": "Plan names and prices are from Amazon India’s own plan page, read 16 Dec 2026. Dealo’s Amazon Prime vouchers come in ₹599 and ₹1,499 only, and the ₹1,499 voucher is the 12 month Prime membership. Check the plan price on Amazon before you buy: it can change.",
+  "routes": {
+   "heading": "Voucher, card offer, phone plan or Youth offer: which is cheapest?",
+   "rows": [
+    {
+     "name": "Dealo voucher",
+     "kind": "dealo"
+    },
+    {
+     "name": "Bank card offer",
+     "text": "This helps only if the offer’s own terms list the Prime membership as covered. Amazon’s plan page, read 16 Dec 2026, shows no card offer on the plan prices. Amazon’s page does list 5% cashback on its own credit card for shopping; that is cashback, so Dealo does not count it as a saving.",
+     "link": {
+      "href": "/guides/use-gift-card-with-bank-card-offer/",
+      "text": "How card offers and gift cards fit together"
+     }
+    },
+    {
+     "name": "Phone or broadband plan",
+     "text": "Amazon’s own plan page says some memberships come through a telecom partner, and Airtel, Jio and Vi have each sold plans with Prime or Prime Lite included. Dealo did not check any plan’s price today, so none is given here. It helps only if you were going to buy that plan anyway, and you change or cancel it through the operator, not Amazon."
+    },
+    {
+     "name": "Youth offer (ages 18 to 24)",
+     "text": "Amazon India has run a Youth offer for ages 18 to 24 before. It is not on Amazon’s plan page read 16 Dec 2026 and Dealo could not confirm today’s terms, so no price is given. Reports describe it as money back to Amazon Pay, which is cashback, and Dealo never counts cashback as a saving. Look for it in the Amazon app."
+    }
+   ]
+  }
  },
  "flipkart": {
   "amounts": [

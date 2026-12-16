@@ -27,7 +27,11 @@
         "All brand funded offers can be clubbed during purchase",
         "This Gift Card cannot be used to purchase other gift cards",
         "In cases where the order is cancelled, the Gift Card amount shall be refunded to the source Gift Card. The Gift Card amount shall not be refunded to the user's cashback account",
-        "If the order value exceeds the Gift Card amount, the balance must be paid by Credit Card/Debit Card/Internet Banking/. The Cash on Delivery payment option cannot be used to pay the balance amount"
+        "If the order value exceeds the Gift Card amount, the balance must be paid by Credit Card/Debit Card/Internet Banking/. The Cash on Delivery payment option cannot be used to pay the balance amount",
+        "Gift Cards are not applicable on the following sellers: Titan Company Limited, Bluestone Jewellery & Lifestyle Pvt. Ltd., Aditya Birla Fashion & Retail Pvt. Ltd",
+        "Gift Cards are not applicable on the purchase of items from restricted categories including Gold & Silver, Gold & Silver coins, and Fine Jewellery",
+        "Gift cards are multi-use. So you can use a gift card multiple times as long as it carries a balance.",
+        "Gift cards, once purchased, cannot be cancelled or refunded"
       ]
     },
     "sellers": [
