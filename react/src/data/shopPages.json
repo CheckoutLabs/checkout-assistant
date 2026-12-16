@@ -960,7 +960,12 @@
         "This Gift Voucher is not valid on purchase of Gold/Silver Coins and fine jewellery",
         "Multiple vouchers cannot be used in one transaction",
         "This is a one-time use card and any unused balance will lapse",
-        "Gift cards, once purchased, cannot be cancelled or refunded"
+        "Gift cards, once purchased, cannot be cancelled or refunded",
+        "This Card is NOT valid on purchase of Gold/Silver coins, Mobiles ,Oil ,Ghee, Sugar, Baby Food, Milk and Milk Products, Alcohol & Tobacco",
+        "Gift Voucher cannot be exchanged for cash. This Gift Voucher can be redeemed only once.",
+        "This Gift Voucher cannot be redeemed in parts and needs to be redeemed for full value.",
+        "This Gift Voucher is redeemable for a single order only. Also, multiple Gift Vouchers cannot be redeemed in a single order.",
+        "No extension of the Validity period nor refund of the value of Gift Voucher in case of failure to use the Gift Voucher on or before the validity period."
       ]
     },
     "sellers": [
@@ -1316,7 +1321,8 @@
         "Upto 5 virtual cards can be clubbed in a single order",
         "Should your purchase value exceed the value of the Electronic Gift Vouchers, the differential amount of such purchase should be paid using the other modes of payment available on the website",
         "In case of Returns/cancellations of the redemption done via EGV, the refund of the same will be done to the effect of the value of the contribution of the EGV to the sale",
-        "Gift cards are multi-use. So you can use a gift card multiple times as long as it carries a balance. We would, however, recommend generating gift cards for the amount equivalent to your purchase"
+        "Gift cards are multi-use. So you can use a gift card multiple times as long as it carries a balance. We would, however, recommend generating gift cards for the amount equivalent to your purchase",
+        "Gift cards, once purchased, cannot be cancelled or refunded"
       ]
     },
     "sellers": [
@@ -2013,7 +2019,8 @@
         "Cannot be redeemed at the Box Office, cinema halls or venues",
         "All brand-funded offers can be clubbed during the purchase",
         "If the balance on the gift card is lower than the transaction value, the balance can be paid using other payment methods",
-        "Gift card balance cannot be used to purchase another gift card"
+        "Gift card balance cannot be used to purchase another gift card",
+        "Gift cards, once purchased, cannot be cancelled or refunded"
       ]
     },
     "sellers": [
@@ -2376,7 +2383,8 @@
         "The Gift card redemptions are limited to Rs 25,000 per user, per calendar month.",
         "The Gift card can be clubbed with the existing offers.",
         "The Gift card can be redeemed only towards the purchase of eligible products on the Blinkit Platform. It cannot be used to buy other Gift Cards or Vouchers.",
-        "Multiple Gift cards can be used against one bill."
+        "Multiple Gift cards can be used against one bill.",
+        "No refunds and no returns on gift cards, E-Gift cards and E-Gift vouchers."
       ]
     },
     "sellers": [
@@ -3130,7 +3138,11 @@
         "Partial activation is not allowed. This Gift card can be activated only once and cannot be reloaded or revalidated.",
         "Gift card/e-Pay can be clubbed with existing offers. However, it cannot be redeemed on specific block-out dates as updated by Jubilant FoodWorks Ltd./Domino’s on its website.",
         "The GV can be converted into e-Pay at the holder's convenience.",
-        "The GV/e-Pay balance cannot be transferred to another e-Pay account, exchanged for cash, or converted into any other currency."
+        "The GV/e-Pay balance cannot be transferred to another e-Pay account, exchanged for cash, or converted into any other currency.",
+        "The e-Pay balance must be linked to the registered mobile number.",
+        "After conversion into e-Pay, partial redemption is allowed. The remaining balance will stay in the e-Pay account for future transactions within the validity period.",
+        "Jubilant FoodWorks Ltd./Domino’s reserves the right to modify the terms and conditions at any time without prior notice or liability.",
+        "No returns and no refunds on Gift cards, E-Gift cards and E-Gift vouchers."
       ]
     },
     "sellers": [
@@ -4881,7 +4893,8 @@
         "Multiple GVs can be combined and added to the e-Pay balance.",
         "The GV can be converted into e-Pay, and then it can be used partially at the holder's convenience.",
         "The Netmeds e-Pay balance must be linked to the registered mobile number.",
-        "GV/e-Pay is applicable only on the medicine category. Toiletries, Cosmetics, FMCG products, or products of a similar kind cannot be purchased using GV/e-Pay."
+        "GV/e-Pay is applicable only on the medicine category. Toiletries, Cosmetics, FMCG products, or products of a similar kind cannot be purchased using GV/e-Pay.",
+        "No refunds and no returns on Gift cards, E-Gift cards and E-Gift vouchers."
       ]
     },
     "sellers": [
@@ -5068,7 +5081,9 @@
         "Gift cards, once purchased, cannot be cancelled or refunded",
         "Once issued, the GVs shall neither be returned, refunded or cancelled by the Merchant under any circumstances.",
         "In case of cancellation of the Product(s), the amount as paid by the End User will be transferred into e-Pay.",
-        "After conversion into e-Pay balance, the GV shall be valid for partial redemption. The balance would remain in the e-pay balance and can be used for multiple transactions within the Validity Period"
+        "After conversion into e-Pay balance, the GV shall be valid for partial redemption. The balance would remain in the e-pay balance and can be used for multiple transactions within the Validity Period",
+        "E-Pay balance must be linked to the registered mobile number",
+        "GVs can be used for purchasing any and all the products available on the Website."
       ]
     },
     "sellers": [
@@ -5333,7 +5348,9 @@
         "The GV/e-Pay can be used for all purchases of products and services at the Beyoung website.",
         "The GV can be converted into e-Pay as per the holder's convenience.",
         "The GV/e-Pay balance cannot be transferred to another e-Pay account, exchanged for cash, or converted into any other form of currency.",
-        "The e-Pay balance must be linked to the registered mobile number."
+        "The e-Pay balance must be linked to the registered mobile number.",
+        "After conversion into e-Pay balance, this GV is valid for partial redemption. The balance would remain in the e-Pay balance and can be used for multiple transactions within the validity period.",
+        "Gift cards, once purchased, cannot be cancelled or refunded."
       ]
     },
     "sellers": [
@@ -5704,7 +5721,9 @@
         "The Gift card can be used for all purchases of products and services at the Philips website.",
         "The Gift card can be converted into e-Pay as per the holder's convenience.",
         "The Gift card balance cannot be transferred to another e-Pay account, exchanged for cash, or converted into any other form of currency.",
-        "The e-Pay balance must be linked to the registered mobile number."
+        "The e-Pay balance must be linked to the registered mobile number.",
+        "After conversion into e-Pay balance, this Gift card is valid for partial redemption. The balance would remain in the e-Pay balance and can be used for multiple transactions within the validity period.",
+        "No returns and no refunds on Gift cards, E-Gift cards and E-Gift vouchers."
       ]
     },
     "sellers": [
@@ -7249,7 +7268,8 @@
         "Multiple Instant Gift Vouchers can be used against one bill at the outlet.",
         "Partial redemption is not allowed, and no refund or credit note would be issued against an unused or partially used Instant Gift Voucher at the outlet.",
         "Instant Gift Vouchers will be accepted across all outlets but Archies at its sole discretion may add or remove an outlet from the list without giving any prior notice.",
-        "This Instant Gift Voucher cannot be redeemed on specific block out dates."
+        "This Instant Gift Voucher cannot be redeemed on specific block out dates.",
+        "No returns and no refunds on gift cards, E-Gift cards and E-gift vouchers."
       ]
     },
     "sellers": [
@@ -12087,7 +12107,8 @@
         "E Gift Vouchers cannot be redeemed online on https://www.soch.com/in/",
         "E-Gift voucher details is to mandatorily be submitted at Soch store billing desk before the billing starts.",
         "Single E-Gift Voucher cannot be used in a Multiple billing.",
-        "Partial redemption is not allowed."
+        "Partial redemption is not allowed.",
+        "No refunds and no returns on Gift cards, E-Gift cards and E-Gift vouchers."
       ]
     },
     "sellers": [
@@ -12601,7 +12622,9 @@
         "Partial activation is not allowed. This Gift card can be activated only once & is not reloadable/cannot be revalidated.",
         "After conversion into an e-Pay balance, this gift card is valid for partial redemption. The balance would remain in the e-Pay balance and can be used for multiple transactions within the validity period.",
         "In case the value of the product/items exceeds the value of GV/e-Pay, the difference shall be paid by the customer.",
-        "The Wellbeing Nutrition Gift card/E Pay balance must be linked to the registered mobile number."
+        "The Wellbeing Nutrition Gift card/E Pay balance must be linked to the registered mobile number.",
+        "Wellbeing Nutrition/ Hubble reserves the right to edit/change the terms and conditions for the Gift card at any time without any notice or liability.",
+        "No returns and no refunds on Gift cards, E-Gift cards and E-Gift vouchers."
       ]
     },
     "sellers": [
@@ -12730,7 +12753,9 @@
         "Gift Card may be used only at the participating CGH Earth properties. To view the list, please click: https://www.cghearth.com/gift-card/",
         "Multiple transactions can be performed on the CGH Earth Experience Gift Cards until the value of the gift card is exhausted.",
         "CGH Earth Experience Gift Card balance may be redeemed for spending only towards room bookings on a prior reservation basis. CGH Earth Experiences Gift Cards cannot be used for settling the bills of Food & Beverages, Ayurveda or any other spends at the property.",
-        "A valid CGH Earth Experience Gift Card in its original form or e-mail must be presented at the time of check-in at the hotel."
+        "A valid CGH Earth Experience Gift Card in its original form or e-mail must be presented at the time of check-in at the hotel.",
+        "CGH Earth Experience Gift Cards shall not be valid for use at any other service establishment or for withdrawal of cash.",
+        "No returns and no refunds on Gift cards, E-Gift cards and E-Gift vouchers."
       ]
     },
     "sellers": [
@@ -17536,7 +17561,8 @@
         "If the purchase amount is more than your Gift card value, you may compliment that purchase in any form of payment accepted by naturals Salon outlets.",
         "Only valid E-Gift Cards at the sole discretion of Groom India – natural Salons shall be accepted for redemption.",
         "To locate your nearest Naturals Salon, log on to https://www.naturals.in/SALON_LOCATOR/index.html",
-        "Offers cannot be combined—you can’t use multiple discounts or vouchers together"
+        "Offers cannot be combined—you can’t use multiple discounts or vouchers together",
+        "No returns and no refunds on Gift cards, E-Gift cards and E-Gift vouchers."
       ]
     },
     "sellers": [],
@@ -21827,7 +21853,9 @@
         "Partial redemption of the gift card is not permitted.",
         "The gift card can be clubbed with any one of the existing offers.",
         "Multiple gift cards can be used in one bill/transaction.",
-        "The gift card can be used during the sale."
+        "The gift card can be used during the sale.",
+        "New balance reserves the right to change/edit the terms and conditions for the gift card at any point without any notice or liability.",
+        "No refunds and no returns on Gift cards, E-Gift cards, E-Gift vouchers."
       ]
     },
     "sellers": [],
@@ -22354,7 +22382,10 @@
         "Only the listed Tasva outlets, at its sole discretion, accept the Gift cards. Tasva may add or remove an outlet without giving any prior notice.",
         "This is a one-time use Gift card. The remaining balance in the Gift card will be forfeited once the card is redeemed. No Credit note/Refund for the unused amount of the Gift card will be given.",
         "In case the value of the merchandise exceeds the value of the Gift card, the difference must be paid by cash, credit card, or debit card.",
-        "The Gift card can be clubbed with the existing offers."
+        "The Gift card can be clubbed with the existing offers.",
+        "Multiple Gift cards can be used against one bill.",
+        "The Gift card is valid for all the products available in the listed Tasva stores.",
+        "No refunds and no returns on Gift cards, E-gift cards and E-Gift vouchers."
       ]
     },
     "sellers": [
@@ -22838,7 +22869,11 @@
         "All brand funded offers can be clubbed during purchase",
         "This Gift Card cannot be used to purchase other gift cards",
         "In cases where the order is cancelled, the Gift Card amount shall be refunded to the source Gift Card. The Gift Card amount shall not be refunded to the user's cashback account",
-        "If the order value exceeds the Gift Card amount, the balance must be paid by Credit Card/Debit Card/Internet Banking/. The Cash on Delivery payment option cannot be used to pay the balance amount"
+        "If the order value exceeds the Gift Card amount, the balance must be paid by Credit Card/Debit Card/Internet Banking/. The Cash on Delivery payment option cannot be used to pay the balance amount",
+        "Gift Cards are not applicable on the following sellers: Titan Company Limited, Bluestone Jewellery & Lifestyle Pvt. Ltd., Aditya Birla Fashion & Retail Pvt. Ltd",
+        "Gift Cards are not applicable on the purchase of items from restricted categories including Gold & Silver, Gold & Silver coins, and Fine Jewellery",
+        "Gift cards are multi-use. So you can use a gift card multiple times as long as it carries a balance.",
+        "Gift cards, once purchased, cannot be cancelled or refunded"
       ]
     },
     "sellers": [
@@ -25806,7 +25841,8 @@
         "No refund or credit note would be issued against unused or partially used voucher.",
         "This e-gift voucher can be redeemed at all company authorised TITAN EYEPLUS Stores only.",
         "Multiple e-gift cards (upto 5) can be used against a single transaction.",
-        "E-Gift Cards are normally delivered instantly. But sometimes due to system issues, the delivery can be delayed up-to 24 hours."
+        "E-Gift Cards are normally delivered instantly. But sometimes due to system issues, the delivery can be delayed up-to 24 hours.",
+        "Gift cards, once purchased, cannot be cancelled or refunded."
       ]
     },
     "sellers": [],
@@ -26665,7 +26701,8 @@
         "This is a one-time use only Gift card, and it cannot be partially redeemed or revalidated once expired.",
         "The value of the Gift card redeemed must be less than or equal to the total booking/order value. The Gift card cannot be used for bookings where the Gift card value exceeds the order value.",
         "Multiple Gift cards cannot be redeemed in a single booking/order.",
-        "The Gift cards CANNOT be clubbed with the existing offers."
+        "The Gift cards CANNOT be clubbed with the existing offers.",
+        "In case the booking amount exceeds the Gift card value, the balance amount must be paid by the user through available payment modes on the Porter platform."
       ]
     },
     "sellers": [
@@ -27259,7 +27296,8 @@
         "Strictly no extension of the expiry date from the date of issue will be allowed.",
         "Not Applicable on online purchases.",
         "The voucher can only be clubbed with AMEX Gift Vouchers.",
-        "The voucher can be redeemed at the following stores."
+        "The voucher can be redeemed at the following stores.",
+        "• Phoenix Palladium, Mumbai"
       ]
     },
     "sellers": [

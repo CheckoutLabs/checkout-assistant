@@ -193,7 +193,7 @@ function shopBody(shop) {
       })
       .join('') +
     '</tbody></table>';
-  const examples = shop.hubble ? payExamples(shop, shop.hubble.pct) : [];
+  const examples = shop.hubble ? payExamples(shop, shop.hubble.pct, SHOP_EXTRAS[shop.slug]?.amounts) : [];
   const steps = curated?.steps?.length
     ? curated.steps
     : [
