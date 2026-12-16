@@ -152,7 +152,13 @@ function subscriptionBody(shop, meta, table) {
       : '',
     routes
       ? `<h2>${esc(routes.heading)}</h2>` +
-        list(routes.rows.map((r) => `<strong>${esc(r.name)}.</strong> ${esc(r.text)}${r.link ? ` ${link(r.link.href, r.link.text)}` : ''}`))
+        (routes.table
+          ? p(routes.order) +
+            `<table><thead><tr>${routes.table.cols.map((c) => `<th>${esc(c)}</th>`).join('')}</tr></thead><tbody>${routes.table.rows
+              .map((r) => `<tr><td>${esc(r.name)}</td><td>${esc(r.cost)}</td><td>${esc(r.catch)}${r.link ? ` ${link(r.link.href, r.link.text)}` : ''}</td></tr>`)
+              .join('')}</tbody></table>`
+          : list(routes.rows.map((r) => `<strong>${esc(r.name)}.</strong> ${esc(r.text)}${r.link ? ` ${link(r.link.href, r.link.text)}` : ''}`))) +
+        routes.sections.map((sec) => `<h2>${esc(sec.heading)}</h2>` + list(sec.rows.map((r) => `<strong>${esc(r.name)}.</strong> ${esc(r.text)}`))).join('')
       : '',
     p(shop.hubble ? `Issued through Hubble, an official gift voucher issuer. You redeem the code on ${esc(shop.name)} itself.` : SELLERS_EXPLAINED),
     terms.length ? `<h2>Good to know, in ${esc(shop.name)}’s words</h2>` + list(terms.map(esc)) : '',
@@ -371,6 +377,7 @@ function guideBody(g) {
         (sec.p || []).map(p).join('') +
         (sec.ol ? list(sec.ol.map(esc), 'ol') : '') +
         (sec.ul ? list(sec.ul.map(esc)) : '') +
+        (sec.sources ? `<p>Official pages:</p>${list(sec.sources.map((l) => `<a href="${l.href}" rel="noopener">${esc(l.label)}</a>`))}` : '') +
         (sec.links ? `<p>Read the threads:</p>${list(sec.links.map((l) => `<a href="${l.href}" rel="nofollow noopener">${esc(l.label)}</a>`))}` : '') +
         (sec.split ? p(`${sec.split.up} went up, ${sec.split.same} stayed the same and ${sec.split.down} went down.`) : '') +
         (sec.movers

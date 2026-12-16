@@ -197,6 +197,15 @@ export default function GuidePage() {
           ))}
           {sec.ol && <Steps items={sec.ol} numbered />}
           {sec.ul && <Steps items={sec.ul} />}
+          {sec.sources && (
+            <Box m="0 0 10px">
+              {sec.sources.map((l) => (
+                <Text key={l.href} as="a" href={l.href} target="_blank" rel="noopener noreferrer" display="block" fontSize="13px" fontWeight={700} color="brand" lineHeight={1.5} mb="6px">
+                  {l.label} ↗
+                </Text>
+              ))}
+            </Box>
+          )}
           {sec.links && (
             <Box m="0 0 10px">
               {sec.links.map((l) => (

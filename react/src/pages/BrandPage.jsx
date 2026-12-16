@@ -342,23 +342,94 @@ export default function BrandPage() {
       {routes && (
         <>
           <H2>{routes.heading}</H2>
-          <Box px="14px" borderRadius="14px" bg="surface2" border="1px solid" borderColor="border" mb="22px">
-            {routes.rows.map((r) => (
-              <Box key={r.name} py="10px" borderBottom="1px dashed" borderColor="border" _last={{ borderBottom: 'none' }}>
-                <Text m={0} fontSize="13.5px" fontWeight={800}>
-                  {r.name}
+          {routes.table ? (
+            <>
+              {routes.order && (
+                <Text fontSize="12.5px" color="text2" lineHeight={1.5} mb="8px">
+                  {routes.order}
                 </Text>
-                <Text m="2px 0 0" fontSize="13px" color="text2" lineHeight={1.5}>
-                  {r.text}
-                </Text>
-                {r.link && (
-                  <Text as={RouterLink} to={r.link.href} display="inline-block" mt="4px" fontSize="13px" fontWeight={700} color="brand">
-                    {r.link.text}
-                  </Text>
-                )}
+              )}
+              {/* A real table: a phone shows each row as a card, a crawler reads it as a table. */}
+              <Box
+                as="table"
+                w="100%"
+                mb="22px"
+                borderRadius="14px"
+                bg="surface2"
+                border="1px solid"
+                borderColor="border"
+                sx={{
+                  borderCollapse: 'collapse',
+                  'thead': { position: 'absolute', left: '-9999px' },
+                  'tr': { display: 'block', padding: '10px 14px', borderBottom: '1px dashed var(--chakra-colors-border)' },
+                  'tr:last-of-type': { borderBottom: 'none' },
+                  'td': { display: 'block', padding: '3px 0', fontSize: '13px', lineHeight: 1.5 },
+                  'td::before': { content: 'attr(data-label)', display: 'block', fontSize: '11px', fontWeight: 800, textTransform: 'uppercase', letterSpacing: '.04em', opacity: 0.6 },
+                  'td:first-of-type': { fontSize: '13.5px', fontWeight: 800 },
+                  'td:first-of-type::before': { display: 'none' },
+                }}
+              >
+                <thead>
+                  <tr>
+                    {routes.table.cols.map((c) => (
+                      <th key={c}>{c}</th>
+                    ))}
+                  </tr>
+                </thead>
+                <tbody>
+                  {routes.table.rows.map((r) => (
+                    <tr key={r.name}>
+                      <td data-label={routes.table.cols[0]}>{r.name}</td>
+                      <td data-label={routes.table.cols[1]}>{r.cost}</td>
+                      <td data-label={routes.table.cols[2]}>
+                        {r.catch}
+                        {r.link && (
+                          <Text as={RouterLink} to={r.link.href} display="block" mt="4px" fontSize="13px" fontWeight={700} color="brand">
+                            {r.link.text}
+                          </Text>
+                        )}
+                      </td>
+                    </tr>
+                  ))}
+                </tbody>
               </Box>
-            ))}
-          </Box>
+            </>
+          ) : (
+            <Box px="14px" borderRadius="14px" bg="surface2" border="1px solid" borderColor="border" mb="22px">
+              {routes.rows.map((r) => (
+                <Box key={r.name} py="10px" borderBottom="1px dashed" borderColor="border" _last={{ borderBottom: 'none' }}>
+                  <Text m={0} fontSize="13.5px" fontWeight={800}>
+                    {r.name}
+                  </Text>
+                  <Text m="2px 0 0" fontSize="13px" color="text2" lineHeight={1.5}>
+                    {r.text}
+                  </Text>
+                  {r.link && (
+                    <Text as={RouterLink} to={r.link.href} display="inline-block" mt="4px" fontSize="13px" fontWeight={700} color="brand">
+                      {r.link.text}
+                    </Text>
+                  )}
+                </Box>
+              ))}
+            </Box>
+          )}
+          {routes.sections.map((sec) => (
+            <Box key={sec.heading}>
+              <H2>{sec.heading}</H2>
+              <Box px="14px" borderRadius="14px" bg="surface2" border="1px solid" borderColor="border" mb="22px">
+                {sec.rows.map((r) => (
+                  <Box key={r.name} py="10px" borderBottom="1px dashed" borderColor="border" _last={{ borderBottom: 'none' }}>
+                    <Text m={0} fontSize="13.5px" fontWeight={800}>
+                      {r.name}
+                    </Text>
+                    <Text m="2px 0 0" fontSize="13px" color="text2" lineHeight={1.5}>
+                      {r.text}
+                    </Text>
+                  </Box>
+                ))}
+              </Box>
+            </Box>
+          ))}
         </>
       )}
       {!sub && topPct > 0 && examples.length < 2 && (
