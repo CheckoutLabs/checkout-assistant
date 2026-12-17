@@ -14,7 +14,8 @@ import {
 import { Link as RouterLink } from 'react-router-dom';
 
 import { I } from '@/components/common/icons';
-import { SaleBadge, SaleIcon, saleGradient } from '@/components/common/SaleArt';
+import SaleLogos, { ShopLogo } from '@/components/common/SaleLogos';
+import { SaleIcon, saleGradient } from '@/components/common/SaleArt';
 import { MIN_PCT, SALES } from '@/data/salesCalendar';
 import { usePageTitle } from '@/hooks/usePageTitle';
 import { ROUTES } from '@/routes/paths';
@@ -30,7 +31,7 @@ const dayLabel = (s) => `${Number(s.slice(8))} ${MONTHS[Number(s.slice(5, 7)) - 
 const rangeLabel = (e) => (e.start === e.end ? dayLabel(e.start) : `${dayLabel(e.start)} – ${dayLabel(e.end)}`);
 
 const EVENTS = [...SALES].sort((a, b) => a.start.localeCompare(b.start));
-const BAND_H = { base: '30px', md: '48px' };
+const BAND_H = { base: '34px', md: '66px' };
 
 /** Weeks of the month, each as 7 ISO dates (null outside the month). */
 function weeksOf(year, month) {
@@ -190,30 +191,38 @@ function SaleBlock({ seg, today, dealList, loaded }) {
           color="white"
           borderLeftRadius={radius.l}
           borderRightRadius={radius.r}
-          px={{ base: '6px', md: '10px' }}
+          px={{ base: '5px', md: wide ? '10px' : '8px' }}
           py="4px"
           opacity={e.end < today ? 0.5 : 1}
           aria-label={`${e.name}, ${rangeLabel(e)}`}
           _hover={{ filter: 'brightness(1.08)' }}
         >
           <Box position="absolute" right="-4px" bottom="-8px" transform="rotate(-10deg)" pointerEvents="none">
-            <SaleIcon art={e.look.art} size={46} opacity={0.28} />
+            <SaleIcon art={e.look.art} size={46} opacity={0.2} />
           </Box>
-          <Text position="relative" m={0} fontSize={{ base: '10px', md: '12.5px' }} fontWeight={800} lineHeight={1.15} noOfLines={wide ? 1 : 2}>
-            {wide ? e.name : e.short}
-          </Text>
-          {summary && (
-            <Text position="relative" m="2px 0 0" display={{ base: 'none', md: 'block' }} fontSize="11px" fontWeight={600} opacity={0.92} noOfLines={1}>
-              {summary}
-            </Text>
-          )}
+          <Flex position="relative" direction={wide ? 'row' : { base: 'row', md: 'column' }} align={wide ? 'center' : { base: 'center', md: 'flex-start' }} justify={wide ? 'flex-start' : { md: 'center' }} gap={{ base: '6px', md: wide ? '10px' : '3px' }} h="100%">
+            {/* Logos: always on wide blocks; on a one-day block only where there is room (not phones). */}
+            <Box display={wide ? 'block' : { base: 'none', md: 'block' }}>
+              <SaleLogos slugs={e.logos} size={wide ? 38 : 24} />
+            </Box>
+            <Box minW={0}>
+              <Text m={0} fontSize={{ base: '10px', md: wide ? '13px' : '11.5px' }} fontWeight={800} lineHeight={1.15} noOfLines={wide ? 1 : 2}>
+                {wide ? e.name : e.short}
+              </Text>
+              {summary && (
+                <Text m="2px 0 0" display={{ base: 'none', md: 'block' }} fontSize={wide ? '11px' : '10px'} fontWeight={600} opacity={0.92} noOfLines={1}>
+                  {summary}
+                </Text>
+              )}
+            </Box>
+          </Flex>
         </Box>
       </PopoverTrigger>
       <PopoverContent w="min(290px, 86vw)" borderColor="border" borderRadius="14px" boxShadow="0 14px 34px -12px rgba(22,32,43,.35)" _focusVisible={{ outline: 'none' }}>
         <PopoverArrow />
         <PopoverBody p="14px">
           <Flex gap="10px" align="center">
-            <SaleBadge look={e.look} size={34} />
+            <SaleLogos slugs={e.logos} size={34} />
             <Box minW={0}>
               <Text m={0} fontSize="14px" fontWeight={800} color="text" lineHeight={1.2}>
                 {e.name}
@@ -229,15 +238,20 @@ function SaleBlock({ seg, today, dealList, loaded }) {
                 key={p.slug}
                 as={RouterLink}
                 to={`${ROUTES.brandFor(p.slug)}/`}
+                display="inline-flex"
+                alignItems="center"
+                gap="6px"
                 fontSize="12px"
                 fontWeight={700}
                 color="brand"
                 bg="brandSoft"
                 borderRadius="999px"
-                px="10px"
-                py="5px"
+                pl="5px"
+                pr="10px"
+                py="4px"
                 _hover={{ textDecoration: 'none', opacity: 0.85 }}
               >
+                <ShopLogo slug={p.slug} size={20} ring={false} />
                 {p.name} · {Number(p.hubble.pct)}% off
               </ChakraLink>
             ))}
