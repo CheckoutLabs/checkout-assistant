@@ -61,8 +61,8 @@ SERVER_INSTRUCTIONS = (
 )
 
 TOOL = {
+    "name": "Dealo find gift card",
     "action_name": "find_gift_card_deal",
-    "name": "Dealo gift card deal",
     # Shown in the chat and searched by Claude alongside the description.
     "title": "Cheapest way to pay at a shop",
     "description": (
