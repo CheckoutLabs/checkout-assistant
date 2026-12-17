@@ -2083,7 +2083,7 @@
     "website": "https://www.uber.com/",
     "checked": "2026-12-17",
     "hubble": {
-      "pct": 4.0,
+      "pct": 5.0,
       "brand_name": "Uber.",
       "in_store": false,
       "works": [
@@ -2175,7 +2175,7 @@
     ],
     "best": {
       "source": "dealo",
-      "pct": 4.0
+      "pct": 5.0
     },
     "online": true,
     "offline": false,
@@ -2190,7 +2190,8 @@
     "canClub": false,
     "history": {
       "dealo": {
-        "2026-11-03": 4.0
+        "2026-11-03": 4.0,
+        "2026-12-17": 5.0
       },
       "maximize": {
         "2026-10-19": 4.0
