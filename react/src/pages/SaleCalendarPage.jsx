@@ -1,5 +1,16 @@
 import { useEffect, useMemo, useState } from 'react';
-import { Box, Flex, Grid, Link as ChakraLink, Text } from '@chakra-ui/react';
+import {
+  Box,
+  Flex,
+  Grid,
+  Link as ChakraLink,
+  Popover,
+  PopoverArrow,
+  PopoverBody,
+  PopoverContent,
+  PopoverTrigger,
+  Text,
+} from '@chakra-ui/react';
 import { Link as RouterLink } from 'react-router-dom';
 
 import { I } from '@/components/common/icons';
@@ -10,6 +21,7 @@ import { ROUTES } from '@/routes/paths';
 
 const MONTHS = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'];
 const WEEKDAYS = ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'];
+
 const pad = (n) => String(n).padStart(2, '0');
 const iso = (y, m, d) => `${y}-${pad(m + 1)}-${pad(d)}`;
 const todayIso = () => new Date().toLocaleDateString('en-CA', { timeZone: 'Asia/Kolkata' });
@@ -17,95 +29,34 @@ const monthKey = (s) => s.slice(0, 7);
 const dayLabel = (s) => `${Number(s.slice(8))} ${MONTHS[Number(s.slice(5, 7)) - 1].slice(0, 3)}`;
 const rangeLabel = (e) => (e.start === e.end ? dayLabel(e.start) : `${dayLabel(e.start)} – ${dayLabel(e.end)}`);
 
-// Every sale gets one colour for good, so a square and the list below agree.
 const EVENTS = [...SALES].sort((a, b) => a.start.localeCompare(b.start));
+const BAND_H = { base: '30px', md: '48px' };
 
-// A day with several sales is filled by the shortest one (the most specific); the rest show as small badges.
-const span = (e) => (new Date(e.end) - new Date(e.start)) / 864e5;
-
-function MonthGrid({ year, month, today }) {
+/** Weeks of the month, each as 7 ISO dates (null outside the month). */
+function weeksOf(year, month) {
   const first = new Date(year, month, 1).getDay();
   const length = new Date(year, month + 1, 0).getDate();
-  const cells = [...Array(first).fill(null), ...Array.from({ length }, (_, i) => i + 1)];
+  const cells = [...Array(first).fill(null), ...Array.from({ length }, (_, i) => iso(year, month, i + 1))];
   while (cells.length % 7) cells.push(null);
+  return Array.from({ length: cells.length / 7 }, (_, w) => cells.slice(w * 7, w * 7 + 7));
+}
 
-  return (
-    <Box border="1px solid" borderColor="border" borderRadius="16px" overflow="hidden" bg="surface">
-      <Grid templateColumns="repeat(7, 1fr)" bg="surface2">
-        {WEEKDAYS.map((w) => (
-          <Text key={w} m={0} py="7px" textAlign="center" fontFamily="mono" fontSize="10.5px" fontWeight={600} color="text3" textTransform="uppercase">
-            {w}
-          </Text>
-        ))}
-      </Grid>
-      <Grid templateColumns="repeat(7, 1fr)">
-        {cells.map((d, i) => {
-          const date = d && iso(year, month, d);
-          const events = (date ? EVENTS.filter((e) => e.start <= date && date <= e.end) : []).sort((x, y) => span(x) - span(y));
-          const [main, ...rest] = events;
-          const isToday = date === today;
-          return (
-            <Box
-              key={i}
-              position="relative"
-              overflow="hidden"
-              minH={{ base: '62px', md: '96px' }}
-              borderTop="1px solid"
-              borderColor="border"
-              borderLeftWidth={i % 7 ? '1px' : 0}
-              borderLeftStyle="solid"
-              borderLeftColor="border"
-              bg={d ? 'transparent' : 'surface2'}
-              bgImage={main ? saleGradient(main.look) : undefined}
-              opacity={date && date < today ? 0.5 : 1}
-            >
-              {main && (
-                <Box position="absolute" right="-6px" bottom="-6px" transform="rotate(-10deg)">
-                  <SaleIcon art={main.look.art} size={58} opacity={0.28} />
-                </Box>
-              )}
-              {d && (
-                <Flex position="relative" direction="column" justify="space-between" h="100%" minH={{ base: '62px', md: '96px' }} p={{ base: '5px', md: '7px' }}>
-                  <Text
-                    as="span"
-                    alignSelf="flex-start"
-                    display="inline-flex"
-                    alignItems="center"
-                    justifyContent="center"
-                    minW="22px"
-                    h="22px"
-                    borderRadius="999px"
-                    fontSize="12px"
-                    fontWeight={isToday || main ? 800 : 600}
-                    color={isToday ? (main ? 'text' : 'white') : main ? 'white' : 'text2'}
-                    bg={isToday ? (main ? 'white' : 'brand') : 'transparent'}
-                  >
-                    {d}
-                  </Text>
-                  <Box>
-                    {main && (
-                      <Text m={0} display={{ base: 'none', md: 'block' }} color="white" fontSize="11.5px" fontWeight={800} lineHeight={1.2} noOfLines={2}>
-                        {main.short}
-                      </Text>
-                    )}
-                    {rest.length > 0 && (
-                      <Flex gap="3px" mt="4px">
-                        {rest.map((e) => (
-                          <Box key={e.name} title={e.name} borderRadius="6px" boxShadow="0 0 0 1.5px rgba(255,255,255,.9)">
-                            <SaleBadge look={e.look} size={20} />
-                          </Box>
-                        ))}
-                      </Flex>
-                    )}
-                  </Box>
-                </Flex>
-              )}
-            </Box>
-          );
-        })}
-      </Grid>
-    </Box>
-  );
+/** One merged block per sale per week, stacked in lanes so overlapping sales never collide. */
+function bandsOf(week) {
+  const segs = [];
+  EVENTS.forEach((e) => {
+    const cols = week.map((d, c) => (d && e.start <= d && d <= e.end ? c : -1)).filter((c) => c >= 0);
+    if (cols.length) segs.push({ e, c1: cols[0], c2: cols[cols.length - 1], opensHere: week[cols[0]] === e.start, closesHere: week[cols[cols.length - 1]] === e.end });
+  });
+  segs.sort((a, b) => a.c1 - b.c1 || b.c2 - b.c1 - (a.c2 - a.c1));
+  const laneEnds = [];
+  segs.forEach((s) => {
+    let lane = laneEnds.findIndex((end) => end < s.c1);
+    if (lane < 0) lane = laneEnds.length;
+    laneEnds[lane] = s.c2;
+    s.lane = lane;
+  });
+  return { segs, lanes: laneEnds.length };
 }
 
 export default function SaleCalendarPage() {
@@ -123,26 +74,24 @@ export default function SaleCalendarPage() {
       live = false;
     };
   }, []);
+  const bySlug = useMemo(() => new Map((pages || []).map((p) => [p.slug, p])), [pages]);
+  const dealsOf = (e) => e.shops.map((s) => bySlug.get(s)).filter((p) => p && p.hubble?.works?.includes('ONLINE') && p.hubble.pct >= MIN_PCT);
 
   const [year, month] = [Number(shown.slice(0, 4)), Number(shown.slice(5)) - 1];
   const step = (by) => {
     const d = new Date(year, month + by, 1);
     setShown(`${d.getFullYear()}-${pad(d.getMonth() + 1)}`);
   };
-
-  const inMonth = EVENTS.filter((e) => monthKey(e.start) <= shown && shown <= monthKey(e.end) && e.end >= today);
-  const bySlug = useMemo(() => new Map((pages || []).map((p) => [p.slug, p])), [pages]);
-  const deals = (e) => e.shops.map((s) => bySlug.get(s)).filter((p) => p && p.hubble?.works?.includes('ONLINE') && p.hubble.pct >= MIN_PCT);
-
+  const weeks = weeksOf(year, month);
   const arrow = { as: 'button', type: 'button', w: '36px', h: '36px', borderRadius: '999px', border: '1px solid', borderColor: 'border', display: 'flex', alignItems: 'center', justifyContent: 'center', bg: 'surface' };
 
   return (
-    <Box w="100%" maxW="860px" mx="auto">
+    <Box w="100%" maxW="900px" mx="auto">
       <Text as="h1" m="0 0 6px" fontSize={{ base: '26px', md: '32px' }} fontWeight={800} letterSpacing="-.025em" lineHeight={1.1}>
         Sale calendar
       </Text>
       <Text m="0 0 18px" fontSize="14px" color="text2" lineHeight={1.55}>
-        Sales coming up, and which shops&rsquo; gift cards are cheaper to buy around them.
+        Tap a sale to see which shops&rsquo; gift cards are cheaper around it.
       </Text>
 
       <Flex align="center" justify="space-between" mb="12px">
@@ -157,62 +106,149 @@ export default function SaleCalendarPage() {
         </Box>
       </Flex>
 
-      <MonthGrid year={year} month={month} today={today} />
+      <Box border="1px solid" borderColor="border" borderRadius="16px" overflow="hidden" bg="surface">
+        <Grid templateColumns="repeat(7, 1fr)" bg="surface2">
+          {WEEKDAYS.map((w) => (
+            <Text key={w} m={0} py="7px" textAlign="center" fontFamily="mono" fontSize="10.5px" fontWeight={600} color="text3" textTransform="uppercase">
+              {w}
+            </Text>
+          ))}
+        </Grid>
 
-      <Flex direction="column" gap="12px" mt="20px">
-        {inMonth.length === 0 && (
-          <Text fontSize="13px" color="text3">
-            No sales listed for this month yet.
-          </Text>
-        )}
-        {inMonth.map((e) => {
-          const d = deals(e);
+        {weeks.map((week) => {
+          const { segs, lanes } = bandsOf(week);
           return (
-            <Box key={e.name} bg="surface" border="1px solid" borderColor="border" borderRadius="14px" p="14px">
-              <Flex justify="space-between" gap="10px" align="baseline">
-                <Flex align="center" gap="8px" minW={0}>
-                  <SaleBadge look={e.look} size={32} />
-                  <Text m={0} fontSize="14px" fontWeight={800} color="text">
-                    {e.name}
-                  </Text>
-                </Flex>
-                <Text as="span" flex="0 0 auto" fontSize="12px" fontWeight={700} color={e.start <= today ? 'green' : 'text3'}>
-                  {e.start <= today ? 'On now' : rangeLabel(e)}
-                </Text>
-              </Flex>
-              {e.start <= today && (
-                <Text m="2px 0 0 18px" fontSize="11.5px" color="text3">
-                  {rangeLabel(e)}
-                </Text>
-              )}
-              <Flex gap="6px" wrap="wrap" mt="10px">
-                {d.map((p) => (
-                  <ChakraLink
-                    key={p.slug}
-                    as={RouterLink}
-                    to={`${ROUTES.brandFor(p.slug)}/`}
-                    fontSize="12px"
-                    fontWeight={700}
-                    color="brand"
-                    bg="brandSoft"
-                    borderRadius="999px"
-                    px="10px"
-                    py="5px"
-                    _hover={{ textDecoration: 'none', opacity: 0.85 }}
-                  >
-                    {p.name} · {Number(p.hubble.pct)}% off
-                  </ChakraLink>
+            <Box key={week.find(Boolean)} position="relative" borderTop="1px solid" borderColor="border" minH={{ base: '58px', md: '84px' }}>
+              {/* day squares, behind */}
+              <Grid templateColumns="repeat(7, 1fr)" position="absolute" inset={0}>
+                {week.map((d, i) => (
+                  <Box key={i} borderLeftWidth={i ? '1px' : 0} borderLeftStyle="solid" borderLeftColor="border" bg={d ? 'transparent' : 'surface2'} p={{ base: '4px', md: '6px' }}>
+                    {d && (
+                      <Text
+                        as="span"
+                        display="inline-flex"
+                        alignItems="center"
+                        justifyContent="center"
+                        minW="22px"
+                        h="22px"
+                        borderRadius="999px"
+                        fontSize="12px"
+                        fontWeight={d === today ? 800 : 600}
+                        color={d === today ? 'white' : d < today ? 'text3' : 'text2'}
+                        bg={d === today ? 'brand' : 'transparent'}
+                      >
+                        {Number(d.slice(8))}
+                      </Text>
+                    )}
+                  </Box>
                 ))}
-                {pages && d.length === 0 && (
-                  <Text m={0} fontSize="12px" color="text3">
-                    No gift card deal worth it for this sale yet.
-                  </Text>
-                )}
-              </Flex>
+              </Grid>
+              {/* merged sale blocks, in front */}
+              <Grid
+                position="relative"
+                templateColumns="repeat(7, 1fr)"
+                gridAutoRows={BAND_H}
+                gap="3px"
+                px="2px"
+                pt={{ base: '30px', md: '34px' }}
+                pb="4px"
+                pointerEvents="none"
+                sx={{ '& > *': { pointerEvents: 'auto' } }}
+                data-lanes={lanes}
+              >
+                {segs.map((seg) => (
+                  <SaleBlock key={seg.e.name} seg={seg} today={today} dealList={dealsOf(seg.e)} loaded={Boolean(pages)} />
+                ))}
+              </Grid>
             </Box>
           );
         })}
-      </Flex>
+      </Box>
     </Box>
+  );
+}
+
+/** A merged sale block plus the card that opens when it is tapped. */
+function SaleBlock({ seg, today, dealList, loaded }) {
+  const { e, c1, c2, lane, opensHere, closesHere } = seg;
+  const wide = c2 - c1 >= 1;
+  const best = Math.max(0, ...dealList.map((p) => Number(p.hubble.pct)));
+  const summary = wide ? dealList.map((p) => `${p.name} ${Number(p.hubble.pct)}% off`).join(' · ') : best ? `Up to ${best}% off` : '';
+  const radius = { l: opensHere ? '10px' : '0', r: closesHere ? '10px' : '0' };
+  return (
+    <Popover isLazy placement="bottom" gutter={6}>
+      <PopoverTrigger>
+        <Box
+          as="button"
+          type="button"
+          position="relative"
+          overflow="hidden"
+          textAlign="left"
+          gridColumn={`${c1 + 1} / ${c2 + 2}`}
+          gridRow={lane + 1}
+          bgImage={saleGradient(e.look)}
+          color="white"
+          borderLeftRadius={radius.l}
+          borderRightRadius={radius.r}
+          px={{ base: '6px', md: '10px' }}
+          py="4px"
+          opacity={e.end < today ? 0.5 : 1}
+          aria-label={`${e.name}, ${rangeLabel(e)}`}
+          _hover={{ filter: 'brightness(1.08)' }}
+        >
+          <Box position="absolute" right="-4px" bottom="-8px" transform="rotate(-10deg)" pointerEvents="none">
+            <SaleIcon art={e.look.art} size={46} opacity={0.28} />
+          </Box>
+          <Text position="relative" m={0} fontSize={{ base: '10px', md: '12.5px' }} fontWeight={800} lineHeight={1.15} noOfLines={wide ? 1 : 2}>
+            {wide ? e.name : e.short}
+          </Text>
+          {summary && (
+            <Text position="relative" m="2px 0 0" display={{ base: 'none', md: 'block' }} fontSize="11px" fontWeight={600} opacity={0.92} noOfLines={1}>
+              {summary}
+            </Text>
+          )}
+        </Box>
+      </PopoverTrigger>
+      <PopoverContent w="min(290px, 86vw)" borderColor="border" borderRadius="14px" boxShadow="0 14px 34px -12px rgba(22,32,43,.35)" _focusVisible={{ outline: 'none' }}>
+        <PopoverArrow />
+        <PopoverBody p="14px">
+          <Flex gap="10px" align="center">
+            <SaleBadge look={e.look} size={34} />
+            <Box minW={0}>
+              <Text m={0} fontSize="14px" fontWeight={800} color="text" lineHeight={1.2}>
+                {e.name}
+              </Text>
+              <Text m="2px 0 0" fontSize="12px" fontWeight={700} color={e.start <= today && today <= e.end ? 'green' : 'text3'}>
+                {e.start <= today && today <= e.end ? `On now · ${rangeLabel(e)}` : rangeLabel(e)}
+              </Text>
+            </Box>
+          </Flex>
+          <Flex gap="6px" wrap="wrap" mt="12px">
+            {dealList.map((p) => (
+              <ChakraLink
+                key={p.slug}
+                as={RouterLink}
+                to={`${ROUTES.brandFor(p.slug)}/`}
+                fontSize="12px"
+                fontWeight={700}
+                color="brand"
+                bg="brandSoft"
+                borderRadius="999px"
+                px="10px"
+                py="5px"
+                _hover={{ textDecoration: 'none', opacity: 0.85 }}
+              >
+                {p.name} · {Number(p.hubble.pct)}% off
+              </ChakraLink>
+            ))}
+            {loaded && dealList.length === 0 && (
+              <Text m={0} fontSize="12px" color="text3">
+                No gift card deal worth it for this sale yet.
+              </Text>
+            )}
+          </Flex>
+        </PopoverBody>
+      </PopoverContent>
+    </Popover>
   );
 }
