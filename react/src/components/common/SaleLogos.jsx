@@ -1,7 +1,7 @@
 import { Box, Flex } from '@chakra-ui/react';
 
 /** One shop's picture in a rounded square. Files: public/brand-logos/sales/<slug>.webp (Hubble's thumbnails for the shops it sells). */
-export function ShopLogo({ slug, size = 28, ring = true }) {
+export function ShopLogo({ slug, size = 28, ring = false }) {
   return (
     <Box
       as="img"
@@ -14,7 +14,7 @@ export function ShopLogo({ slug, size = 28, ring = true }) {
       objectFit="cover"
       bg="white"
       borderRadius={`${Math.round(size * 0.28)}px`}
-      boxShadow={ring ? '0 0 0 2px rgba(255,255,255,.95), 0 2px 6px rgba(0,0,0,.25)' : 'none'}
+      boxShadow={ring ? '0 0 0 2px var(--chakra-colors-surface)' : 'inset 0 0 0 1px rgba(18,21,26,.12)'}
       onError={(e) => {
         e.currentTarget.style.display = 'none';
       }}
@@ -28,7 +28,7 @@ export default function SaleLogos({ slugs, size = 28 }) {
     <Flex align="center" flex="0 0 auto" pl="2px">
       {slugs.map((s, i) => (
         <Box key={s} ml={i ? `-${Math.round(size * 0.3)}px` : 0} position="relative" zIndex={slugs.length - i}>
-          <ShopLogo slug={s} size={size} />
+          <ShopLogo slug={s} size={size} ring={i > 0} />
         </Box>
       ))}
     </Flex>
