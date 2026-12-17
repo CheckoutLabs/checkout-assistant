@@ -8,7 +8,6 @@ import HomeExamples from '@/components/common/HomeExamples';
 import PeekCard from '@/components/common/PeekCard';
 import SearchBox from '@/components/common/SearchBox';
 import SocialLinks from '@/components/common/SocialLinks';
-import UpcomingSales from '@/components/common/UpcomingSales';
 import { HOW_IT_WORKS } from '@/components/onboarding/tourSteps';
 import { gradients } from '@/theme/foundations/colors';
 import { usePageTitle } from '@/hooks/usePageTitle';
@@ -270,10 +269,6 @@ export default function SearchPage() {
               </Fragment>
             ))}
           </Box>
-        </Box>
-
-        <Box as={motion.div} {...fadeUp(0.2)} w="100%" mt={{ base: '20px', md: '32px' }}>
-          <UpcomingSales />
         </Box>
 
         {/* Credit-card teaser: says there's something for card users on
