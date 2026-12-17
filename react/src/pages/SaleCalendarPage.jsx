@@ -1,5 +1,5 @@
 import { useEffect, useMemo, useState } from 'react';
-import { Box, Flex, Grid, Link as ChakraLink, Popover, PopoverArrow, PopoverBody, PopoverContent, PopoverTrigger, Text } from '@chakra-ui/react';
+import { Box, Flex, Grid, Link as ChakraLink, Popover, PopoverArrow, PopoverBody, PopoverContent, PopoverTrigger, Text, useBreakpointValue } from '@chakra-ui/react';
 import { Link as RouterLink } from 'react-router-dom';
 
 import { I } from '@/components/common/icons';
@@ -19,7 +19,8 @@ const dayLabel = (s) => `${Number(s.slice(8))} ${MONTHS[Number(s.slice(5, 7)) - 
 const rangeLabel = (e) => (e.start === e.end ? dayLabel(e.start) : `${dayLabel(e.start)} – ${dayLabel(e.end)}`);
 
 const EVENTS = [...SALES].sort((a, b) => a.start.localeCompare(b.start));
-const BAR_H = { base: '34px', md: '48px' };
+// Phones: tall bars (a one-day sale stacks its logo above its name).
+const BAR_H = { base: '62px', md: '48px' };
 
 /** Weeks of the month, each as 7 ISO dates (null outside the month). */
 function weeksOf(year, month) {
@@ -58,6 +59,7 @@ function Bar({ seg, today, deals, loaded }) {
   const best = Math.max(0, ...deals.map((p) => Number(p.hubble.pct)));
   const hasDeal = deals.length > 0;
   const live = e.start <= today && today <= e.end;
+  const phone = useBreakpointValue({ base: true, md: false }, { ssr: false });
 
   return (
     <Popover isLazy placement="bottom" gutter={6}>
@@ -65,34 +67,41 @@ function Bar({ seg, today, deals, loaded }) {
         <Flex
           as="button"
           type="button"
+          direction={wide ? 'row' : { base: 'column', md: 'row' }}
           align="center"
-          gap={{ base: '5px', md: '8px' }}
+          justify={wide ? 'flex-start' : { base: 'center', md: 'flex-start' }}
+          gap={wide ? { base: '10px', md: '8px' } : { base: '3px', md: '8px' }}
           minW={0}
-          textAlign="left"
+          textAlign={wide ? 'left' : { base: 'center', md: 'left' }}
           gridColumn={`${c1 + 1} / ${c2 + 2}`}
           gridRow={lane + 1}
           bg={hasDeal || !loaded ? 'brandSoft' : 'surface3'}
           color="text"
-          borderLeftRadius={opens ? '8px' : 0}
-          borderRightRadius={closes ? '8px' : 0}
-          pl={{ base: '4px', md: '7px' }}
-          pr={{ base: '4px', md: '9px' }}
+          borderLeftRadius={opens ? '10px' : 0}
+          borderRightRadius={closes ? '10px' : 0}
+          px={wide ? { base: '9px', md: '7px' } : { base: '1px', md: '7px' }}
           opacity={e.end < today ? 0.55 : 1}
           aria-label={`${e.name}, ${rangeLabel(e)}`}
           _hover={{ boxShadow: 'inset 0 0 0 1px var(--chakra-colors-borderStrong)' }}
         >
-          {/* A one-day bar on a phone is too narrow for words: logo only (tap for the rest). */}
-          <Box display={wide ? 'block' : { base: 'block', md: 'block' }}>
-            <SaleLogos slugs={wide ? e.logos : e.logos.slice(0, { base: 1, md: 2 }.md)} size={wide ? 30 : 24} />
-          </Box>
-          <Box minW={0} flex="1" display={wide ? 'block' : { base: 'none', md: 'block' }}>
-            <Text m={0} fontSize={{ base: '11px', md: '12.5px' }} fontWeight={700} lineHeight={1.15} noOfLines={wide ? 1 : 2}>
-              {wide ? e.name : e.short}
+          <SaleLogos slugs={e.logos} size={wide ? (phone ? 38 : 30) : phone ? 26 : 24} />
+          <Box minW={0} flex={wide ? '1' : { base: 'none', md: '1' }} maxW="100%">
+            <Text
+              m={0}
+              fontSize={wide ? { base: '13px', md: '12.5px' } : { base: '9.5px', md: '12.5px' }}
+              letterSpacing={wide ? 'normal' : { base: '-.02em', md: 'normal' }}
+              fontWeight={700}
+              lineHeight={1.15}
+              noOfLines={wide ? (phone ? 2 : 1) : 2}
+            >
+              {wide ? e.name : phone ? e.tiny || e.short : e.short}
             </Text>
             {hasDeal && (
-              <Text m="1px 0 0" display={{ base: wide ? 'block' : 'none', md: 'block' }} fontFamily="mono" fontSize={{ base: '10px', md: '11px' }} fontWeight={600} color="brand" noOfLines={1}>
-                {wide && deals.length > 1 ? deals.map((p) => `${p.name} ${pct(p.hubble.pct)}`).join(' · ') : wide ? `${deals[0].name} ${pct(deals[0].hubble.pct)} off` : `up to ${pct(best)}`}
-              </Text>
+              <Box display={{ base: wide ? 'block' : 'none', md: 'block' }} mt="2px">
+                <Text m={0} fontFamily="mono" fontSize={{ base: '11.5px', md: '11px' }} fontWeight={600} color="brand" noOfLines={1}>
+                  {wide && deals.length > 1 ? deals.map((p) => `${p.name} ${pct(p.hubble.pct)}`).join(' · ') : wide ? `${deals[0].name} ${pct(deals[0].hubble.pct)} off` : `up to ${pct(best)}`}
+                </Text>
+              </Box>
             )}
           </Box>
         </Flex>
@@ -214,7 +223,7 @@ export default function SaleCalendarPage() {
         </Grid>
 
         {weeks.map((week, wi) => (
-          <Box key={week.find(Boolean)} position="relative" borderTop={wi ? '1px solid' : 'none'} borderColor="border" minH={{ base: '60px', md: '84px' }}>
+          <Box key={week.find(Boolean)} position="relative" borderTop={wi ? '1px solid' : 'none'} borderColor="border" minH={barsOf(week).length ? undefined : { base: '44px', md: '64px' }}>
             <Grid templateColumns="repeat(7, 1fr)" position="absolute" inset={0} pointerEvents="none">
               {week.map((d, i) => (
                 <Box key={i} borderLeft={i ? '1px solid' : 'none'} borderColor="border" bg={d ? 'transparent' : 'surface2'} pl={{ base: '5px', md: '9px' }} pt="6px">
@@ -229,7 +238,7 @@ export default function SaleCalendarPage() {
                       px={d === today ? 0 : '1px'}
                       borderRadius="999px"
                       fontFamily="mono"
-                      fontSize="11.5px"
+                      fontSize={{ base: '12.5px', md: '11.5px' }}
                       fontWeight={d === today ? 700 : 500}
                       color={d === today ? 'white' : d < today ? 'text3' : 'text2'}
                       bg={d === today ? 'brand' : 'transparent'}
@@ -240,7 +249,7 @@ export default function SaleCalendarPage() {
                 </Box>
               ))}
             </Grid>
-            <Grid position="relative" templateColumns="repeat(7, 1fr)" gridAutoRows={BAR_H} rowGap="4px" pt={{ base: '30px', md: '34px' }} pb="6px">
+            <Grid position="relative" templateColumns="repeat(7, 1fr)" gridAutoRows={BAR_H} rowGap="4px" pt={{ base: '32px', md: '34px' }} pb="6px">
               {barsOf(week).map((seg) => (
                 <Bar key={seg.e.name} seg={seg} today={today} deals={dealsOf(seg.e)} loaded={Boolean(pages)} />
               ))}
