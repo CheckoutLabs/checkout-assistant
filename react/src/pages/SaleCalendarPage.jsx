@@ -3,20 +3,13 @@ import { Box, Flex, Grid, Link as ChakraLink, Text } from '@chakra-ui/react';
 import { Link as RouterLink } from 'react-router-dom';
 
 import { I } from '@/components/common/icons';
+import { SaleBadge, SaleIcon, saleGradient } from '@/components/common/SaleArt';
 import { MIN_PCT, SALES } from '@/data/salesCalendar';
 import { usePageTitle } from '@/hooks/usePageTitle';
 import { ROUTES } from '@/routes/paths';
 
 const MONTHS = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'];
 const WEEKDAYS = ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'];
-const COLORS = [
-  { bg: 'brandSoft', fg: 'brand' },
-  { bg: 'amberSoft', fg: 'amber' },
-  { bg: 'greenSoft', fg: 'green' },
-  { bg: 'violetSoft', fg: 'violet' },
-  { bg: 'surface3', fg: 'text2' },
-];
-
 const pad = (n) => String(n).padStart(2, '0');
 const iso = (y, m, d) => `${y}-${pad(m + 1)}-${pad(d)}`;
 const todayIso = () => new Date().toLocaleDateString('en-CA', { timeZone: 'Asia/Kolkata' });
@@ -25,27 +18,10 @@ const dayLabel = (s) => `${Number(s.slice(8))} ${MONTHS[Number(s.slice(5, 7)) - 
 const rangeLabel = (e) => (e.start === e.end ? dayLabel(e.start) : `${dayLabel(e.start)} – ${dayLabel(e.end)}`);
 
 // Every sale gets one colour for good, so a square and the list below agree.
-const EVENTS = [...SALES].sort((a, b) => a.start.localeCompare(b.start)).map((e, i) => ({ ...e, color: COLORS[i % COLORS.length] }));
+const EVENTS = [...SALES].sort((a, b) => a.start.localeCompare(b.start));
 
-function Chip({ event, small }) {
-  return (
-    <Text
-      as="span"
-      display="block"
-      bg={event.color.bg}
-      color={event.color.fg}
-      fontSize={small ? '10px' : '11px'}
-      fontWeight={700}
-      lineHeight={1.2}
-      borderRadius="5px"
-      px="5px"
-      py="2px"
-      noOfLines={1}
-    >
-      {event.short}
-    </Text>
-  );
-}
+// A day with several sales is filled by the shortest one (the most specific); the rest show as small badges.
+const span = (e) => (new Date(e.end) - new Date(e.start)) / 864e5;
 
 function MonthGrid({ year, month, today }) {
   const first = new Date(year, month, 1).getDay();
@@ -65,25 +41,34 @@ function MonthGrid({ year, month, today }) {
       <Grid templateColumns="repeat(7, 1fr)">
         {cells.map((d, i) => {
           const date = d && iso(year, month, d);
-          const events = date ? EVENTS.filter((e) => e.start <= date && date <= e.end) : [];
+          const events = (date ? EVENTS.filter((e) => e.start <= date && date <= e.end) : []).sort((x, y) => span(x) - span(y));
+          const [main, ...rest] = events;
           const isToday = date === today;
           return (
             <Box
               key={i}
-              minH={{ base: '54px', md: '86px' }}
-              p={{ base: '4px', md: '6px' }}
+              position="relative"
+              overflow="hidden"
+              minH={{ base: '62px', md: '96px' }}
               borderTop="1px solid"
               borderColor="border"
               borderLeftWidth={i % 7 ? '1px' : 0}
               borderLeftStyle="solid"
               borderLeftColor="border"
               bg={d ? 'transparent' : 'surface2'}
-              opacity={date && date < today ? 0.55 : 1}
+              bgImage={main ? saleGradient(main.look) : undefined}
+              opacity={date && date < today ? 0.5 : 1}
             >
+              {main && (
+                <Box position="absolute" right="-6px" bottom="-6px" transform="rotate(-10deg)">
+                  <SaleIcon art={main.look.art} size={58} opacity={0.28} />
+                </Box>
+              )}
               {d && (
-                <>
+                <Flex position="relative" direction="column" justify="space-between" h="100%" minH={{ base: '62px', md: '96px' }} p={{ base: '5px', md: '7px' }}>
                   <Text
                     as="span"
+                    alignSelf="flex-start"
                     display="inline-flex"
                     alignItems="center"
                     justifyContent="center"
@@ -91,24 +76,29 @@ function MonthGrid({ year, month, today }) {
                     h="22px"
                     borderRadius="999px"
                     fontSize="12px"
-                    fontWeight={isToday ? 800 : 600}
-                    color={isToday ? 'white' : 'text2'}
-                    bg={isToday ? 'brand' : 'transparent'}
+                    fontWeight={isToday || main ? 800 : 600}
+                    color={isToday ? (main ? 'text' : 'white') : main ? 'white' : 'text2'}
+                    bg={isToday ? (main ? 'white' : 'brand') : 'transparent'}
                   >
                     {d}
                   </Text>
-                  {/* Phones: coloured bars (names are in the list below). Larger screens: the name. */}
-                  <Flex direction="column" gap="3px" mt="3px">
-                    {events.map((e) => (
-                      <Box key={e.name}>
-                        <Box display={{ base: 'block', md: 'none' }} h="5px" borderRadius="3px" bg={e.color.fg} opacity={0.75} />
-                        <Box display={{ base: 'none', md: 'block' }}>
-                          <Chip event={e} />
-                        </Box>
-                      </Box>
-                    ))}
-                  </Flex>
-                </>
+                  <Box>
+                    {main && (
+                      <Text m={0} display={{ base: 'none', md: 'block' }} color="white" fontSize="11.5px" fontWeight={800} lineHeight={1.2} noOfLines={2}>
+                        {main.short}
+                      </Text>
+                    )}
+                    {rest.length > 0 && (
+                      <Flex gap="3px" mt="4px">
+                        {rest.map((e) => (
+                          <Box key={e.name} title={e.name} borderRadius="6px" boxShadow="0 0 0 1.5px rgba(255,255,255,.9)">
+                            <SaleBadge look={e.look} size={20} />
+                          </Box>
+                        ))}
+                      </Flex>
+                    )}
+                  </Box>
+                </Flex>
               )}
             </Box>
           );
@@ -181,7 +171,7 @@ export default function SaleCalendarPage() {
             <Box key={e.name} bg="surface" border="1px solid" borderColor="border" borderRadius="14px" p="14px">
               <Flex justify="space-between" gap="10px" align="baseline">
                 <Flex align="center" gap="8px" minW={0}>
-                  <Box w="10px" h="10px" borderRadius="3px" flex="0 0 auto" bg={e.color.fg} opacity={0.75} />
+                  <SaleBadge look={e.look} size={32} />
                   <Text m={0} fontSize="14px" fontWeight={800} color="text">
                     {e.name}
                   </Text>
