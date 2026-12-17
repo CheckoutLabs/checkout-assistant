@@ -96,6 +96,14 @@ export const I = {
       <path d="M16 3H8l-2 4h12l-2-4z" />
     </BaseIcon>
   ),
+  calendar: (p) => (
+    <BaseIcon {...p}>
+      <rect x="3" y="4.5" width="18" height="16.5" rx="2" />
+      <path d="M3 10h18" />
+      <path d="M8 2.5v4" />
+      <path d="M16 2.5v4" />
+    </BaseIcon>
+  ),
   chevDown: (p) => (
     <BaseIcon {...p}>
       <path d="m6 9 6 6 6-6" />

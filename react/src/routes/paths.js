@@ -7,6 +7,7 @@ export const ROUTES = {
   select: '/select',
   results: '/results',
   howItWorks: '/how-it-works',
+  saleCalendar: '/sale-calendar',
   brands: '/brands',
   brand: '/brands/:slug',
   brandFor: (slug) => `/brands/${slug}`,

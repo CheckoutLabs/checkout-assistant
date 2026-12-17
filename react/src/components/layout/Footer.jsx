@@ -2,6 +2,7 @@ import { Box, Flex, Link as ChakraLink, Text } from '@chakra-ui/react';
 import { Link as RouterLink } from 'react-router-dom';
 
 import Logo from '@/components/common/Logo';
+import SocialLinks from '@/components/common/SocialLinks';
 import { ROUTES } from '@/routes/paths';
 
 const COMMIT_HASH = import.meta.env.VITE_COMMIT_HASH;
@@ -88,6 +89,9 @@ export default function Footer() {
           <Text mt="10px" fontSize="12.5px" color="text3" lineHeight={1.6}>
             The cheapest legitimate way to pay, before you check out.
           </Text>
+          <Box mt="14px">
+            <SocialLinks where="footer" />
+          </Box>
         </Box>
 
         <Flex gap={{ base: '28px', sm: '48px' }} wrap="wrap">

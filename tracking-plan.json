@@ -1220,6 +1220,16 @@
       "properties": {
         "placement": "placement account (Your account) | journey / shop_card (buy flow, plus that flow's voucher properties)"
       }
+    },
+    "Social Link Tapped": {
+      "description": "Visitor tapped Dealo's Instagram, X or YouTube link (footer or homepage); it opens in a new tab.",
+      "surfaces": [
+        "web"
+      ],
+      "properties": {
+        "network": "instagram, x or youtube",
+        "where": "footer or home"
+      }
     }
   }
 }

@@ -16,6 +16,7 @@ import { ROUTES } from './paths';
 // content is lazy, not AppLayout.
 const HowItWorksPage = lazy(() => import('@/pages/HowItWorksPage'));
 const BrandsIndexPage = lazy(() => import('@/pages/BrandsIndexPage'));
+const SaleCalendarPage = lazy(() => import('@/pages/SaleCalendarPage'));
 const BrandPage = lazy(() => import('@/pages/BrandPage'));
 const CategoryPage = lazy(() => import('@/pages/CategoryPage'));
 const GuidePage = lazy(() => import('@/pages/GuidePage'));
@@ -47,6 +48,7 @@ export const router = createBrowserRouter([
       { path: ROUTES.results, element: <ResultsPage /> },
       { path: ROUTES.howItWorks, element: lazyPage(HowItWorksPage) },
       { path: ROUTES.brands, element: lazyPage(BrandsIndexPage) },
+      { path: ROUTES.saleCalendar, element: lazyPage(SaleCalendarPage) },
       { path: ROUTES.brand, element: lazyPage(BrandPage) },
       { path: ROUTES.category, element: lazyPage(CategoryPage) },
       { path: ROUTES.guide, element: lazyPage(GuidePage) },
