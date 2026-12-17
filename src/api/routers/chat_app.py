@@ -61,10 +61,9 @@ SERVER_INSTRUCTIONS = (
 )
 
 TOOL = {
-    "name": "Dealo find gift card",
-    "action_name": "find_gift_card_deal",
+    "name": "find_gift_card_deal",
     # Shown in the chat and searched by Claude alongside the description.
-    "title": "Cheapest way to pay at a shop",
+    "title": "Dealo find gift card",
     "description": (
         # Claude finds connected tools by searching their descriptions, so this
         # carries the words people actually use: "cheapest way to pay",
@@ -99,7 +98,7 @@ TOOL = {
         "additionalProperties": False,
     },
     "annotations": {
-        "title": "Cheapest way to pay at a shop",
+        "title": "Dealo find gift card",
         "readOnlyHint": True,
         "destructiveHint": False,
         "idempotentHint": True,
