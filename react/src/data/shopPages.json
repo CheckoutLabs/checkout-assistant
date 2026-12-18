@@ -898,7 +898,7 @@
         "ONLINE"
       ],
       "cards": [],
-      "min_amount": 10,
+      "min_amount": 100,
       "max_amount": 10000,
       "typed": true,
       "steps": [
