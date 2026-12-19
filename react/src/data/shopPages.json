@@ -4152,10 +4152,15 @@
         "OFFLINE",
         "ONLINE"
       ],
-      "cards": [],
+      "cards": [
+        500,
+        1000,
+        2000,
+        5000
+      ],
       "min_amount": 500,
-      "max_amount": 20000,
-      "typed": true,
+      "max_amount": 10000,
+      "typed": false,
       "steps": [],
       "terms": [
         "Comes with a 6 month validity",
