@@ -25,6 +25,7 @@ import { fileURLToPath } from 'node:url';
 
 import SHOP_EXTRAS from '../src/data/shopExtras.json' with { type: 'json' };
 import { BRAND_DEALS } from '../src/data/brandDeals.js';
+import { dealSlug, liveDeals } from '../src/data/exclusiveDeals.js';
 import {
   DEFAULT_DESCRIPTION,
   FAQS,
@@ -404,6 +405,21 @@ const guideLinks = () => list(GUIDES.map((g) => link(`/guides/${g.slug}/`, g.tit
 
 const categoryLinks = () => list(CATEGORIES.map((c) => link(`/gift-cards/${c.slug}/`, c.plans ? `${c.name} discounts` : `${c.name} gift card discounts`)));
 
+// Exclusive Deals pages: only deals that are filled in and not past their last day.
+const EXCLUSIVE_DEALS_LIVE = liveDeals(new Date().toLocaleDateString('en-CA', { timeZone: 'Asia/Kolkata' }));
+const EXCLUSIVE_INDEX_META = {
+  title: 'Exclusive deals: offers only on Dealo',
+  description: 'Deals agreed directly with brands, found only on Dealo.',
+  heading: 'Exclusive deals',
+  intro: 'Deals we agreed directly with the brands. You won’t find these anywhere else.',
+};
+const exclusiveDealMeta = (d) => ({
+  title: `${d.name} discount code: ${d.offer}${d.code ? ` with ${d.code}` : ''}`,
+  description: `${d.name} exclusive deal on Dealo: ${d.offer}${d.code ? ` with code ${d.code}` : ''}. ${d.details || ''}`.trim(),
+  heading: `${d.name}: ${d.offer}`,
+  intro: `An exclusive ${d.name} deal, found on Dealo.`,
+});
+
 // Each route: its URL, the <head> text (title/description/JSON-LD) and the
 // plain-HTML body a crawler reads before React boots. Everything is drawn
 // from src/seo/pageMeta.js + the brand data — the same copy the live page
@@ -459,6 +475,28 @@ const ROUTES = [
     meta: { title: g.title, description: g.description, heading: g.heading, intro: g.intro },
     jsonLd: guideJsonLd(g, LAST_CHECKED),
     body: () => guideBody(g),
+  })),
+  // Exclusive Deals: one page listing every brand, plus one page per brand so each can be found and linked on its own.
+  {
+    path: '/exclusive-deals/',
+    changefreq: 'weekly',
+    priority: '0.7',
+    meta: EXCLUSIVE_INDEX_META,
+    body: () =>
+      head(EXCLUSIVE_INDEX_META) +
+      list(EXCLUSIVE_DEALS_LIVE.map((d) => `${link(`/exclusive-deals/${dealSlug(d)}/`, d.name)}: ${esc(d.offer)}`)),
+  },
+  ...EXCLUSIVE_DEALS_LIVE.map((d) => ({
+    path: `/exclusive-deals/${dealSlug(d)}/`,
+    changefreq: 'weekly',
+    priority: '0.7',
+    meta: exclusiveDealMeta(d),
+    body: () =>
+      head(exclusiveDealMeta(d)) +
+      p(d.details) +
+      (d.code ? p(`Code: ${d.code}`) : '') +
+      (d.url ? `<p>${link(d.url, `Get this deal on ${d.name}`)}</p>` : '') +
+      `<p>${link('/exclusive-deals/', 'All exclusive deals on Dealo')}</p>`,
   })),
   ...SHOP_PAGES.map((shop) => ({
     path: `/brands/${shop.slug}/`,

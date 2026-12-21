@@ -44,3 +44,9 @@ export const EXCLUSIVE_DEALS = [
   //   expires: '',
   // },
 ];
+
+/** Web address ending for a brand: "Pocket Grooming" becomes "pocket-grooming". */
+export const dealSlug = (d) => d.name.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+
+/** Deals that are filled in and not past their last day (today as 'YYYY-MM-DD', India time). */
+export const liveDeals = (today) => EXCLUSIVE_DEALS.filter((d) => d.offer && (!d.expires || d.expires >= today));
