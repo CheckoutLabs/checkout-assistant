@@ -289,14 +289,20 @@ export default function ExclusiveDealsPage() {
     open ? `${open.name} exclusive deal on Dealo: ${open.offer}${open.code ? ` with code ${open.code}` : ''}. ${open.details || ''}`.trim() : 'Deals agreed directly with brands, found only on Dealo.',
   );
   useEffect(() => deals.forEach((d) => loadFonts(d.theme?.fontsUrl)), [deals]);
+  // Moving between the list and a brand's card starts at the top; the first load is left alone.
+  const firstLoad = useRef(true);
   useEffect(() => {
+    if (firstLoad.current) {
+      firstLoad.current = false;
+      return;
+    }
     top.current?.scrollIntoView({ block: 'start' });
   }, [open]);
 
   const others = order.filter((d) => d !== open);
 
   return (
-    <Box ref={top} w="100%" maxW="900px" mx="auto" scrollMarginTop="12px">
+    <Box ref={top} w="100%" maxW="900px" mx="auto" scrollMarginTop={{ base: '76px', md: '12px' }}>
       {open ? (
         <ChakraLink as={RouterLink} to={ROUTES.exclusiveDeals} display="inline-flex" alignItems="center" gap="6px" mb="14px" fontSize="13.5px" fontWeight={700} color="text2" _hover={{ textDecoration: 'none', color: 'text' }}>
           <I.arrowLeft size={15} />
