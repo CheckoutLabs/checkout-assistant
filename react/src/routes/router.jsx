@@ -50,7 +50,7 @@ export const router = createBrowserRouter([
       { path: ROUTES.howItWorks, element: lazyPage(HowItWorksPage) },
       { path: ROUTES.brands, element: lazyPage(BrandsIndexPage) },
       { path: ROUTES.saleCalendar, element: lazyPage(SaleCalendarPage) },
-      { path: ROUTES.exclusiveDeals, element: lazyPage(ExclusiveDealsPage) },
+      { path: ROUTES.exclusiveDeal, element: lazyPage(ExclusiveDealsPage) },
       { path: ROUTES.brand, element: lazyPage(BrandPage) },
       { path: ROUTES.category, element: lazyPage(CategoryPage) },
       { path: ROUTES.guide, element: lazyPage(GuidePage) },

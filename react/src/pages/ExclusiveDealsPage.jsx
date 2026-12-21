@@ -1,17 +1,17 @@
 import { useCallback, useEffect, useLayoutEffect, useRef, useState } from 'react';
 import { Box, Flex, Link as ChakraLink, Text } from '@chakra-ui/react';
 import { animate, motion, useMotionValue, useMotionValueEvent, useReducedMotion, useScroll, useSpring, useTransform } from 'framer-motion';
-import { useSearchParams } from 'react-router-dom';
+import { useNavigate, useParams, useSearchParams } from 'react-router-dom';
 
 import { I } from '@/components/common/icons';
-import { EXCLUSIVE_DEALS } from '@/data/exclusiveDeals';
+import { dealSlug as slugOf, liveDeals } from '@/data/exclusiveDeals';
 import { usePageTitle } from '@/hooks/usePageTitle';
+import { ROUTES } from '@/routes/paths';
 import { track } from '@/utils/analytics';
 
 const todayIso = () => new Date().toLocaleDateString('en-CA', { timeZone: 'Asia/Kolkata' });
 
 const SPRING = { type: 'spring', stiffness: 380, damping: 30, mass: 0.8 };
-const slugOf = (d) => d.name.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
 const GAP = 16;
 
 function loadFonts(url) {
@@ -260,14 +260,22 @@ function Arrow({ dir, show, onClick }) {
 }
 
 export default function ExclusiveDealsPage() {
-  usePageTitle('Exclusive deals: offers only on Dealo | Dealo', 'Deals agreed directly with brands, found only on Dealo.');
   const calm = !!useReducedMotion();
   const today = todayIso();
-  const deals = EXCLUSIVE_DEALS.filter((d) => d.offer && (!d.expires || d.expires >= today));
-  const [params, setParams] = useSearchParams();
+  const deals = liveDeals(today);
+  const { slug } = useParams();
+  const [params] = useSearchParams();
+  const navigate = useNavigate();
+  // An address names a brand; an older "?brand=" link still works too.
+  const wanted = slug || params.get('brand');
+  const named = deals.find((d) => slugOf(d) === wanted);
+  usePageTitle(
+    named ? `${named.name} discount code: ${named.offer} with ${named.code || 'Dealo'}` : 'Exclusive deals: offers only on Dealo',
+    named ? `${named.name} exclusive deal on Dealo: ${named.offer}${named.code ? ` with code ${named.code}` : ''}. ${named.details || ''}`.trim() : 'Deals agreed directly with brands, found only on Dealo.',
+  );
   const trackRef = useRef(null);
   const { scrollX } = useScroll({ container: trackRef });
-  const [active, setActive] = useState(() => Math.max(0, deals.findIndex((d) => slugOf(d) === params.get('brand'))));
+  const [active, setActive] = useState(() => Math.max(0, deals.findIndex((d) => slugOf(d) === wanted)));
   const [moved, setMoved] = useState(false);
 
   useEffect(() => deals.forEach((d) => loadFonts(d.theme?.fontsUrl)), [deals]);
@@ -307,7 +315,7 @@ export default function ExclusiveDealsPage() {
     setActive((cur) => {
       if (cur !== best) {
         track('Opened Exclusive Deal Slide', { shop: deals[best].name });
-        setParams({ brand: slugOf(deals[best]) }, { replace: true });
+        navigate(ROUTES.exclusiveDealFor(slugOf(deals[best])), { replace: true, preventScrollReset: true });
       }
       return best;
     });

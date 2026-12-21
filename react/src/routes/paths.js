@@ -9,6 +9,10 @@ export const ROUTES = {
   howItWorks: '/how-it-works',
   saleCalendar: '/sale-calendar',
   exclusiveDeals: '/exclusive-deals',
+  // One page per brand, so each can be found (and linked to) on its own.
+  // Same page as above; the optional ending picks which brand it opens on.
+  exclusiveDeal: '/exclusive-deals/:slug?',
+  exclusiveDealFor: (slug) => `/exclusive-deals/${slug}`,
   brands: '/brands',
   brand: '/brands/:slug',
   brandFor: (slug) => `/brands/${slug}`,
