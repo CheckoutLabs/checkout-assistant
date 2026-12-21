@@ -1,7 +1,7 @@
-import { useCallback, useEffect, useLayoutEffect, useRef, useState } from 'react';
+import { useEffect, useRef, useState } from 'react';
 import { Box, Flex, Link as ChakraLink, Text } from '@chakra-ui/react';
-import { animate, motion, useMotionValue, useMotionValueEvent, useReducedMotion, useScroll, useSpring, useTransform } from 'framer-motion';
-import { useNavigate, useParams, useSearchParams } from 'react-router-dom';
+import { AnimatePresence, animate, motion, useReducedMotion, useSpring } from 'framer-motion';
+import { Link as RouterLink, useParams, useSearchParams } from 'react-router-dom';
 
 import { I } from '@/components/common/icons';
 import { dealSlug as slugOf, liveDeals } from '@/data/exclusiveDeals';
@@ -12,7 +12,6 @@ import { track } from '@/utils/analytics';
 const todayIso = () => new Date().toLocaleDateString('en-CA', { timeZone: 'Asia/Kolkata' });
 
 const SPRING = { type: 'spring', stiffness: 380, damping: 30, mass: 0.8 };
-const GAP = 16;
 
 function loadFonts(url) {
   if (!url || document.querySelector(`link[href="${url}"]`)) return;
@@ -20,28 +19,6 @@ function loadFonts(url) {
   link.rel = 'stylesheet';
   link.href = url;
   document.head.appendChild(link);
-}
-
-/**
- * -1 … 0 … 1: how far this slide is from the middle of the carousel, in slide-widths.
- * Drives the scale, fade and photo drift, so every effect follows the finger exactly.
- */
-function useSlideProgress(trackRef, slideRef, scrollX) {
-  const tick = useMotionValue(0);
-  useLayoutEffect(() => {
-    const bump = () => tick.set(tick.get() + 1);
-    bump();
-    const ro = new ResizeObserver(bump);
-    if (trackRef.current) ro.observe(trackRef.current);
-    return () => ro.disconnect();
-  }, [tick, trackRef]);
-  return useTransform([scrollX, tick], ([sx]) => {
-    const el = slideRef.current;
-    const box = trackRef.current;
-    if (!el || !box) return 0;
-    const delta = el.offsetLeft + el.offsetWidth / 2 - sx - box.clientWidth / 2;
-    return Math.max(-1, Math.min(1, delta / (el.offsetWidth + GAP)));
-  });
 }
 
 /** The big number: counts up the first time it appears, and pops whenever its slide arrives. */
@@ -108,17 +85,19 @@ function DrawnTick({ size = 15 }) {
 }
 
 /** A deal dressed in the brand's own look: their photo, logo, colours and fonts. */
-function BrandedDealCard({ deal, active, first, progress, calm }) {
+function BrandedDealCard({ deal, active, first, calm }) {
   const t = deal.theme;
   const [copied, copy] = useCopy(deal.code, deal.name);
   const [head, ...rest] = deal.offer.split(' ');
-  const drift = useTransform(progress, [-1, 1], calm ? [0, 0] : [48, -48]);
-  const zoom = useSpring(active && !calm ? 1.04 : 1.12, { stiffness: 60, damping: 20 });
+  const zoom = useSpring(1.12, { stiffness: 60, damping: 20 });
+  useEffect(() => {
+    if (!calm) zoom.set(1.03);
+  }, [zoom, calm]);
 
   return (
     <Flex direction={{ base: 'column', md: 'row' }} h="100%" bg={t.bg} color={t.ink} borderRadius="24px" overflow="hidden" border="1px solid" borderColor="rgba(20,18,15,.12)" boxShadow="0 24px 52px -26px rgba(20,18,15,.45)">
       <Box position="relative" overflow="hidden" flex={{ md: '0 0 46%' }} h={{ base: '230px', md: 'auto' }} minH={{ md: '380px' }} role="img" aria-label={t.photoAlt}>
-        <motion.div style={{ position: 'absolute', inset: '0 -60px', x: drift, scale: zoom, backgroundImage: `url(${t.photo})`, backgroundSize: 'cover', backgroundPosition: t.photoPos || 'center' }} />
+        <motion.div style={{ position: 'absolute', inset: 0, scale: zoom, backgroundImage: `url(${t.photo})`, backgroundSize: 'cover', backgroundPosition: t.photoPos || 'center' }} />
       </Box>
 
       <Flex flex="1" direction="column" justify="center" p={{ base: '22px', md: '34px' }} fontFamily={t.heading} minW={0}>
@@ -218,186 +197,123 @@ function PlainDealCard({ deal, active, calm }) {
   );
 }
 
-/** One slide: sits to the side a little smaller and faded, and swells to full size as it reaches the middle. */
-function Slide({ deal, index, active, trackRef, scrollX, calm, onPick }) {
-  const ref = useRef(null);
-  const progress = useSlideProgress(trackRef, ref, scrollX);
-  const scale = useTransform(progress, [-1, 0, 1], calm ? [1, 1, 1] : [0.9, 1, 0.9]);
-  const opacity = useTransform(progress, [-1, 0, 1], calm ? [1, 1, 1] : [0.45, 1, 0.45]);
-  const lift = useTransform(progress, [-1, 0, 1], calm ? [0, 0, 0] : [10, 0, 10]);
-
-  return (
-    <motion.div
-      ref={ref}
-      role="group"
-      aria-roledescription="slide"
-      aria-label={`${index + 1}: ${deal.name}`}
-      onClick={active ? undefined : onPick}
-      style={{ scale, opacity, y: lift, flex: '0 0 var(--slide-w)', scrollSnapAlign: 'center', scrollSnapStop: 'always', cursor: active ? 'auto' : 'pointer', transformOrigin: 'center bottom' }}
-    >
-      {deal.theme ? <BrandedDealCard deal={deal} active={active} first={index === 0} progress={progress} calm={calm} /> : <PlainDealCard deal={deal} active={active} calm={calm} />}
-    </motion.div>
-  );
+/** Shuffled once per visit (not on every redraw), so each brand gets the first place about equally often. */
+let SHUFFLED = null;
+function shuffled(deals) {
+  const key = deals.map(slugOf).join('|');
+  if (SHUFFLED?.key !== key) {
+    const order = [...deals];
+    for (let i = order.length - 1; i > 0; i -= 1) {
+      const j = Math.floor(Math.random() * (i + 1));
+      [order[i], order[j]] = [order[j], order[i]];
+    }
+    SHUFFLED = { key, order };
+  }
+  return SHUFFLED.order;
 }
 
-function Arrow({ dir, show, onClick }) {
-  const Icon = dir < 0 ? I.arrowLeft : I.arrowRight;
+/** A brand's tile. Every brand gets the same size and the same layout, so none looks like the main one. */
+function BrandTile({ deal, index, calm }) {
+  const t = deal.theme;
+  const [head, ...rest] = deal.offer.split(' ');
   return (
-    <motion.button
-      type="button"
-      onClick={onClick}
-      aria-label={dir < 0 ? 'Previous deal' : 'Next deal'}
-      animate={{ opacity: show ? 1 : 0, scale: show ? 1 : 0.7 }}
-      whileHover={{ scale: 1.08 }}
-      whileTap={{ scale: 0.92 }}
-      transition={SPRING}
-      style={{ position: 'absolute', top: '50%', [dir < 0 ? 'left' : 'right']: -6, marginTop: -22, width: 44, height: 44, borderRadius: 999, background: 'var(--chakra-colors-surface)', border: '1px solid var(--chakra-colors-border)', boxShadow: '0 8px 22px -8px rgba(18,21,26,.35)', display: 'flex', alignItems: 'center', justifyContent: 'center', zIndex: 5, pointerEvents: show ? 'auto' : 'none' }}
-      className="exclusive-arrow"
+    <motion.div
+      initial={calm ? false : { opacity: 0, y: 18 }}
+      animate={{ opacity: 1, y: 0 }}
+      transition={{ ...SPRING, delay: calm ? 0 : 0.06 * index }}
+      whileHover={calm ? undefined : { y: -5 }}
+      whileTap={{ scale: 0.97 }}
+      style={{ height: '100%' }}
     >
-      <Icon size={18} />
-    </motion.button>
+      <ChakraLink
+        as={RouterLink}
+        to={ROUTES.exclusiveDealFor(slugOf(deal))}
+        onClick={() => track('Opened Exclusive Deal', { shop: deal.name })}
+        role="group"
+        display="flex"
+        flexDirection="column"
+        h="100%"
+        bg={t?.bg || 'surface'}
+        color={t?.ink || 'text'}
+        borderRadius="20px"
+        overflow="hidden"
+        border="1px solid"
+        borderColor="rgba(20,18,15,.12)"
+        boxShadow="0 18px 38px -24px rgba(20,18,15,.5)"
+        _hover={{ textDecoration: 'none' }}
+      >
+        <Box position="relative" overflow="hidden" pt="72%" bg="surface3">
+          {t?.photo ? (
+            <Box position="absolute" inset={0} bgImage={`url(${t.photo})`} bgSize="cover" bgPosition={t.photoPos || 'center'} transition="transform .5s cubic-bezier(.16,1,.3,1)" _groupHover={{ transform: 'scale(1.06)' }} role="img" aria-label={t.photoAlt} />
+          ) : (
+            <Flex position="absolute" inset={0} align="center" justify="center" bg="brandSoft" color="brand" fontWeight={800} fontSize="40px">
+              {deal.name.charAt(0)}
+            </Flex>
+          )}
+        </Box>
+        <Flex direction="column" gap="8px" p={{ base: '13px 14px 15px', md: '16px 18px 18px' }} fontFamily={t?.heading} flex="1">
+          {t?.logo ? <Box as="img" src={t.logo} alt={deal.name} h={{ base: '20px', md: '26px' }} w="auto" alignSelf="flex-start" /> : <Text m={0} fontWeight={800} fontSize="15px">{deal.name}</Text>}
+          <Flex align="baseline" gap="7px" wrap="wrap">
+            <Text as="span" fontSize={{ base: '34px', md: '42px' }} fontWeight={800} letterSpacing="-.035em" lineHeight={1} color={t?.accent || 'brand'}>
+              {head}
+            </Text>
+            <Text as="span" fontSize={{ base: '13px', md: '14px' }} fontWeight={700} lineHeight={1.2} noOfLines={1}>
+              {rest.join(' ')}
+            </Text>
+          </Flex>
+          <Flex mt="auto" pt="2px" align="center" gap="5px" fontSize="12.5px" fontWeight={700} color={t?.accent2 || 'text2'}>
+            See the deal
+            <Box as="span" display="inline-flex" transition="transform .25s cubic-bezier(.16,1,.3,1)" _groupHover={{ transform: 'translateX(4px)' }}>
+              <I.arrowRight size={13} />
+            </Box>
+          </Flex>
+        </Flex>
+      </ChakraLink>
+    </motion.div>
   );
 }
 
 export default function ExclusiveDealsPage() {
   const calm = !!useReducedMotion();
-  const today = todayIso();
-  const deals = liveDeals(today);
+  const deals = liveDeals(todayIso());
   const { slug } = useParams();
   const [params] = useSearchParams();
-  const navigate = useNavigate();
   // An address names a brand; an older "?brand=" link still works too.
   const wanted = slug || params.get('brand');
-  const named = deals.find((d) => slugOf(d) === wanted);
+  const open = deals.find((d) => slugOf(d) === wanted);
+  const order = shuffled(deals);
+  const top = useRef(null);
+
   usePageTitle(
-    named ? `${named.name} discount code: ${named.offer} with ${named.code || 'Dealo'}` : 'Exclusive deals: offers only on Dealo',
-    named ? `${named.name} exclusive deal on Dealo: ${named.offer}${named.code ? ` with code ${named.code}` : ''}. ${named.details || ''}`.trim() : 'Deals agreed directly with brands, found only on Dealo.',
+    open ? `${open.name} discount code: ${open.offer} with ${open.code || 'Dealo'}` : 'Exclusive deals: offers only on Dealo',
+    open ? `${open.name} exclusive deal on Dealo: ${open.offer}${open.code ? ` with code ${open.code}` : ''}. ${open.details || ''}`.trim() : 'Deals agreed directly with brands, found only on Dealo.',
   );
-  const trackRef = useRef(null);
-  const { scrollX } = useScroll({ container: trackRef });
-  const [active, setActive] = useState(() => Math.max(0, deals.findIndex((d) => slugOf(d) === wanted)));
-  const [moved, setMoved] = useState(false);
-
   useEffect(() => deals.forEach((d) => loadFonts(d.theme?.fontsUrl)), [deals]);
+  useEffect(() => {
+    top.current?.scrollIntoView({ block: 'start' });
+  }, [open]);
 
-  const slideAt = useCallback((i) => trackRef.current?.children[i], []);
-  const goTo = useCallback(
-    (i, smooth = true) => {
-      const el = slideAt(Math.max(0, Math.min(deals.length - 1, i)));
-      const box = trackRef.current;
-      if (!el || !box) return;
-      box.scrollTo({ left: el.offsetLeft + el.offsetWidth / 2 - box.clientWidth / 2, behavior: smooth && !calm ? 'smooth' : 'auto' });
-    },
-    [slideAt, deals.length, calm],
-  );
-
-  // Open on the brand named in the link.
-  useLayoutEffect(() => {
-    if (active > 0) goTo(active, false);
-    // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, []);
-
-  // Whichever slide is closest to the middle is the open one.
-  useMotionValueEvent(scrollX, 'change', (sx) => {
-    const box = trackRef.current;
-    if (!box || deals.length < 2) return;
-    if (sx > 8) setMoved(true);
-    let best = 0;
-    let bestDist = Infinity;
-    for (let i = 0; i < deals.length; i += 1) {
-      const el = slideAt(i);
-      const d = Math.abs(el.offsetLeft + el.offsetWidth / 2 - sx - box.clientWidth / 2);
-      if (d < bestDist) {
-        best = i;
-        bestDist = d;
-      }
-    }
-    setActive((cur) => {
-      if (cur !== best) {
-        track('Opened Exclusive Deal Slide', { shop: deals[best].name });
-        navigate(ROUTES.exclusiveDealFor(slugOf(deals[best])), { replace: true, preventScrollReset: true });
-      }
-      return best;
-    });
-  });
-
-  const onKey = (e) => {
-    if (e.key === 'ArrowRight') goTo(active + 1);
-    if (e.key === 'ArrowLeft') goTo(active - 1);
-  };
-
-  const many = deals.length > 1;
-  const accent = deals[active]?.theme?.accent || 'var(--chakra-colors-brand)';
+  const others = order.filter((d) => d !== open);
 
   return (
-    <Box w="100%" maxW="900px" mx="auto">
-      <Text as="h1" m="0 0 6px" fontSize={{ base: '26px', md: '32px' }} fontWeight={800} letterSpacing="-.025em" lineHeight={1.1}>
-        Exclusive deals
-      </Text>
-      <Text m="0 0 14px" fontSize="14px" color="text2" lineHeight={1.55}>
-        Deals we agreed directly with the brands. You won’t find these anywhere else.
-      </Text>
-
-      {deals.length ? (
-        <Box position="relative" css={{ '--slide-w': many ? '88%' : '100%', '@media (min-width: 48em)': { '--slide-w': many ? '80%' : '100%' } }}>
-          <Flex
-            ref={trackRef}
-            role="region"
-            aria-roledescription="carousel"
-            aria-label="Exclusive deals"
-            tabIndex={0}
-            onKeyDown={onKey}
-            gap={`${GAP}px`}
-            overflowX="auto"
-            align="stretch"
-            position="relative"
-            pt="6px"
-            pb="30px"
-            px={many ? { base: '6%', md: '10%' } : 0}
-            sx={{ scrollSnapType: 'x mandatory', scrollbarWidth: 'none', '&::-webkit-scrollbar': { display: 'none' }, overscrollBehaviorX: 'contain', WebkitOverflowScrolling: 'touch', outline: 'none' }}
-          >
-            {deals.map((d, i) => (
-              <Slide key={d.name} deal={d} index={i} active={i === active} trackRef={trackRef} scrollX={scrollX} calm={calm} onPick={() => goTo(i)} />
-            ))}
-          </Flex>
-
-          {many && (
-            <>
-              <Box display={{ base: 'none', md: 'block' }}>
-                <Arrow dir={-1} show={active > 0} onClick={() => goTo(active - 1)} />
-                <Arrow dir={1} show={active < deals.length - 1} onClick={() => goTo(active + 1)} />
-              </Box>
-
-              <Flex justify="center" align="center" gap="7px" mt="-6px" role="tablist" aria-label="Choose a deal">
-                {deals.map((d, i) => (
-                  <motion.button
-                    key={d.name}
-                    type="button"
-                    role="tab"
-                    aria-selected={i === active}
-                    aria-label={d.name}
-                    onClick={() => goTo(i)}
-                    animate={{ width: i === active ? 28 : 8, backgroundColor: i === active ? accent : 'rgba(110,118,130,.35)' }}
-                    transition={SPRING}
-                    style={{ height: 8, borderRadius: 999, border: 0, padding: 0 }}
-                  />
-                ))}
-              </Flex>
-
-              <Flex justify="center" mt="14px" h="22px">
-                <motion.div animate={{ opacity: moved ? 0 : 1, y: moved ? 4 : 0 }} transition={{ duration: 0.3 }} style={{ pointerEvents: 'none' }}>
-                  <Flex align="center" gap="8px" fontSize="12.5px" fontWeight={600} color="text3" fontFamily="mono">
-                    <motion.span animate={calm ? {} : { x: [0, 6, 0] }} transition={{ duration: 1.6, repeat: Infinity, ease: 'easeInOut' }} style={{ display: 'inline-flex' }}>
-                      <I.arrowRight size={14} />
-                    </motion.span>
-                    Swipe for more deals
-                  </Flex>
-                </motion.div>
-              </Flex>
-            </>
-          )}
-        </Box>
+    <Box ref={top} w="100%" maxW="900px" mx="auto" scrollMarginTop="12px">
+      {open ? (
+        <ChakraLink as={RouterLink} to={ROUTES.exclusiveDeals} display="inline-flex" alignItems="center" gap="6px" mb="14px" fontSize="13.5px" fontWeight={700} color="text2" _hover={{ textDecoration: 'none', color: 'text' }}>
+          <I.arrowLeft size={15} />
+          All exclusive deals
+        </ChakraLink>
       ) : (
+        <>
+          <Text as="h1" m="0 0 6px" fontSize={{ base: '26px', md: '32px' }} fontWeight={800} letterSpacing="-.025em" lineHeight={1.1}>
+            Exclusive deals
+          </Text>
+          <Text m="0 0 18px" fontSize="14px" color="text2" lineHeight={1.55}>
+            Deals we agreed directly with the brands. You won’t find these anywhere else.
+          </Text>
+        </>
+      )}
+
+      {!deals.length && (
         <Box bg="surface" border="1px solid" borderColor="border" borderRadius="20px" p="26px" textAlign="center">
           <Text m={0} fontSize="15px" fontWeight={700}>
             New deals are on the way.
@@ -407,6 +323,34 @@ export default function ExclusiveDealsPage() {
           </Text>
         </Box>
       )}
+
+      <AnimatePresence mode="wait" initial={false}>
+        {open ? (
+          <motion.div key={`open-${slugOf(open)}`} initial={calm ? false : { opacity: 0, y: 24, scale: 0.97 }} animate={{ opacity: 1, y: 0, scale: 1 }} exit={{ opacity: 0 }} transition={SPRING}>
+            {open.theme ? <BrandedDealCard deal={open} active first calm={calm} /> : <PlainDealCard deal={open} active calm={calm} />}
+            {others.length > 0 && (
+              <Box mt="34px">
+                <Text as="h2" m="0 0 12px" fontSize="16px" fontWeight={800} letterSpacing="-.01em">
+                  More exclusive deals
+                </Text>
+                <Box display="grid" gridTemplateColumns={{ base: 'repeat(2, 1fr)', md: 'repeat(3, 1fr)' }} gap={{ base: '12px', md: '16px' }}>
+                  {others.map((d, i) => (
+                    <BrandTile key={d.name} deal={d} index={i} calm={calm} />
+                  ))}
+                </Box>
+              </Box>
+            )}
+          </motion.div>
+        ) : (
+          <motion.div key="all" exit={{ opacity: 0 }} transition={{ duration: 0.15 }}>
+            <Box display="grid" gridTemplateColumns={{ base: 'repeat(2, 1fr)', md: 'repeat(3, 1fr)' }} gap={{ base: '12px', md: '16px' }}>
+              {order.map((d, i) => (
+                <BrandTile key={d.name} deal={d} index={i} calm={calm} />
+              ))}
+            </Box>
+          </motion.div>
+        )}
+      </AnimatePresence>
     </Box>
   );
 }
