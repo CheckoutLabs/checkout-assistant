@@ -1,173 +1,385 @@
 {
- "amazon-prime": {
-  "verified": "2026-12-16",
-  "heading": "How much does Amazon Prime cost in India today?",
-  "plans": [
-   {
-    "name": "Prime Shopping Edition",
-    "price": 399,
-    "note": "A year of shopping and delivery benefits only. No Prime Video or Amazon Music."
-   },
-   {
-    "name": "Prime Lite",
-    "price": 799,
-    "note": "A year with Prime Video on one device, in HD, with ads. No monthly option."
-   },
-   {
-    "name": "Prime",
-    "price": 1499,
-    "note": "A year of full Prime. Ad-free Prime Video is an add-on on Amazon.",
-    "voucher": true
-   },
-   {
-    "name": "Prime, month to month",
-    "price": 299,
-    "unit": "a month",
-    "note": "Full Prime paid monthly. Twelve months at this price is ₹3,588, so the annual plan costs less if you will keep Prime all year."
-   }
-  ],
-  "after": "Plan names and prices are from Amazon India’s own plan page, read 16 Dec 2026. Dealo’s Amazon Prime vouchers come in ₹599 and ₹1,499 only, and the ₹1,499 voucher is the 12 month Prime membership. Check the plan price on Amazon before you buy: it can change.",
-  "routes": {
-   "heading": "Voucher, card offer, phone plan or Youth offer: which is cheapest?",
-   "rows": [
-    {
-     "name": "Dealo voucher",
-     "kind": "dealo"
-    },
-    {
-     "name": "Bank card offer",
-     "text": "This helps only if the offer’s own terms list the Prime membership as covered. Amazon’s plan page, read 16 Dec 2026, shows no card offer on the plan prices. Amazon’s page does list 5% cashback on its own credit card for shopping; that is cashback, so Dealo does not count it as a saving.",
-     "link": {
-      "href": "/guides/use-gift-card-with-bank-card-offer/",
-      "text": "How card offers and gift cards fit together"
-     }
-    },
-    {
-     "name": "Phone or broadband plan",
-     "text": "Amazon’s own plan page says some memberships come through a telecom partner, and Airtel, Jio and Vi have each sold plans with Prime or Prime Lite included. Dealo did not check any plan’s price today, so none is given here. It helps only if you were going to buy that plan anyway, and you change or cancel it through the operator, not Amazon."
-    },
-    {
-     "name": "Youth offer (ages 18 to 24)",
-     "text": "Amazon India has run a Youth offer for ages 18 to 24 before. It is not on Amazon’s plan page read 16 Dec 2026 and Dealo could not confirm today’s terms, so no price is given. Reports describe it as money back to Amazon Pay, which is cashback, and Dealo never counts cashback as a saving. Look for it in the Amazon app."
-    }
-   ]
-  }
- },
- "flipkart": {
-  "amounts": [
-   500,
-   1000,
-   2000,
-   5000,
-   10000
-  ]
- },
- "jiohotstar": {
-  "heading": "JioHotstar’s plans and what you pay",
-  "plans": [
-   {
-    "name": "Mobile",
-    "price": 499,
-    "note": "One mobile device at a time, with ads. Hollywood is a paid add-on.",
-    "voucher": true
-   },
-   {
-    "name": "Super",
-    "price": 1099,
-    "note": "Up to 2 devices at a time, with ads. Hollywood included.",
-    "voucher": true
-   },
-   {
-    "name": "Premium",
-    "price": 2199,
-    "note": "Up to 4 devices at a time. Ad-free, except live sports and other live shows.",
-    "voucher": true
-   }
-  ],
-  "after": "Annual plan prices for new subscribers, from JioStar’s own announcement of 19 Jan 2026 (prices from 28 Jan 2026), re-read 16 Dec 2026. JioHotstar’s current plan page showed no prices when Dealo read it on 16 Dec 2026, so check the price in the JioHotstar app before you buy: it can change. Monthly plans start at ₹79 and quarterly plans at ₹149. Existing subscribers keep their current plans, and a Dealo voucher cannot be used on top of an existing subscription.",
-  "verified": "2026-12-16",
-  "routes": {
-   "heading": "Every way to pay for JioHotstar, cheapest first",
-   "answer": "Checked {date}. A year of JioHotstar Mobile ({face} plan) costs {pay} with a Dealo voucher today ({rate} off), so you save {save}. Anyone can use it, with no special card or phone plan. If you were going to recharge your Jio number with ₹349 or more anyway, Jio’s offer page says JioHotstar Mobile comes with that recharge. Airtel plans and bank card offers depend on your plan or card, so Dealo shows no price for them.",
-   "order": "Phone plans come first only if you were going to recharge anyway. For everyone else, the voucher is the lowest price Dealo could check today.",
-   "table": {
-    "cols": [
-     "Way to pay",
-     "What it costs",
-     "The catch"
+  "amazon-prime": {
+    "verified": "2026-12-16",
+    "heading": "How much does Amazon Prime cost in India today?",
+    "plans": [
+      {
+        "name": "Prime Shopping Edition",
+        "price": 399,
+        "note": "A year of shopping and delivery benefits only. No Prime Video or Amazon Music."
+      },
+      {
+        "name": "Prime Lite",
+        "price": 799,
+        "note": "A year with Prime Video on one device, in HD, with ads. No monthly option."
+      },
+      {
+        "name": "Prime",
+        "price": 1499,
+        "note": "A year of full Prime. Ad-free Prime Video is an add-on on Amazon.",
+        "voucher": true
+      },
+      {
+        "name": "Prime, month to month",
+        "price": 299,
+        "unit": "a month",
+        "note": "Full Prime paid monthly. Twelve months at this price is ₹3,588, so the annual plan costs less if you will keep Prime all year."
+      }
     ],
-    "rows": [
-     {
-      "name": "Jio recharge of ₹349 or more",
-      "cost": "Nothing extra on top of a recharge you would make anyway. JioHotstar Mobile comes with it, per Jio’s offer page read 16 Dec 2026.",
-      "catch": "A limited period offer from 1 Oct 2026, for Jio Prime members on eligible recharges. Log in to JioHotstar with the same Jio number. The page does not say how long the subscription lasts."
-     },
-     {
-      "name": "Airtel recharge",
-      "cost": "Dealo could not confirm today’s plan list or prices on Airtel’s own pages, so none is given.",
-      "catch": "Airtel has sold prepaid plans that include JioHotstar. Look in the Airtel Thanks app or on airtel.in for what your plan includes today."
-     },
-     {
-      "name": "Dealo voucher",
-      "kind": "dealo",
-      "cost": "{allplans} (voucher for each plan, {rate} off, checked {date}).",
-      "catch": "One voucher per order, one use only, and not valid on top of an existing subscription or offer. Use it within 3 months, as the card’s own terms say. Online only."
-     },
-     {
-      "name": "JioHotstar’s own plans",
-      "cost": "Mobile ₹499, Super ₹1,099, Premium ₹2,199 a year for new subscribers. Monthly plans start at ₹79 and quarterly at ₹149.",
-      "catch": "From JioStar’s own announcement of 19 Jan 2026, re-read 16 Dec 2026. The current plan page shows no prices to Dealo’s reader, so confirm in the app."
-     },
-     {
-      "name": "Bank card offer",
-      "cost": "Depends on your card. Dealo did not verify any card offer for JioHotstar today, so no price is given.",
-      "catch": "It helps only if the offer’s own terms list JioHotstar as covered. Cashback is not a saving, so Dealo does not count it.",
-      "link": {
-       "href": "/guides/use-gift-card-with-bank-card-offer/",
-       "text": "How card offers and gift cards fit together"
-      }
-     }
-    ]
-   },
-   "sections": [
-    {
-     "heading": "Which Jio and Airtel recharges include JioHotstar?",
-     "rows": [
-      {
-       "name": "Jio",
-       "text": "Jio’s own offer page, read 16 Dec 2026, says a recharge of ₹349 or above gets JioHotstar Mobile, and the ₹399 plan with 2.5GB a day or more gets JioHotstar Mobile plus Hollywood. The offer starts on 1 Oct 2026 and is a limited period offer. You must be on an eligible plan, and log in to JioHotstar with the same Jio number. If you are on a monthly or 2 month plan, recharge within 48 hours of the plan ending."
-      },
-      {
-       "name": "Airtel",
-       "text": "Airtel has sold prepaid plans that include JioHotstar. Airtel’s pages Dealo could read on 16 Dec 2026 were out of date or disagreed with themselves, so no plan or price is given here. Check your plan in the Airtel Thanks app."
-      },
-      {
-       "name": "Switching plans just for JioHotstar",
-       "text": "Only if you were going to recharge at that price anyway. Changing to a bigger plan just for JioHotstar can cost more than a voucher."
-      }
-     ]
-    },
-    {
-     "heading": "Why coupon codes fail",
-     "rows": [
-      {
-       "name": "There is no JioHotstar coupon code to find",
-       "text": "The discounts Dealo could verify are phone plan bundles, vouchers and some bank card offers. A code from a coupon site can fail because it has expired, belongs to another plan, or needs a particular card or phone number. Each offer’s own terms decide."
-      },
-      {
-       "name": "A voucher is not a coupon",
-       "text": "A voucher code is bought, not found. JioHotstar’s redeem page takes it as a one-time promo code, and the voucher’s terms say it cannot be used or clubbed with an existing subscription or offer."
-      }
-     ]
+    "after": "Plan names and prices are from Amazon India’s own plan page, read 16 Dec 2026. Dealo’s Amazon Prime vouchers come in ₹599 and ₹1,499 only, and the ₹1,499 voucher is the 12 month Prime membership. Check the plan price on Amazon before you buy: it can change.",
+    "routes": {
+      "heading": "Voucher, card offer, phone plan or Youth offer: which is cheapest?",
+      "rows": [
+        {
+          "name": "Dealo voucher",
+          "kind": "dealo"
+        },
+        {
+          "name": "Bank card offer",
+          "text": "This helps only if the offer’s own terms list the Prime membership as covered. Amazon’s plan page, read 16 Dec 2026, shows no card offer on the plan prices. Amazon’s page does list 5% cashback on its own credit card for shopping; that is cashback, so Dealo does not count it as a saving.",
+          "link": {
+            "href": "/guides/use-gift-card-with-bank-card-offer/",
+            "text": "How card offers and gift cards fit together"
+          }
+        },
+        {
+          "name": "Phone or broadband plan",
+          "text": "Amazon’s own plan page says some memberships come through a telecom partner, and Airtel, Jio and Vi have each sold plans with Prime or Prime Lite included. Dealo did not check any plan’s price today, so none is given here. It helps only if you were going to buy that plan anyway, and you change or cancel it through the operator, not Amazon."
+        },
+        {
+          "name": "Youth offer (ages 18 to 24)",
+          "text": "Amazon India has run a Youth offer for ages 18 to 24 before. It is not on Amazon’s plan page read 16 Dec 2026 and Dealo could not confirm today’s terms, so no price is given. Reports describe it as money back to Amazon Pay, which is cashback, and Dealo never counts cashback as a saving. Look for it in the Amazon app."
+        }
+      ]
     }
-   ],
-   "faq": {
-    "q": "Which Jio and Airtel recharges include JioHotstar?",
-    "rows": [
-     "Jio",
-     "Airtel"
+  },
+  "flipkart": {
+    "amounts": [
+      500,
+      1000,
+      2000,
+      5000,
+      10000
     ]
-   }
+  },
+  "jiohotstar": {
+    "heading": "JioHotstar’s plans and what you pay",
+    "plans": [
+      {
+        "name": "Mobile",
+        "price": 499,
+        "note": "One mobile device at a time, with ads. Hollywood is a paid add-on.",
+        "voucher": true
+      },
+      {
+        "name": "Super",
+        "price": 1099,
+        "note": "Up to 2 devices at a time, with ads. Hollywood included.",
+        "voucher": true
+      },
+      {
+        "name": "Premium",
+        "price": 2199,
+        "note": "Up to 4 devices at a time. Ad-free, except live sports and other live shows.",
+        "voucher": true
+      }
+    ],
+    "after": "Annual plan prices for new subscribers, from JioStar’s own announcement of 19 Jan 2026 (prices from 28 Jan 2026), re-read 16 Dec 2026. JioHotstar’s current plan page showed no prices when Dealo read it on 16 Dec 2026, so check the price in the JioHotstar app before you buy: it can change. Monthly plans start at ₹79 and quarterly plans at ₹149. Existing subscribers keep their current plans, and a Dealo voucher cannot be used on top of an existing subscription.",
+    "verified": "2026-12-16",
+    "routes": {
+      "heading": "Every way to pay for JioHotstar, cheapest first",
+      "answer": "Checked {date}. A year of JioHotstar Mobile ({face} plan) costs {pay} with a Dealo voucher today ({rate} off), so you save {save}. Anyone can use it, with no special card or phone plan. If you were going to recharge your Jio number with ₹349 or more anyway, Jio’s offer page says JioHotstar Mobile comes with that recharge. Airtel plans and bank card offers depend on your plan or card, so Dealo shows no price for them.",
+      "order": "Phone plans come first only if you were going to recharge anyway. For everyone else, the voucher is the lowest price Dealo could check today.",
+      "table": {
+        "cols": [
+          "Way to pay",
+          "What it costs",
+          "The catch"
+        ],
+        "rows": [
+          {
+            "name": "Jio recharge of ₹349 or more",
+            "cost": "Nothing extra on top of a recharge you would make anyway. JioHotstar Mobile comes with it, per Jio’s offer page read 16 Dec 2026.",
+            "catch": "A limited period offer from 1 Oct 2026, for Jio Prime members on eligible recharges. Log in to JioHotstar with the same Jio number. The page does not say how long the subscription lasts."
+          },
+          {
+            "name": "Airtel recharge",
+            "cost": "Dealo could not confirm today’s plan list or prices on Airtel’s own pages, so none is given.",
+            "catch": "Airtel has sold prepaid plans that include JioHotstar. Look in the Airtel Thanks app or on airtel.in for what your plan includes today."
+          },
+          {
+            "name": "Dealo voucher",
+            "kind": "dealo",
+            "cost": "{allplans} (voucher for each plan, {rate} off, checked {date}).",
+            "catch": "One voucher per order, one use only, and not valid on top of an existing subscription or offer. Use it within 3 months, as the card’s own terms say. Online only."
+          },
+          {
+            "name": "JioHotstar’s own plans",
+            "cost": "Mobile ₹499, Super ₹1,099, Premium ₹2,199 a year for new subscribers. Monthly plans start at ₹79 and quarterly at ₹149.",
+            "catch": "From JioStar’s own announcement of 19 Jan 2026, re-read 16 Dec 2026. The current plan page shows no prices to Dealo’s reader, so confirm in the app."
+          },
+          {
+            "name": "Bank card offer",
+            "cost": "Depends on your card. Dealo did not verify any card offer for JioHotstar today, so no price is given.",
+            "catch": "It helps only if the offer’s own terms list JioHotstar as covered. Cashback is not a saving, so Dealo does not count it.",
+            "link": {
+              "href": "/guides/use-gift-card-with-bank-card-offer/",
+              "text": "How card offers and gift cards fit together"
+            }
+          }
+        ]
+      },
+      "sections": [
+        {
+          "heading": "Which Jio and Airtel recharges include JioHotstar?",
+          "rows": [
+            {
+              "name": "Jio",
+              "text": "Jio’s own offer page, read 16 Dec 2026, says a recharge of ₹349 or above gets JioHotstar Mobile, and the ₹399 plan with 2.5GB a day or more gets JioHotstar Mobile plus Hollywood. The offer starts on 1 Oct 2026 and is a limited period offer. You must be on an eligible plan, and log in to JioHotstar with the same Jio number. If you are on a monthly or 2 month plan, recharge within 48 hours of the plan ending."
+            },
+            {
+              "name": "Airtel",
+              "text": "Airtel has sold prepaid plans that include JioHotstar. Airtel’s pages Dealo could read on 16 Dec 2026 were out of date or disagreed with themselves, so no plan or price is given here. Check your plan in the Airtel Thanks app."
+            },
+            {
+              "name": "Switching plans just for JioHotstar",
+              "text": "Only if you were going to recharge at that price anyway. Changing to a bigger plan just for JioHotstar can cost more than a voucher."
+            }
+          ]
+        },
+        {
+          "heading": "Why coupon codes fail",
+          "rows": [
+            {
+              "name": "There is no JioHotstar coupon code to find",
+              "text": "The discounts Dealo could verify are phone plan bundles, vouchers and some bank card offers. A code from a coupon site can fail because it has expired, belongs to another plan, or needs a particular card or phone number. Each offer’s own terms decide."
+            },
+            {
+              "name": "A voucher is not a coupon",
+              "text": "A voucher code is bought, not found. JioHotstar’s redeem page takes it as a one-time promo code, and the voucher’s terms say it cannot be used or clubbed with an existing subscription or offer."
+            }
+          ]
+        }
+      ],
+      "faq": {
+        "q": "Which Jio and Airtel recharges include JioHotstar?",
+        "rows": [
+          "Jio",
+          "Airtel"
+        ]
+      }
+    }
+  },
+  "sonyliv": {
+    "verified": "2026-12-21",
+    "routes": {
+      "face": 999,
+      "heading": "Every way to pay for SonyLIV, cheapest first",
+      "answer": "Checked {date}. A {face} SonyLIV voucher costs {pay} on Dealo today ({rate} off), so you save {save}. Anyone can use it, with no special phone plan. Some Vi plans say they include SonyLIV, and bank card offers depend on your card, so Dealo shows no price for them.",
+      "order": "A phone plan that includes SonyLIV costs nothing extra only if you were going to buy that plan anyway. For everyone else, the voucher is the lowest price Dealo could check today.",
+      "table": {
+        "cols": [
+          "Way to pay",
+          "What it costs",
+          "The catch"
+        ],
+        "rows": [
+          {
+            "name": "Dealo voucher",
+            "kind": "dealo",
+            "cost": "{allplans} (voucher for each plan, {rate} off, checked {date}).",
+            "catch": "One voucher per order, one use only, 6 months validity, and it cannot be combined with an existing SonyLIV offer, as the card’s own terms say. On an iPhone, redeem it at sonyliv.com, not in the iOS app. Online only."
+          },
+          {
+            "name": "SonyLIV’s own plans",
+            "cost": "Dealo could not read SonyLIV’s own plan page today, so no price is given.",
+            "catch": "Check the plan price in the SonyLIV app before you buy it. It can change."
+          },
+          {
+            "name": "Vi plan that includes SonyLIV",
+            "cost": "Nothing extra on top of an eligible Vi plan you would buy anyway. Dealo shows no plan price.",
+            "catch": "Vi’s own page, dated 6 Mar 2026 and read 21 Dec 2026, says select Vi plans include SonyLIV and does not name an end date. Claim it in the Vi app, then log in to SonyLIV with the same mobile number."
+          },
+          {
+            "name": "Bank card offer",
+            "cost": "Depends on your card. Dealo did not verify any card offer for SonyLIV today, so no price is given.",
+            "catch": "It helps only if the offer’s own terms list SonyLIV as covered. Cashback is not a saving, so Dealo does not count it.",
+            "link": {
+              "href": "/guides/use-gift-card-with-bank-card-offer/",
+              "text": "How card offers and gift cards fit together"
+            }
+          }
+        ]
+      },
+      "sections": [
+        {
+          "heading": "Which phone plans include SonyLIV?",
+          "rows": [
+            {
+              "name": "Vi",
+              "text": "Vi’s own blog page, dated 6 Mar 2026 and read 21 Dec 2026, says select Vi plans include SonyLIV at no extra cost, and that you claim it in the Vi app. It does not list the plans or prices in a way Dealo could confirm today, so none is given."
+            },
+            {
+              "name": "Jio and Airtel",
+              "text": "Jio’s offer page, read 21 Dec 2026, names only JioHotstar. Dealo did not check Airtel today. Look at what your plan includes in your operator’s app."
+            }
+          ]
+        },
+        {
+          "heading": "Why coupon codes fail",
+          "rows": [
+            {
+              "name": "A voucher is not a coupon",
+              "text": "A voucher code is bought, not found. A code from a coupon site can fail because it has expired, belongs to another plan, or needs a particular card or phone number. Each offer’s own terms decide."
+            }
+          ]
+        }
+      ],
+      "faq": {
+        "q": "Which phone plans include SonyLIV?",
+        "rows": [
+          "Vi",
+          "Jio and Airtel"
+        ]
+      }
+    }
+  },
+  "zee5": {
+    "verified": "2026-12-21",
+    "routes": {
+      "face": 1499,
+      "heading": "Every way to pay for ZEE5, cheapest first",
+      "answer": "Checked {date}. A {face} ZEE5 voucher costs {pay} on Dealo today ({rate} off), so you save {save}. Anyone can use it, with no special phone plan. Some phone plans list ZEE5 among their apps, and bank card offers depend on your card, so Dealo shows no price for them.",
+      "order": "A phone plan that includes ZEE5 costs nothing extra only if you were going to buy that plan anyway. For everyone else, the voucher is the lowest price Dealo could check today.",
+      "table": {
+        "cols": [
+          "Way to pay",
+          "What it costs",
+          "The catch"
+        ],
+        "rows": [
+          {
+            "name": "Dealo voucher",
+            "kind": "dealo",
+            "cost": "{allplans} (voucher for each plan, {rate} off, checked {date}).",
+            "catch": "One voucher per order, one use only, and 6 months validity, as the card’s own terms say. It works only on zee5.com and the ZEE5 app. Online only."
+          },
+          {
+            "name": "ZEE5’s own plans",
+            "cost": "Dealo could not confirm ZEE5’s current plan prices today, so none is given.",
+            "catch": "ZEE5’s help page and recent news reports disagree on plan prices, and the help page has no date. Check the price in the ZEE5 app before you buy it."
+          },
+          {
+            "name": "Phone plan that lists ZEE5",
+            "cost": "Nothing extra on top of an eligible plan you would buy anyway. Dealo shows no plan price.",
+            "catch": "Vi’s own page, dated 6 Mar 2026 and read 21 Dec 2026, lists ZEE5 among the apps in some prepaid packs, reached through the Vi Movies & TV app. Dealo found no end date. Check your own plan."
+          },
+          {
+            "name": "Bank card offer",
+            "cost": "Depends on your card. Dealo did not verify any card offer for ZEE5 today, so no price is given.",
+            "catch": "It helps only if the offer’s own terms list ZEE5 as covered. Cashback is not a saving, so Dealo does not count it.",
+            "link": {
+              "href": "/guides/use-gift-card-with-bank-card-offer/",
+              "text": "How card offers and gift cards fit together"
+            }
+          }
+        ]
+      },
+      "sections": [
+        {
+          "heading": "Which phone plans include ZEE5?",
+          "rows": [
+            {
+              "name": "Vi",
+              "text": "Vi’s own blog page, dated 6 Mar 2026 and read 21 Dec 2026, lists ZEE5 among the apps in some prepaid packs, through the Vi Movies & TV app. Dealo gives no plan price because it could not confirm which packs apply today."
+            },
+            {
+              "name": "Jio and Airtel",
+              "text": "Jio’s offer page, read 21 Dec 2026, names only JioHotstar. Dealo did not check Airtel today. Look at what your plan includes in your operator’s app."
+            }
+          ]
+        },
+        {
+          "heading": "Why coupon codes fail",
+          "rows": [
+            {
+              "name": "A voucher is not a coupon",
+              "text": "A voucher code is bought, not found. A code from a coupon site can fail because it has expired, belongs to another plan, or needs a particular card or phone number. Each offer’s own terms decide."
+            }
+          ]
+        }
+      ],
+      "faq": {
+        "q": "Which phone plans include ZEE5?",
+        "rows": [
+          "Vi",
+          "Jio and Airtel"
+        ]
+      }
+    }
+  },
+  "swiggy-one": {
+    "verified": "2026-12-21",
+    "routes": {
+      "face": 449,
+      "heading": "Every way to pay for Swiggy One",
+      "answer": "Checked {date}. A {face} Swiggy One voucher costs {pay} on Dealo today ({rate} off), so you save {save}. Anyone can use it, with no special card. Swiggy’s own plan prices and bank card offers depend on the day and your card, so Dealo shows no price for them.",
+      "order": "Dealo could not read a current Swiggy price page today, so it cannot say the voucher is cheaper than Swiggy’s own plan. It can say the voucher is the only price it checked today.",
+      "table": {
+        "cols": [
+          "Way to pay",
+          "What it costs",
+          "The catch"
+        ],
+        "rows": [
+          {
+            "name": "Dealo voucher",
+            "kind": "dealo",
+            "cost": "{allplans} (voucher for the plan, {rate} off, checked {date}).",
+            "catch": "3 months validity, as the card’s own terms say. If you already have Swiggy One, the code ends your existing plan, so apply it only after your current plan expires. Update the Swiggy app before redeeming. Online only."
+          },
+          {
+            "name": "Swiggy’s own plans",
+            "cost": "Dealo could not read a current price today (Swiggy’s plan page returned not found), so none is given.",
+            "catch": "Swiggy’s press release of 9 Oct 2023 announced Swiggy One Lite at ₹99, and one of 6 Jan 2025 announced the invite-only One BLCK at ₹299 for 3 months. Both are old, so confirm today’s price and plan length in the Swiggy app."
+          },
+          {
+            "name": "Bank card offer",
+            "cost": "Depends on your card. Dealo did not verify any card offer for Swiggy One today, so no price is given.",
+            "catch": "It helps only if the offer’s own terms list Swiggy One as covered. Cashback is not a saving, so Dealo does not count it.",
+            "link": {
+              "href": "/guides/use-gift-card-with-bank-card-offer/",
+              "text": "How card offers and gift cards fit together"
+            }
+          }
+        ]
+      },
+      "sections": [
+        {
+          "heading": "If you already have Swiggy One",
+          "rows": [
+            {
+              "name": "Apply the code after your plan ends",
+              "text": "The voucher’s own terms say that for existing Swiggy One users, the code will end the existing plan, so it is recommended to apply it once your current subscription expires."
+            }
+          ]
+        },
+        {
+          "heading": "Why coupon codes fail",
+          "rows": [
+            {
+              "name": "A voucher is not a coupon",
+              "text": "A voucher code is bought, not found. A code from a coupon site can fail because it has expired, belongs to another plan, or needs a particular card or phone number. Each offer’s own terms decide."
+            }
+          ]
+        }
+      ],
+      "faq": {
+        "q": "I already have Swiggy One. When should I use the voucher?",
+        "rows": [
+          "Apply the code after your plan ends"
+        ]
+      }
+    }
   }
- }
 }

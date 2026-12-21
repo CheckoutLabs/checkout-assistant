@@ -140,7 +140,7 @@ function subscriptionBody(shop, meta, table) {
     plans.length ? '<h2>What each plan costs today</h2>' + list(plans.map((x) => `${inr(x.face)} plan: you pay ${inr(x.pay)}`)) : '',
     // Same plan box BrandPage.jsx draws from data/shopExtras.json: Amazon's own plan
     // prices, with what Dealo's voucher costs on the matching plan.
-    extras
+    extras?.plans?.length
       ? `<h2>${esc(extras.heading)}</h2>` +
         list(
           extras.plans.map((x) => {
