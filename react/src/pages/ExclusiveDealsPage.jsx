@@ -49,13 +49,15 @@ function BigNumber({ text, active, first, color, family, calm }) {
   const m = text.match(/^(\D*)(\d[\d,]*)(.*)$/);
   const target = m ? Number(m[2].replace(/,/g, '')) : null;
   const [shown, setShown] = useState(first && !calm && target !== null ? 0 : target);
-  const counted = useRef(false);
 
   useEffect(() => {
-    if (target === null || calm || !first || counted.current) return undefined;
-    counted.current = true;
-    const c = animate(0, target, { duration: 1.1, ease: [0.16, 1, 0.3, 1], delay: 0.25, onUpdate: (v) => setShown(Math.round(v)) });
-    return () => c.stop();
+    if (target === null || calm || !first) return undefined;
+    // Always lands on the real number, even if the effect restarts or the tab was in the background.
+    const c = animate(0, target, { duration: 1.1, ease: [0.16, 1, 0.3, 1], delay: 0.25, onUpdate: (v) => setShown(Math.round(v)), onComplete: () => setShown(target) });
+    return () => {
+      c.stop();
+      setShown(target);
+    };
   }, [target, calm, first]);
 
   const out = m ? `${m[1]}${shown.toLocaleString('en-IN')}${m[3]}` : text;
@@ -123,9 +125,6 @@ function BrandedDealCard({ deal, active, first, progress, calm }) {
         <Rise active={active} calm={calm} order={0}>
           <Flex align="center" justify="space-between" gap="12px" mb="20px">
             <Box as="img" src={t.logo} alt={deal.name} h={{ base: '36px', md: '44px' }} w="auto" />
-            <Text m={0} fontFamily={t.mono} fontSize="10.5px" fontWeight={600} letterSpacing=".14em" textTransform="uppercase" color={t.accent} border="1px solid" borderColor={t.accent} borderRadius="999px" px="10px" py="4px" whiteSpace="nowrap">
-              Only on Dealo
-            </Text>
           </Flex>
         </Rise>
 
