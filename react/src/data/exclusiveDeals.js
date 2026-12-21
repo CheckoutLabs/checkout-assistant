@@ -43,6 +43,28 @@ export const EXCLUSIVE_DEALS = [
   //   url: '',
   //   expires: '',
   // },
+  {
+    name: 'HydroBot',
+    offer: '15% off your order',
+    details: '',
+    code: 'Dealo15',
+    url: 'https://www.myhydrobot.in/discount/Dealo15',
+    // Taken from myhydrobot.in and the pictures HydroBot sent: their logo and a campaign photo; dark, with the bottle's purple as the accent.
+    theme: {
+      logo: '/exclusive/hydrobot/logo.png',
+      photo: '/exclusive/hydrobot/photo.jpg',
+      photoPos: '50% 25%',
+      photoAlt: 'A purple HydroBot insulated bottle in a burst of water spray',
+      tagline: 'Hydration without limits.',
+      bg: '#0B0D12',
+      ink: '#FFFFFF',
+      accent: '#B58CFF',
+      accent2: '#9AA3B2',
+      heading: "'Saira Semi Condensed', 'Inter', sans-serif",
+      mono: "'Inter', sans-serif",
+      fontsUrl: 'https://fonts.googleapis.com/css2?family=Saira+Semi+Condensed:wght@600;700;800&family=Inter:wght@500;600;700&display=swap',
+    },
+  },
 ];
 
 /** Web address ending for a brand: "Pocket Grooming" becomes "pocket-grooming". */

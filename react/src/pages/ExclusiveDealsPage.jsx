@@ -118,7 +118,7 @@ function BrandedDealCard({ deal, active, first, progress, calm }) {
   return (
     <Flex direction={{ base: 'column', md: 'row' }} h="100%" bg={t.bg} color={t.ink} borderRadius="24px" overflow="hidden" border="1px solid" borderColor="rgba(20,18,15,.12)" boxShadow="0 24px 52px -26px rgba(20,18,15,.45)">
       <Box position="relative" overflow="hidden" flex={{ md: '0 0 46%' }} h={{ base: '230px', md: 'auto' }} minH={{ md: '380px' }} role="img" aria-label={t.photoAlt}>
-        <motion.div style={{ position: 'absolute', inset: '0 -60px', x: drift, scale: zoom, backgroundImage: `url(${t.photo})`, backgroundSize: 'cover', backgroundPosition: 'center' }} />
+        <motion.div style={{ position: 'absolute', inset: '0 -60px', x: drift, scale: zoom, backgroundImage: `url(${t.photo})`, backgroundSize: 'cover', backgroundPosition: t.photoPos || 'center' }} />
       </Box>
 
       <Flex flex="1" direction="column" justify="center" p={{ base: '22px', md: '34px' }} fontFamily={t.heading} minW={0}>
