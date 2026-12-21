@@ -8,6 +8,7 @@
  *   details   optional, one or two sentences of conditions
  *   code      optional promo code (shown with a copy button)
  *   url       the link people tap to get the deal (the brand's own page)
+ *   theme     optional: the brand's own look for its card (logo, photo, colours, fonts)
  *   expires   optional last day, 'YYYY-MM-DD' (IST). The card disappears after it.
  *
  * A deal with no `offer` is skipped, so a half-filled block never goes live.
@@ -19,6 +20,20 @@ export const EXCLUSIVE_DEALS = [
     details: 'No minimum order. One use per phone number or email.',
     code: 'DEALO10',
     url: 'https://pocketgrooming.com/discount/DEALO10',
+    // Taken from pocketgrooming.com: their logo, a product photo, colours and fonts.
+    theme: {
+      logo: '/exclusive/pocket-grooming/logo.png',
+      photo: '/exclusive/pocket-grooming/box.jpg',
+      photoAlt: 'Pocket Grooming shaving foam box on a wooden stool',
+      tagline: 'Micro format, full function.',
+      bg: '#F2EEE3',
+      ink: '#14120F',
+      accent: '#B5502B',
+      accent2: '#7B7F4C',
+      heading: "'Archivo', sans-serif",
+      mono: "'IBM Plex Mono', monospace",
+      fontsUrl: 'https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800&family=IBM+Plex+Mono:wght@500;600&display=swap',
+    },
   },
   // {
   //   name: 'Pocket Grooming',

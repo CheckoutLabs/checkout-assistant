@@ -1,4 +1,4 @@
-import { useState } from 'react';
+import { useEffect, useState } from 'react';
 import { Box, Flex, Link as ChakraLink, Text } from '@chakra-ui/react';
 
 import { I } from '@/components/common/icons';
@@ -43,7 +43,119 @@ function CodeChip({ code, shop }) {
   );
 }
 
+/** Loads a brand's own font file once, only when its card is on screen. */
+function useBrandFonts(url) {
+  useEffect(() => {
+    if (!url || document.querySelector(`link[href="${url}"]`)) return;
+    const link = document.createElement('link');
+    link.rel = 'stylesheet';
+    link.href = url;
+    document.head.appendChild(link);
+  }, [url]);
+}
+
+/** A deal dressed in the brand's own look: their photo, logo, colours and fonts. */
+function BrandedDealCard({ deal }) {
+  const t = deal.theme;
+  useBrandFonts(t.fontsUrl);
+  const [copied, setCopied] = useState(false);
+  const copy = () => {
+    navigator.clipboard?.writeText(deal.code).catch(() => {});
+    setCopied(true);
+    track('Copied Exclusive Deal Code', { shop: deal.name });
+    setTimeout(() => setCopied(false), 1800);
+  };
+  const [pctNum, ...rest] = deal.offer.split(' ');
+
+  return (
+    <Flex
+      gridColumn={{ md: '1 / -1' }}
+      direction={{ base: 'column', md: 'row' }}
+      bg={t.bg}
+      color={t.ink}
+      borderRadius="24px"
+      overflow="hidden"
+      border="1px solid"
+      borderColor="rgba(20,18,15,.12)"
+      boxShadow="0 24px 52px -26px rgba(20,18,15,.45)"
+    >
+      <Box flex={{ md: '0 0 46%' }} h={{ base: '240px', md: 'auto' }} minH={{ md: '380px' }} bg={`url(${t.photo}) center / cover`} role="img" aria-label={t.photoAlt} />
+
+      <Flex flex="1" direction="column" justify="center" p={{ base: '24px', md: '36px' }} fontFamily={t.heading}>
+        <Flex align="center" justify="space-between" gap="12px" mb="22px">
+          <Box as="img" src={t.logo} alt={deal.name} h={{ base: '38px', md: '46px' }} w="auto" />
+          <Text m={0} fontFamily={t.mono} fontSize="10.5px" fontWeight={600} letterSpacing=".14em" textTransform="uppercase" color={t.accent} border="1px solid" borderColor={t.accent} borderRadius="999px" px="10px" py="4px" whiteSpace="nowrap">
+            Only on Dealo
+          </Text>
+        </Flex>
+
+        <Text m={0} fontSize={{ base: '56px', md: '76px' }} fontWeight={800} letterSpacing="-.04em" lineHeight={0.95} color={t.accent}>
+          {pctNum}
+        </Text>
+        <Text m="4px 0 0" fontSize={{ base: '22px', md: '26px' }} fontWeight={800} letterSpacing="-.02em" lineHeight={1.1}>
+          {rest.join(' ')}
+        </Text>
+        {t.tagline && (
+          <Text m="8px 0 0" fontFamily={t.mono} fontSize="12.5px" fontWeight={500} color={t.accent2}>
+            {t.tagline}
+          </Text>
+        )}
+        {deal.details && (
+          <Text m="14px 0 0" fontSize="14px" fontWeight={500} lineHeight={1.5} opacity={0.78}>
+            {deal.details}
+          </Text>
+        )}
+
+        <Flex mt="22px" gap="10px" wrap="wrap" align="center">
+          {deal.code && (
+            <Flex
+              as="button"
+              type="button"
+              onClick={copy}
+              align="center"
+              gap="8px"
+              px="14px"
+              h="44px"
+              borderRadius="12px"
+              border="1.5px dashed"
+              borderColor={t.ink}
+              fontFamily={t.mono}
+              fontSize="14px"
+              fontWeight={600}
+              aria-label={`Copy code ${deal.code}`}
+            >
+              {deal.code}
+              {copied ? <I.check size={15} /> : <I.copy size={15} />}
+            </Flex>
+          )}
+          <ChakraLink
+            href={deal.url}
+            isExternal
+            rel="noopener noreferrer"
+            onClick={() => track('Clicked Exclusive Deal', { shop: deal.name })}
+            display="inline-flex"
+            alignItems="center"
+            gap="8px"
+            px="22px"
+            h="44px"
+            borderRadius="12px"
+            bg={t.ink}
+            color={t.bg}
+            fontSize="14px"
+            fontWeight={700}
+            _hover={{ textDecoration: 'none', bg: t.accent }}
+          >
+            Get this deal
+            <I.external size={14} />
+          </ChakraLink>
+        </Flex>
+      </Flex>
+    </Flex>
+  );
+}
+
 function DealCard({ deal }) {
+  if (deal.theme) return <BrandedDealCard deal={deal} />;
   return (
     <Box bg="surface" border="1px solid" borderColor="border" borderRadius="20px" p={{ base: '18px', md: '22px' }}>
       <Flex gap="12px" align="center" mb="12px">
