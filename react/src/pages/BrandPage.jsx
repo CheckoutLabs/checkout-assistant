@@ -306,7 +306,7 @@ export default function BrandPage() {
           ))}
         </Box>
       )}
-      {sub && extras && (
+      {sub && extras?.plans?.length > 0 && (
         <>
           <H2>{extras.heading}</H2>
           <Box px="14px" borderRadius="14px" bg="surface2" border="1px solid" borderColor="border" mb="8px">

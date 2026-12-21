@@ -518,6 +518,9 @@ export function cardFacts(shop) {
 const OTHER_ROUTES = {
   'amazon-prime': ['bank card offers, student or youth offers, and bundles from some phone and broadband plans', 'a bank card or phone plan offer'],
   jiohotstar: ['bank card offers and phone or broadband plans that include it', 'a bank card or phone plan offer'],
+  'swiggy-one': ['bank card offers and Swiggy\u2019s own plan page', 'a bank card offer or Swiggy\u2019s own plan'],
+  zee5: ['bank card offers and phone plans that include it', 'a bank card or phone plan offer'],
+  sonyliv: ['bank card offers and phone plans that include it', 'a bank card or phone plan offer'],
   flipkart: ['bank card offers and sale coupons', 'a bank card offer or sale coupon'],
 };
 
@@ -533,9 +536,10 @@ export function shopRoutes(shop) {
   const extras = SHOP_EXTRAS[shop.slug];
   const R = extras?.routes;
   if (!R || !shop.hubble) return null;
-  const plan = extras.plans.find((p) => p.voucher);
+  const plan = extras.plans?.find((p) => p.voucher);
   const prices = planPrices(shop);
-  const mine = prices.find((p) => p.face === plan?.price);
+  // Pages with no own-price plan box (Swiggy One, ZEE5, SonyLIV) name the voucher amount in R.face.
+  const mine = prices.find((p) => p.face === (plan?.price ?? R.face));
   if (!mine) return null;
   const pay = rupees(mine.pay);
   const save = rupees(mine.face - mine.pay);
