@@ -1,5 +1,6 @@
 import { useEffect, useState } from 'react';
 import { Box, Flex, Link as ChakraLink, Text } from '@chakra-ui/react';
+import { useSearchParams } from 'react-router-dom';
 
 import { I } from '@/components/common/icons';
 import { EXCLUSIVE_DEALS } from '@/data/exclusiveDeals';
@@ -55,7 +56,7 @@ function useBrandFonts(url) {
 }
 
 /** A deal dressed in the brand's own look: their photo, logo, colours and fonts. */
-function BrandedDealCard({ deal }) {
+function BrandedDealCard({ deal, flatLeft }) {
   const t = deal.theme;
   useBrandFonts(t.fontsUrl);
   const [copied, setCopied] = useState(false);
@@ -69,11 +70,11 @@ function BrandedDealCard({ deal }) {
 
   return (
     <Flex
-      gridColumn={{ md: '1 / -1' }}
       direction={{ base: 'column', md: 'row' }}
       bg={t.bg}
       color={t.ink}
       borderRadius="24px"
+      borderTopLeftRadius={flatLeft ? 0 : '24px'}
       overflow="hidden"
       border="1px solid"
       borderColor="rgba(20,18,15,.12)"
@@ -154,10 +155,10 @@ function BrandedDealCard({ deal }) {
   );
 }
 
-function DealCard({ deal }) {
-  if (deal.theme) return <BrandedDealCard deal={deal} />;
+function DealCard({ deal, flatLeft }) {
+  if (deal.theme) return <BrandedDealCard deal={deal} flatLeft={flatLeft} />;
   return (
-    <Box bg="surface" border="1px solid" borderColor="border" borderRadius="20px" p={{ base: '18px', md: '22px' }}>
+    <Box bg="surface" border="1px solid" borderColor="border" borderRadius="20px" borderTopLeftRadius={flatLeft ? 0 : '20px'} p={{ base: '18px', md: '22px' }}>
       <Flex gap="12px" align="center" mb="12px">
         <Flex w="40px" h="40px" borderRadius="12px" bg="brandSoft" color="brand" align="center" justify="center" fontWeight={800} fontSize="17px" flex="0 0 auto" aria-hidden>
           {deal.name.charAt(0)}
@@ -212,10 +213,67 @@ function DealCard({ deal }) {
   );
 }
 
+const slugOf = (d) => d.name.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+
+/** One binder divider tab. The open one shares its colour with the page below it, so they look like one piece. */
+function BinderTab({ deal, open, onOpen }) {
+  const t = deal.theme;
+  return (
+    <Box
+      as="button"
+      type="button"
+      role="tab"
+      aria-selected={open}
+      onClick={onOpen}
+      flex="0 0 auto"
+      px={{ base: '16px', md: '22px' }}
+      pt={open ? '11px' : '8px'}
+      pb={open ? '11px' : '7px'}
+      mb={open ? '-1px' : 0}
+      position="relative"
+      zIndex={open ? 2 : 1}
+      borderTopRadius="14px"
+      border="1px solid"
+      borderBottom="none"
+      borderColor={open ? 'rgba(20,18,15,.12)' : 'transparent'}
+      bg={open ? t?.bg || 'surface' : t?.accent || 'surface3'}
+      color={open ? t?.ink || 'text' : t?.bg || 'text2'}
+      fontFamily={t?.heading}
+      fontSize="14px"
+      fontWeight={800}
+      letterSpacing="-.01em"
+      whiteSpace="nowrap"
+      transition="padding .12s ease"
+      _hover={open ? undefined : { pt: '10px' }}
+    >
+      {deal.name}
+    </Box>
+  );
+}
+
 export default function ExclusiveDealsPage() {
   usePageTitle('Exclusive deals: offers only on Dealo | Dealo', 'Deals agreed directly with brands, found only on Dealo.');
   const today = todayIso();
   const deals = EXCLUSIVE_DEALS.filter((d) => d.offer && (!d.expires || d.expires >= today));
+  const [params, setParams] = useSearchParams();
+  const idx = Math.max(0, deals.findIndex((d) => slugOf(d) === params.get('brand')));
+  const open = deals[idx];
+
+  // Every tab is drawn in its brand's font, so load them all, not just the open one.
+  useEffect(() => {
+    new Set(deals.map((d) => d.theme?.fontsUrl).filter(Boolean)).forEach((url) => {
+      if (document.querySelector(`link[href="${url}"]`)) return;
+      const link = document.createElement('link');
+      link.rel = 'stylesheet';
+      link.href = url;
+      document.head.appendChild(link);
+    });
+  }, [deals]);
+
+  const choose = (d) => {
+    setParams({ brand: slugOf(d) }, { replace: true });
+    track('Opened Exclusive Deal Tab', { shop: d.name });
+  };
 
   return (
     <Box w="100%" maxW="900px" mx="auto">
@@ -226,11 +284,16 @@ export default function ExclusiveDealsPage() {
         Deals we agreed directly with the brands. You won’t find these anywhere else.
       </Text>
 
-      {deals.length ? (
-        <Box display="grid" gridTemplateColumns={{ base: '1fr', md: '1fr 1fr' }} gap="14px">
-          {deals.map((d) => (
-            <DealCard key={d.name + d.offer} deal={d} />
-          ))}
+      {open ? (
+        <Box>
+          <Flex role="tablist" aria-label="Brands with an exclusive deal" gap="4px" overflowX="auto" pl="2px" pt="4px" sx={{ scrollbarWidth: 'none', '&::-webkit-scrollbar': { display: 'none' } }}>
+            {deals.map((d, i) => (
+              <BinderTab key={d.name} deal={d} open={i === idx} onOpen={() => choose(d)} />
+            ))}
+          </Flex>
+          <Box role="tabpanel" position="relative" zIndex={1}>
+            <DealCard key={open.name} deal={open} flatLeft={idx === 0} />
+          </Box>
         </Box>
       ) : (
         <Box bg="surface" border="1px solid" borderColor="border" borderRadius="20px" p="26px" textAlign="center">
