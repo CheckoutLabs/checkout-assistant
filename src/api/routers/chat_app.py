@@ -194,8 +194,8 @@ def _brand_names() -> dict[str, str]:
 
 
 @lru_cache(maxsize=1)
-def _checked_on() -> str:
-    """When the voucher sites were last read ('28 Sep'). Rates move between
+def _checked_date() -> date | None:
+    """The day the voucher sites were last read. Rates move between
     refreshes, so every answer says how old it is."""
     days = [
         str(p.get("last_scraped") or "")[:10]
@@ -204,9 +204,31 @@ def _checked_on() -> str:
     ]
     latest = max((d for d in days if len(d) == 10), default="")
     try:
-        return date.fromisoformat(latest).strftime("%-d %b")
+        return date.fromisoformat(latest)
     except ValueError:
-        return ""
+        return None
+
+
+def _checked_on() -> str:
+    """The same day for people ('28 Sep')."""
+    day = _checked_date()
+    return day.strftime("%-d %b") if day else ""
+
+
+# Past this many days a rate is shown with a warning instead of as fact
+# (Muse's connector rules ask for honest pricing; a six-week-old "checked 9 Nov"
+# was the weak spot in the 17 Dec 2026 live test).
+STALE_AFTER_DAYS = 7
+
+
+def _age_days() -> int | None:
+    day = _checked_date()
+    return (date.today() - day).days if day else None
+
+
+def _is_stale() -> bool:
+    age = _age_days()
+    return age is not None and age > STALE_AFTER_DAYS
 
 
 def _redeem_steps(deal: dict) -> str:
@@ -337,6 +359,9 @@ def _deal_for_card(deal: dict, base_url: str, surface: str) -> dict:
     out["source_name"] = _SOURCE_NAMES.get(deal.get("voucher_source") or "", deal.get("voucher_source"))
     out["buy_url"] = buy_url
     out["checked_on"] = _checked_on()
+    day = _checked_date()
+    out["checked_at"] = day.isoformat() if day else None
+    out["rate_may_be_outdated"] = _is_stale()
     return out
 
 
@@ -389,7 +414,10 @@ def _footnote(deal: dict) -> str:
     steps = _redeem_steps(deal)
     if steps:
         out += f" How to use it at {deal['brand_name']}: {steps.rstrip('.')}."
-    if _checked_on():
+    if _is_stale():
+        out += (f" Rates were last read on {_checked_on()}, {_age_days()} days ago, so they may have "
+                "changed. Check the price on the voucher site before paying.")
+    elif _checked_on():
         out += f" Rates as of {_checked_on()}; the voucher site shows today's price before paying."
     return out
 

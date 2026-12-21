@@ -122,7 +122,7 @@ def test_chatgpt_may_open_dealo_buy_page():
 def test_lookups_carry_a_conversation_id(monkeypatch):
     """initialize hands out an Mcp-Session-Id; lookups that send it back are
     counted per conversation, and ?internal=<token> marks our own sessions."""
-    from src.api.routers import chat_app
+    from api.routers import chat_app
     from src.config import get_settings
     from src.services import analytics_service
 
@@ -148,3 +148,21 @@ def test_lookups_carry_a_conversation_id(monkeypatch):
     assert ours["properties"]["is_internal"] is True
     assert ours["properties"]["distinct_id"] == outside["properties"]["distinct_id"]
     assert old["properties"]["mcp_session_id"] is None
+
+
+def test_old_rates_are_flagged_not_stated_as_fact(monkeypatch):
+    """A rate older than a week must say so, in the text and in the data."""
+    from datetime import date, timedelta
+
+    from api.routers import chat_app
+
+    monkeypatch.setattr(chat_app, "_checked_date", lambda: date.today() - timedelta(days=40))
+    deal = {"how_to_redeem_steps": []}
+    assert "may have changed" in chat_app._footnote({**deal, "brand_name": "Nykaa"})
+    out = chat_app._deal_for_card({"brand_name": "Nykaa", "voucher_url": "https://x.test"}, "https://d.test", "chat_app")
+    assert out["rate_may_be_outdated"] is True
+    assert out["checked_at"] == (date.today() - timedelta(days=40)).isoformat()
+
+    monkeypatch.setattr(chat_app, "_checked_date", lambda: date.today())
+    assert "may have changed" not in chat_app._footnote({**deal, "brand_name": "Nykaa"})
+    assert chat_app._deal_for_card({"brand_name": "Nykaa"}, "https://d.test", "chat_app")["rate_may_be_outdated"] is False
