@@ -8,6 +8,7 @@ export const ROUTES = {
   results: '/results',
   howItWorks: '/how-it-works',
   saleCalendar: '/sale-calendar',
+  exclusiveDeals: '/exclusive-deals',
   brands: '/brands',
   brand: '/brands/:slug',
   brandFor: (slug) => `/brands/${slug}`,

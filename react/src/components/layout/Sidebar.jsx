@@ -18,6 +18,7 @@ const NAV = [
   { to: ROUTES.home, icon: I.search, label: 'Search', end: true },
   { to: ROUTES.brands, icon: I.store, label: 'Store deals' },
   { to: ROUTES.saleCalendar, icon: I.calendar, label: 'Sale calendar' },
+  { to: ROUTES.exclusiveDeals, icon: I.star, label: 'Exclusive Deals' },
   { to: ROUTES.howItWorks, icon: I.doc, label: 'How it works', end: true },
 ];
 
