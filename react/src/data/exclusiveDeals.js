@@ -13,6 +13,13 @@
  * A deal with no `offer` is skipped, so a half-filled block never goes live.
  */
 export const EXCLUSIVE_DEALS = [
+  {
+    name: 'Pocket Grooming',
+    offer: '10% off your order',
+    details: 'No minimum order. One use per phone number or email.',
+    code: 'DEALO10',
+    url: 'https://pocketgrooming.com/discount/DEALO10',
+  },
   // {
   //   name: 'Pocket Grooming',
   //   offer: '',
