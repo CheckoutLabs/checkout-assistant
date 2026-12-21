@@ -256,6 +256,16 @@ def _rate(l: dict, mode: str) -> float:
     return l["rates"].get(mode) or 0
 
 
+def _link(l: dict) -> str | None:
+    """Where the shopper buys this voucher. Dealo's own buy page (a path on the website), or the platform's page."""
+    if l["platform"] == "DEALO":
+        slug = re.sub(r"[^a-z0-9]+", "-", (l.get("platformName") or "").lower()).strip("-")
+        return f"/buy/{slug}" if slug else None
+    if l["platform"] == "GYFTR":
+        return f"https://www.gyftr.com/{l['platformRef']}" if l.get("platformRef") else None
+    return l.get("sourceUrl")
+
+
 def _card(l: dict, mode: str, amount: float | None) -> dict:
     m = _rate(l, mode)
     r = l["rates"]
@@ -266,7 +276,7 @@ def _card(l: dict, mode: str, amount: float | None) -> dict:
         "maxPerOrder": l.get("maxQuantity"), "stacking": l.get("stacking"), "singleUse": l.get("singleUse"),
         "youPay": _round(amount * (1 - m / 100) * 100) / 100 if amount else None,
         "saves": _round(amount * m) / 100 if amount else None,
-        "checkedOn": r.get("readAt"), "catches": _catches(l.get("terms")), "notes": _summary(l.get("terms")), "greyed": None,
+        "link": _link(l), "checkedOn": r.get("readAt"), "catches": _catches(l.get("terms")), "notes": _summary(l.get("terms")), "greyed": None,
     }
 
 
@@ -353,4 +363,7 @@ async def search(q: str, amount: float | None = None, mode: str = "UPI", option_
     compare = bool(option_id) or narrowed or len(out) == 1
     shown = out if compare else [{k: v for k, v in e.items() if k not in ("platforms", "variants")} | {"platformCount": len(e["platforms"])} for e in out]
     return {"query": q, "found": True, "step": "compare" if compare else "pick-option", "brandId": b["id"], "brand": b["name"],
-            "amount": amount, "mode": mode, "narrowedToOption": narrowed, "options": shown}
+            "amount": amount, "mode": mode, "narrowedToOption": narrowed, "options": shown,
+            # Words that named neither the shop nor one of its options ("echo dot" in "amazon echo dot"):
+            # the website treats those as a product search, not a shop search.
+            "unmatchedWords": [] if narrowed or option_id else left}

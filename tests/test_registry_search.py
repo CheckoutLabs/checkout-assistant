@@ -96,6 +96,18 @@ def test_amount_gives_you_pay_and_filters_vouchers_that_do_not_fit():
     assert S("zomato", amount=750)["found"] and S("zomato", amount=750)["options"] == []
 
 
+def test_extra_words_are_reported_so_the_site_can_treat_it_as_a_product():
+    assert S("candere")["unmatchedWords"] == []
+    assert S("candere gold coin")["unmatchedWords"] == []
+    assert S("candere ring size 12")["unmatchedWords"] == ["ring", "size"]
+
+
+def test_each_card_says_where_to_buy():
+    rows = {p["platform"]: p["link"] for p in S("candere", option_id=10, brand_id=1)["options"][0]["platforms"]}
+    assert rows["Dealo"] == "/buy/candere-diamond"
+    assert rows["Gyftr"] is None  # fixture has no reference; real data links to gyftr.com/<slug>
+
+
 def test_shared_word_asks_which_shop():
     r = S("reliance")
     assert r["step"] == "pick-shop"

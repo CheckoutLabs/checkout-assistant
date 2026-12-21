@@ -28,6 +28,7 @@ const PrivacyPage = lazy(() => import('@/pages/PrivacyPage'));
 const TermsPage = lazy(() => import('@/pages/TermsPage'));
 const ChatAppsPage = lazy(() => import('@/pages/ChatAppsPage'));
 const BuyPage = lazy(() => import('@/pages/BuyPage'));
+const ShopPage = lazy(() => import('@/pages/ShopPage'));
 const ShortLinkPage = lazy(() => import('@/pages/ShortLinkPage'));
 const NotFoundPage = lazy(() => import('@/pages/NotFoundPage'));
 
@@ -61,6 +62,7 @@ export const router = createBrowserRouter([
       { path: ROUTES.terms, element: lazyPage(TermsPage) },
       { path: ROUTES.chatApps, element: lazyPage(ChatAppsPage) },
       { path: ROUTES.buy, element: lazyPage(BuyPage) },
+      { path: ROUTES.shop, element: lazyPage(ShopPage) },
 
       // Short links for posts: /ig, /ig/dominos, /c/<creator> (seo/shortLinks.js).
       // Each sends the visitor on to the homepage or a shop page.
