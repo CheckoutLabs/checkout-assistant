@@ -1,0 +1,149 @@
+"""Shop search: one shop, four platforms, cheapest first.
+
+Run:  .venv/bin/python -m pytest tests/test_registry_search.py -q
+"""
+from __future__ import annotations
+
+import asyncio
+import sys
+from pathlib import Path
+
+import pytest
+
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "src"))
+
+from src.services import registry_search as R  # noqa: E402
+
+
+def _listing(i, option, platform, name, upi, debit=None, credit=None, fixed=None, terms="", **kw):
+    return {"l": {"id": i, "optionId": option, "platform": platform, "platformName": name,
+                  "amountKind": "FIXED" if fixed else "RANGE", "amountsFixed": fixed, "amountMin": kw.get("min", 100),
+                  "amountMax": kw.get("max", 50000), "maxQuantity": kw.get("maxq", 5), "terms": terms, "stacking": None,
+                  "singleUse": None, "sourceUrl": None, "lastSeenRunId": 1},
+            "rates": [{"listingId": i, "mode": m, "p": p, "readAt": "2026-12-21T00:00:00Z"}
+                      for m, p in (("UPI", upi), ("DEBIT", debit), ("CREDIT", credit)) if p is not None]}
+
+
+def _raw():
+    brands = [{"id": 1, "slug": "candere", "name": "Candere"}, {"id": 2, "slug": "reliance-digital", "name": "Reliance Digital"},
+              {"id": 3, "slug": "reliance-trends", "name": "Reliance Trends"}, {"id": 4, "slug": "zomato", "name": "Zomato"},
+              {"id": 5, "slug": "ghost", "name": "Ghost Shop"}]
+    options = [
+        {"id": 10, "brandId": 1, "key": "diamond-jewellery", "label": "Diamond Jewellery", "worksFor": "Diamond pieces", "sortOrder": 1},
+        {"id": 11, "brandId": 1, "key": "gold-coin", "label": "Gold Coin", "worksFor": None, "sortOrder": 2},
+        {"id": 20, "brandId": 2, "key": "standard", "label": "Standard", "worksFor": None, "sortOrder": 1},
+        {"id": 30, "brandId": 3, "key": "standard", "label": "Standard", "worksFor": None, "sortOrder": 1},
+        {"id": 40, "brandId": 4, "key": "standard", "label": "Standard", "worksFor": None, "sortOrder": 1},
+        {"id": 50, "brandId": 5, "key": "standard", "label": "Standard", "worksFor": None, "sortOrder": 1},
+    ]
+    parts = [
+        _listing(1, 10, "MAXIMIZE", "Candere Diamond", 7.25, 7.0, 6.5, terms="Gift Vouchers are only accepted online at www.candere.com"),
+        _listing(2, 10, "GYFTR", "Candere Diamond Voucher", 7.0, 7.0, 7.0),
+        _listing(3, 10, "DEALO", "Candere Diamond", 1.0),
+        _listing(4, 11, "GYFTR", "Candere Gold Coin", 2.0),
+        _listing(5, 20, "GYFTR", "Reliance Digital", 0.5),
+        _listing(6, 30, "GYFTR", "Reliance Trends", 3.0),
+        _listing(7, 40, "DEALO", "Zomato", 4.0, fixed=[500]),
+        _listing(8, 40, "WOOHOO", "Zomato 500", 5.0, fixed=[500]),
+        _listing(9, 50, "GYFTR", "Ghost Shop", 0),          # no real discount: never shown
+    ]
+    return {"brands": brands, "aliases": [], "options": options, "held": [3 + 100],
+            "ls": [p["l"] for p in parts], "rates": [r for p in parts for r in p["rates"]], "madeAt": "t"}
+
+
+def S(*a, **k):
+    return asyncio.run(R.search(*a, **k))
+
+
+@pytest.fixture(autouse=True)
+def _data():
+    R.load_from_raw(_raw())
+
+
+def test_shop_alone_lists_options_without_platforms():
+    r = S("candere")
+    assert r["step"] == "pick-option" and r["brand"] == "Candere"
+    assert [o["option"] for o in r["options"]] == ["Diamond Jewellery", "Gold Coin"]
+    assert all("platforms" not in o for o in r["options"])
+
+
+def test_picking_an_option_compares_platforms_best_first():
+    r = S("candere", option_id=10, brand_id=1)
+    assert r["step"] == "compare"
+    rows = r["options"][0]["platforms"]
+    assert [p["platform"] for p in rows] == ["Maximize", "Gyftr", "Dealo"]
+    assert rows[0]["rateForMode"] == 7.25
+
+
+def test_option_named_in_search_goes_straight_to_compare():
+    r = S("candere gold coin")
+    assert r["step"] == "compare" and r["options"][0]["option"] == "Gold Coin"
+
+
+def test_payment_mode_changes_rate_and_dealo_is_upi_only():
+    r = S("candere", mode="DEBIT", option_id=10, brand_id=1)
+    rows = {p["platform"]: p for p in r["options"][0]["platforms"]}
+    assert rows["Maximize"]["rateForMode"] == 7.0
+    assert rows["Dealo"]["greyed"] == "UPI only"
+    assert r["options"][0]["platforms"][-1]["platform"] == "Dealo"
+
+
+def test_amount_gives_you_pay_and_filters_vouchers_that_do_not_fit():
+    r = S("zomato", amount=1000)
+    rows = r["options"][0]["platforms"]
+    assert rows[0]["platform"] == "Woohoo" and rows[0]["youPay"] == 950
+    assert S("zomato", amount=750)["found"] and S("zomato", amount=750)["options"] == []
+
+
+def test_shared_word_asks_which_shop():
+    r = S("reliance")
+    assert r["step"] == "pick-shop"
+    assert {s["name"] for s in r["shops"]} == {"Reliance Digital", "Reliance Trends"}
+    assert S("reliance digital")["brand"] == "Reliance Digital"
+
+
+def test_no_discount_shops_and_unknown_shops_are_not_found():
+    assert S("ghost shop")["found"] is False
+    assert S("qwertyzzz")["found"] is False
+
+
+def test_typo_and_alias_still_find_the_shop():
+    assert S("candre")["brand"] == "Candere"
+    assert S("zomatto")["brand"] == "Zomato"
+
+
+def test_warning_comes_with_the_platforms_own_sentence():
+    rows = S("candere", option_id=10, brand_id=1)["options"][0]["platforms"]
+    online = [c for c in rows[0]["catches"] if c["label"] == "Online only"]
+    assert online and "candere.com" in online[0]["evidence"]
+
+
+def test_online_only_is_not_claimed_when_stores_also_allowed():
+    c = R._catches("Redeemable only on the Tira Beauty website, app, and participating Tira Beauty stores.")
+    assert not any(x["label"] == "Online only" for x in c)
+
+
+def test_price_list_unreachable_says_unavailable(monkeypatch):
+    R._data = None
+
+    async def down():
+        raise RuntimeError("down")
+
+    monkeypatch.setattr(R, "_fetch", down)
+    assert S("candere") == {"query": "candere", "found": False, "unavailable": True}
+
+
+def test_route_answers_and_validates():
+    from fastapi import FastAPI
+    from fastapi.testclient import TestClient
+    from api.routers import shop_search
+    from services import registry_search as same_module_as_route
+
+    same_module_as_route.load_from_raw(_raw())  # the route imports the service without the "src." prefix
+    app = FastAPI()
+    app.include_router(shop_search.router)
+    c = TestClient(app)
+    assert c.get("/shop-search", params={"q": "candere"}).json()["step"] == "pick-option"
+    assert c.get("/shop-search", params={"q": ""}).json() == {"query": "", "found": False}
+    assert c.get("/shop-search", params={"q": "x", "amount": -5}).status_code == 422
