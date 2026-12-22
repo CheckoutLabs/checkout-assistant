@@ -26,7 +26,7 @@ import hmac
 import logging
 import re
 import secrets
-from datetime import date
+from datetime import date, datetime, timedelta, timezone
 from functools import lru_cache
 from pathlib import Path
 from urllib.parse import quote, urlparse
@@ -209,6 +209,13 @@ def _checked_on() -> str:
         return ""
 
 
+def _today_ist() -> str:
+    """Today in India ('8 Dec'). Dealo's own rates are read live from Hubble
+    (kept at most 10 minutes), so they are as old as today, not as old as the
+    last scrape of the partner sites (which showed '9 Nov' on live prices)."""
+    return (datetime.now(timezone.utc) + timedelta(hours=5, minutes=30)).strftime("%-d %b")
+
+
 def _redeem_steps(deal: dict) -> str:
     """The seller's own 'how to use it' steps, short enough to retell."""
     steps = [s.strip() for s in deal.get("how_to_redeem_steps") or [] if s and s.strip()]
@@ -336,7 +343,7 @@ def _deal_for_card(deal: dict, base_url: str, surface: str) -> dict:
     out = {k: deal.get(k) for k in keep}
     out["source_name"] = _SOURCE_NAMES.get(deal.get("voucher_source") or "", deal.get("voucher_source"))
     out["buy_url"] = buy_url
-    out["checked_on"] = _checked_on()
+    out["checked_on"] = _today_ist() if deal.get("voucher_source") == "dealo" else _checked_on()
     return out
 
 
@@ -389,7 +396,9 @@ def _footnote(deal: dict) -> str:
     steps = _redeem_steps(deal)
     if steps:
         out += f" How to use it at {deal['brand_name']}: {steps.rstrip('.')}."
-    if _checked_on():
+    if deal.get("voucher_source") == "dealo":
+        out += f" Rate read live on {_today_ist()}; the buy page shows the exact price before paying."
+    elif _checked_on():
         out += f" Rates as of {_checked_on()}; the voucher site shows today's price before paying."
     return out
 
