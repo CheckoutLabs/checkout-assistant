@@ -91,6 +91,8 @@ class _Data:
             if not r or not any((r.get(m) or 0) > 0 for m in ("UPI", "DEBIT", "CREDIT")):
                 continue
             l["rates"] = r
+            # "One voucher per order": several fixed-value vouchers cannot be added up to reach a bigger bill.
+            l["onePerOrder"] = any(c["label"] == "One voucher per order" for c in _catches(l.get("terms")))
             self.list_by.setdefault(l["optionId"], []).append(l)
         aliases: dict[int, list[str]] = {}
         for a in raw.get("aliases") or []:
@@ -246,6 +248,9 @@ def _fits(l: dict, amount: float | None) -> bool:
         d = l.get("amountsFixed") or []
         if not d:
             return True
+        if l.get("onePerOrder"):
+            # Only one voucher can pay the bill, so the bill must be exactly that voucher's value.
+            return amount in d
         if len(d) == 1:
             return amount % d[0] == 0 and amount / d[0] <= (l.get("maxQuantity") or 99)
         return amount >= min(d)

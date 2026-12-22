@@ -82,11 +82,19 @@ export default function ShopPage() {
     navigate(ROUTES.select);
   };
 
-  if (!data) return <Box w="100%" maxW="560px" mx="auto" py="40px"><Text color="text2" fontSize="14px">Checking the sellers…</Text></Box>;
+  // Phones get Back in the top bar (usePageHeader above); larger screens get it here, as on the other pages.
+  const backRow = (
+    <Flex display={{ base: 'none', lg: 'flex' }} align="center" mb="14px">
+      <BackButton fallback={ROUTES.home} />
+    </Flex>
+  );
+
+  if (!data) return <Box w="100%" maxW="560px" mx="auto" py="40px">{backRow}<Text color="text2" fontSize="14px">Checking the sellers…</Text></Box>;
 
   if (!data.found) {
     return (
       <Box w="100%" maxW="560px" mx="auto" py="24px">
+        {backRow}
         <Text as="h1" fontSize="22px" fontWeight={800} mb="8px">No vouchers found for “{q}”</Text>
         <Text color="text2" fontSize="14px" mb="16px">
           {data.unavailable ? 'We could not reach the price list just now.' : 'None of Dealo, Gyftr, Maximize or Woohoo sells a voucher for this shop.'}
@@ -98,6 +106,7 @@ export default function ShopPage() {
 
   return (
     <Box w="100%" maxW="560px" mx="auto" pb="40px">
+      {backRow}
       {data.step === 'pick-shop' && (
         <>
           <Text as="h1" fontSize="22px" fontWeight={800} mb="4px">Which shop?</Text>

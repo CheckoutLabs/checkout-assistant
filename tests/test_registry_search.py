@@ -108,6 +108,18 @@ def test_each_card_says_where_to_buy():
     assert rows["Gyftr"] is None  # fixture has no reference; real data links to gyftr.com/<slug>
 
 
+def test_one_voucher_per_order_only_fits_its_exact_value():
+    raw = _raw()
+    one = _listing(21, 40, "WOOHOO", "Zomato 1000 one per order", 9.0, fixed=[1000], terms="Only one gift card can be used in a single order.")
+    raw["ls"].append(one["l"]); raw["rates"] += one["rates"]
+    R.load_from_raw(raw)
+    def names(amt):
+        opts = S("zomato", amount=amt)["options"]
+        return [p["voucher"] for p in opts[0]["platforms"]] if opts else []
+    assert "Zomato 1000 one per order" in names(1000)
+    assert "Zomato 1000 one per order" not in names(5000)  # five of them cannot pay one bill
+
+
 def test_shared_word_asks_which_shop():
     r = S("reliance")
     assert r["step"] == "pick-shop"
