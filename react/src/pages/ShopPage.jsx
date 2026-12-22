@@ -154,20 +154,24 @@ function Option({ title, sub, onClick }) {
 }
 
 function Compare({ data, mode, amountText, onAmount, onMode, onProducts }) {
-  const option = data.options[0];
+  // Nothing fits an amount like ₹1,00,000 (cards limit how many vouchers one bill can use): `options` is then
+  // empty, and the page still shows the tabs and the amount box so the shopper can change it.
+  const option = data.options[0] || null;
   const [variant, setVariant] = useState(null);
   const typed = Number(amountText) || 0;
-  const showVariants = option.variants && !typed;
-  const rows = showVariants && variant
-    ? option.variants.find((v) => v.amount === variant)?.platforms || []
-    : showVariants
-      ? option.variants.flatMap((v) => v.platforms).sort((a, b) => b.rateForMode - a.rateForMode).slice(0, 6)
-      : option.platforms;
+  const showVariants = Boolean(option?.variants) && !typed;
+  const rows = !option
+    ? []
+    : showVariants && variant
+      ? option.variants.find((v) => v.amount === variant)?.platforms || []
+      : showVariants
+        ? option.variants.flatMap((v) => v.platforms).sort((a, b) => b.rateForMode - a.rateForMode).slice(0, 6)
+        : option.platforms;
 
   return (
     <>
-      <Text as="h1" fontSize="22px" fontWeight={800} mb="2px">{data.brand}{option.option && option.option !== 'Standard' ? ` · ${option.option}` : ''}</Text>
-      {option.worksFor && <Text color="text2" fontSize="14px" mb="12px">{option.worksFor}</Text>}
+      <Text as="h1" fontSize="22px" fontWeight={800} mb="2px">{data.brand}{option?.option && option.option !== 'Standard' ? ` · ${option.option}` : ''}</Text>
+      {option?.worksFor && <Text color="text2" fontSize="14px" mb="12px">{option.worksFor}</Text>}
 
       <Flex bg="surface3" borderRadius="12px" p="3px" mb="10px" role="tablist" aria-label="How will you pay?">
         {MODES.map((m) => (
@@ -193,7 +197,13 @@ function Compare({ data, mode, amountText, onAmount, onMode, onProducts }) {
         </Flex>
       )}
 
-      {!rows.length && <Text color="text2" fontSize="14px">No voucher fits that amount. Try a different amount.</Text>}
+      {!rows.length && (
+        <Text color="text2" fontSize="14px" mb="8px">
+          {typed
+            ? `No single voucher covers ${rupees(typed)} on one bill: these vouchers limit how many can be used together. Try a smaller amount.`
+            : 'No voucher is available for this payment method right now.'}
+        </Text>
+      )}
       {rows.map((p, i) => (
         <SellerCard key={`${p.platform}-${p.voucher}-${(p.amounts.fixed || []).join(',')}`} p={p} best={i === 0 && !p.greyed} amount={typed} shop={data.brand} />
       ))}
