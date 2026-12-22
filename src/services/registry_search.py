@@ -284,21 +284,24 @@ def _summary(terms: str | None) -> list[str]:
 
 # ---------------------------------------------------------------- building the answer
 def _fits(l: dict, amount: float | None) -> bool:
+    """Can this listing pay a bill of `amount`? Several cards add up only when the terms allow clubbing them,
+    up to the platform's buy limit and the terms' own per-bill limit."""
     if not amount:
         return True
+    cards = 1 if (l.get("onePerOrder") or l.get("stacking") is False) else (l.get("maxPerBill") or 1)
     if l["amountKind"] == "FIXED":
         d = l.get("amountsFixed") or []
         if not d:
             return True
-        if l.get("onePerOrder"):
-            # Only one voucher can pay the bill, so the bill must be exactly that voucher's value.
+        if cards == 1:
             return amount in d
         if len(d) == 1:
-            return amount % d[0] == 0 and amount / d[0] <= (l.get("maxPerBill") or 99)
+            return amount % d[0] == 0 and amount / d[0] <= cards
         if l.get("redeemCap") and amount > max(d) * l["redeemCap"]:
             return False
         return amount >= min(d)
-    return (not l.get("amountMin") or amount >= l["amountMin"]) and (not l.get("amountMax") or amount <= l["amountMax"])
+    # A range card ("any amount from 500 to 50,000") can be bought several times, each up to the maximum.
+    return (not l.get("amountMin") or amount >= l["amountMin"]) and (not l.get("amountMax") or amount <= l["amountMax"] * cards)
 
 
 def _rate(l: dict, mode: str) -> float:
@@ -322,7 +325,7 @@ def _card(l: dict, mode: str, amount: float | None) -> dict:
         "platform": _PLATFORM_NAME[l["platform"]], "voucher": l["platformName"],
         "rate": {"upi": r.get("UPI"), "debit": r.get("DEBIT"), "credit": r.get("CREDIT")}, "rateForMode": m,
         "amounts": {"fixed": l.get("amountsFixed")} if l["amountKind"] == "FIXED" else {"min": l.get("amountMin"), "max": l.get("amountMax")},
-        "maxPerOrder": l.get("maxPerBill") or l.get("maxQuantity"), "stacking": l.get("stacking"), "singleUse": l.get("singleUse"),
+        "maxPerOrder": 1 if l.get("onePerOrder") else (l.get("maxPerBill") or l.get("maxQuantity")), "stacking": l.get("stacking"), "singleUse": l.get("singleUse"),
         "youPay": _round(amount * (1 - m / 100) * 100) / 100 if amount else None,
         "saves": _round(amount * m) / 100 if amount else None,
         "link": _link(l), "checkedOn": r.get("readAt"), "catches": _catches(l.get("terms")), "notes": _summary(l.get("terms")), "greyed": None,

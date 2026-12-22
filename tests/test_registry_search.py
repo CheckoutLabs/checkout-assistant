@@ -136,6 +136,24 @@ def test_terms_that_cap_cards_per_bill_stop_big_amounts():
     assert "Zomato 1000 three per bill" not in names(10000)   # ten of them cannot pay one bill
 
 
+def test_range_card_can_be_bought_several_times_when_clubbing_is_allowed():
+    raw = _raw()
+    rng = _listing(23, 40, "MAXIMIZE", "Zomato range", 5.25, min=500, max=50000, maxq=3)
+    rng["l"]["stacking"] = True
+    club_no = _listing(24, 40, "GYFTR", "Zomato range no club", 6.0, min=500, max=50000, maxq=3)
+    club_no["l"]["stacking"] = False
+    for x in (rng, club_no):
+        raw["ls"].append(x["l"]); raw["rates"] += x["rates"]
+    R.load_from_raw(raw)
+    def names(amt):
+        opts = S("zomato", amount=amt)["options"]
+        return [p["voucher"] for p in opts[0]["platforms"]] if opts else []
+    assert "Zomato range" in names(150000)                 # 3 x 50,000
+    assert "Zomato range" not in names(160000)             # more than 3 cards
+    assert "Zomato range no club" not in names(100000)     # cannot club cards: one card, max 50,000
+    assert "Zomato range no club" in names(40000)
+
+
 def test_shared_word_asks_which_shop():
     r = S("reliance")
     assert r["step"] == "pick-shop"
