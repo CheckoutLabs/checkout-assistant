@@ -1,0 +1,220 @@
+"""Shop search: one shop, four platforms, cheapest first.
+
+Run:  .venv/bin/python -m pytest tests/test_registry_search.py -q
+"""
+from __future__ import annotations
+
+import asyncio
+import sys
+from pathlib import Path
+
+import pytest
+
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "src"))
+
+from src.services import registry_search as R  # noqa: E402
+
+
+def _listing(i, option, platform, name, upi, debit=None, credit=None, fixed=None, terms="", **kw):
+    return {"l": {"id": i, "optionId": option, "platform": platform, "platformName": name,
+                  "amountKind": "FIXED" if fixed else "RANGE", "amountsFixed": fixed, "amountMin": kw.get("min", 100),
+                  "amountMax": kw.get("max", 50000), "maxQuantity": kw.get("maxq", 5), "terms": terms, "stacking": None,
+                  "singleUse": None, "sourceUrl": None, "lastSeenRunId": 1},
+            "rates": [{"listingId": i, "mode": m, "p": p, "readAt": "2026-12-21T00:00:00Z"}
+                      for m, p in (("UPI", upi), ("DEBIT", debit), ("CREDIT", credit)) if p is not None]}
+
+
+def _raw():
+    brands = [{"id": 1, "slug": "candere", "name": "Candere"}, {"id": 2, "slug": "reliance-digital", "name": "Reliance Digital"},
+              {"id": 3, "slug": "reliance-trends", "name": "Reliance Trends"}, {"id": 4, "slug": "zomato", "name": "Zomato"},
+              {"id": 5, "slug": "ghost", "name": "Ghost Shop"}]
+    options = [
+        {"id": 10, "brandId": 1, "key": "diamond-jewellery", "label": "Diamond Jewellery", "worksFor": "Diamond pieces", "sortOrder": 1},
+        {"id": 11, "brandId": 1, "key": "gold-coin", "label": "Gold Coin", "worksFor": None, "sortOrder": 2},
+        {"id": 20, "brandId": 2, "key": "standard", "label": "Standard", "worksFor": None, "sortOrder": 1},
+        {"id": 30, "brandId": 3, "key": "standard", "label": "Standard", "worksFor": None, "sortOrder": 1},
+        {"id": 40, "brandId": 4, "key": "standard", "label": "Standard", "worksFor": None, "sortOrder": 1},
+        {"id": 50, "brandId": 5, "key": "standard", "label": "Standard", "worksFor": None, "sortOrder": 1},
+    ]
+    parts = [
+        _listing(1, 10, "MAXIMIZE", "Candere Diamond", 7.25, 7.0, 6.5, terms="Gift Vouchers are only accepted online at www.candere.com"),
+        _listing(2, 10, "GYFTR", "Candere Diamond Voucher", 7.0, 7.0, 7.0),
+        _listing(3, 10, "DEALO", "Candere Diamond", 1.0),
+        _listing(4, 11, "GYFTR", "Candere Gold Coin", 2.0),
+        _listing(5, 20, "GYFTR", "Reliance Digital", 0.5),
+        _listing(6, 30, "GYFTR", "Reliance Trends", 3.0),
+        _listing(7, 40, "DEALO", "Zomato", 4.0, fixed=[500]),
+        _listing(8, 40, "WOOHOO", "Zomato 500", 5.0, fixed=[500]),
+        _listing(9, 50, "GYFTR", "Ghost Shop", 0),          # no real discount: never shown
+    ]
+    return {"brands": brands, "aliases": [], "options": options, "held": [3 + 100],
+            "ls": [p["l"] for p in parts], "rates": [r for p in parts for r in p["rates"]], "madeAt": "t"}
+
+
+def S(*a, **k):
+    return asyncio.run(R.search(*a, **k))
+
+
+@pytest.fixture(autouse=True)
+def _data():
+    R.load_from_raw(_raw())
+
+
+def test_shop_alone_lists_options_without_platforms():
+    r = S("candere")
+    assert r["step"] == "pick-option" and r["brand"] == "Candere"
+    assert [o["option"] for o in r["options"]] == ["Diamond Jewellery", "Gold Coin"]
+    assert all("platforms" not in o for o in r["options"])
+
+
+def test_picking_an_option_compares_platforms_best_first():
+    r = S("candere", option_id=10, brand_id=1)
+    assert r["step"] == "compare"
+    rows = r["options"][0]["platforms"]
+    assert [p["platform"] for p in rows] == ["Maximize", "Gyftr", "Dealo"]
+    assert rows[0]["rateForMode"] == 7.25
+
+
+def test_option_named_in_search_goes_straight_to_compare():
+    r = S("candere gold coin")
+    assert r["step"] == "compare" and r["options"][0]["option"] == "Gold Coin"
+
+
+def test_payment_mode_changes_rate_and_dealo_is_upi_only():
+    r = S("candere", mode="DEBIT", option_id=10, brand_id=1)
+    rows = {p["platform"]: p for p in r["options"][0]["platforms"]}
+    assert rows["Maximize"]["rateForMode"] == 7.0
+    assert rows["Dealo"]["greyed"] == "UPI only"
+    assert r["options"][0]["platforms"][-1]["platform"] == "Dealo"
+
+
+def test_amount_gives_you_pay_and_filters_vouchers_that_do_not_fit():
+    r = S("zomato", amount=1000)
+    rows = r["options"][0]["platforms"]
+    assert rows[0]["platform"] == "Woohoo" and rows[0]["youPay"] == 950
+    assert S("zomato", amount=750)["found"] and S("zomato", amount=750)["options"] == []
+
+
+def test_extra_words_are_reported_so_the_site_can_treat_it_as_a_product():
+    assert S("candere")["unmatchedWords"] == []
+    assert S("candere gold coin")["unmatchedWords"] == []
+    assert S("candere ring size 12")["unmatchedWords"] == ["ring", "size"]
+
+
+def test_each_card_says_where_to_buy():
+    rows = {p["platform"]: p["link"] for p in S("candere", option_id=10, brand_id=1)["options"][0]["platforms"]}
+    assert rows["Dealo"] == "/buy/candere-diamond"
+    assert rows["Gyftr"] is None  # fixture has no reference; real data links to gyftr.com/<slug>
+
+
+def test_one_voucher_per_order_only_fits_its_exact_value():
+    raw = _raw()
+    one = _listing(21, 40, "WOOHOO", "Zomato 1000 one per order", 9.0, fixed=[1000], terms="Only one gift card can be used in a single order.")
+    raw["ls"].append(one["l"]); raw["rates"] += one["rates"]
+    R.load_from_raw(raw)
+    def names(amt):
+        opts = S("zomato", amount=amt)["options"]
+        return [p["voucher"] for p in opts[0]["platforms"]] if opts else []
+    assert "Zomato 1000 one per order" in names(1000)
+    assert "Zomato 1000 one per order" not in names(5000)  # five of them cannot pay one bill
+
+
+def test_terms_that_cap_cards_per_bill_stop_big_amounts():
+    assert R._redeem_cap("Multiple Gift Cards ( up to 3) can be combined and used in single transaction.") == 3
+    assert R._redeem_cap("Up to three gift cards can be combined for a single transaction.") == 3
+    assert R._redeem_cap("Nothing about limits here") is None
+    raw = _raw()
+    one = _listing(22, 40, "WOOHOO", "Zomato 1000 three per bill", 24.0, fixed=[1000], maxq=10,
+                   terms="Multiple Gift Cards (up to 3) can be combined and used in single transaction.")
+    raw["ls"].append(one["l"]); raw["rates"] += one["rates"]
+    R.load_from_raw(raw)
+    def names(amt):
+        opts = S("zomato", amount=amt)["options"]
+        return [p["voucher"] for p in opts[0]["platforms"]] if opts else []
+    assert "Zomato 1000 three per bill" in names(3000)
+    assert "Zomato 1000 three per bill" not in names(10000)   # ten of them cannot pay one bill
+
+
+def test_range_card_can_be_bought_several_times_when_clubbing_is_allowed():
+    raw = _raw()
+    rng = _listing(23, 40, "MAXIMIZE", "Zomato range", 5.25, min=500, max=50000, maxq=3)
+    rng["l"]["stacking"] = True
+    club_no = _listing(24, 40, "GYFTR", "Zomato range no club", 6.0, min=500, max=50000, maxq=3)
+    club_no["l"]["stacking"] = False
+    for x in (rng, club_no):
+        raw["ls"].append(x["l"]); raw["rates"] += x["rates"]
+    R.load_from_raw(raw)
+    def names(amt):
+        opts = S("zomato", amount=amt)["options"]
+        return [p["voucher"] for p in opts[0]["platforms"]] if opts else []
+    assert "Zomato range" in names(150000)                 # 3 x 50,000
+    assert "Zomato range" not in names(160000)             # more than 3 cards
+    assert "Zomato range no club" not in names(100000)     # cannot club cards: one card, max 50,000
+    assert "Zomato range no club" in names(40000)
+
+
+def test_shared_word_asks_which_shop():
+    r = S("reliance")
+    assert r["step"] == "pick-shop"
+    assert {s["name"] for s in r["shops"]} == {"Reliance Digital", "Reliance Trends"}
+    assert S("reliance digital")["brand"] == "Reliance Digital"
+
+
+def test_no_discount_shops_and_unknown_shops_are_not_found():
+    assert S("ghost shop")["found"] is False
+    assert S("qwertyzzz")["found"] is False
+
+
+def test_typo_and_alias_still_find_the_shop():
+    assert S("candre")["brand"] == "Candere"
+    assert S("zomatto")["brand"] == "Zomato"
+
+
+def test_warning_comes_with_the_platforms_own_sentence():
+    rows = S("candere", option_id=10, brand_id=1)["options"][0]["platforms"]
+    online = [c for c in rows[0]["catches"] if c["label"] == "Online only"]
+    assert online and "candere.com" in online[0]["evidence"]
+
+
+def test_online_only_is_not_claimed_when_stores_also_allowed():
+    c = R._catches("Redeemable only on the Tira Beauty website, app, and participating Tira Beauty stores.")
+    assert not any(x["label"] == "Online only" for x in c)
+
+
+def test_price_list_unreachable_says_unavailable(monkeypatch):
+    R._data = None
+    monkeypatch.setattr(R, "BUNDLED", Path("/nonexistent/registry_snapshot.json"))
+
+    async def down():
+        raise RuntimeError("down")
+
+    monkeypatch.setattr(R, "_fetch", down)
+    assert S("candere") == {"query": "candere", "found": False, "unavailable": True}
+
+
+def test_cold_start_answers_from_the_copy_that_ships_with_the_backend(monkeypatch):
+    R._data = None
+
+    async def down():
+        raise RuntimeError("supabase is slow or down")
+
+    monkeypatch.setattr(R, "_fetch", down)
+    r = S("candere")  # no download needed
+    assert r["found"] and r["step"] == "pick-option"
+    assert R.BUNDLED.exists()
+
+
+def test_route_answers_and_validates():
+    from fastapi import FastAPI
+    from fastapi.testclient import TestClient
+    from api.routers import shop_search
+    from services import registry_search as same_module_as_route
+
+    same_module_as_route.load_from_raw(_raw())  # the route imports the service without the "src." prefix
+    app = FastAPI()
+    app.include_router(shop_search.router)
+    c = TestClient(app)
+    assert c.get("/shop-search", params={"q": "candere"}).json()["step"] == "pick-option"
+    assert c.get("/shop-search", params={"q": ""}).json() == {"query": "", "found": False}
+    assert c.get("/shop-search", params={"q": "x", "amount": -5}).status_code == 422

@@ -6,6 +6,8 @@ export const ROUTES = {
   home: '/',
   select: '/select',
   results: '/results',
+  // One shop's voucher compared across Dealo, Gyftr, Maximize and Woohoo (src/pages/ShopPage.jsx).
+  shop: '/shop',
   howItWorks: '/how-it-works',
   saleCalendar: '/sale-calendar',
   exclusiveDeals: '/exclusive-deals',

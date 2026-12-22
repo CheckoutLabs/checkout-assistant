@@ -47,7 +47,7 @@ INRDEALS_BASE = "https://inr.deals/track?id={publisher_id}&src=dealo-backend&cam
 # for a website it doesn't carry, so test before adding one.
 INRDEALS_EXTRA_HOSTS = ("shopsy.in", "dl.flipkart.com")
 
-OUTBOUND_ALLOWED_HOSTS = ("gyftr.com", "maximize.money", "buyhatke.com", "bitli.in")
+OUTBOUND_ALLOWED_HOSTS = ("gyftr.com", "maximize.money", "buyhatke.com", "bitli.in", "woohoo.in")
 
 # --- L1 merchant guards (ported from pipeline.py) ---
 MANUAL_TRUSTED_MERCHANTS = [

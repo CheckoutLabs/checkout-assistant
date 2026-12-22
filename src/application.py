@@ -14,7 +14,7 @@ from typing import Any
 from fastapi import FastAPI
 from fastapi.middleware.cors import CORSMiddleware
 
-from api.routers import affiliate_postback, cards, chat_app, conversations, health, hubble, redirect, search, voucher_check, vouchers, whatsapp
+from api.routers import affiliate_postback, cards, chat_app, conversations, health, hubble, redirect, search, shop_search, voucher_check, vouchers, whatsapp
 from config import get_settings
 
 
@@ -26,11 +26,16 @@ async def _lifespan(app: FastAPI):
 
     stop = asyncio.Event()
     task = asyncio.create_task(hubble_service.keep_current(stop))
+    # Download the shop-search price list in the background so the first shopper does not wait.
+    from services import registry_search
+
+    warm_task = asyncio.create_task(registry_search.warm())
     try:
         yield
     finally:
         stop.set()
         task.cancel()
+        warm_task.cancel()
 
 
 def create_app() -> FastAPI:
@@ -54,6 +59,7 @@ def create_app() -> FastAPI:
 
     app.include_router(search.router)
     app.include_router(search.checked_router)
+    app.include_router(shop_search.router)
     app.include_router(cards.router)
     app.include_router(vouchers.router)
     app.include_router(whatsapp.router)
