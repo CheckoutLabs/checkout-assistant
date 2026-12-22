@@ -166,12 +166,25 @@ def test_online_only_is_not_claimed_when_stores_also_allowed():
 
 def test_price_list_unreachable_says_unavailable(monkeypatch):
     R._data = None
+    monkeypatch.setattr(R, "BUNDLED", Path("/nonexistent/registry_snapshot.json"))
 
     async def down():
         raise RuntimeError("down")
 
     monkeypatch.setattr(R, "_fetch", down)
     assert S("candere") == {"query": "candere", "found": False, "unavailable": True}
+
+
+def test_cold_start_answers_from_the_copy_that_ships_with_the_backend(monkeypatch):
+    R._data = None
+
+    async def down():
+        raise RuntimeError("supabase is slow or down")
+
+    monkeypatch.setattr(R, "_fetch", down)
+    r = S("candere")  # no download needed
+    assert r["found"] and r["step"] == "pick-option"
+    assert R.BUNDLED.exists()
 
 
 def test_route_answers_and_validates():

@@ -14,10 +14,12 @@ read at all, the answer says so and the website falls back to normal search.
 from __future__ import annotations
 
 import asyncio
+import json
 import math
 import os
 import re
 import time
+from pathlib import Path
 from typing import Any
 
 import httpx
@@ -27,6 +29,9 @@ import httpx
 SUPABASE_URL = os.environ.get("REGISTRY_SUPABASE_URL", "https://faqsmddycnwjbkmfsvfq.supabase.co")
 SUPABASE_KEY = os.environ.get("REGISTRY_SUPABASE_KEY", "sb_publishable_77-HPosfyM3yGhpPnpdXUg_0fr0jWSF")
 REFRESH_SECONDS = 30 * 60
+# A copy of the price list that ships with the backend (refreshed with each weekly deploy), so a cold
+# start answers at once while the fresh list downloads.
+BUNDLED = Path(__file__).resolve().parents[1] / "data" / "registry_snapshot.json"
 
 _STOP = {"gift", "card", "cards", "voucher", "vouchers", "e", "egift", "buy", "discount", "offer", "offers", "deal", "deals",
          "for", "on", "the", "a", "of", "in", "best", "cheapest", "rs", "inr", "at"}
@@ -153,13 +158,25 @@ async def _refresh() -> None:
         _refreshing = False
 
 
+def _load_bundled() -> _Data | None:
+    try:
+        return _Data(json.loads(BUNDLED.read_text(encoding="utf-8")))
+    except Exception:
+        return None
+
+
 async def _get() -> _Data | None:
-    """The price list in memory. The first request waits for the download; after that a stale copy keeps
-    serving while a fresh one downloads in the background (the download is occasionally slow)."""
-    global _refreshing
+    """The price list in memory. A cold start answers from the copy that ships with the backend, then a fresh
+    list downloads in the background; every 30 minutes after that a stale copy keeps serving while the next
+    one downloads (the download is occasionally slow)."""
+    global _data, _loaded_at, _refreshing
     if _data is None:
-        await _refresh()
-    elif time.time() - _loaded_at > REFRESH_SECONDS and not _refreshing:
+        bundled = _load_bundled()
+        if bundled is not None:
+            _data, _loaded_at = bundled, 0.0  # counts as stale: the refresh below starts straight away
+        else:
+            await _refresh()
+    if _data is not None and time.time() - _loaded_at > REFRESH_SECONDS and not _refreshing:
         _refreshing = True
         asyncio.create_task(_refresh())
     return _data
