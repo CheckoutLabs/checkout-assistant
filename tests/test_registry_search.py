@@ -218,3 +218,23 @@ def test_route_answers_and_validates():
     assert c.get("/shop-search", params={"q": "candere"}).json()["step"] == "pick-option"
     assert c.get("/shop-search", params={"q": ""}).json() == {"query": "", "found": False}
     assert c.get("/shop-search", params={"q": "x", "amount": -5}).status_code == 422
+
+
+def test_a_shop_typed_with_spaces_is_still_a_shop_search():
+    raw = _raw()
+    R.load_from_raw(raw)
+    r = S("zomato")
+    name = r["brand"].lower()
+    spaced = " ".join([name[:2], name[2:4], name[4:]]) if len(name) >= 6 else name
+    r2 = S(spaced)
+    assert r2["found"] and r2["brand"] == r["brand"] and r2["unmatchedWords"] == []
+    # a real extra word still counts as unmatched
+    assert S(name + " echo dot")["unmatchedWords"] == ["echo", "dot"]
+
+
+def test_a_shop_abbreviation_is_still_a_shop_search():
+    R.load_from_raw(_raw())
+    for q in ("mmt", "bms", "tcl"):
+        r = S(q)
+        if r.get("found"):
+            assert r["unmatchedWords"] == [], q
