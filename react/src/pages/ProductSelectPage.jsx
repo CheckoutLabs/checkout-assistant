@@ -17,6 +17,7 @@ import LowConfidenceNotice from '@/components/dashboard/LowConfidenceNotice';
 import ProductCandidateCard from '@/components/dashboard/ProductCandidateCard';
 import ProductQuickView from '@/components/dashboard/ProductQuickView';
 import { usePageTitle } from '@/hooks/usePageTitle';
+import { useShopFirstSearch } from '@/hooks/useShopFirstSearch';
 import { gradients } from '@/theme/foundations/colors';
 import { ROUTES } from '@/routes/paths';
 import { PRIVATE_TEXT_ATTR } from '@/utils/analytics';
@@ -74,10 +75,11 @@ export default function ProductSelectPage() {
     }
   }, [autoPicked, navigate]);
 
+  const { submit: rerun, checking: checkingShop } = useShopFirstSearch((q) => runSearch(q));
+
   // Direct load with no search in flight → back to home.
   if (searchStatus === 'idle') return <Navigate to={ROUTES.home} replace />;
 
-  const rerun = (q) => runSearch(q);
 
   const pageCount = Math.max(1, Math.ceil(candidates.length / PER_PAGE));
   const pageStart = (page - 1) * PER_PAGE;
@@ -132,7 +134,7 @@ export default function ProductSelectPage() {
           <SearchBox
             initialValue={query}
             onSubmit={rerun}
-            isLoading={searchStatus === 'loading'}
+            isLoading={searchStatus === 'loading' || checkingShop}
             size="md"
             buttonLabel="Search"
           />

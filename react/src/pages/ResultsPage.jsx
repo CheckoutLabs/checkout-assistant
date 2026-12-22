@@ -25,6 +25,7 @@ import { missingOut, pricesFor, shouldAskForCards } from '@/utils/myCards';
 import SendToWhatsApp from '@/components/dashboard/SendToWhatsApp';
 import { usePageHeader } from '@/hooks/usePageHeader';
 import { usePageTitle } from '@/hooks/usePageTitle';
+import { useShopFirstSearch } from '@/hooks/useShopFirstSearch';
 import { ROUTES } from '@/routes/paths';
 import { useSearchStore } from '@/store/searchStore';
 import { useUiStore } from '@/store/uiStore';
@@ -68,6 +69,11 @@ export default function ResultsPage() {
 
   const scrollRef = useRef(null);
   const [selectedAlt, setSelectedAlt] = useState(null);
+  const { submit: rerun, checking: checkingShop } = useShopFirstSearch((q) => {
+    setSelectedAlt(null);
+    runSearch(q);
+    navigate(ROUTES.select);
+  });
   // Collapsed by default: on a phone, the back button + full search box
   // used to stack into ~100px of chrome above the fold on every single
   // visit, even though re-running a search from here is rare. Opening it is
@@ -158,6 +164,7 @@ export default function ResultsPage() {
   // before this ever renders, so a fresh, recent reload can still
   // legitimately pass this check with `status` back at its non-persisted
   // 'idle' default. No result and nothing in flight → back to search.
+
   if (!result && status !== 'error') return <Navigate to={ROUTES.home} replace />;
 
   const rec = result?.routes?.recommended || null;
@@ -183,11 +190,6 @@ export default function ResultsPage() {
   };
 
   // "Search again" starts a fresh candidate search → back to the picker.
-  const rerun = (q) => {
-    setSelectedAlt(null);
-    runSearch(q);
-    navigate(ROUTES.select);
-  };
 
   const productName = result?.source?.name || rec?.title || resolvedQuery || query;
   // The exact vendor product page — the URL the user pasted, when they
@@ -232,7 +234,7 @@ export default function ResultsPage() {
           <SearchBox
             initialValue={query}
             onSubmit={rerun}
-            isLoading={loading}
+            isLoading={loading || checkingShop}
             size="md"
             buttonLabel="Search again"
           />
