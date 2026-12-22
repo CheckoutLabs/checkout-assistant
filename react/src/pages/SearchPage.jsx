@@ -13,7 +13,7 @@ import { gradients } from '@/theme/foundations/colors';
 import { usePageTitle } from '@/hooks/usePageTitle';
 import { PAGE_META } from '@/seo/pageMeta';
 import { ROUTES } from '@/routes/paths';
-import { isShopAnswer, shopSearchApi } from '@/api/shopSearch.api';
+import { useShopFirstSearch } from '@/hooks/useShopFirstSearch';
 import { useSearchStore } from '@/store/searchStore';
 import { hasAnswered, onConsentChange } from '@/utils/consent';
 import { useUiStore } from '@/store/uiStore';
@@ -65,26 +65,10 @@ export default function SearchPage() {
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [consentAnswered]);
 
-  const [checkingShop, setCheckingShop] = useState(false);
-  const handleSubmit = async (q) => {
-    setCheckingShop(true);
-    // A shop's name on its own goes to the shop page, which compares Dealo, Gyftr,
-    // Maximize and Woohoo for it. Anything else (a product, a link, a shop we have
-    // no voucher for, or the price list being unreachable) searches as before.
-    try {
-      const shop = await shopSearchApi.search({ q });
-      if (isShopAnswer(q, shop)) {
-        navigate(`${ROUTES.shop}?q=${encodeURIComponent(q)}${shop.step === 'pick-shop' ? '' : `&brand=${shop.brandId}`}${shop.step === 'compare' ? `&option=${shop.options[0].optionId}` : ''}`);
-        return;
-      }
-    } catch {
-      // fall through to the product search
-    } finally {
-      setCheckingShop(false);
-    }
+  const { submit: handleSubmit, checking: checkingShop } = useShopFirstSearch((q) => {
     runSearch(q); // fire-and-forget; ProductSelectPage subscribes to the store
     navigate(ROUTES.select);
-  };
+  });
 
   return (
     <Box

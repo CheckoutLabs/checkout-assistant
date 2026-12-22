@@ -5,6 +5,7 @@ import { Link as RouterLink, useLocation, useNavigate } from 'react-router-dom';
 import InfoPageShell from '@/components/common/InfoPageShell';
 import SearchBox from '@/components/common/SearchBox';
 import { usePageTitle } from '@/hooks/usePageTitle';
+import { useShopFirstSearch } from '@/hooks/useShopFirstSearch';
 import { ROUTES } from '@/routes/paths';
 import { useSearchStore } from '@/store/searchStore';
 import { track } from '@/utils/analytics';
@@ -49,10 +50,10 @@ export default function NotFoundPage() {
     track('Page Not Found', { path: location.pathname });
   }, [location.pathname]);
 
-  const onSubmit = (q) => {
+  const { submit: onSubmit } = useShopFirstSearch((q) => {
     runSearch(q); // fire-and-forget — ProductSelectPage subscribes to the store
     navigate(ROUTES.select);
-  };
+  });
 
   return (
     <InfoPageShell
