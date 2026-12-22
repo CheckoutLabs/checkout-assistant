@@ -46,6 +46,15 @@ export default function ShopPage() {
   usePageTitle(data?.brand ? `${data.brand} gift card: compare prices` : 'Compare prices', 'See which seller has the cheapest voucher for this shop.');
   usePageHeader({ left: <BackButton fallback={ROUTES.home} iconOnly /> });
 
+  // This page is a search result, not a page for Google: keep every /shop?... address out of the index.
+  useEffect(() => {
+    const tag = document.querySelector('meta[name="robots"]');
+    if (!tag) return undefined;
+    const before = tag.content;
+    tag.content = 'noindex, follow';
+    return () => { tag.content = before; };
+  }, []);
+
   useEffect(() => {
     const ctl = new AbortController();
     setData(null);
