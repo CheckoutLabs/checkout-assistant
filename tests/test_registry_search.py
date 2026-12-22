@@ -120,6 +120,22 @@ def test_one_voucher_per_order_only_fits_its_exact_value():
     assert "Zomato 1000 one per order" not in names(5000)  # five of them cannot pay one bill
 
 
+def test_terms_that_cap_cards_per_bill_stop_big_amounts():
+    assert R._redeem_cap("Multiple Gift Cards ( up to 3) can be combined and used in single transaction.") == 3
+    assert R._redeem_cap("Up to three gift cards can be combined for a single transaction.") == 3
+    assert R._redeem_cap("Nothing about limits here") is None
+    raw = _raw()
+    one = _listing(22, 40, "WOOHOO", "Zomato 1000 three per bill", 24.0, fixed=[1000], maxq=10,
+                   terms="Multiple Gift Cards (up to 3) can be combined and used in single transaction.")
+    raw["ls"].append(one["l"]); raw["rates"] += one["rates"]
+    R.load_from_raw(raw)
+    def names(amt):
+        opts = S("zomato", amount=amt)["options"]
+        return [p["voucher"] for p in opts[0]["platforms"]] if opts else []
+    assert "Zomato 1000 three per bill" in names(3000)
+    assert "Zomato 1000 three per bill" not in names(10000)   # ten of them cannot pay one bill
+
+
 def test_shared_word_asks_which_shop():
     r = S("reliance")
     assert r["step"] == "pick-shop"

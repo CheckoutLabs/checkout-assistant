@@ -92,6 +92,9 @@ class _Data:
                 continue
             l["rates"] = r
             # "One voucher per order": several fixed-value vouchers cannot be added up to reach a bigger bill.
+            cap = _redeem_cap(l.get("terms"))
+            l["maxPerBill"] = min(x for x in (l.get("maxQuantity"), cap) if x) if (l.get("maxQuantity") or cap) else None
+            l["redeemCap"] = cap
             l["onePerOrder"] = any(c["label"] == "One voucher per order" for c in _catches(l.get("terms")))
             self.list_by.setdefault(l["optionId"], []).append(l)
         aliases: dict[int, list[str]] = {}
@@ -236,6 +239,28 @@ def _catches(terms: str | None) -> list[dict]:
     return out
 
 
+_WORDS = {"one": 1, "two": 2, "three": 3, "four": 4, "five": 5, "six": 6, "seven": 7, "eight": 8, "nine": 9, "ten": 10}
+_N = r"(\d+|one|two|three|four|five|six|seven|eight|nine|ten)"
+_PER = r"(?:single|one|each|per|a)\s*(?:transaction|order|booking|bill)"
+_CAP_RULES = [
+    _re(rf"up ?to {_N}\)?\s*(?:gift )?(?:cards?|vouchers?|gv|egv)s?\b[^.]{{0,80}}{_PER}"),
+    _re(rf"(?:multiple|several)[^.]{{0,40}}\(?\s*up ?to\s*{_N}\)?[^.]{{0,80}}{_PER}"),
+    _re(rf"(?:maximum|max\.?|limit of|not more than|no more than)\s*(?:of\s*)?{_N}\s*(?:gift )?(?:cards?|vouchers?|gv|egv)s?\b[^.]{{0,60}}(?:transaction|order|booking|bill)"),
+    _re(rf"up ?to {_N}\s*(?:gift )?(?:cards?|vouchers?|gv|egv)s?\s*(?:can|may) be (?:combined|used|clubbed|redeemed)[^.]{{0,40}}(?:transaction|order|booking|bill)"),
+]
+
+
+def _redeem_cap(terms: str | None) -> int | None:
+    """How many of these vouchers one bill can use, when the terms say so ("Multiple Gift Cards (up to 3) can be
+    combined and used in single transaction"). Can be lower than how many the platform lets you buy."""
+    caps = []
+    for rx in _CAP_RULES:
+        for m in rx.finditer(terms or ""):
+            g = m.group(1).lower()
+            caps.append(int(g) if g.isdigit() else _WORDS[g])
+    return min(caps) if caps else None
+
+
 def _summary(terms: str | None) -> list[str]:
     return [x[2:] for x in (terms or "").split("\n") if x.startswith("- ")][:3]
 
@@ -252,7 +277,9 @@ def _fits(l: dict, amount: float | None) -> bool:
             # Only one voucher can pay the bill, so the bill must be exactly that voucher's value.
             return amount in d
         if len(d) == 1:
-            return amount % d[0] == 0 and amount / d[0] <= (l.get("maxQuantity") or 99)
+            return amount % d[0] == 0 and amount / d[0] <= (l.get("maxPerBill") or 99)
+        if l.get("redeemCap") and amount > max(d) * l["redeemCap"]:
+            return False
         return amount >= min(d)
     return (not l.get("amountMin") or amount >= l["amountMin"]) and (not l.get("amountMax") or amount <= l["amountMax"])
 
@@ -278,7 +305,7 @@ def _card(l: dict, mode: str, amount: float | None) -> dict:
         "platform": _PLATFORM_NAME[l["platform"]], "voucher": l["platformName"],
         "rate": {"upi": r.get("UPI"), "debit": r.get("DEBIT"), "credit": r.get("CREDIT")}, "rateForMode": m,
         "amounts": {"fixed": l.get("amountsFixed")} if l["amountKind"] == "FIXED" else {"min": l.get("amountMin"), "max": l.get("amountMax")},
-        "maxPerOrder": l.get("maxQuantity"), "stacking": l.get("stacking"), "singleUse": l.get("singleUse"),
+        "maxPerOrder": l.get("maxPerBill") or l.get("maxQuantity"), "stacking": l.get("stacking"), "singleUse": l.get("singleUse"),
         "youPay": _round(amount * (1 - m / 100) * 100) / 100 if amount else None,
         "saves": _round(amount * m) / 100 if amount else None,
         "link": _link(l), "checkedOn": r.get("readAt"), "catches": _catches(l.get("terms")), "notes": _summary(l.get("terms")), "greyed": None,
