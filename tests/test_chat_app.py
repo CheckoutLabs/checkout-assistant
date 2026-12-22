@@ -148,3 +148,13 @@ def test_lookups_carry_a_conversation_id(monkeypatch):
     assert ours["properties"]["is_internal"] is True
     assert ours["properties"]["distinct_id"] == outside["properties"]["distinct_id"]
     assert old["properties"]["mcp_session_id"] is None
+
+
+def test_dealo_rate_is_dated_today_with_a_year_and_an_iso_date():
+    """Dealo's own rate is read live from Hubble, so its date is today's (not the old scrape date)."""
+    from src.api.routers import chat_app
+    readable, iso = chat_app._checked_for({"voucher_source": "dealo"})
+    assert iso == chat_app._ist_today().isoformat()
+    assert readable.endswith(str(chat_app._ist_today().year))
+    card = chat_app._deal_for_card({"voucher_source": "dealo", "brand_name": "Myntra"}, "https://getdealo.in", "claude")
+    assert card["checked_on_iso"] == iso and card["checked_on"] == readable

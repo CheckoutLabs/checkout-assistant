@@ -26,7 +26,7 @@ import hmac
 import logging
 import re
 import secrets
-from datetime import date
+from datetime import date, datetime, timedelta, timezone
 from functools import lru_cache
 from pathlib import Path
 from urllib.parse import quote, urlparse
@@ -194,9 +194,8 @@ def _brand_names() -> dict[str, str]:
 
 
 @lru_cache(maxsize=1)
-def _checked_on() -> str:
-    """When the voucher sites were last read ('28 Sep'). Rates move between
-    refreshes, so every answer says how old it is."""
+def _checked_on_iso() -> str:
+    """ISO date the voucher sites were last read (empty when unknown)."""
     days = [
         str(p.get("last_scraped") or "")[:10]
         for r in voucher_repository.all_vouchers() + maximize_repository.all_brands() + buyhatke_repository.all_brands()
@@ -204,9 +203,38 @@ def _checked_on() -> str:
     ]
     latest = max((d for d in days if len(d) == 10), default="")
     try:
-        return date.fromisoformat(latest).strftime("%-d %b")
+        return date.fromisoformat(latest).isoformat()
     except ValueError:
         return ""
+
+
+def _checked_on() -> str:
+    """When the voucher sites were last read ('28 Sep'). Rates move between
+    refreshes, so every answer says how old it is."""
+    try:
+        return date.fromisoformat(_checked_on_iso()).strftime("%-d %b")
+    except ValueError:
+        return ""
+
+
+def _ist_today() -> date:
+    return (datetime.now(timezone.utc) + timedelta(hours=5, minutes=30)).date()
+
+
+def _checked_for(deal: dict) -> tuple[str, str]:
+    """(readable date with year, ISO date) for the rate in this answer. Dealo's own rate is read live from
+    Hubble, so it is today's; the other sites' rates are as old as the last scrape."""
+    if deal.get("voucher_source") == "dealo":
+        d = _ist_today()
+        return d.strftime("%-d %b %Y"), d.isoformat()
+    short = _checked_on()
+    if not short:
+        return "", ""
+    try:
+        latest = date.fromisoformat(_checked_on_iso())
+    except ValueError:
+        return short, ""
+    return latest.strftime("%-d %b %Y"), latest.isoformat()
 
 
 def _redeem_steps(deal: dict) -> str:
@@ -336,7 +364,7 @@ def _deal_for_card(deal: dict, base_url: str, surface: str) -> dict:
     out = {k: deal.get(k) for k in keep}
     out["source_name"] = _SOURCE_NAMES.get(deal.get("voucher_source") or "", deal.get("voucher_source"))
     out["buy_url"] = buy_url
-    out["checked_on"] = _checked_on()
+    out["checked_on"], out["checked_on_iso"] = _checked_for(deal)
     return out
 
 
@@ -389,8 +417,9 @@ def _footnote(deal: dict) -> str:
     steps = _redeem_steps(deal)
     if steps:
         out += f" How to use it at {deal['brand_name']}: {steps.rstrip('.')}."
-    if _checked_on():
-        out += f" Rates as of {_checked_on()}; the voucher site shows today's price before paying."
+    checked, _ = _checked_for(deal)
+    if checked:
+        out += f" Rates as of {checked}; the voucher site shows today's price before paying."
     return out
 
 
