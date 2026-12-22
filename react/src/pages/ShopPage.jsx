@@ -204,9 +204,14 @@ function Compare({ data, mode, amountText, onAmount, onMode, onProducts }) {
             : 'No voucher is available for this payment method right now.'}
         </Text>
       )}
-      {rows.map((p, i) => (
-        <SellerCard key={`${p.platform}-${p.voucher}-${(p.amounts.fixed || []).join(',')}`} p={p} best={i === 0 && !p.greyed} amount={typed} shop={data.brand} />
-      ))}
+      {/* Dealo's own voucher always sits on top, in its own colour. "Best rate" still goes to the highest real rate. */}
+      {(() => {
+        const bestRow = rows.find((r) => !r.greyed);
+        const ordered = [...rows.filter((r) => r.platform === 'Dealo'), ...rows.filter((r) => r.platform !== 'Dealo')];
+        return ordered.map((p) => (
+          <SellerCard key={`${p.platform}-${p.voucher}-${(p.amounts.fixed || []).join(',')}`} p={p} best={p === bestRow} amount={typed} shop={data.brand} />
+        ));
+      })()}
 
       <Text color="text3" fontSize="12px" mt="6px">
         Dealo takes no payment: you pay the seller you pick. Rates are read from each seller and shown as they were on the date checked.
@@ -223,34 +228,42 @@ function SellerCard({ p, best, amount, shop }) {
   const ctx = `shop-${p.platform.toLowerCase()}`;
   const href = !p.link ? null : isDealo ? p.link : outboundLink(p.link, 'voucher', ctx);
   const onClick = () => track('Shop Voucher Clicked', { shop, platform: p.platform, voucher: p.voucher, rate: p.rateForMode });
-  const ctaLabel = isDealo ? 'Buy with Dealo' : `Buy on ${p.platform} ↗`;
+  const ctaLabel = isDealo ? 'Buy in one tap' : `Buy on ${p.platform} ↗`;
   const cta = isDealo ? { as: RouterLink, to: p.link } : { as: Link, href, isExternal: true };
 
+  const dark = isDealo && !grey; // Dealo's own card: navy, white text
+  const soft = dark ? 'rgba(255,255,255,0.78)' : undefined;
   return (
-    <Card p="14px 15px" mb="10px" opacity={grey ? 0.6 : 1} borderColor={best ? 'brand' : 'border'} borderWidth={best ? '2px' : '1px'}>
+    <Card p="14px 15px" mb="10px" opacity={grey ? 0.6 : 1} borderColor={best || dark ? 'brand' : 'border'} borderWidth={best ? '2px' : '1px'}
+      bg={dark ? 'brand' : undefined} color={dark ? 'onBrand' : undefined}>
       <Flex justify="space-between" align="flex-start" gap="10px">
         <Box>
           <Flex align="center" gap="8px">
             <Text fontWeight={800} fontSize="16px">{p.platform}</Text>
-            {best && <Chip tone="brand" mono={false}>Best rate</Chip>}
+            {isDealo && !grey && <Box as="span" px="8px" py="2px" borderRadius="999px" bg="onBrand" color="brand" fontSize="11px" fontWeight={800}>ONE TAP</Box>}
+            {best && (dark
+              ? <Box as="span" px="8px" py="2px" borderRadius="999px" border="1px solid" borderColor="onBrand" fontSize="11px" fontWeight={700}>Best rate</Box>
+              : <Chip tone="brand" mono={false}>Best rate</Chip>)}
           </Flex>
-          <Text color="text2" fontSize="12.5px" mt="1px">{p.voucher}</Text>
+          <Text color={soft || 'text2'} fontSize="12.5px" mt="1px">{p.voucher}</Text>
         </Box>
         <Box textAlign="right">
-          <Text fontFamily="mono" fontWeight={700} fontSize="24px" color={grey ? 'text3' : 'brand'} lineHeight={1.1}>{grey ? '—' : `${p.rateForMode}%`}</Text>
+          <Text fontFamily="mono" fontWeight={700} fontSize="24px" color={grey ? 'text3' : dark ? 'onBrand' : 'brand'} lineHeight={1.1}>{grey ? '—' : `${p.rateForMode}%`}</Text>
           {grey
             ? <Text color="text2" fontSize="12.5px">{p.greyed === 'UPI only' ? 'UPI only' : 'No discount with this payment'}</Text>
-            : amount > 0 && p.youPay != null && <Text color="text2" fontSize="13px">You pay <Text as="b" fontFamily="mono" color="text">{rupees(p.youPay)}</Text></Text>}
+            : amount > 0 && p.youPay != null && <Text color={soft || 'text2'} fontSize="13px">You pay <Text as="b" fontFamily="mono" color={dark ? 'onBrand' : 'text'}>{rupees(p.youPay)}</Text></Text>}
         </Box>
       </Flex>
 
       {p.catches.length > 0 && (
         <Flex wrap="wrap" gap="6px" mt="10px">
-          {p.catches.slice(0, 3).map((c) => <Chip key={c.label} tone="neutral" mono={false}>{c.label}</Chip>)}
+          {p.catches.slice(0, 3).map((c) => (dark
+            ? <Box key={c.label} as="span" px="8px" py="2px" borderRadius="999px" bg="rgba(255,255,255,0.16)" fontSize="11px" fontWeight={600}>{c.label}</Box>
+            : <Chip key={c.label} tone="neutral" mono={false}>{c.label}</Chip>))}
         </Flex>
       )}
 
-      <Box as="button" type="button" color="brandText" fontSize="13px" fontWeight={700} mt="10px" aria-expanded={open} onClick={() => setOpen(!open)}>
+      <Box as="button" type="button" color={dark ? 'onBrand' : 'brandText'} textDecoration={dark ? 'underline' : undefined} fontSize="13px" fontWeight={700} mt="10px" aria-expanded={open} onClick={() => setOpen(!open)}>
         {open ? 'Hide details' : 'Before you buy'}
       </Box>
       {open && (
@@ -258,20 +271,21 @@ function SellerCard({ p, best, amount, shop }) {
           {p.catches.map((c) => (
             <Box key={c.label} borderLeft="3px solid" borderColor="amber" pl="9px" mt="8px">
               <Text fontWeight={600} fontSize="13px">{c.label}</Text>
-              <Text color="text2" fontSize="12.5px">“{c.evidence}”</Text>
+              <Text color={soft || 'text2'} fontSize="12.5px">“{c.evidence}”</Text>
             </Box>
           ))}
           <Box borderLeft="3px solid" borderColor="amber" pl="9px" mt="8px">
             <Text fontWeight={600} fontSize="13px">Amounts</Text>
-            <Text color="text2" fontSize="12.5px">{p.amounts.fixed ? p.amounts.fixed.map(rupees).join(', ') : `${rupees(p.amounts.min || 0)} to ${rupees(p.amounts.max || 0)}`}</Text>
+            <Text color={soft || 'text2'} fontSize="12.5px">{p.amounts.fixed ? p.amounts.fixed.map(rupees).join(', ') : `${rupees(p.amounts.min || 0)} to ${rupees(p.amounts.max || 0)}`}</Text>
           </Box>
         </Box>
       )}
 
       <Flex justify="space-between" align="center" mt="12px" gap="10px">
-        <Text color="text3" fontSize="12px">{checkedOn(p.checkedOn) && `Checked ${checkedOn(p.checkedOn)}`}</Text>
+        <Text color={soft || 'text3'} fontSize="12px">{checkedOn(p.checkedOn) && `Checked ${checkedOn(p.checkedOn)}`}</Text>
         {href || (isDealo && p.link) ? (
-          <Button size="sm" variant={best ? 'primary' : 'ghost'} h="34px" fontSize="13px" onClick={onClick} {...cta}>{ctaLabel}</Button>
+          <Button size="sm" variant={best || dark ? 'primary' : 'ghost'} h="34px" fontSize="13px" onClick={onClick}
+            {...(dark ? { bg: 'onBrand', color: 'brand', _hover: { bg: 'brandSoft' } } : {})} {...cta}>{ctaLabel}</Button>
         ) : null}
       </Flex>
     </Card>
