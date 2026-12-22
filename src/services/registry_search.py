@@ -379,7 +379,21 @@ async def search(q: str, amount: float | None = None, mode: str = "UPI", option_
             return {"query": q, "found": True, "step": "pick-shop", "shops": [{"brandId": b["id"], "name": b["name"]} for b in sibs.values()]}
     _, b, hn = hit
     htoks = _toks(hn)
-    left = [t for t in _toks(q) if not t.isdigit() and t not in _STOP
+    qtoks = [t for t in _toks(q) if not t.isdigit() and t not in _STOP]
+    # A shop typed with spaces ("make my trip" for MakeMyTrip) is one name, not three words.
+    hsq = _sq(hn)
+    spaced: set[int] = set()
+    i = 0
+    while i < len(qtoks):
+        j = len(qtoks)
+        while j > i + 1 and not (len("".join(qtoks[i:j])) >= 4 and "".join(qtoks[i:j]) in hsq):
+            j -= 1
+        if j > i + 1:
+            spaced.update(range(i, j))
+            i = j
+        else:
+            i += 1
+    left = [t for k, t in enumerate(qtoks) if k not in spaced
             and not any(x == t or (len(t) >= 4 and (x.startswith(t) or _lev(t, x) <= 1)) for x in htoks)]
     opts = [o for o in D.opt_by.get(b["id"], []) if D.list_by.get(o["id"])]
     if option_id:
