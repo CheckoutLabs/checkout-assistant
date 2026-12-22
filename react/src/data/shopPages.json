@@ -3670,10 +3670,9 @@
         "OFFLINE"
       ],
       "cards": [
-        1000,
         3000
       ],
-      "min_amount": 1000,
+      "min_amount": 3000,
       "max_amount": 3000,
       "typed": false,
       "steps": [],
