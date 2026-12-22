@@ -393,7 +393,10 @@ async def search(q: str, amount: float | None = None, mode: str = "UPI", option_
             i = j
         else:
             i += 1
-    left = [t for k, t in enumerate(qtoks) if k not in spaced
+    # An abbreviation of this shop ("mmt", "bms") is the shop too.
+    qpad = " " + " ".join(qtoks) + " "
+    alias_words = {w for a, v in _ALIASES.items() if v == hsq and f" {a} " in qpad for w in a.split()}
+    left = [t for k, t in enumerate(qtoks) if k not in spaced and t not in alias_words
             and not any(x == t or (len(t) >= 4 and (x.startswith(t) or _lev(t, x) <= 1)) for x in htoks)]
     opts = [o for o in D.opt_by.get(b["id"], []) if D.list_by.get(o["id"])]
     if option_id:

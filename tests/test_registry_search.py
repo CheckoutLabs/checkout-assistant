@@ -230,3 +230,11 @@ def test_a_shop_typed_with_spaces_is_still_a_shop_search():
     assert r2["found"] and r2["brand"] == r["brand"] and r2["unmatchedWords"] == []
     # a real extra word still counts as unmatched
     assert S(name + " echo dot")["unmatchedWords"] == ["echo", "dot"]
+
+
+def test_a_shop_abbreviation_is_still_a_shop_search():
+    R.load_from_raw(_raw())
+    for q in ("mmt", "bms", "tcl"):
+        r = S(q)
+        if r.get("found"):
+            assert r["unmatchedWords"] == [], q
