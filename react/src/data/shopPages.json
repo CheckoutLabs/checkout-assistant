@@ -9938,34 +9938,7 @@
     "name": "Times Prime Lite",
     "website": "https://www.timesprime.com/",
     "checked": "2026-12-22",
-    "hubble": {
-      "pct": 50.0,
-      "brand_name": "Times Prime Lite",
-      "in_store": false,
-      "works": [
-        "ONLINE"
-      ],
-      "cards": [
-        1499
-      ],
-      "min_amount": 1499,
-      "max_amount": 3999,
-      "typed": false,
-      "steps": [
-        "Visit https://www.timesprime.com/",
-        "Sign up or log in using your mobile number",
-        "Enter the Coupon Code while signing up and make the payment",
-        "Voila! Your Times Prime membership is successfully activated",
-        "Go to the “Offers” section to activate and start using your benefits."
-      ],
-      "terms": [
-        "The membership is valid for 6 months to 12 months depending on the pack, starting from the date of successful user activation.",
-        "Top Offers - 6 Months JioHotstar, 6 Months SonyLIV, 6 Months ZEE5, 6 Months Lionsgate, 6 Months 13+ OTTs via DishTV Watcho, 6 Months of Swiggy One,6 Months of MoneyControl, 6 Months Discovery+, 1 Month Curiosity Stream",
-        "The coupon code is applicable for one-time use per user only",
-        "The code must be redeemed within the validity period; expired codes will not be accepted.",
-        "Once activated, the membership and its benefits are non-transferable and cannot be cancelled or refunded."
-      ]
-    },
+    "hubble": null,
     "sellers": [
       {
         "source": "buyhatke",
@@ -9988,8 +9961,8 @@
       }
     ],
     "best": {
-      "source": "dealo",
-      "pct": 50.0
+      "source": "buyhatke",
+      "pct": 22.74
     },
     "online": true,
     "offline": false,
@@ -11340,35 +11313,7 @@
     "name": "Sri Jagdamba Pearls",
     "website": "https://www.jpearls.com/",
     "checked": "2026-12-22",
-    "hubble": {
-      "pct": 15.0,
-      "brand_name": "Sri Jagdamba Pearls",
-      "in_store": false,
-      "works": [
-        "ONLINE"
-      ],
-      "cards": [
-        1000,
-        2500,
-        5000,
-        10000
-      ],
-      "min_amount": 1000,
-      "max_amount": 10000,
-      "typed": false,
-      "steps": [
-        "Visit https://www.jpearls.com/.",
-        "Add the products to the cart",
-        "Enter the voucher code at the checkout page, and pay the balance amount with other payment method."
-      ],
-      "terms": [
-        "Comes with the validity of 1 year and can be redeemed online @ www.jpearls.com/.",
-        "This gift voucher is redeemable only for pearl jewellery.",
-        "This gift voucher is only valid for a single purchase.",
-        "This gift voucher is not redeemable for cash and cannot be used for a cash refund under any circumstances.",
-        "This Gift voucher cannot be redeemed on Gold, Diamond Jewellery, Gold, Silver Coins & Silver Articles."
-      ]
-    },
+    "hubble": null,
     "sellers": [
       {
         "source": "buyhatke",
@@ -11394,8 +11339,8 @@
       }
     ],
     "best": {
-      "source": "dealo",
-      "pct": 15.0
+      "source": "buyhatke",
+      "pct": 14.25
     },
     "online": true,
     "offline": false,
