@@ -259,3 +259,22 @@ def test_store_and_website_labels_read_the_whole_sentence():
     assert "In stores only" not in L("Gift card can only be used in-store and on the IKEA website and IKEA Application for purchases.")
     # A single-use answer to the "Multi-Use or Single Use?" question still counts
     assert "One-time use" in L("Multi-Use or Single Use?: Must use the full balance in one go")
+
+
+def test_hamleys_luxe_labels_agree_with_card_rules():
+    # 23 Dec 2026: "not valid at airport stores" had made Hamleys "Online only".
+    terms = ("TERMS\n- The gift card is redeemable at more than 45 participating brands across India. It is not valid at airport stores.\n"
+             "- Luxe Gift Card can only be redeemed against full-priced merchandise")
+    labels = [c["label"] for c in R._catches(terms)]
+    assert "Online only" not in labels
+    assert "Full-price items only" in labels
+
+
+def test_bluestone_cant_club_label():
+    terms = "BEFORE YOU BUY\n- Can be clubbed with other offers?: No, can't club with other offers / coupons"
+    assert "Cannot be combined with other offers" in [c["label"] for c in R._catches(terms)]
+
+
+def test_offline_ban_with_multi_brand_is_still_online_only():
+    terms = "This card cannot be redeemed at any offline stores, Multi Brand Store, or any other websites (marketplaces) such as amazon.com."
+    assert "Online only" in [c["label"] for c in R._catches(terms)]

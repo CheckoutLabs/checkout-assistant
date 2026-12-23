@@ -9,6 +9,7 @@ Run:  .venv/bin/python -m pytest tests/test_voucher_choice_review.py -q
 
 from __future__ import annotations
 
+import pytest
 import json
 import re
 import sys
@@ -86,6 +87,7 @@ def test_each_ajio_site_gets_its_own_voucher_without_asking():
     assert not plain.get("product_choices") and "luxe" not in plain["brand_name"].lower()
 
 
+@pytest.mark.skipif(not __import__("repositories.buyhatke_repository", fromlist=["x"]).ENABLED, reason="BuyHatke switched off 23 Dec 2026 (owner)")
 def test_times_prime_website_asks_which_membership():
     """Which memberships are offered follows stock: Lite was sold out on BuyHatke
     on 2026-10-19, and an out-of-stock card is never offered."""

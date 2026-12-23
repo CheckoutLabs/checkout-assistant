@@ -11,6 +11,7 @@ Run:  .venv/bin/python -m pytest tests/test_buyhatke_single_rate.py -q
 
 from __future__ import annotations
 
+import pytest
 import sys
 from pathlib import Path
 
@@ -29,17 +30,20 @@ def _chicco_tier() -> dict:
     return {**tier, "discounts": {"any": next(iter(tier["discounts"].values()))}}
 
 
+@pytest.mark.skipif(not __import__("repositories.buyhatke_repository", fromlist=["x"]).ENABLED, reason="BuyHatke switched off 23 Dec 2026 (owner)")
 def test_a_single_rate_is_the_upi_rate():
     tier = _chicco_tier()
     upi = voucher_service.calculate_effective_price(5000, tier, "upi")["voucher_discount_pct"]
     assert upi == tier["discounts"]["any"]
 
 
+@pytest.mark.skipif(not __import__("repositories.buyhatke_repository", fromlist=["x"]).ENABLED, reason="BuyHatke switched off 23 Dec 2026 (owner)")
 def test_a_single_rate_is_never_a_card_rate():
     """BuyHatke has no card purchase, so paying by card earns nothing."""
     assert voucher_service.calculate_effective_price(5000, _chicco_tier(), "card")["voucher_discount_pct"] == 0
 
 
+@pytest.mark.skipif(not __import__("repositories.buyhatke_repository", fromlist=["x"]).ENABLED, reason="BuyHatke switched off 23 Dec 2026 (owner)")
 def test_one_rate_brands_in_the_catalogue_price():
     for brand in ("Chicco", "Ray Ban", "CaratLane", "Pepperfry"):
         deal = voucher_service.get_best_buyhatke_deal(brand, 5000)

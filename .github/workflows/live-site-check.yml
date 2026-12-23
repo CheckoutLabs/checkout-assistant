@@ -1,0 +1,39 @@
+name: Live site check
+
+# Every morning (8:00 IST): real searches on the live site (shop names, products)
+# and the Hamleys/Puma rules, so a broken search or a wrong label is caught the
+# same day, not by a shopper (scripts/live_site_check.py, 23 Dec 2026).
+# Opens or updates an issue titled "Live site check" when something is wrong;
+# closes it when all is clear. GitHub emails the repo owner. No secrets needed.
+on:
+  schedule:
+    - cron: "30 2 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  issues: write
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Check
+        run: python scripts/live_site_check.py --out report.md --json result.json
+      - name: Tell a person (or close the issue)
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          title="Live site check"
+          open=$(gh issue list --state open --search "in:title \"$title\"" --json number -q '.[0].number')
+          if [ "$(jq -r .needs_a_person result.json)" = "true" ]; then
+            if [ -n "$open" ]; then gh issue edit "$open" --body-file report.md && gh issue comment "$open" --body "Updated $(jq -r .checked_at result.json)."
+            else gh issue create --title "$title" --body-file report.md; fi
+          elif [ -n "$open" ]; then
+            gh issue close "$open" --comment "$(cat report.md)"
+          fi

@@ -42,7 +42,7 @@ export default function AboutPage() {
       <Section title="Where the gift cards come from">
         Dealo sells many gift cards itself. They are issued through Hubble, an official gift voucher issuer: you
         pay from your bank app and the code arrives in seconds. For other shops Dealo points you to Gyftr, Maximize
-        or BuyHatke, which are official gift voucher sellers, and shows their prices side by side.
+        or Woohoo, which are official gift voucher sellers, and shows their prices side by side.
       </Section>
 
       <Section title="How Dealo stays free">

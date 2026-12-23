@@ -121,6 +121,8 @@ export function multiUseText(brand) {
 }
 
 export function canClubText(brand) {
+  if (brand.fullPriceOnly) return 'No — full-price items only, not sale items or other offers';
+  if (brand.noSale) return 'No — it cannot be used while a sale is on';
   if (brand.canClub === true) return 'Yes — can be combined with other running offers';
   if (brand.canClub === false) return 'No — cannot be combined with other offers';
   return 'Not stated — treat as store credit only';
@@ -195,7 +197,7 @@ export const FAQ_JSON_LD = {
 /** The sellers, named once with what they are, as the copy rules require. */
 export const SELLER_NAME = { dealo: 'Dealo', gyftr: 'Gyftr', maximize: 'Maximize', buyhatke: 'BuyHatke' };
 export const SELLERS_EXPLAINED =
-  'Gyftr, Maximize and BuyHatke are official gift voucher sellers; the shop honours their vouchers like store credit. Dealo’s own voucher is issued through Hubble, paid from your bank app, code in seconds.';
+  'Gyftr and Maximize are official gift voucher sellers; the shop honours their vouchers like store credit. Dealo’s own voucher is issued through Hubble, paid from your bank app, code in seconds.';
 
 export function pct(n) {
   return `${Number(n).toFixed(2).replace(/\.?0+$/, '')}%`;
@@ -281,8 +283,11 @@ export function quickAnswer(shop) {
       : shop.offline
       ? `Use it in person at ${shop.name}; it does not work online.`
       : `Use it for online orders at ${shop.name}.`;
-  const club =
-    shop.canClub === true
+  const club = shop.fullPriceOnly
+    ? 'It works on full-price items only, not on sale items.'
+    : shop.noSale
+    ? 'It cannot be used while a sale is on.'
+    : shop.canClub === true
       ? 'It can be used together with other offers.'
       : shop.canClub === false
       ? 'It cannot be combined with other offers.'
@@ -414,7 +419,7 @@ export function cardTerms(shop, hubble = shop.hubble) {
 }
 
 export const OTHERS_EXPLAINED =
-  'Gyftr, Maximize and BuyHatke are official gift voucher sellers. Dealo re-reads its own rate every day and theirs at each voucher refresh, so each row shows its own date.';
+  'Gyftr and Maximize are official gift voucher sellers. Dealo re-reads its own rate every day and theirs at each voucher refresh, so each row shows its own date.';
 
 /** What a few round amounts cost on Dealo at this rate, within what the
  * card allows (Flipkart: up to ₹10,000 a card). */
@@ -640,7 +645,11 @@ function generalFaqs(shop) {
     {
       id: 'club',
       q: `Does the ${shop.name} gift card work with sale prices and coupon codes?`,
-      a: shop.canClub === false
+      a: shop.fullPriceOnly
+        ? `No. The ${shop.name} gift card works on full-price items only, not on sale items or with other offers.`
+        : shop.noSale
+        ? `No. The ${shop.name} gift card cannot be used while a sale is on.`
+        : shop.canClub === false
         ? `No. ${shop.name} does not let a gift voucher be combined with other offers; the voucher pays the final price only.`
         : `A gift voucher is store credit, so it pays whatever price is on screen, after any sale or coupon ${shop.name} itself applies.`,
     },

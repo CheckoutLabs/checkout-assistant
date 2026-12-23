@@ -191,7 +191,8 @@ function shopBody(shop) {
         const name = own ? 'Dealo (sold by Dealo, code in seconds)' : SELLER_NAME[r.source];
         const who = own ? link(`/buy/${buySlug(shop.hubble.brand_name || shop.name)}/`, name) : compare ? esc(name) : link(r.url, name);
         const extra = compare ? `<td>${inr2(payOn(r.pct))}</td><td>${esc(shortDate(own ? shop.checked : r.checked))}</td>` : '';
-        return `<tr><td>${who}${r.pct === top ? ' — cheapest today' : ''}</td><td>${esc(pct(r.pct))} off</td>${extra}</tr>`;
+        const rules = ((own ? shop.hubble?.labels : r.labels) || []).map((l) => l.label).join(' · ');
+        return `<tr><td>${who}${r.pct === top ? ' — cheapest today' : ''}${rules ? `<br><small>${esc(rules)}</small>` : ''}</td><td>${esc(pct(r.pct))} off</td>${extra}</tr>`;
       })
       .join('') +
     '</tbody></table>';
@@ -209,7 +210,7 @@ function shopBody(shop) {
   const history = rateHistory(shop);
   const terms = cardTerms(shop);
   const multi = typeof shop.multiUse === 'string' ? shop.multiUse : shop.multiUse === true ? 'Multi-use, spend it across orders' : shop.multiUse === false ? 'Must use the full value in one go' : 'Not stated by the shop';
-  const club = shop.canClub === true ? 'Yes, it pays the price after sale and coupons' : shop.canClub === false ? 'No, not with other offers' : 'Not stated, treat it as store credit';
+  const club = shop.fullPriceOnly ? 'No, full-price items only, not sale items' : shop.noSale ? 'No, not while a sale is on' : shop.canClub === true ? 'Yes, it pays the price after sale and coupons' : shop.canClub === false ? 'No, not with other offers' : 'Not stated, treat it as store credit';
   return [
     head(meta),
     // Where it works is in the opening lines (quickAnswer); not said twice.
@@ -220,7 +221,7 @@ function shopBody(shop) {
     examples.length > 1 ? '<h2>What you pay on Dealo</h2>' + list(examples.map((x) => `${inr(x.face)} gift card: you pay ${inr(x.pay)}, you save ${inr(x.save)}`)) : '',
     p(shop.hubble ? 'Issued through Hubble, an official gift voucher issuer. The shop accepts it like store credit.' : SELLERS_EXPLAINED),
     compare ? p(OTHERS_EXPLAINED) : '',
-    '<h2>About this voucher</h2>',
+    `<h2>${shop.hubble ? 'About Dealo’s card' : 'About this voucher'}</h2>`,
     list([
       `Where to redeem? ${esc(whereToRedeemShop(shop))}`,
       ...cardFacts(shop).map((f) => `${esc(f.q)} ${esc(f.a)}`),
@@ -318,7 +319,7 @@ Key facts:
 - Free, no login. India only. Online shopping only.
 - A rate is the percentage off the card's face value: a card at 4% off costs ₹960 for every ₹1,000 of face value.
 - Cashback is never counted as a saving. Only cards that are in stock are shown.
-- Dealo sells many cards itself through Hubble, an official issuer; the rest come from Gyftr, Maximize or BuyHatke, which are official gift voucher sellers.
+- Dealo sells many cards itself through Hubble, an official issuer; the rest come from Gyftr or Maximize, which are official gift voucher sellers.
 - Dealo never handles card details: the shopper buys the card, then pays at the shop with the card's code.
 - Each shop page says whether the card also works on sale prices and what it cannot be used for.
 

@@ -116,6 +116,7 @@ function H2({ children }) {
 function SellerRow({ shop, seller, cheapest, plain = false, lead = false }) {
   const isDealo = seller.source === 'dealo';
   const name = SELLER_NAME[seller.source];
+  const labels = (isDealo ? shop.hubble?.labels : seller.labels) || [];
   const sub = isDealo
     ? 'Sold by Dealo · code in seconds'
     : plain
@@ -153,6 +154,17 @@ function SellerRow({ shop, seller, cheapest, plain = false, lead = false }) {
         <Text fontSize="12px" color="text2" mt="2px">
           {sub}
         </Text>
+        {/* This seller's card's own rules: one shop's cards can differ by seller. */}
+        {labels.length > 0 && (
+          <Flex gap="4px" mt="6px" flexWrap="wrap">
+            {labels.map((l) => (
+              <Text key={l.label} title={l.quote} fontSize="11px" fontWeight={600} px="7px" py="2px" borderRadius="999px"
+                bg={/Works with/.test(l.label) ? 'greenSoft' : 'amberSoft'} color={/Works with/.test(l.label) ? 'green' : 'text'}>
+                {l.label}
+              </Text>
+            ))}
+          </Flex>
+        )}
       </Box>
       <Text fontFamily="mono" fontWeight={800} fontSize="20px" color={cheapest ? 'green' : 'text'} flexShrink={0}>
         {pct(seller.pct)} off
@@ -478,7 +490,7 @@ export default function BrandPage() {
           </Box>
         </>
       )}
-      {!sub && <H2>About this voucher</H2>}
+      {!sub && <H2>{shop.hubble ? 'About Dealo’s card' : 'About this voucher'}</H2>}
       <Box display={sub ? 'none' : 'block'} px="14px" borderRadius="14px" bg="surface2" border="1px solid" borderColor="border" mb="18px">
         <FactRow icon={<I.globe size={15} />} q="Where to redeem?" a={whereToRedeemShop(shop)} />
         {cardFacts(shop).map((f) => (
@@ -493,7 +505,7 @@ export default function BrandPage() {
         <FactRow
           icon={<I.check size={15} />}
           q="Can it be clubbed with other offers?"
-          a={shop.canClub === true ? 'Yes, it pays the price after sale and coupons' : shop.canClub === false ? 'No, not with other offers' : 'Not stated, treat it as store credit'}
+          a={shop.fullPriceOnly ? 'No, full-price items only, not sale items' : shop.noSale ? 'No, not while a sale is on' : shop.canClub === true ? 'Yes, it pays the price after sale and coupons' : shop.canClub === false ? 'No, not with other offers' : 'Not stated, treat it as store credit'}
         />
         {shop.stack && <FactRow icon={<I.ticket size={15} />} q="Several vouchers in one order?" a={shop.stack} />}
         {shop.restrictions.length > 0 && <FactRow icon={<I.alert size={15} />} q="Not valid for" a={shop.restrictions.join(' · ')} />}
