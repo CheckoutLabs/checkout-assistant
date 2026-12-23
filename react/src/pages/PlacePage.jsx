@@ -246,7 +246,7 @@ export default function PlacePage() {
               found: hits.length,
             })
           }
-          placeholder="Search a shop, like Zara"
+          placeholder={`Search a shop, like ${areas[0]?.shops[0]?.name || 'Lenskart'}`}
           h="48px"
           borderRadius="14px"
           fontSize="16px"

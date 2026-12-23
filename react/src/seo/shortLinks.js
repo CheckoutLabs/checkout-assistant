@@ -59,6 +59,7 @@ export const CAMPAIGNS = [
  */
 export const LINK_TARGETS = {
   'b/2': '/near/park-street/', // Park Street board -> shops around Park Street (seo/places.js)
+  'b/3': '/near/camac-street/', // Theatre Road board -> Camac Street first, then Forum, Park Street, Quest
   'b/4': '/near/south-city/', // Lake Gardens board -> South City Mall first, then the shops around it
 };
 
