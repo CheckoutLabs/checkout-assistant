@@ -22917,31 +22917,7 @@
     "name": "Nautica",
     "website": "https://www.nautica.in/",
     "checked": "2026-12-23",
-    "hubble": {
-      "pct": 4.0,
-      "brand_name": "Nautica",
-      "in_store": true,
-      "works": [
-        "OFFLINE"
-      ],
-      "cards": [],
-      "min_amount": 100,
-      "max_amount": 40000,
-      "typed": true,
-      "steps": [
-        "Share your registerd mobile number with cashier after your products are scanned.",
-        "A cashier will share the link to add your Gift card to to your Epay wallet balance.",
-        "You can add your gift card to your epay wallet balance via http://brandpts.com/login before billing.",
-        "The cashier will check and inform you about the available gift voucher/Epay balance.",
-        "Confirm the amount you want to redeem and pay the remaining balance, if any."
-      ],
-      "terms": [
-        "Comes with a validity of 6 months and will be accepted at the listed Nautica outlets.",
-        "The Gift card can be clubbed with the existing offers.",
-        "The Gift card can be converted into e-Pay as per convenience of the holder.",
-        "No returns and no refunds on Gift cards, E-Gift cards and E-Gift vouchers."
-      ]
-    },
+    "hubble": null,
     "sellers": [
       {
         "source": "maximize",
@@ -23025,39 +23001,7 @@
     "name": "Mango",
     "website": "https://www.mango.com/",
     "checked": "2026-12-23",
-    "hubble": {
-      "pct": 3.5,
-      "brand_name": "Mango",
-      "in_store": true,
-      "works": [
-        "OFFLINE"
-      ],
-      "cards": [
-        500,
-        1000,
-        2000,
-        5000,
-        10000
-      ],
-      "min_amount": 500,
-      "max_amount": 10000,
-      "typed": false,
-      "steps": [
-        "To locate the nearest outlet please visit https://shop.mango.com/in/en/stores?msockid=00439da8d18369f72cc38a92d0e76868",
-        "Share the registered mobile number with cashier, once the products are scanned for the invoice by the cashier.",
-        "Inform the cashier available gift voucher and it's balance.",
-        "Inform the cashier an amount to be used for redemption and proceed further for balance payment.",
-        "Cashier to proceed with invoicing."
-      ],
-      "terms": [
-        "Comes with the validity of 6 months and will be accepted at the listed retail stores/outlets.",
-        "The Gift card can be clubbed with the existing offers.",
-        "The Gift card can be converted into e-Pay as per convenience of the holder.",
-        "You are required to add your GV/GC to the e-Pay wallet balance via https://brandpts.com/login before going to the cash counter.",
-        "The GV/e-Pay can be used for all purchases of products and services at the Mango Retail Stores.",
-        "No refunds and no returns on Gift cards, E-gift cards and E-Gift vouchers."
-      ]
-    },
+    "hubble": null,
     "sellers": [
       {
         "source": "gyftr",
@@ -23108,8 +23052,8 @@
       }
     ],
     "best": {
-      "source": "dealo",
-      "pct": 3.5
+      "source": "gyftr",
+      "pct": 3.0
     },
     "online": false,
     "offline": true,
@@ -23140,38 +23084,7 @@
     "name": "NEXT",
     "website": "https://www.nextdirect.com/",
     "checked": "2026-12-23",
-    "hubble": {
-      "pct": 3.5,
-      "brand_name": "NEXT",
-      "in_store": true,
-      "works": [
-        "OFFLINE"
-      ],
-      "cards": [
-        1000,
-        2000,
-        5000,
-        10000
-      ],
-      "min_amount": 1000,
-      "max_amount": 10000,
-      "typed": false,
-      "steps": [
-        "Visit the nearest outlet which accepts gift cards",
-        "Share the registered mobile number with cashier, once the products are scanned for the invoicing by cashier",
-        "Inform the cashier available gift card and balance.",
-        "Customer to confirm the amount to be used for redemption and proceed further for the balance payment, if any.",
-        "Cashier to proceed with invoicing."
-      ],
-      "terms": [
-        "Comes with the validity of 6 months and will be accepted at the listed retail stores/outlets.",
-        "The Gift card can be clubbed with the existing offers.",
-        "The Gft card can be converted into e-Pay as per convenience of the holder.",
-        "The Gift card balance cannot be transferred to another e-Pay account, exchanged for cash, or any other form of currency.",
-        "The e-Pay balance must be linked to the registered mobile number.",
-        "No returns and no refunds on Gift cards, E-Gift cards and E-Gift vouchers."
-      ]
-    },
+    "hubble": null,
     "sellers": [
       {
         "source": "gyftr",
@@ -23221,8 +23134,8 @@
       }
     ],
     "best": {
-      "source": "dealo",
-      "pct": 3.5
+      "source": "gyftr",
+      "pct": 3.0
     },
     "online": false,
     "offline": true,
@@ -23253,34 +23166,7 @@
     "name": "The Bear House",
     "website": "https://www.thebearhouse.com/",
     "checked": "2026-12-23",
-    "hubble": {
-      "pct": 7.0,
-      "brand_name": "Bear House",
-      "in_store": false,
-      "works": [
-        "ONLINE"
-      ],
-      "cards": [],
-      "min_amount": 500,
-      "max_amount": 20000,
-      "typed": true,
-      "steps": [
-        "Visit the Bear house website at https://thebearhouse.com/",
-        "Add the desired products to the cart.",
-        "Proceed to checkout.",
-        "Select Gift Card as the payment option.",
-        "Enter the Gift Card number and PIN.",
-        "Click Redeem to apply the Gift Card."
-      ],
-      "terms": [
-        "Comes with 6 months' validity and can be used on the website https://thebearhouse.com/",
-        "Multiple E-Gift Cards can be used in a single order.",
-        "E-Gift Cards cannot be redeemed for cash or credit and cannot be reloaded.",
-        "If the order value exceeds the E-Gift Card amount, the balance must be paid via Credit Card, Debit Card, Internet Banking, or Cash on Delivery.",
-        "If the order value is less than the E-Gift Card amount, the remaining balance will stay on the same card for future use.",
-        "No returns and no refunds on Gift cards, E-Gift cards and eGift vouchers"
-      ]
-    },
+    "hubble": null,
     "sellers": [
       {
         "source": "maximize",
@@ -23360,121 +23246,11 @@
     }
   },
   {
-    "slug": "hunkemoller",
-    "name": "Hunkemöller",
-    "website": "https://www.hunkemoller.in/",
-    "checked": "2026-12-23",
-    "hubble": {
-      "pct": 10.0,
-      "brand_name": "Hunkemoller",
-      "in_store": false,
-      "works": [
-        "OFFLINE",
-        "ONLINE"
-      ],
-      "cards": [],
-      "min_amount": 1000,
-      "max_amount": 10000,
-      "typed": true,
-      "steps": [],
-      "terms": [
-        "Valid for 1 year and in-store use only; not redeemable at airport stores",
-        "This is a one-time use giftcard; multiple cards can be used in 1 transaction",
-        "Luxe Gift Card can only be redeemed against full-priced merchandise"
-      ]
-    },
-    "sellers": [],
-    "best": {
-      "source": "dealo",
-      "pct": 10.0
-    },
-    "online": true,
-    "offline": true,
-    "stack": null,
-    "steps": [],
-    "restrictions": [],
-    "multiUse": null,
-    "canClub": null,
-    "history": {
-      "dealo": {
-        "2026-12-23": 10.0
-      }
-    }
-  },
-  {
-    "slug": "balenciaga",
-    "name": "Balenciaga",
-    "website": "https://www.balenciaga.com/",
-    "checked": "2026-12-23",
-    "hubble": {
-      "pct": 10.0,
-      "brand_name": "Balenciaga Luxe Gift Card",
-      "in_store": true,
-      "works": [
-        "OFFLINE"
-      ],
-      "cards": [],
-      "min_amount": 1000,
-      "max_amount": 10000,
-      "typed": true,
-      "steps": [
-        "Activate this gift card : SMS ACT [space] [16-Digit Card Number] [space] [CardPin] to 9704200300",
-        "Locate the nearest outlet that accepts this gift voucher.",
-        "Select your choice of products",
-        "Share your gift voucher with the cashier at the time of billing & pay the remaining amount by cash or card if required."
-      ],
-      "terms": [
-        "Valid for 1 year and in-store use only; not redeemable at airport stores",
-        "This is a one-time use giftcard; multiple cards can be used in 1 transaction",
-        "Luxe Gift Card can only be redeemed against full-priced merchandise"
-      ]
-    },
-    "sellers": [],
-    "best": {
-      "source": "dealo",
-      "pct": 10.0
-    },
-    "online": false,
-    "offline": true,
-    "stack": null,
-    "steps": [],
-    "restrictions": [],
-    "multiUse": null,
-    "canClub": null,
-    "history": {
-      "dealo": {
-        "2026-11-28": 10.0
-      }
-    }
-  },
-  {
     "slug": "bally",
     "name": "Bally",
     "website": "https://www.bally.com/",
     "checked": "2026-12-23",
-    "hubble": {
-      "pct": 10.0,
-      "brand_name": "Bally-Luxe Gift Card",
-      "in_store": true,
-      "works": [
-        "OFFLINE"
-      ],
-      "cards": [],
-      "min_amount": 1000,
-      "max_amount": 10000,
-      "typed": true,
-      "steps": [
-        "Activate this gift card : SMS ACT [space] [16-Digit Card Number] [space] [CardPin] to 9704200300",
-        "Locate the nearest outlet that accepts this gift voucher.",
-        "Select your choice of products",
-        "Share your gift voucher with the cashier at the time of billing & pay the remaining amount by cash or card if required."
-      ],
-      "terms": [
-        "Comes with 1 year validity and can only be used in-store",
-        "This is a one time use card and not redeemable at airport stores",
-        "Multiple gift cards can be used against 1 transaction"
-      ]
-    },
+    "hubble": null,
     "sellers": [
       {
         "source": "gyftr",
@@ -23497,7 +23273,7 @@
       }
     ],
     "best": {
-      "source": "dealo",
+      "source": "gyftr",
       "pct": 10.0
     },
     "online": false,
@@ -23525,29 +23301,7 @@
     "name": "Bottega Veneta",
     "website": "https://www.bottegaveneta.com/",
     "checked": "2026-12-23",
-    "hubble": {
-      "pct": 10.0,
-      "brand_name": "Bottega Veneta-Luxe Gift Card",
-      "in_store": true,
-      "works": [
-        "OFFLINE"
-      ],
-      "cards": [],
-      "min_amount": 1000,
-      "max_amount": 10000,
-      "typed": true,
-      "steps": [
-        "Activate this gift card : SMS ACT [space] [16-Digit Card Number] [space] [CardPin] to 9704200300",
-        "Locate the nearest outlet that accepts this gift voucher.",
-        "Select your choice of products",
-        "Share your gift voucher with the cashier at the time of billing & pay the remaining amount by cash or card if required."
-      ],
-      "terms": [
-        "Valid for 1 year and in-store use only; not redeemable at airport stores",
-        "This is a one-time use giftcard; multiple cards can be used in 1 transaction",
-        "Luxe Gift Card can only be redeemed against full-priced merchandise"
-      ]
-    },
+    "hubble": null,
     "sellers": [
       {
         "source": "gyftr",
@@ -23571,7 +23325,7 @@
       }
     ],
     "best": {
-      "source": "dealo",
+      "source": "gyftr",
       "pct": 10.0
     },
     "online": false,
@@ -23599,29 +23353,7 @@
     "name": "Canali",
     "website": "https://www.canali.com/",
     "checked": "2026-12-23",
-    "hubble": {
-      "pct": 10.0,
-      "brand_name": "Canali-Luxe Gift Card",
-      "in_store": true,
-      "works": [
-        "OFFLINE"
-      ],
-      "cards": [],
-      "min_amount": 1000,
-      "max_amount": 10000,
-      "typed": true,
-      "steps": [
-        "Activate this gift card : SMS ACT [space] [16-Digit Card Number] [space] [CardPin] to 9704200300",
-        "Locate the nearest outlet that accepts this gift voucher.",
-        "Select your choice of products",
-        "Share your gift voucher with the cashier at the time of billing & pay the remaining amount by cash or card if required."
-      ],
-      "terms": [
-        "Valid for 1 year and in-store use only; not redeemable at airport stores",
-        "This is a one-time use giftcard; multiple cards can be used in 1 transaction",
-        "Luxe Gift Card can only be redeemed against full-priced merchandise"
-      ]
-    },
+    "hubble": null,
     "sellers": [
       {
         "source": "gyftr",
@@ -23645,7 +23377,7 @@
       }
     ],
     "best": {
-      "source": "dealo",
+      "source": "gyftr",
       "pct": 10.0
     },
     "online": false,
@@ -23673,29 +23405,7 @@
     "name": "Charles Tyrwhitt",
     "website": "https://www.charlestyrwhitt.com/",
     "checked": "2026-12-23",
-    "hubble": {
-      "pct": 10.0,
-      "brand_name": "Charles Tyrwhitt Luxe Gift Card",
-      "in_store": true,
-      "works": [
-        "OFFLINE"
-      ],
-      "cards": [],
-      "min_amount": 1000,
-      "max_amount": 50000,
-      "typed": true,
-      "steps": [
-        "Activate this gift card : SMS ACT [space] [16-Digit Card Number] [space] [CardPin] to 9704200300",
-        "Locate the nearest outlet that accepts this gift voucher.",
-        "Select your choice of products",
-        "Share your gift voucher with the cashier at the time of billing & pay the remaining amount by cash or card if required."
-      ],
-      "terms": [
-        "Valid for 1 year and in-store use only; not redeemable at airport stores",
-        "This is a one-time use giftcard; multiple cards can be used in 1 transaction",
-        "Luxe Gift Card can only be redeemed against full-priced merchandise"
-      ]
-    },
+    "hubble": null,
     "sellers": [
       {
         "source": "gyftr",
@@ -23719,7 +23429,7 @@
       }
     ],
     "best": {
-      "source": "dealo",
+      "source": "gyftr",
       "pct": 10.0
     },
     "online": false,
