@@ -3,7 +3,7 @@
     "slug": "myntra",
     "name": "Myntra",
     "website": "https://www.myntra.com/",
-    "checked": "2026-12-22",
+    "checked": "2026-12-23",
     "hubble": {
       "pct": 4.0,
       "brand_name": "Myntra",
@@ -152,7 +152,7 @@
     "slug": "ajio",
     "name": "AJIO",
     "website": "https://www.ajio.com/",
-    "checked": "2026-12-22",
+    "checked": "2026-12-23",
     "hubble": {
       "pct": 7.0,
       "brand_name": "AJIO",
@@ -298,7 +298,7 @@
     "slug": "nykaa",
     "name": "Nykaa",
     "website": "https://www.nykaa.com/",
-    "checked": "2026-12-22",
+    "checked": "2026-12-23",
     "hubble": {
       "pct": 6.0,
       "brand_name": "Nykaa",
@@ -439,7 +439,7 @@
     "slug": "nykaa-fashion",
     "name": "Nykaa Fashion",
     "website": "https://www.nykaafashion.com/",
-    "checked": "2026-12-22",
+    "checked": "2026-12-23",
     "hubble": {
       "pct": 5.0,
       "brand_name": "Nykaa Fashion",
@@ -580,7 +580,7 @@
     "slug": "zomato",
     "name": "Zomato",
     "website": "https://www.zomato.com/",
-    "checked": "2026-12-22",
+    "checked": "2026-12-23",
     "hubble": {
       "pct": 4.0,
       "brand_name": "Zomato",
@@ -689,7 +689,7 @@
     "slug": "swiggy",
     "name": "Swiggy",
     "website": "https://www.swiggy.com/",
-    "checked": "2026-12-22",
+    "checked": "2026-12-23",
     "hubble": {
       "pct": 3.0,
       "brand_name": "Swiggy",
@@ -760,7 +760,7 @@
     "slug": "amazon",
     "name": "Amazon",
     "website": "https://www.amazon.in/",
-    "checked": "2026-12-22",
+    "checked": "2026-12-23",
     "hubble": {
       "pct": 1.5,
       "brand_name": "Amazon shopping",
@@ -894,7 +894,7 @@
     "slug": "amazon-pay",
     "name": "Amazon Pay",
     "website": "https://www.amazon.in/",
-    "checked": "2026-12-22",
+    "checked": "2026-12-23",
     "hubble": {
       "pct": 1.25,
       "brand_name": "Amazon Pay",
@@ -943,7 +943,7 @@
     "slug": "jiomart",
     "name": "JioMart",
     "website": "https://www.jiomart.com/",
-    "checked": "2026-12-22",
+    "checked": "2026-12-23",
     "hubble": {
       "pct": 1.0,
       "brand_name": "Jio Mart",
@@ -1078,7 +1078,7 @@
     "slug": "google-play",
     "name": "Google Play",
     "website": "https://www.play.google.com/",
-    "checked": "2026-12-22",
+    "checked": "2026-12-23",
     "hubble": null,
     "sellers": [
       {
@@ -1162,7 +1162,7 @@
     "slug": "flipkart",
     "name": "Flipkart",
     "website": "https://www.flipkart.com/",
-    "checked": "2026-12-22",
+    "checked": "2026-12-23",
     "hubble": {
       "pct": 2.0,
       "brand_name": "Flipkart",
@@ -1304,7 +1304,7 @@
     "slug": "croma",
     "name": "Croma",
     "website": "https://www.croma.com/",
-    "checked": "2026-12-22",
+    "checked": "2026-12-23",
     "hubble": {
       "pct": 2.0,
       "brand_name": "Croma",
@@ -1442,7 +1442,7 @@
     "slug": "reliance-digital",
     "name": "Reliance Digital",
     "website": "https://www.reliancedigital.in/",
-    "checked": "2026-12-22",
+    "checked": "2026-12-23",
     "hubble": null,
     "sellers": [
       {
@@ -1497,7 +1497,7 @@
     "slug": "makemytrip",
     "name": "MakeMyTrip",
     "website": "https://www.makemytrip.com/",
-    "checked": "2026-12-22",
+    "checked": "2026-12-23",
     "hubble": {
       "pct": 6.0,
       "brand_name": "MakeMyTrip",
@@ -1610,7 +1610,7 @@
     "slug": "yatra",
     "name": "Yatra",
     "website": "https://www.yatra.com/",
-    "checked": "2026-12-22",
+    "checked": "2026-12-23",
     "hubble": {
       "pct": 5.0,
       "brand_name": "Yatra",
@@ -1721,7 +1721,7 @@
     "slug": "cleartrip",
     "name": "Cleartrip",
     "website": "https://www.cleartrip.com/",
-    "checked": "2026-12-22",
+    "checked": "2026-12-23",
     "hubble": {
       "pct": 8.0,
       "brand_name": "Cleartrip",
@@ -1861,7 +1861,7 @@
     "slug": "pvr",
     "name": "PVR",
     "website": "https://www.pvrcinemas.com/",
-    "checked": "2026-12-22",
+    "checked": "2026-12-23",
     "hubble": {
       "pct": 19.0,
       "brand_name": "PVR",
@@ -2002,7 +2002,7 @@
     "slug": "bookmyshow",
     "name": "BookMyShow",
     "website": "https://www.bookmyshow.com/",
-    "checked": "2026-12-22",
+    "checked": "2026-12-23",
     "hubble": {
       "pct": 3.0,
       "brand_name": "BookMyShow",
@@ -2089,7 +2089,7 @@
     "slug": "uber",
     "name": "Uber",
     "website": "https://www.uber.com/",
-    "checked": "2026-12-22",
+    "checked": "2026-12-23",
     "hubble": {
       "pct": 5.0,
       "brand_name": "Uber.",
@@ -2218,7 +2218,7 @@
     "slug": "bigbasket",
     "name": "BigBasket",
     "website": "https://www.bigbasket.com/",
-    "checked": "2026-12-22",
+    "checked": "2026-12-23",
     "hubble": {
       "pct": 2.75,
       "brand_name": "BigBasket",
@@ -2358,7 +2358,7 @@
     "slug": "blinkit",
     "name": "Blinkit",
     "website": "https://www.blinkit.com/",
-    "checked": "2026-12-22",
+    "checked": "2026-12-23",
     "hubble": {
       "pct": 2.0,
       "brand_name": "Blinkit",
@@ -2509,7 +2509,7 @@
     "slug": "zepto",
     "name": "Zepto",
     "website": "https://www.zeptonow.com/",
-    "checked": "2026-12-22",
+    "checked": "2026-12-23",
     "hubble": {
       "pct": 1.0,
       "brand_name": "Zepto",
@@ -2639,7 +2639,7 @@
     "slug": "tata-cliq",
     "name": "Tata CLiQ",
     "website": "https://www.tatacliq.com/",
-    "checked": "2026-12-22",
+    "checked": "2026-12-23",
     "hubble": {
       "pct": 9.0,
       "brand_name": "Tata Cliq",
@@ -2794,7 +2794,7 @@
     "slug": "pepperfry",
     "name": "Pepperfry",
     "website": "https://www.pepperfry.com/",
-    "checked": "2026-12-22",
+    "checked": "2026-12-23",
     "hubble": {
       "pct": 3.0,
       "brand_name": "Pepperfry",
@@ -2898,7 +2898,7 @@
     "slug": "ikea",
     "name": "IKEA",
     "website": "https://www.ikea.com/",
-    "checked": "2026-12-22",
+    "checked": "2026-12-23",
     "hubble": {
       "pct": 6.0,
       "brand_name": "IKEA",
@@ -3011,7 +3011,7 @@
     "slug": "urban-ladder",
     "name": "Urban Ladder",
     "website": "https://www.urbanladder.com/",
-    "checked": "2026-12-22",
+    "checked": "2026-12-23",
     "hubble": {
       "pct": 4.0,
       "brand_name": "Urban Ladder",
@@ -3124,7 +3124,7 @@
     "slug": "dominos",
     "name": "Domino's",
     "website": "https://www.dominos.co.in/",
-    "checked": "2026-12-22",
+    "checked": "2026-12-23",
     "hubble": {
       "pct": 15.0,
       "brand_name": "Dominos",
@@ -3267,7 +3267,7 @@
     "slug": "pizza-hut",
     "name": "Pizza Hut",
     "website": "https://www.pizzahut.co.in/",
-    "checked": "2026-12-22",
+    "checked": "2026-12-23",
     "hubble": {
       "pct": 7.0,
       "brand_name": "Pizza Hut",
@@ -3412,7 +3412,7 @@
     "slug": "kfc",
     "name": "KFC",
     "website": "https://www.online.kfc.co.in/",
-    "checked": "2026-12-22",
+    "checked": "2026-12-23",
     "hubble": {
       "pct": 6.0,
       "brand_name": "KFC",
@@ -3553,7 +3553,7 @@
     "slug": "subway",
     "name": "Subway",
     "website": "https://www.subway.com/",
-    "checked": "2026-12-22",
+    "checked": "2026-12-23",
     "hubble": {
       "pct": 8.0,
       "brand_name": "Subway",
@@ -3661,7 +3661,7 @@
     "slug": "starbucks",
     "name": "Starbucks",
     "website": "https://www.starbucks.in/",
-    "checked": "2026-12-22",
+    "checked": "2026-12-23",
     "hubble": {
       "pct": 7.0,
       "brand_name": "Starbucks",
@@ -3787,7 +3787,7 @@
     "slug": "lifestyle",
     "name": "Lifestyle",
     "website": "https://www.lifestylestores.com/",
-    "checked": "2026-12-22",
+    "checked": "2026-12-23",
     "hubble": {
       "pct": 8.0,
       "brand_name": "Lifestyle",
@@ -3922,7 +3922,7 @@
     "slug": "decathlon",
     "name": "Decathlon",
     "website": "https://www.decathlon.in/",
-    "checked": "2026-12-22",
+    "checked": "2026-12-23",
     "hubble": {
       "pct": 4.0,
       "brand_name": "Decathlon",
@@ -4064,7 +4064,7 @@
     "slug": "puma",
     "name": "PUMA",
     "website": "https://www.in.puma.com/",
-    "checked": "2026-12-22",
+    "checked": "2026-12-23",
     "hubble": {
       "pct": 9.5,
       "brand_name": "Puma",
@@ -4177,7 +4177,7 @@
     "slug": "skechers",
     "name": "Skechers",
     "website": "https://www.skechers.in/",
-    "checked": "2026-12-22",
+    "checked": "2026-12-23",
     "hubble": {
       "pct": 10.0,
       "brand_name": "Skechers",
@@ -4309,9 +4309,9 @@
     "slug": "bata",
     "name": "Bata",
     "website": "https://www.bata.in/",
-    "checked": "2026-12-22",
+    "checked": "2026-12-23",
     "hubble": {
-      "pct": 7.0,
+      "pct": 5.0,
       "brand_name": "Bata",
       "in_store": true,
       "works": [
@@ -4400,7 +4400,8 @@
     "canClub": false,
     "history": {
       "dealo": {
-        "2026-11-03": 7.0
+        "2026-11-03": 7.0,
+        "2026-12-23": 5.0
       },
       "maximize": {
         "2026-10-19": 10.25
@@ -4414,7 +4415,7 @@
     "slug": "lenskart",
     "name": "Lenskart",
     "website": "https://www.lenskart.com/",
-    "checked": "2026-12-22",
+    "checked": "2026-12-23",
     "hubble": {
       "pct": 10.0,
       "brand_name": "Lenskart",
@@ -4562,7 +4563,7 @@
     "slug": "boat",
     "name": "boAt",
     "website": "https://www.boat-lifestyle.com/",
-    "checked": "2026-12-22",
+    "checked": "2026-12-23",
     "hubble": {
       "pct": 6.0,
       "brand_name": "Boat",
@@ -4666,7 +4667,7 @@
     "slug": "titan",
     "name": "Titan",
     "website": "https://www.titan.co.in/",
-    "checked": "2026-12-22",
+    "checked": "2026-12-23",
     "hubble": null,
     "sellers": [
       {
@@ -4746,7 +4747,7 @@
     "slug": "firstcry",
     "name": "FirstCry",
     "website": "https://www.firstcry.com/",
-    "checked": "2026-12-22",
+    "checked": "2026-12-23",
     "hubble": {
       "pct": 6.0,
       "brand_name": "Firstcry",
@@ -4903,7 +4904,7 @@
     "slug": "netmeds",
     "name": "Netmeds",
     "website": "https://www.netmeds.com/",
-    "checked": "2026-12-22",
+    "checked": "2026-12-23",
     "hubble": {
       "pct": 8.0,
       "brand_name": "Netmeds",
@@ -5037,7 +5038,7 @@
     "slug": "jockey",
     "name": "Jockey",
     "website": "https://www.jockey.in/",
-    "checked": "2026-12-22",
+    "checked": "2026-12-23",
     "hubble": null,
     "sellers": [
       {
@@ -5090,7 +5091,7 @@
     "slug": "frido",
     "name": "Frido",
     "website": "https://www.myfrido.com/",
-    "checked": "2026-12-22",
+    "checked": "2026-12-23",
     "hubble": {
       "pct": 8.0,
       "brand_name": "Frido",
@@ -5230,7 +5231,7 @@
     "slug": "dailyobjects",
     "name": "DailyObjects",
     "website": "https://www.dailyobjects.com/",
-    "checked": "2026-12-22",
+    "checked": "2026-12-23",
     "hubble": {
       "pct": 10.0,
       "brand_name": "Daily Objects",
@@ -5361,7 +5362,7 @@
     "slug": "beyoung",
     "name": "Beyoung",
     "website": "https://www.beyoung.in/",
-    "checked": "2026-12-22",
+    "checked": "2026-12-23",
     "hubble": {
       "pct": 13.0,
       "brand_name": "Beyoung",
@@ -5495,7 +5496,7 @@
     "slug": "ixigo",
     "name": "Ixigo",
     "website": "https://www.ixigo.com/",
-    "checked": "2026-12-22",
+    "checked": "2026-12-23",
     "hubble": {
       "pct": 5.0,
       "brand_name": "Ixigo",
@@ -5632,7 +5633,7 @@
     "slug": "third-wave-coffee",
     "name": "Third Wave Coffee",
     "website": "https://www.thirdwavecoffee.in/",
-    "checked": "2026-12-22",
+    "checked": "2026-12-23",
     "hubble": {
       "pct": 8.0,
       "brand_name": "Third Wave Coffee",
@@ -5730,7 +5731,7 @@
     "slug": "philips",
     "name": "Philips",
     "website": "https://www.philips.co.in/",
-    "checked": "2026-12-22",
+    "checked": "2026-12-23",
     "hubble": {
       "pct": 6.0,
       "brand_name": "Philips",
@@ -5866,7 +5867,7 @@
     "slug": "birkenstock",
     "name": "Birkenstock",
     "website": "https://www.birkenstock.com/in/",
-    "checked": "2026-12-22",
+    "checked": "2026-12-23",
     "hubble": null,
     "sellers": [
       {
@@ -5947,7 +5948,7 @@
     "slug": "goibibo",
     "name": "Goibibo",
     "website": "https://www.goibibo.com/",
-    "checked": "2026-12-22",
+    "checked": "2026-12-23",
     "hubble": {
       "pct": 5.0,
       "brand_name": "Goibibo",
@@ -6027,7 +6028,7 @@
     "slug": "easemytrip",
     "name": "EaseMyTrip",
     "website": "https://www.easemytrip.com/",
-    "checked": "2026-12-22",
+    "checked": "2026-12-23",
     "hubble": {
       "pct": 6.0,
       "brand_name": "EaseMyTrip",
@@ -6140,7 +6141,7 @@
     "slug": "woodland",
     "name": "Woodland",
     "website": "https://www.woodlandworldwide.com/",
-    "checked": "2026-12-22",
+    "checked": "2026-12-23",
     "hubble": {
       "pct": 9.0,
       "brand_name": "Woodland",
@@ -6278,7 +6279,7 @@
     "slug": "giva",
     "name": "GIVA",
     "website": "https://www.giva.co/",
-    "checked": "2026-12-22",
+    "checked": "2026-12-23",
     "hubble": {
       "pct": 12.0,
       "brand_name": "Giva",
@@ -6327,7 +6328,7 @@
     "slug": "mokobara",
     "name": "Mokobara",
     "website": "https://www.mokobara.com/",
-    "checked": "2026-12-22",
+    "checked": "2026-12-23",
     "hubble": {
       "pct": 7.0,
       "brand_name": "Mokobara",
@@ -6431,7 +6432,7 @@
     "slug": "snitch",
     "name": "Snitch",
     "website": "https://www.snitch.co.in/",
-    "checked": "2026-12-22",
+    "checked": "2026-12-23",
     "hubble": {
       "pct": 6.5,
       "brand_name": "Snitch",
@@ -6548,7 +6549,7 @@
     "slug": "max-fashion",
     "name": "Max Fashion",
     "website": "https://www.maxfashion.in/",
-    "checked": "2026-12-22",
+    "checked": "2026-12-23",
     "hubble": {
       "pct": 9.0,
       "brand_name": "Max Fashion",
@@ -6652,7 +6653,7 @@
     "slug": "biba",
     "name": "BIBA",
     "website": "https://www.biba.in/",
-    "checked": "2026-12-22",
+    "checked": "2026-12-23",
     "hubble": {
       "pct": 6.0,
       "brand_name": "BIBA",
@@ -6756,7 +6757,7 @@
     "slug": "nykaa-luxe",
     "name": "Nykaa Luxe",
     "website": "https://www.nykaa.com/luxe/",
-    "checked": "2026-12-22",
+    "checked": "2026-12-23",
     "hubble": {
       "pct": 6.0,
       "brand_name": "Nykaa LUXE",
@@ -6835,7 +6836,7 @@
     "slug": "tata-cliq-luxury",
     "name": "Tata CLiQ Luxury",
     "website": "https://www.luxury.tatacliq.com/",
-    "checked": "2026-12-22",
+    "checked": "2026-12-23",
     "hubble": {
       "pct": 10.0,
       "brand_name": "Tata Cliq Luxury",
@@ -6988,7 +6989,7 @@
     "slug": "cinepolis",
     "name": "Cinepolis",
     "website": "https://www.cinepolisindia.com/",
-    "checked": "2026-12-22",
+    "checked": "2026-12-23",
     "hubble": {
       "pct": 20.0,
       "brand_name": "Cinepolis",
@@ -7135,7 +7136,7 @@
     "slug": "duroflex",
     "name": "Duroflex",
     "website": "https://www.duroflexworld.com/",
-    "checked": "2026-12-22",
+    "checked": "2026-12-23",
     "hubble": {
       "pct": 9.0,
       "brand_name": "Duroflex",
@@ -7272,7 +7273,7 @@
     "slug": "archies",
     "name": "Archies",
     "website": "https://www.archiesonline.com/",
-    "checked": "2026-12-22",
+    "checked": "2026-12-23",
     "hubble": {
       "pct": 13.0,
       "brand_name": "Archies",
@@ -7366,7 +7367,7 @@
     "slug": "hamleys",
     "name": "Hamleys",
     "website": "https://www.hamleys.in/",
-    "checked": "2026-12-22",
+    "checked": "2026-12-23",
     "hubble": {
       "pct": 10.0,
       "brand_name": "Hamleys-Luxe Gift Card",
@@ -7408,7 +7409,7 @@
     "slug": "ajio-luxe",
     "name": "AJIO Luxe",
     "website": "https://www.luxe.ajio.com/",
-    "checked": "2026-12-22",
+    "checked": "2026-12-23",
     "hubble": {
       "pct": 6.0,
       "brand_name": "AJIO LUXE",
@@ -7541,7 +7542,7 @@
     "slug": "eazydiner",
     "name": "EazyDiner",
     "website": "https://www.eazydiner.com/",
-    "checked": "2026-12-22",
+    "checked": "2026-12-23",
     "hubble": null,
     "sellers": [
       {
@@ -7621,7 +7622,7 @@
     "slug": "bakingo",
     "name": "Bakingo",
     "website": "https://www.bakingo.com/",
-    "checked": "2026-12-22",
+    "checked": "2026-12-23",
     "hubble": {
       "pct": 10.0,
       "brand_name": "Bakingo",
@@ -7700,7 +7701,7 @@
     "slug": "blue-tokai",
     "name": "Blue Tokai",
     "website": "https://www.bluetokaicoffee.com/",
-    "checked": "2026-12-22",
+    "checked": "2026-12-23",
     "hubble": {
       "pct": 10.0,
       "brand_name": "Blue Tokai",
@@ -7784,7 +7785,7 @@
     "slug": "baskin-robbins",
     "name": "Baskin Robbins",
     "website": "https://www.baskinrobbinsindia.com/",
-    "checked": "2026-12-22",
+    "checked": "2026-12-23",
     "hubble": {
       "pct": 10.0,
       "brand_name": "Baskin Robbins",
@@ -7889,7 +7890,7 @@
     "slug": "cafe-coffee-day",
     "name": "Cafe Coffee Day",
     "website": "https://www.cafecoffeeday.com/",
-    "checked": "2026-12-22",
+    "checked": "2026-12-23",
     "hubble": {
       "pct": 10.0,
       "brand_name": "Cafe Coffee Day",
@@ -7994,7 +7995,7 @@
     "slug": "makemytrip-hotels",
     "name": "MakeMyTrip Hotels",
     "website": "https://www.makemytrip.com/hotels/",
-    "checked": "2026-12-22",
+    "checked": "2026-12-23",
     "hubble": {
       "pct": 13.0,
       "brand_name": "MakeMyTrip Hotel",
@@ -8107,7 +8108,7 @@
     "slug": "goibibo-hotels",
     "name": "Goibibo Hotels",
     "website": "https://www.goibibo.com/hotels/",
-    "checked": "2026-12-22",
+    "checked": "2026-12-23",
     "hubble": {
       "pct": 12.0,
       "brand_name": "Goibibo Hotel",
@@ -8218,7 +8219,7 @@
     "slug": "igp",
     "name": "IGP",
     "website": "https://www.igp.com/",
-    "checked": "2026-12-22",
+    "checked": "2026-12-23",
     "hubble": {
       "pct": 13.0,
       "brand_name": "IGP",
@@ -8350,7 +8351,7 @@
     "slug": "ferns-n-petals",
     "name": "Ferns N Petals",
     "website": "https://www.fnp.com/",
-    "checked": "2026-12-22",
+    "checked": "2026-12-23",
     "hubble": {
       "pct": 10.0,
       "brand_name": "Ferns N Petals",
@@ -8481,7 +8482,7 @@
     "slug": "rare-rabbit",
     "name": "Rare Rabbit",
     "website": "https://www.thehouseofrare.com/",
-    "checked": "2026-12-22",
+    "checked": "2026-12-23",
     "hubble": {
       "pct": 8.0,
       "brand_name": "Rare Rabbit",
@@ -8603,7 +8604,7 @@
     "slug": "marks-and-spencer",
     "name": "Marks & Spencer",
     "website": "https://www.marksandspencer.in/",
-    "checked": "2026-12-22",
+    "checked": "2026-12-23",
     "hubble": {
       "pct": 9.0,
       "brand_name": "Marks & Spencer",
@@ -8680,7 +8681,7 @@
     "slug": "blissclub",
     "name": "Blissclub",
     "website": "https://www.blissclub.com/",
-    "checked": "2026-12-22",
+    "checked": "2026-12-23",
     "hubble": {
       "pct": 10.0,
       "brand_name": "Blissclub",
@@ -8815,7 +8816,7 @@
     "slug": "freecultr",
     "name": "Freecultr",
     "website": "https://www.freecultr.com/",
-    "checked": "2026-12-22",
+    "checked": "2026-12-23",
     "hubble": {
       "pct": 15.0,
       "brand_name": "Freecultr",
@@ -8939,7 +8940,7 @@
     "slug": "foxtale",
     "name": "Foxtale",
     "website": "https://www.foxtale.in/",
-    "checked": "2026-12-22",
+    "checked": "2026-12-23",
     "hubble": {
       "pct": 12.0,
       "brand_name": "Foxtale",
@@ -9085,7 +9086,7 @@
     "slug": "kama-ayurveda",
     "name": "Kama Ayurveda",
     "website": "https://www.kamaayurveda.in/",
-    "checked": "2026-12-22",
+    "checked": "2026-12-23",
     "hubble": {
       "pct": 8.0,
       "brand_name": "Kama Ayurveda",
@@ -9161,7 +9162,7 @@
     "slug": "ray-ban",
     "name": "Ray-Ban",
     "website": "https://www.ray-ban.com/",
-    "checked": "2026-12-22",
+    "checked": "2026-12-23",
     "hubble": {
       "pct": 8.0,
       "brand_name": "Ray-Ban",
@@ -9264,7 +9265,7 @@
     "slug": "wonderchef",
     "name": "Wonderchef",
     "website": "https://www.wonderchef.com/",
-    "checked": "2026-12-22",
+    "checked": "2026-12-23",
     "hubble": {
       "pct": 10.0,
       "brand_name": "Wonderchef",
@@ -9402,7 +9403,7 @@
     "slug": "healthians",
     "name": "Healthians",
     "website": "https://www.healthians.com/",
-    "checked": "2026-12-22",
+    "checked": "2026-12-23",
     "hubble": {
       "pct": 15.0,
       "brand_name": "Healthians",
@@ -9533,7 +9534,7 @@
     "slug": "sonyliv",
     "name": "SonyLIV",
     "website": "https://www.sonyliv.com/",
-    "checked": "2026-12-22",
+    "checked": "2026-12-23",
     "hubble": {
       "pct": 20.0,
       "brand_name": "SonyLiv",
@@ -9671,7 +9672,7 @@
     "slug": "zee5",
     "name": "ZEE5",
     "website": "https://www.zee5.com/",
-    "checked": "2026-12-22",
+    "checked": "2026-12-23",
     "hubble": {
       "pct": 17.0,
       "brand_name": "ZEE5",
@@ -9809,7 +9810,7 @@
     "slug": "amazon-prime",
     "name": "Amazon Prime",
     "website": "https://www.primevideo.com/",
-    "checked": "2026-12-22",
+    "checked": "2026-12-23",
     "hubble": {
       "pct": 15.0,
       "brand_name": "Amazon Prime",
@@ -9887,7 +9888,7 @@
     "slug": "swiggy-one",
     "name": "Swiggy One",
     "website": "https://www.swiggy.com/",
-    "checked": "2026-12-22",
+    "checked": "2026-12-23",
     "hubble": {
       "pct": 77.9,
       "brand_name": "Swiggy One",
@@ -9937,7 +9938,7 @@
     "slug": "times-prime-lite",
     "name": "Times Prime Lite",
     "website": "https://www.timesprime.com/",
-    "checked": "2026-12-22",
+    "checked": "2026-12-23",
     "hubble": null,
     "sellers": [
       {
@@ -9992,7 +9993,7 @@
     "slug": "hoichoi",
     "name": "Hoichoi",
     "website": "https://www.hoichoi.tv/",
-    "checked": "2026-12-22",
+    "checked": "2026-12-23",
     "hubble": {
       "pct": 17.0,
       "brand_name": "Hoichoi",
@@ -10096,7 +10097,7 @@
     "slug": "gaana",
     "name": "Gaana",
     "website": "https://www.gaana.com/",
-    "checked": "2026-12-22",
+    "checked": "2026-12-23",
     "hubble": {
       "pct": 15.0,
       "brand_name": "Gaana",
@@ -10203,7 +10204,7 @@
     "slug": "lionsgate-play",
     "name": "Lionsgate Play",
     "website": "https://www.lionsgateplay.com/",
-    "checked": "2026-12-22",
+    "checked": "2026-12-23",
     "hubble": {
       "pct": 13.0,
       "brand_name": "Lionsgate Play",
@@ -10334,7 +10335,7 @@
     "slug": "livemint",
     "name": "Mint",
     "website": "https://www.livemint.com/",
-    "checked": "2026-12-22",
+    "checked": "2026-12-23",
     "hubble": {
       "pct": 60.0,
       "brand_name": "Live Mint",
@@ -10416,7 +10417,7 @@
     "slug": "fitpass",
     "name": "FITPASS",
     "website": "https://www.fitpass.co.in/",
-    "checked": "2026-12-22",
+    "checked": "2026-12-23",
     "hubble": {
       "pct": 15.0,
       "brand_name": "FitPass",
@@ -10543,7 +10544,7 @@
     "slug": "nua",
     "name": "Nua",
     "website": "https://www.nuawoman.com/",
-    "checked": "2026-12-22",
+    "checked": "2026-12-23",
     "hubble": {
       "pct": 23.0,
       "brand_name": "Nua Women",
@@ -10653,7 +10654,7 @@
     "slug": "auric",
     "name": "Auric",
     "website": "https://www.theauric.com/",
-    "checked": "2026-12-22",
+    "checked": "2026-12-23",
     "hubble": {
       "pct": 20.0,
       "brand_name": "Auric",
@@ -10757,7 +10758,7 @@
     "slug": "just-lil-things",
     "name": "Just Lil Things",
     "website": "https://www.justlilthings.in/",
-    "checked": "2026-12-22",
+    "checked": "2026-12-23",
     "hubble": {
       "pct": 22.0,
       "brand_name": "Just Lil Things",
@@ -10857,7 +10858,7 @@
     "slug": "shiva-organic",
     "name": "Shiva Organic",
     "website": "https://www.shivaorganic.com/",
-    "checked": "2026-12-22",
+    "checked": "2026-12-23",
     "hubble": {
       "pct": 19.0,
       "brand_name": "Shiva Organic",
@@ -10957,7 +10958,7 @@
     "slug": "hammer",
     "name": "Hammer",
     "website": "https://www.hammeronline.in/",
-    "checked": "2026-12-22",
+    "checked": "2026-12-23",
     "hubble": {
       "pct": 15.0,
       "brand_name": "Hammer",
@@ -11089,7 +11090,7 @@
     "slug": "kimirica",
     "name": "Kimirica",
     "website": "https://www.kimirica.shop/",
-    "checked": "2026-12-22",
+    "checked": "2026-12-23",
     "hubble": {
       "pct": 15.0,
       "brand_name": "Kimirica",
@@ -11227,7 +11228,7 @@
     "slug": "photojaanic",
     "name": "Photojaanic",
     "website": "https://www.photojaanic.com/",
-    "checked": "2026-12-22",
+    "checked": "2026-12-23",
     "hubble": {
       "pct": 15.0,
       "brand_name": "Photojaanic",
@@ -11312,7 +11313,7 @@
     "slug": "sri-jagdamba-pearls",
     "name": "Sri Jagdamba Pearls",
     "website": "https://www.jpearls.com/",
-    "checked": "2026-12-22",
+    "checked": "2026-12-23",
     "hubble": null,
     "sellers": [
       {
@@ -11367,7 +11368,7 @@
     "slug": "tattva-spa",
     "name": "Tattva Spa",
     "website": "https://www.tattvaspa.com/",
-    "checked": "2026-12-22",
+    "checked": "2026-12-23",
     "hubble": {
       "pct": 15.0,
       "brand_name": "Tattva Spa",
@@ -11495,7 +11496,7 @@
     "slug": "soulflower",
     "name": "Soulflower",
     "website": "https://www.soulflower.in/",
-    "checked": "2026-12-22",
+    "checked": "2026-12-23",
     "hubble": {
       "pct": 14.5,
       "brand_name": "Soulflower",
@@ -11635,7 +11636,7 @@
     "slug": "hoora",
     "name": "Hoora",
     "website": "https://www.hoora.in/",
-    "checked": "2026-12-22",
+    "checked": "2026-12-23",
     "hubble": {
       "pct": 14.0,
       "brand_name": "Hoora",
@@ -11743,7 +11744,7 @@
     "slug": "typsy-beauty",
     "name": "Typsy Beauty",
     "website": "https://www.typsybeauty.com/",
-    "checked": "2026-12-22",
+    "checked": "2026-12-23",
     "hubble": {
       "pct": 14.0,
       "brand_name": "Typsy Beauty",
@@ -11854,7 +11855,7 @@
     "slug": "apollo-diagnostics",
     "name": "Apollo Diagnostics",
     "website": "https://www.apollo247.com/",
-    "checked": "2026-12-22",
+    "checked": "2026-12-23",
     "hubble": {
       "pct": 13.0,
       "brand_name": "Apollo Diagnostics",
@@ -11960,7 +11961,7 @@
     "slug": "nat-habit",
     "name": "Nat Habit",
     "website": "https://www.nathabit.in/",
-    "checked": "2026-12-22",
+    "checked": "2026-12-23",
     "hubble": {
       "pct": 13.0,
       "brand_name": "Nat Habit",
@@ -12066,7 +12067,7 @@
     "slug": "soch",
     "name": "Soch",
     "website": "https://www.soch.com/",
-    "checked": "2026-12-22",
+    "checked": "2026-12-23",
     "hubble": {
       "pct": 5.0,
       "brand_name": "SOCH",
@@ -12202,7 +12203,7 @@
     "slug": "flower-aura",
     "name": "FlowerAura",
     "website": "https://www.floweraura.com/",
-    "checked": "2026-12-22",
+    "checked": "2026-12-23",
     "hubble": {
       "pct": 12.0,
       "brand_name": "Flower Aura",
@@ -12333,7 +12334,7 @@
     "slug": "miraggio",
     "name": "Miraggio",
     "website": "https://www.miraggiolife.com/",
-    "checked": "2026-12-22",
+    "checked": "2026-12-23",
     "hubble": {
       "pct": 12.0,
       "brand_name": "Miraggio",
@@ -12443,7 +12444,7 @@
     "slug": "speedo",
     "name": "Speedo",
     "website": "https://www.speedo.com/",
-    "checked": "2026-12-22",
+    "checked": "2026-12-23",
     "hubble": {
       "pct": 12.0,
       "brand_name": "Speedo",
@@ -12575,7 +12576,7 @@
     "slug": "wellbeing-nutrition",
     "name": "Wellbeing Nutrition",
     "website": "https://www.wellbeingnutrition.com/",
-    "checked": "2026-12-22",
+    "checked": "2026-12-23",
     "hubble": {
       "pct": 12.0,
       "brand_name": "Wellbeing Nutrition",
@@ -12713,7 +12714,7 @@
     "slug": "cgh-earth",
     "name": "CGH Earth",
     "website": "https://www.cghearth.com/",
-    "checked": "2026-12-22",
+    "checked": "2026-12-23",
     "hubble": {
       "pct": 11.0,
       "brand_name": "CGH Earth",
@@ -12788,7 +12789,7 @@
     "slug": "chicco",
     "name": "Chicco",
     "website": "https://www.chicco.in/",
-    "checked": "2026-12-22",
+    "checked": "2026-12-23",
     "hubble": {
       "pct": 11.0,
       "brand_name": "Chicco",
@@ -12889,7 +12890,7 @@
     "slug": "kalki",
     "name": "Kalki",
     "website": "https://www.kalkifashion.com/",
-    "checked": "2026-12-22",
+    "checked": "2026-12-23",
     "hubble": {
       "pct": 11.0,
       "brand_name": "Kalki",
@@ -13029,7 +13030,7 @@
     "slug": "tego",
     "name": "TEGO",
     "website": "https://www.tego.fit/",
-    "checked": "2026-12-22",
+    "checked": "2026-12-23",
     "hubble": {
       "pct": 11.0,
       "brand_name": "TEGO",
@@ -13133,7 +13134,7 @@
     "slug": "boditive",
     "name": "Boditive",
     "website": "https://www.boditive.com/",
-    "checked": "2026-12-22",
+    "checked": "2026-12-23",
     "hubble": {
       "pct": 10.0,
       "brand_name": "Boditive",
@@ -13233,7 +13234,7 @@
     "slug": "cosmus",
     "name": "Cosmus",
     "website": "https://www.cosmus.in/",
-    "checked": "2026-12-22",
+    "checked": "2026-12-23",
     "hubble": {
       "pct": 10.0,
       "brand_name": "Cosmus",
@@ -13317,7 +13318,7 @@
     "slug": "estele",
     "name": "Estele",
     "website": "https://www.estele.co/",
-    "checked": "2026-12-22",
+    "checked": "2026-12-23",
     "hubble": {
       "pct": 10.0,
       "brand_name": "Estele",
@@ -13425,7 +13426,7 @@
     "slug": "femmella",
     "name": "Femmella",
     "website": "https://www.femmella.com/",
-    "checked": "2026-12-22",
+    "checked": "2026-12-23",
     "hubble": {
       "pct": 10.0,
       "brand_name": "Femmella",
@@ -13553,7 +13554,7 @@
     "slug": "ornaz",
     "name": "Ornaz",
     "website": "https://www.ornaz.com/",
-    "checked": "2026-12-22",
+    "checked": "2026-12-23",
     "hubble": {
       "pct": 10.0,
       "brand_name": "Ornaz",
@@ -13629,7 +13630,7 @@
     "slug": "vitamin-haat",
     "name": "Vitamin Haat",
     "website": "https://www.vitaminhaat.com/",
-    "checked": "2026-12-22",
+    "checked": "2026-12-23",
     "hubble": {
       "pct": 10.0,
       "brand_name": "Vitamin Haat",
@@ -13708,7 +13709,7 @@
     "slug": "whats-up-wellness",
     "name": "What's Up Wellness",
     "website": "https://www.whatsupwellness.in/",
-    "checked": "2026-12-22",
+    "checked": "2026-12-23",
     "hubble": {
       "pct": 10.0,
       "brand_name": "What's Up Wellness",
@@ -13811,7 +13812,7 @@
     "slug": "fabhotels",
     "name": "FabHotels",
     "website": "https://www.fabhotels.com/",
-    "checked": "2026-12-22",
+    "checked": "2026-12-23",
     "hubble": {
       "pct": 9.0,
       "brand_name": "Fab Hotels",
@@ -13917,7 +13918,7 @@
     "slug": "skullcandy",
     "name": "Skullcandy",
     "website": "https://www.skullcandy.in/",
-    "checked": "2026-12-22",
+    "checked": "2026-12-23",
     "hubble": {
       "pct": 9.0,
       "brand_name": "Skullcandy",
@@ -14045,7 +14046,7 @@
     "slug": "cello",
     "name": "Cello",
     "website": "https://www.celloworld.com/",
-    "checked": "2026-12-22",
+    "checked": "2026-12-23",
     "hubble": {
       "pct": 8.0,
       "brand_name": "Cello",
@@ -14175,7 +14176,7 @@
     "slug": "cordelia-cruises",
     "name": "Cordelia Cruises",
     "website": "https://www.cordeliacruises.com/",
-    "checked": "2026-12-22",
+    "checked": "2026-12-23",
     "hubble": {
       "pct": 8.0,
       "brand_name": "Cordelia",
@@ -14318,7 +14319,7 @@
     "slug": "lohono-stays",
     "name": "Lohono Stays",
     "website": "https://www.lohono.com/",
-    "checked": "2026-12-22",
+    "checked": "2026-12-23",
     "hubble": {
       "pct": 8.0,
       "brand_name": "Lohono Stays",
@@ -14457,7 +14458,7 @@
     "slug": "me-n-moms",
     "name": "Me N Moms",
     "website": "https://www.menmoms.in/",
-    "checked": "2026-12-22",
+    "checked": "2026-12-23",
     "hubble": {
       "pct": 8.0,
       "brand_name": "Me N Moms",
@@ -14590,7 +14591,7 @@
     "slug": "haute-sauce",
     "name": "Haute Sauce",
     "website": "https://www.buyhautesauce.com/",
-    "checked": "2026-12-22",
+    "checked": "2026-12-23",
     "hubble": {
       "pct": 8.0,
       "brand_name": "Haute Sauce",
@@ -14669,7 +14670,7 @@
     "slug": "french-accent",
     "name": "French Accent",
     "website": "https://www.getfrenchaccent.com/",
-    "checked": "2026-12-22",
+    "checked": "2026-12-23",
     "hubble": {
       "pct": 8.0,
       "brand_name": "French Accent",
@@ -14748,7 +14749,7 @@
     "slug": "cloud-tailor",
     "name": "Cloud Tailor",
     "website": "https://www.cloudtailor.in/",
-    "checked": "2026-12-22",
+    "checked": "2026-12-23",
     "hubble": {
       "pct": 8.0,
       "brand_name": "Cloud tailor",
@@ -14826,7 +14827,7 @@
     "slug": "mediwheel",
     "name": "Mediwheel",
     "website": "https://www.mediwheel.in/",
-    "checked": "2026-12-22",
+    "checked": "2026-12-23",
     "hubble": {
       "pct": 15.0,
       "brand_name": "Mediwheel",
@@ -14930,7 +14931,7 @@
     "slug": "pure-home-living",
     "name": "Pure Home + Living",
     "website": "https://www.purehomeandliving.com/",
-    "checked": "2026-12-22",
+    "checked": "2026-12-23",
     "hubble": {
       "pct": 9.0,
       "brand_name": "Pure Home+Living",
@@ -15034,7 +15035,7 @@
     "slug": "at-home",
     "name": "@home",
     "website": "https://www.at-home.co.in/",
-    "checked": "2026-12-22",
+    "checked": "2026-12-23",
     "hubble": {
       "pct": 8.0,
       "brand_name": "@Home",
@@ -15115,7 +15116,7 @@
     "slug": "ixigo-hotels",
     "name": "Ixigo Hotels",
     "website": "https://www.ixigo.com/hotels/",
-    "checked": "2026-12-22",
+    "checked": "2026-12-23",
     "hubble": {
       "pct": 11.0,
       "brand_name": "Ixigo Hotels",
@@ -15187,7 +15188,7 @@
     "slug": "makemytrip-holidays",
     "name": "MakeMyTrip Holidays",
     "website": "https://www.makemytrip.com/holidays-india/",
-    "checked": "2026-12-22",
+    "checked": "2026-12-23",
     "hubble": {
       "pct": 11.0,
       "brand_name": "MakeMyTrip Holidays",
@@ -15267,7 +15268,7 @@
     "slug": "yatra-hotels",
     "name": "Yatra Hotels & Holidays",
     "website": "https://www.yatra.com/hotels/",
-    "checked": "2026-12-22",
+    "checked": "2026-12-23",
     "hubble": {
       "pct": 10.0,
       "brand_name": "Yatra Hotels & Holidays",
@@ -15346,7 +15347,7 @@
     "slug": "easemytrip-hotels",
     "name": "EaseMyTrip Hotels",
     "website": "https://www.easemytrip.com/hotels/",
-    "checked": "2026-12-22",
+    "checked": "2026-12-23",
     "hubble": {
       "pct": 9.0,
       "brand_name": "EaseMyTrip Hotel",
@@ -15451,7 +15452,7 @@
     "slug": "sterling-holidays",
     "name": "Sterling Holiday Resorts",
     "website": "https://www.sterlingholidays.com/",
-    "checked": "2026-12-22",
+    "checked": "2026-12-23",
     "hubble": {
       "pct": 10.0,
       "brand_name": "Sterling Holiday Resorts",
@@ -15498,7 +15499,7 @@
     "slug": "bath-and-body-works",
     "name": "Bath & Body Works",
     "website": "https://www.bathandbodyworks.in/",
-    "checked": "2026-12-22",
+    "checked": "2026-12-23",
     "hubble": {
       "pct": 8.0,
       "brand_name": "Bath & Body Works",
@@ -15589,7 +15590,7 @@
     "slug": "victorias-secret",
     "name": "Victoria's Secret",
     "website": "https://www.victoriassecret.in/",
-    "checked": "2026-12-22",
+    "checked": "2026-12-23",
     "hubble": {
       "pct": 8.0,
       "brand_name": "Victoria's Secret",
@@ -15738,7 +15739,7 @@
     "slug": "aldo",
     "name": "ALDO",
     "website": "https://www.aldoshoes.in/",
-    "checked": "2026-12-22",
+    "checked": "2026-12-23",
     "hubble": {
       "pct": 8.0,
       "brand_name": "ALDO",
@@ -15858,7 +15859,7 @@
     "slug": "charles-and-keith",
     "name": "Charles & Keith",
     "website": "https://www.charleskeith.in/",
-    "checked": "2026-12-22",
+    "checked": "2026-12-23",
     "hubble": {
       "pct": 8.0,
       "brand_name": "CHARLES & KEITH",
@@ -15949,7 +15950,7 @@
     "slug": "superdry",
     "name": "Superdry",
     "website": "https://www.superdry.in/",
-    "checked": "2026-12-22",
+    "checked": "2026-12-23",
     "hubble": {
       "pct": 10.0,
       "brand_name": "Superdry-Luxe Gift Card",
@@ -16020,7 +16021,7 @@
     "slug": "steve-madden",
     "name": "Steve Madden",
     "website": "https://www.stevemadden.in/",
-    "checked": "2026-12-22",
+    "checked": "2026-12-23",
     "hubble": {
       "pct": 10.0,
       "brand_name": "Steve Madden-Luxe Gift Card",
@@ -16090,7 +16091,7 @@
     "slug": "diesel",
     "name": "Diesel",
     "website": "https://www.dieselindia.com/",
-    "checked": "2026-12-22",
+    "checked": "2026-12-23",
     "hubble": {
       "pct": 10.0,
       "brand_name": "DIESEL-Luxe Gift Card",
@@ -16160,7 +16161,7 @@
     "slug": "armani-exchange",
     "name": "Armani Exchange",
     "website": "https://www.armaniexchange.in/",
-    "checked": "2026-12-22",
+    "checked": "2026-12-23",
     "hubble": {
       "pct": 10.0,
       "brand_name": "Armani Exchange-Luxe Gift Card",
@@ -16206,7 +16207,7 @@
     "slug": "michael-kors",
     "name": "Michael Kors",
     "website": "https://www.michaelkors.com/",
-    "checked": "2026-12-22",
+    "checked": "2026-12-23",
     "hubble": {
       "pct": 10.0,
       "brand_name": "Michael Kors-Luxe Gift Card",
@@ -16280,7 +16281,7 @@
     "slug": "coach",
     "name": "Coach",
     "website": "https://www.coach.com/",
-    "checked": "2026-12-22",
+    "checked": "2026-12-23",
     "hubble": {
       "pct": 10.0,
       "brand_name": "Coach-Luxe Gift Card",
@@ -16355,7 +16356,7 @@
     "slug": "hugo-boss",
     "name": "Hugo Boss",
     "website": "https://www.hugoboss.com/",
-    "checked": "2026-12-22",
+    "checked": "2026-12-23",
     "hubble": {
       "pct": 10.0,
       "brand_name": "Hugo Boss-Luxe Gift Card",
@@ -16429,7 +16430,7 @@
     "slug": "kate-spade",
     "name": "Kate Spade",
     "website": "https://www.katespade.com/",
-    "checked": "2026-12-22",
+    "checked": "2026-12-23",
     "hubble": {
       "pct": 10.0,
       "brand_name": "Kate Spade-Luxe Gift Card",
@@ -16503,7 +16504,7 @@
     "slug": "tumi",
     "name": "Tumi",
     "website": "https://www.tumi.in/",
-    "checked": "2026-12-22",
+    "checked": "2026-12-23",
     "hubble": {
       "pct": 10.0,
       "brand_name": "Tumi-Luxe Brand Card",
@@ -16545,7 +16546,7 @@
     "slug": "brooks-brothers",
     "name": "Brooks Brothers",
     "website": "https://www.brooksbrothers.in/",
-    "checked": "2026-12-22",
+    "checked": "2026-12-23",
     "hubble": {
       "pct": 10.0,
       "brand_name": "Brooks Brothers-Luxe Gift Card",
@@ -16615,7 +16616,7 @@
     "slug": "ritu-kumar",
     "name": "Ritu Kumar",
     "website": "https://www.ritukumar.com/",
-    "checked": "2026-12-22",
+    "checked": "2026-12-23",
     "hubble": {
       "pct": 10.0,
       "brand_name": "Ritu Kumar-Luxe Gift Card",
@@ -16685,7 +16686,7 @@
     "slug": "satya-paul",
     "name": "Satya Paul",
     "website": "https://www.satyapaul.com/",
-    "checked": "2026-12-22",
+    "checked": "2026-12-23",
     "hubble": {
       "pct": 10.0,
       "brand_name": "Satya Paul-Luxe Gift Card",
@@ -16754,7 +16755,7 @@
     "slug": "mothercare",
     "name": "Mothercare",
     "website": "https://www.mothercare.in/",
-    "checked": "2026-12-22",
+    "checked": "2026-12-23",
     "hubble": {
       "pct": 10.0,
       "brand_name": "Mothercare-Luxe Gift Card",
@@ -16824,7 +16825,7 @@
     "slug": "pottery-barn",
     "name": "Pottery Barn",
     "website": "https://www.potterybarn.in/",
-    "checked": "2026-12-22",
+    "checked": "2026-12-23",
     "hubble": {
       "pct": 10.0,
       "brand_name": "Pottery Barn Luxe Gift Card",
@@ -16893,7 +16894,7 @@
     "slug": "west-elm",
     "name": "West Elm",
     "website": "https://www.westelm.in/",
-    "checked": "2026-12-22",
+    "checked": "2026-12-23",
     "hubble": {
       "pct": 10.0,
       "brand_name": "West Elm Luxe Gift Card",
@@ -16963,7 +16964,7 @@
     "slug": "muji",
     "name": "Muji",
     "website": "https://www.muji.com/",
-    "checked": "2026-12-22",
+    "checked": "2026-12-23",
     "hubble": {
       "pct": 10.0,
       "brand_name": "Muji Luxe Gift Card",
@@ -17033,7 +17034,7 @@
     "slug": "sunglass-hut",
     "name": "Sunglass Hut",
     "website": "https://www.sunglasshut.com/",
-    "checked": "2026-12-22",
+    "checked": "2026-12-23",
     "hubble": {
       "pct": 10.0,
       "brand_name": "Sunglass Hut",
@@ -17075,7 +17076,7 @@
     "slug": "health-and-glow",
     "name": "Health & Glow",
     "website": "https://www.healthandglow.com/",
-    "checked": "2026-12-22",
+    "checked": "2026-12-23",
     "hubble": {
       "pct": 8.0,
       "brand_name": "Health & Glow",
@@ -17151,7 +17152,7 @@
     "slug": "indian-terrain",
     "name": "Indian Terrain",
     "website": "https://www.indianterrain.com/",
-    "checked": "2026-12-22",
+    "checked": "2026-12-23",
     "hubble": {
       "pct": 10.0,
       "brand_name": "Indian Terrain",
@@ -17229,7 +17230,7 @@
     "slug": "linen-club",
     "name": "Linen Club",
     "website": "https://www.linenclub.com/",
-    "checked": "2026-12-22",
+    "checked": "2026-12-23",
     "hubble": {
       "pct": 8.0,
       "brand_name": "Linen Club",
@@ -17308,7 +17309,7 @@
     "slug": "raymond",
     "name": "The Raymond Shop",
     "website": "https://www.myraymond.com/",
-    "checked": "2026-12-22",
+    "checked": "2026-12-23",
     "hubble": {
       "pct": 8.0,
       "brand_name": "The Raymond Shop",
@@ -17411,7 +17412,7 @@
     "slug": "chumbak",
     "name": "Chumbak",
     "website": "https://www.chumbak.com/",
-    "checked": "2026-12-22",
+    "checked": "2026-12-23",
     "hubble": {
       "pct": 10.0,
       "brand_name": "Chumbak",
@@ -17514,7 +17515,7 @@
     "slug": "naturals-salon",
     "name": "Naturals Salon",
     "website": "https://www.naturals.in/",
-    "checked": "2026-12-22",
+    "checked": "2026-12-23",
     "hubble": {
       "pct": 16.0,
       "brand_name": "Naturals Salons",
@@ -17569,7 +17570,7 @@
     "slug": "timezone",
     "name": "Timezone",
     "website": "https://www.timezonegames.com/",
-    "checked": "2026-12-22",
+    "checked": "2026-12-23",
     "hubble": {
       "pct": 8.0,
       "brand_name": "TimeZone",
@@ -17669,7 +17670,7 @@
     "slug": "punjab-grill",
     "name": "Punjab Grill",
     "website": "https://www.punjabgrill.in/",
-    "checked": "2026-12-22",
+    "checked": "2026-12-23",
     "hubble": {
       "pct": 8.0,
       "brand_name": "Punjab Grill",
@@ -17750,7 +17751,7 @@
     "slug": "bikanervala",
     "name": "Bikanervala",
     "website": "https://www.bikanervala.com/",
-    "checked": "2026-12-22",
+    "checked": "2026-12-23",
     "hubble": {
       "pct": 10.0,
       "brand_name": "Bikanervala",
@@ -17834,7 +17835,7 @@
     "slug": "helios",
     "name": "Helios",
     "website": "https://www.helioswatchstore.com/",
-    "checked": "2026-12-22",
+    "checked": "2026-12-23",
     "hubble": {
       "pct": 8.0,
       "brand_name": "Helios",
@@ -17940,7 +17941,7 @@
     "slug": "mainland-china",
     "name": "Mainland China",
     "website": "https://www.speciality.co.in/",
-    "checked": "2026-12-22",
+    "checked": "2026-12-23",
     "hubble": {
       "pct": 8.0,
       "brand_name": "Mainland China",
@@ -18050,7 +18051,7 @@
     "slug": "oh-calcutta",
     "name": "Oh! Calcutta",
     "website": "https://www.speciality.co.in/",
-    "checked": "2026-12-22",
+    "checked": "2026-12-23",
     "hubble": {
       "pct": 8.0,
       "brand_name": "Oh! Calcutta",
@@ -18161,7 +18162,7 @@
     "slug": "tgi-fridays",
     "name": "TGI Friday's",
     "website": "https://www.tgifridays.com/",
-    "checked": "2026-12-22",
+    "checked": "2026-12-23",
     "hubble": {
       "pct": 8.0,
       "brand_name": "TGI Friday's",
@@ -18206,7 +18207,7 @@
     "slug": "cafe-delhi-heights",
     "name": "Cafe Delhi Heights",
     "website": "https://www.cafedelhiheights.com/",
-    "checked": "2026-12-22",
+    "checked": "2026-12-23",
     "hubble": {
       "pct": 8.0,
       "brand_name": "Cafe Delhi Heights",
@@ -18309,7 +18310,7 @@
     "slug": "eatsure",
     "name": "EatSure",
     "website": "https://www.eatsure.com/",
-    "checked": "2026-12-22",
+    "checked": "2026-12-23",
     "hubble": {
       "pct": 7.5,
       "brand_name": "EatSure",
@@ -18442,7 +18443,7 @@
     "slug": "behrouz-biryani",
     "name": "Behrouz Biryani",
     "website": "https://www.behrouzbiryani.com/",
-    "checked": "2026-12-22",
+    "checked": "2026-12-23",
     "hubble": {
       "pct": 7.0,
       "brand_name": "Behrouz Biryani",
@@ -18576,7 +18577,7 @@
     "slug": "faasos",
     "name": "Faasos",
     "website": "https://www.faasos.com/",
-    "checked": "2026-12-22",
+    "checked": "2026-12-23",
     "hubble": {
       "pct": 7.0,
       "brand_name": "Faasos",
@@ -18709,7 +18710,7 @@
     "slug": "ovenstory",
     "name": "Ovenstory",
     "website": "https://www.ovenstory.in/",
-    "checked": "2026-12-22",
+    "checked": "2026-12-23",
     "hubble": {
       "pct": 7.0,
       "brand_name": "Ovenstory",
@@ -18842,7 +18843,7 @@
     "slug": "sweet-truth",
     "name": "Sweet Truth",
     "website": "https://www.sweettruth.in/",
-    "checked": "2026-12-22",
+    "checked": "2026-12-23",
     "hubble": {
       "pct": 7.0,
       "brand_name": "Sweet Truth",
@@ -18974,7 +18975,7 @@
     "slug": "costa-coffee",
     "name": "Costa Coffee",
     "website": "https://www.costacoffee.in/",
-    "checked": "2026-12-22",
+    "checked": "2026-12-23",
     "hubble": {
       "pct": 7.0,
       "brand_name": "Costa Coffee",
@@ -19080,7 +19081,7 @@
     "slug": "wendys",
     "name": "Wendy's",
     "website": "https://www.wendys.com/",
-    "checked": "2026-12-22",
+    "checked": "2026-12-23",
     "hubble": {
       "pct": 7.0,
       "brand_name": "Wendy's",
@@ -19211,7 +19212,7 @@
     "slug": "absolute-barbecues",
     "name": "Absolute Barbecues",
     "website": "https://www.absolutebarbecues.com/",
-    "checked": "2026-12-22",
+    "checked": "2026-12-23",
     "hubble": {
       "pct": 6.0,
       "brand_name": "Absolute Barbecues",
@@ -19285,7 +19286,7 @@
     "slug": "barbeque-nation",
     "name": "Barbeque Nation",
     "website": "https://www.barbequenation.com/",
-    "checked": "2026-12-22",
+    "checked": "2026-12-23",
     "hubble": {
       "pct": 6.0,
       "brand_name": "Barbeque Nation",
@@ -19387,7 +19388,7 @@
     "slug": "beer-cafe",
     "name": "The Beer Cafe",
     "website": "https://www.beercafe.in/",
-    "checked": "2026-12-22",
+    "checked": "2026-12-23",
     "hubble": {
       "pct": 6.0,
       "brand_name": "Beer Cafe",
@@ -19497,7 +19498,7 @@
     "slug": "tim-hortons",
     "name": "Tim Hortons",
     "website": "https://www.timhortons.in/",
-    "checked": "2026-12-22",
+    "checked": "2026-12-23",
     "hubble": {
       "pct": 6.0,
       "brand_name": "Tim Hortons",
@@ -19595,7 +19596,7 @@
     "slug": "wow-momo",
     "name": "Wow! Momo",
     "website": "https://www.wowmomo.com/",
-    "checked": "2026-12-22",
+    "checked": "2026-12-23",
     "hubble": {
       "pct": 6.0,
       "brand_name": "Wow Momo",
@@ -19677,7 +19678,7 @@
     "slug": "wow-china",
     "name": "Wow! China",
     "website": "https://www.wowmomo.com/",
-    "checked": "2026-12-22",
+    "checked": "2026-12-23",
     "hubble": {
       "pct": 6.0,
       "brand_name": "Wow China",
@@ -19787,7 +19788,7 @@
     "slug": "wow-chicken",
     "name": "Wow! Chicken",
     "website": "https://www.wowmomo.com/",
-    "checked": "2026-12-22",
+    "checked": "2026-12-23",
     "hubble": {
       "pct": 6.0,
       "brand_name": "Wow Chicken",
@@ -19893,7 +19894,7 @@
     "slug": "vaango",
     "name": "Vaango",
     "website": "https://www.vaango.in/",
-    "checked": "2026-12-22",
+    "checked": "2026-12-23",
     "hubble": {
       "pct": 7.0,
       "brand_name": "Vaango",
@@ -19982,7 +19983,7 @@
     "slug": "freshmenu",
     "name": "FreshMenu",
     "website": "https://www.freshmenu.com/",
-    "checked": "2026-12-22",
+    "checked": "2026-12-23",
     "hubble": {
       "pct": 3.0,
       "brand_name": "FreshMenu",
@@ -20095,7 +20096,7 @@
     "slug": "organic-india",
     "name": "Organic India",
     "website": "https://www.organicindia.com/",
-    "checked": "2026-12-22",
+    "checked": "2026-12-23",
     "hubble": {
       "pct": 6.0,
       "brand_name": "Organic India",
@@ -20195,7 +20196,7 @@
     "slug": "spar-hypermarket",
     "name": "SPAR Hypermarket",
     "website": "https://www.sparindia.com/",
-    "checked": "2026-12-22",
+    "checked": "2026-12-23",
     "hubble": {
       "pct": 4.5,
       "brand_name": "Spar Hypermart",
@@ -20246,7 +20247,7 @@
     "slug": "reliance-smart-bazaar",
     "name": "Reliance Smart Bazaar",
     "website": "https://www.relianceretail.com/",
-    "checked": "2026-12-22",
+    "checked": "2026-12-23",
     "hubble": {
       "pct": 3.0,
       "brand_name": "Reliance Smart Bazaar",
@@ -20364,7 +20365,7 @@
     "slug": "aeropostale",
     "name": "Aeropostale",
     "website": "https://www.aeropostale.com/",
-    "checked": "2026-12-22",
+    "checked": "2026-12-23",
     "hubble": {
       "pct": 8.0,
       "brand_name": "Aeropostale",
@@ -20410,7 +20411,7 @@
     "slug": "call-it-spring",
     "name": "Call It Spring",
     "website": "https://www.aldoshoes.in/",
-    "checked": "2026-12-22",
+    "checked": "2026-12-23",
     "hubble": {
       "pct": 8.0,
       "brand_name": "Call It Spring",
@@ -20530,7 +20531,7 @@
     "slug": "forever-new",
     "name": "Forever New",
     "website": "https://www.forevernew.co.in/",
-    "checked": "2026-12-22",
+    "checked": "2026-12-23",
     "hubble": {
       "pct": 7.0,
       "brand_name": "Forever New",
@@ -20637,9 +20638,9 @@
     "slug": "hush-puppies",
     "name": "Hush Puppies",
     "website": "https://www.bata.com/",
-    "checked": "2026-12-22",
+    "checked": "2026-12-23",
     "hubble": {
-      "pct": 7.0,
+      "pct": 5.0,
       "brand_name": "Hush Puppies",
       "in_store": true,
       "works": [
@@ -20736,7 +20737,8 @@
     "canClub": true,
     "history": {
       "dealo": {
-        "2026-11-24": 7.0
+        "2026-11-24": 7.0,
+        "2026-12-23": 5.0
       },
       "maximize": {
         "2026-07-26": 7.0,
@@ -20751,7 +20753,7 @@
     "slug": "liberty-shoes",
     "name": "Liberty Shoes",
     "website": "https://www.libertyshoesonline.com/",
-    "checked": "2026-12-22",
+    "checked": "2026-12-23",
     "hubble": {
       "pct": 6.0,
       "brand_name": "Liberty Shoes",
@@ -20802,7 +20804,7 @@
     "slug": "pantaloons",
     "name": "Pantaloons",
     "website": "https://www.pantaloons.com/",
-    "checked": "2026-12-22",
+    "checked": "2026-12-23",
     "hubble": {
       "pct": 7.0,
       "brand_name": "Pantaloons",
@@ -20907,7 +20909,7 @@
     "slug": "aurelia",
     "name": "Aurelia",
     "website": "https://www.shopforaurelia.com/",
-    "checked": "2026-12-22",
+    "checked": "2026-12-23",
     "hubble": {
       "pct": 6.0,
       "brand_name": "Aurelia",
@@ -21009,7 +21011,7 @@
     "slug": "campus",
     "name": "Campus",
     "website": "https://www.campusshoes.com/",
-    "checked": "2026-12-22",
+    "checked": "2026-12-23",
     "hubble": {
       "pct": 6.0,
       "brand_name": "Campus",
@@ -21137,7 +21139,7 @@
     "slug": "fastrack",
     "name": "Fastrack",
     "website": "https://www.titan.co.in/",
-    "checked": "2026-12-22",
+    "checked": "2026-12-23",
     "hubble": {
       "pct": 6.0,
       "brand_name": "Fastrack",
@@ -21243,7 +21245,7 @@
     "slug": "neemans",
     "name": "Neeman's",
     "website": "https://www.neemans.com/",
-    "checked": "2026-12-22",
+    "checked": "2026-12-23",
     "hubble": {
       "pct": 6.0,
       "brand_name": "Neemans",
@@ -21373,7 +21375,7 @@
     "slug": "rangriti",
     "name": "Rangriti",
     "website": "https://www.rangriti.com/",
-    "checked": "2026-12-22",
+    "checked": "2026-12-23",
     "hubble": {
       "pct": 6.0,
       "brand_name": "Rangriti",
@@ -21514,7 +21516,7 @@
     "slug": "relaxo",
     "name": "Relaxo",
     "website": "https://www.relaxofootwear.com/",
-    "checked": "2026-12-22",
+    "checked": "2026-12-23",
     "hubble": {
       "pct": 6.0,
       "brand_name": "Relaxo",
@@ -21622,7 +21624,7 @@
     "slug": "taneira",
     "name": "Taneira",
     "website": "https://www.taneira.com/",
-    "checked": "2026-12-22",
+    "checked": "2026-12-23",
     "hubble": {
       "pct": 6.0,
       "brand_name": "Taneira",
@@ -21726,7 +21728,7 @@
     "slug": "v-mart",
     "name": "V-Mart",
     "website": "https://www.vmart.co.in/",
-    "checked": "2026-12-22",
+    "checked": "2026-12-23",
     "hubble": {
       "pct": 6.0,
       "brand_name": "VMart",
@@ -21806,7 +21808,7 @@
     "slug": "new-balance",
     "name": "New Balance",
     "website": "https://www.newbalance.com/",
-    "checked": "2026-12-22",
+    "checked": "2026-12-23",
     "hubble": {
       "pct": 5.5,
       "brand_name": "New Balance",
@@ -21861,7 +21863,7 @@
     "slug": "rareism",
     "name": "Rareism",
     "website": "https://www.rareism.com/",
-    "checked": "2026-12-22",
+    "checked": "2026-12-23",
     "hubble": {
       "pct": 5.5,
       "brand_name": "Rareism",
@@ -21983,7 +21985,7 @@
     "slug": "columbia",
     "name": "Columbia Sportswear",
     "website": "https://www.columbiasportswear.co.in/",
-    "checked": "2026-12-22",
+    "checked": "2026-12-23",
     "hubble": {
       "pct": 5.0,
       "brand_name": "Columbia",
@@ -22090,7 +22092,7 @@
     "slug": "hidesign",
     "name": "Hidesign",
     "website": "https://www.hidesign.com/",
-    "checked": "2026-12-22",
+    "checked": "2026-12-23",
     "hubble": {
       "pct": 5.0,
       "brand_name": "Hidesign",
@@ -22223,7 +22225,7 @@
     "slug": "reliance-trends",
     "name": "Reliance Trends",
     "website": "https://www.trends.ajio.com/",
-    "checked": "2026-12-22",
+    "checked": "2026-12-23",
     "hubble": {
       "pct": 5.0,
       "brand_name": "Reliance Trends",
@@ -22340,7 +22342,7 @@
     "slug": "tasva",
     "name": "Tasva",
     "website": "https://www.tasva.com/",
-    "checked": "2026-12-22",
+    "checked": "2026-12-23",
     "hubble": {
       "pct": 5.0,
       "brand_name": "Tasva",
@@ -22449,7 +22451,7 @@
     "slug": "w-for-woman",
     "name": "W",
     "website": "https://www.wforwoman.com/",
-    "checked": "2026-12-22",
+    "checked": "2026-12-23",
     "hubble": {
       "pct": 5.0,
       "brand_name": "W",
@@ -22524,7 +22526,7 @@
     "slug": "wildcraft",
     "name": "Wildcraft",
     "website": "https://www.wildcraft.com/",
-    "checked": "2026-12-22",
+    "checked": "2026-12-23",
     "hubble": {
       "pct": 5.0,
       "brand_name": "Wildcraft",
@@ -22633,7 +22635,7 @@
     "slug": "shiv-naresh",
     "name": "Shiv Naresh",
     "website": "https://www.shivnaresh.in/",
-    "checked": "2026-12-22",
+    "checked": "2026-12-23",
     "hubble": {
       "pct": 4.5,
       "brand_name": "Shiv Naresh",
@@ -22713,7 +22715,7 @@
     "slug": "libas",
     "name": "Libas",
     "website": "https://www.libas.in/",
-    "checked": "2026-12-22",
+    "checked": "2026-12-23",
     "hubble": {
       "pct": 4.0,
       "brand_name": "Libas",
@@ -22826,7 +22828,7 @@
     "slug": "myntra-luxe",
     "name": "Myntra Luxe",
     "website": "https://www.myntra.com/",
-    "checked": "2026-12-22",
+    "checked": "2026-12-23",
     "hubble": {
       "pct": 4.0,
       "brand_name": "Myntra LUXE",
@@ -22914,7 +22916,7 @@
     "slug": "nautica",
     "name": "Nautica",
     "website": "https://www.nautica.in/",
-    "checked": "2026-12-22",
+    "checked": "2026-12-23",
     "hubble": {
       "pct": 4.0,
       "brand_name": "Nautica",
@@ -23022,7 +23024,7 @@
     "slug": "mango",
     "name": "Mango",
     "website": "https://www.mango.com/",
-    "checked": "2026-12-22",
+    "checked": "2026-12-23",
     "hubble": {
       "pct": 3.5,
       "brand_name": "Mango",
@@ -23137,7 +23139,7 @@
     "slug": "next",
     "name": "NEXT",
     "website": "https://www.nextdirect.com/",
-    "checked": "2026-12-22",
+    "checked": "2026-12-23",
     "hubble": {
       "pct": 3.5,
       "brand_name": "NEXT",
@@ -23250,7 +23252,7 @@
     "slug": "the-bear-house",
     "name": "The Bear House",
     "website": "https://www.thebearhouse.com/",
-    "checked": "2026-12-22",
+    "checked": "2026-12-23",
     "hubble": {
       "pct": 7.0,
       "brand_name": "Bear House",
@@ -23358,52 +23360,10 @@
     }
   },
   {
-    "slug": "hunkemoller",
-    "name": "Hunkemöller",
-    "website": "https://www.hunkemoller.in/",
-    "checked": "2026-12-22",
-    "hubble": {
-      "pct": 10.0,
-      "brand_name": "Hunkemoller",
-      "in_store": false,
-      "works": [
-        "OFFLINE",
-        "ONLINE"
-      ],
-      "cards": [],
-      "min_amount": 1000,
-      "max_amount": 10000,
-      "typed": true,
-      "steps": [],
-      "terms": [
-        "Valid for 1 year and in-store use only; not redeemable at airport stores",
-        "This is a one-time use giftcard; multiple cards can be used in 1 transaction",
-        "Luxe Gift Card can only be redeemed against full-priced merchandise"
-      ]
-    },
-    "sellers": [],
-    "best": {
-      "source": "dealo",
-      "pct": 10.0
-    },
-    "online": true,
-    "offline": true,
-    "stack": null,
-    "steps": [],
-    "restrictions": [],
-    "multiUse": null,
-    "canClub": null,
-    "history": {
-      "dealo": {
-        "2026-11-28": 10.0
-      }
-    }
-  },
-  {
     "slug": "balenciaga",
     "name": "Balenciaga",
     "website": "https://www.balenciaga.com/",
-    "checked": "2026-12-22",
+    "checked": "2026-12-23",
     "hubble": {
       "pct": 10.0,
       "brand_name": "Balenciaga Luxe Gift Card",
@@ -23449,30 +23409,8 @@
     "slug": "bally",
     "name": "Bally",
     "website": "https://www.bally.com/",
-    "checked": "2026-12-22",
-    "hubble": {
-      "pct": 10.0,
-      "brand_name": "Bally-Luxe Gift Card",
-      "in_store": true,
-      "works": [
-        "OFFLINE"
-      ],
-      "cards": [],
-      "min_amount": 1000,
-      "max_amount": 10000,
-      "typed": true,
-      "steps": [
-        "Activate this gift card : SMS ACT [space] [16-Digit Card Number] [space] [CardPin] to 9704200300",
-        "Locate the nearest outlet that accepts this gift voucher.",
-        "Select your choice of products",
-        "Share your gift voucher with the cashier at the time of billing & pay the remaining amount by cash or card if required."
-      ],
-      "terms": [
-        "Comes with 1 year validity and can only be used in-store",
-        "This is a one time use card and not redeemable at airport stores",
-        "Multiple gift cards can be used against 1 transaction"
-      ]
-    },
+    "checked": "2026-12-23",
+    "hubble": null,
     "sellers": [
       {
         "source": "gyftr",
@@ -23495,7 +23433,7 @@
       }
     ],
     "best": {
-      "source": "dealo",
+      "source": "gyftr",
       "pct": 10.0
     },
     "online": false,
@@ -23522,7 +23460,7 @@
     "slug": "bottega-veneta",
     "name": "Bottega Veneta",
     "website": "https://www.bottegaveneta.com/",
-    "checked": "2026-12-22",
+    "checked": "2026-12-23",
     "hubble": {
       "pct": 10.0,
       "brand_name": "Bottega Veneta-Luxe Gift Card",
@@ -23596,7 +23534,7 @@
     "slug": "canali",
     "name": "Canali",
     "website": "https://www.canali.com/",
-    "checked": "2026-12-22",
+    "checked": "2026-12-23",
     "hubble": {
       "pct": 10.0,
       "brand_name": "Canali-Luxe Gift Card",
@@ -23670,7 +23608,7 @@
     "slug": "charles-tyrwhitt",
     "name": "Charles Tyrwhitt",
     "website": "https://www.charlestyrwhitt.com/",
-    "checked": "2026-12-22",
+    "checked": "2026-12-23",
     "hubble": {
       "pct": 10.0,
       "brand_name": "Charles Tyrwhitt Luxe Gift Card",
@@ -23744,7 +23682,7 @@
     "slug": "dune-london",
     "name": "Dune London",
     "website": "https://www.dunelondon.com/",
-    "checked": "2026-12-22",
+    "checked": "2026-12-23",
     "hubble": {
       "pct": 10.0,
       "brand_name": "Dune London-Luxe Gift Card",
@@ -23790,7 +23728,7 @@
     "slug": "emporio-armani",
     "name": "Emporio Armani",
     "website": "https://www.armani.com/",
-    "checked": "2026-12-22",
+    "checked": "2026-12-23",
     "hubble": {
       "pct": 10.0,
       "brand_name": "Emporio Armani-Luxe Gift Card",
@@ -23864,7 +23802,7 @@
     "slug": "giorgio-armani",
     "name": "Giorgio Armani",
     "website": "https://www.armani.com/",
-    "checked": "2026-12-22",
+    "checked": "2026-12-23",
     "hubble": {
       "pct": 10.0,
       "brand_name": "Giorgio Armani-Luxe Gift Card",
@@ -23938,7 +23876,7 @@
     "slug": "ea7",
     "name": "EA7",
     "website": "https://www.armani.com/",
-    "checked": "2026-12-22",
+    "checked": "2026-12-23",
     "hubble": {
       "pct": 10.0,
       "brand_name": "EA7",
@@ -23984,7 +23922,7 @@
     "slug": "jimmy-choo",
     "name": "Jimmy Choo",
     "website": "https://www.jimmychoo.com/",
-    "checked": "2026-12-22",
+    "checked": "2026-12-23",
     "hubble": {
       "pct": 10.0,
       "brand_name": "Jimmy Choo-Luxe Gift Card",
@@ -24058,7 +23996,7 @@
     "slug": "maje",
     "name": "Maje",
     "website": "https://www.maje.com/",
-    "checked": "2026-12-22",
+    "checked": "2026-12-23",
     "hubble": {
       "pct": 10.0,
       "brand_name": "Maje Luxe Gift Card",
@@ -24132,7 +24070,7 @@
     "slug": "paul-and-shark",
     "name": "Paul & Shark",
     "website": "https://www.paulandshark.com/",
-    "checked": "2026-12-22",
+    "checked": "2026-12-23",
     "hubble": {
       "pct": 10.0,
       "brand_name": "Paul & Shark-Luxe Gift Card",
@@ -24206,7 +24144,7 @@
     "slug": "paul-smith",
     "name": "Paul Smith",
     "website": "https://www.paulsmith.com/",
-    "checked": "2026-12-22",
+    "checked": "2026-12-23",
     "hubble": {
       "pct": 10.0,
       "brand_name": "Paul Smith",
@@ -24252,7 +24190,7 @@
     "slug": "sandro",
     "name": "Sandro",
     "website": "https://www.sandro-paris.com/",
-    "checked": "2026-12-22",
+    "checked": "2026-12-23",
     "hubble": {
       "pct": 10.0,
       "brand_name": "Sandro-Luxe Gift Card",
@@ -24326,7 +24264,7 @@
     "slug": "scotch-and-soda",
     "name": "Scotch & Soda",
     "website": "https://www.scotch-soda.com/",
-    "checked": "2026-12-22",
+    "checked": "2026-12-23",
     "hubble": {
       "pct": 10.0,
       "brand_name": "Scotch & Soda-Luxe Gift Card",
@@ -24400,7 +24338,7 @@
     "slug": "tods",
     "name": "Tod's",
     "website": "https://www.tods.com/",
-    "checked": "2026-12-22",
+    "checked": "2026-12-23",
     "hubble": {
       "pct": 10.0,
       "brand_name": "Tods Luxe Gift Card",
@@ -24474,7 +24412,7 @@
     "slug": "tory-burch",
     "name": "Tory Burch",
     "website": "https://www.toryburch.com/",
-    "checked": "2026-12-22",
+    "checked": "2026-12-23",
     "hubble": {
       "pct": 10.0,
       "brand_name": "Tory Burch-Luxe Gift Card",
@@ -24548,7 +24486,7 @@
     "slug": "valentino",
     "name": "Valentino",
     "website": "https://www.valentino.com/",
-    "checked": "2026-12-22",
+    "checked": "2026-12-23",
     "hubble": {
       "pct": 10.0,
       "brand_name": "Valentino Luxe Gift Card",
@@ -24622,7 +24560,7 @@
     "slug": "versace",
     "name": "Versace",
     "website": "https://www.versace.com/",
-    "checked": "2026-12-22",
+    "checked": "2026-12-23",
     "hubble": {
       "pct": 10.0,
       "brand_name": "Versace-Luxe Gift Card",
@@ -24696,7 +24634,7 @@
     "slug": "ferragamo",
     "name": "Ferragamo",
     "website": "https://www.ferragamo.com/",
-    "checked": "2026-12-22",
+    "checked": "2026-12-23",
     "hubble": {
       "pct": 10.0,
       "brand_name": "Ferragamo",
@@ -24742,7 +24680,7 @@
     "slug": "g-star-raw",
     "name": "G-Star RAW",
     "website": "https://www.g-star.com/",
-    "checked": "2026-12-22",
+    "checked": "2026-12-23",
     "hubble": {
       "pct": 10.0,
       "brand_name": "G-Star Raw",
@@ -24788,7 +24726,7 @@
     "slug": "replay",
     "name": "Replay",
     "website": "https://www.replayjeans.com/",
-    "checked": "2026-12-22",
+    "checked": "2026-12-23",
     "hubble": {
       "pct": 10.0,
       "brand_name": "Replay",
@@ -24834,7 +24772,7 @@
     "slug": "gas-jeans",
     "name": "GAS",
     "website": "https://www.gasjeans.com/",
-    "checked": "2026-12-22",
+    "checked": "2026-12-23",
     "hubble": {
       "pct": 10.0,
       "brand_name": "Gas-Luxe Gift Card",
@@ -24904,7 +24842,7 @@
     "slug": "adidas-kids",
     "name": "Adidas Kids",
     "website": "https://www.adidas.co.in/",
-    "checked": "2026-12-22",
+    "checked": "2026-12-23",
     "hubble": null,
     "sellers": [
       {
@@ -24956,7 +24894,7 @@
     "slug": "inglot",
     "name": "Inglot",
     "website": "https://www.inglotcosmetics.com/",
-    "checked": "2026-12-22",
+    "checked": "2026-12-23",
     "hubble": {
       "pct": 8.0,
       "brand_name": "Inglot",
@@ -25076,7 +25014,7 @@
     "slug": "skinn",
     "name": "Skinn",
     "website": "https://www.skinn.in/",
-    "checked": "2026-12-22",
+    "checked": "2026-12-23",
     "hubble": {
       "pct": 6.0,
       "brand_name": "Skinn",
@@ -25162,7 +25100,7 @@
     "slug": "the-man-company",
     "name": "The Man Company",
     "website": "https://www.themancompany.com/",
-    "checked": "2026-12-22",
+    "checked": "2026-12-23",
     "hubble": {
       "pct": 6.0,
       "brand_name": "The Man Company",
@@ -25296,7 +25234,7 @@
     "slug": "tira",
     "name": "Tira",
     "website": "https://www.tirabeauty.com/",
-    "checked": "2026-12-22",
+    "checked": "2026-12-23",
     "hubble": {
       "pct": 6.0,
       "brand_name": "Tira",
@@ -25344,7 +25282,7 @@
     "slug": "nykaa-man",
     "name": "Nykaa Man",
     "website": "https://www.nykaaman.com/",
-    "checked": "2026-12-22",
+    "checked": "2026-12-23",
     "hubble": {
       "pct": 5.0,
       "brand_name": "Nykaa Man",
@@ -25452,7 +25390,7 @@
     "slug": "lakme-salon",
     "name": "Lakmé Salon",
     "website": "https://www.lakmesalon.in/",
-    "checked": "2026-12-22",
+    "checked": "2026-12-23",
     "hubble": {
       "pct": 4.0,
       "brand_name": "Lakmé Salon",
@@ -25497,7 +25435,7 @@
     "slug": "mia-by-tanishq",
     "name": "Mia by Tanishq",
     "website": "https://www.miabytanishq.com/",
-    "checked": "2026-12-22",
+    "checked": "2026-12-23",
     "hubble": {
       "pct": 4.0,
       "brand_name": "Mia",
@@ -25599,7 +25537,7 @@
     "slug": "the-body-shop",
     "name": "The Body Shop",
     "website": "https://www.thebodyshop.in/",
-    "checked": "2026-12-22",
+    "checked": "2026-12-23",
     "hubble": {
       "pct": 4.0,
       "brand_name": "The Body Shop",
@@ -25741,7 +25679,7 @@
     "slug": "himalaya",
     "name": "Himalaya",
     "website": "https://www.himalayawellness.in/",
-    "checked": "2026-12-22",
+    "checked": "2026-12-23",
     "hubble": {
       "pct": 6.0,
       "brand_name": "Himalaya",
@@ -25791,7 +25729,7 @@
     "slug": "titan-eye-plus",
     "name": "Titan Eye+",
     "website": "https://www.titaneyeplus.com/",
-    "checked": "2026-12-22",
+    "checked": "2026-12-23",
     "hubble": {
       "pct": 5.0,
       "brand_name": "Titan Eye+",
@@ -25848,7 +25786,7 @@
     "slug": "lawrence-and-mayo",
     "name": "Lawrence & Mayo",
     "website": "https://www.lawrenceandmayo.co.in/",
-    "checked": "2026-12-22",
+    "checked": "2026-12-23",
     "hubble": {
       "pct": 7.0,
       "brand_name": "Lawrence & Mayo",
@@ -25894,7 +25832,7 @@
     "slug": "bodycraft",
     "name": "Bodycraft",
     "website": "https://www.bodycraft.co.in/",
-    "checked": "2026-12-22",
+    "checked": "2026-12-23",
     "hubble": {
       "pct": 10.0,
       "brand_name": "BodyCraft",
@@ -25939,7 +25877,7 @@
     "slug": "truefitt-and-hill",
     "name": "Truefitt & Hill",
     "website": "https://www.truefittandhill.in/",
-    "checked": "2026-12-22",
+    "checked": "2026-12-23",
     "hubble": {
       "pct": 12.0,
       "brand_name": "TrueFitt & Hill",
@@ -26015,7 +25953,7 @@
     "slug": "black-and-decker",
     "name": "Black+Decker",
     "website": "https://www.appliancesblackanddecker.in/",
-    "checked": "2026-12-22",
+    "checked": "2026-12-23",
     "hubble": {
       "pct": 4.0,
       "brand_name": "Black + Decker",
@@ -26095,7 +26033,7 @@
     "slug": "cleartrip-hotels",
     "name": "Cleartrip Hotels",
     "website": "https://www.cleartrip.com/hotels/",
-    "checked": "2026-12-22",
+    "checked": "2026-12-23",
     "hubble": {
       "pct": 7.5,
       "brand_name": "ClearTrip Hotel",
@@ -26228,7 +26166,7 @@
     "slug": "zoomcar",
     "name": "Zoomcar",
     "website": "https://www.zoomcar.com/",
-    "checked": "2026-12-22",
+    "checked": "2026-12-23",
     "hubble": {
       "pct": 6.5,
       "brand_name": "Zoom Car",
@@ -26361,7 +26299,7 @@
     "slug": "air-india",
     "name": "Air India",
     "website": "https://www.airindia.com/",
-    "checked": "2026-12-22",
+    "checked": "2026-12-23",
     "hubble": {
       "pct": 5.0,
       "brand_name": "Air India",
@@ -26495,7 +26433,7 @@
     "slug": "klook",
     "name": "Klook",
     "website": "https://www.klook.com/",
-    "checked": "2026-12-22",
+    "checked": "2026-12-23",
     "hubble": {
       "pct": 5.0,
       "brand_name": "Klook",
@@ -26602,7 +26540,7 @@
     "slug": "sotc",
     "name": "SOTC",
     "website": "https://www.sotc.in/",
-    "checked": "2026-12-22",
+    "checked": "2026-12-23",
     "hubble": {
       "pct": 4.0,
       "brand_name": "SOTC",
@@ -26647,7 +26585,7 @@
     "slug": "porter",
     "name": "Porter",
     "website": "https://www.porter.in/",
-    "checked": "2026-12-22",
+    "checked": "2026-12-23",
     "hubble": {
       "pct": 6.0,
       "brand_name": "Porter",
@@ -26739,7 +26677,7 @@
     "slug": "district",
     "name": "District",
     "website": "https://www.district.in/",
-    "checked": "2026-12-22",
+    "checked": "2026-12-23",
     "hubble": {
       "pct": 4.0,
       "brand_name": "District",
@@ -26839,7 +26777,7 @@
     "slug": "playo",
     "name": "Playo",
     "website": "https://www.playo.co/",
-    "checked": "2026-12-22",
+    "checked": "2026-12-23",
     "hubble": {
       "pct": 4.5,
       "brand_name": "Playo",
@@ -26950,7 +26888,7 @@
     "slug": "jiohotstar",
     "name": "JioHotstar",
     "website": "https://www.jiohotstar.com/",
-    "checked": "2026-12-22",
+    "checked": "2026-12-23",
     "hubble": {
       "pct": 7.5,
       "brand_name": "JioHotstar",
@@ -27083,7 +27021,7 @@
     "slug": "epic-on",
     "name": "EPIC ON",
     "website": "https://www.epicon.in/",
-    "checked": "2026-12-22",
+    "checked": "2026-12-23",
     "hubble": {
       "pct": 3.0,
       "brand_name": "Epic On",
@@ -27137,7 +27075,7 @@
     "slug": "home-centre",
     "name": "Home Centre",
     "website": "https://www.homecentre.in/",
-    "checked": "2026-12-22",
+    "checked": "2026-12-23",
     "hubble": {
       "pct": 7.0,
       "brand_name": "Home Center",
@@ -27248,7 +27186,7 @@
     "slug": "le-creuset",
     "name": "Le Creuset",
     "website": "https://www.lecreuset.co.in/",
-    "checked": "2026-12-22",
+    "checked": "2026-12-23",
     "hubble": {
       "pct": 7.0,
       "brand_name": "Le Creuset",
@@ -27332,7 +27270,7 @@
     "slug": "milton",
     "name": "Milton",
     "website": "https://www.milton.in/",
-    "checked": "2026-12-22",
+    "checked": "2026-12-23",
     "hubble": {
       "pct": 7.0,
       "brand_name": "Milton",
@@ -27411,7 +27349,7 @@
     "slug": "pigeon",
     "name": "Pigeon",
     "website": "https://www.stovekraft.com/",
-    "checked": "2026-12-22",
+    "checked": "2026-12-23",
     "hubble": {
       "pct": 6.0,
       "brand_name": "Pigeon",
@@ -27513,7 +27451,7 @@
     "slug": "prestige",
     "name": "Prestige",
     "website": "https://www.prestige.com/",
-    "checked": "2026-12-22",
+    "checked": "2026-12-23",
     "hubble": {
       "pct": 10.0,
       "brand_name": "Prestige",
@@ -27595,7 +27533,7 @@
     "slug": "villeroy-and-boch",
     "name": "Villeroy & Boch",
     "website": "https://www.villeroy-boch.com/",
-    "checked": "2026-12-22",
+    "checked": "2026-12-23",
     "hubble": {
       "pct": 10.0,
       "brand_name": "Villeroy & Boch-Luxe Gift Card",
@@ -27641,7 +27579,7 @@
     "slug": "superbottoms",
     "name": "SuperBottoms",
     "website": "https://www.superbottoms.com/",
-    "checked": "2026-12-22",
+    "checked": "2026-12-23",
     "hubble": {
       "pct": 7.0,
       "brand_name": "Superbottoms",
@@ -27766,7 +27704,7 @@
     "slug": "william-penn",
     "name": "William Penn",
     "website": "https://www.williampenn.net/",
-    "checked": "2026-12-22",
+    "checked": "2026-12-23",
     "hubble": {
       "pct": 7.0,
       "brand_name": "William Penn",
@@ -27874,7 +27812,7 @@
     "slug": "crossword",
     "name": "Crossword",
     "website": "https://www.crossword.in/",
-    "checked": "2026-12-22",
+    "checked": "2026-12-23",
     "hubble": {
       "pct": 3.0,
       "brand_name": "Crossword",
@@ -28001,7 +27939,7 @@
     "slug": "miniklub",
     "name": "MiniKlub",
     "website": "https://www.miniklub.in/",
-    "checked": "2026-12-22",
+    "checked": "2026-12-23",
     "hubble": {
       "pct": 13.0,
       "brand_name": "MiniKlub",
@@ -28128,7 +28066,7 @@
     "slug": "toscano",
     "name": "Toscano",
     "website": "https://www.toscano.in/",
-    "checked": "2026-12-22",
+    "checked": "2026-12-23",
     "hubble": {
       "pct": 5.0,
       "brand_name": "Toscano",
@@ -28205,7 +28143,7 @@
     "slug": "taj-hotels",
     "name": "Taj Hotels",
     "website": "https://www.tajhotels.com/",
-    "checked": "2026-12-22",
+    "checked": "2026-12-23",
     "hubble": {
       "pct": 11.0,
       "brand_name": "Taj Experiences",
@@ -28312,7 +28250,7 @@
     "slug": "itc-hotels",
     "name": "ITC Hotels",
     "website": "https://www.itchotels.com/",
-    "checked": "2026-12-22",
+    "checked": "2026-12-23",
     "hubble": {
       "pct": 7.0,
       "brand_name": "ITC Hotels",
@@ -28414,7 +28352,7 @@
     "slug": "marriott-hotels",
     "name": "Marriott Hotels",
     "website": "https://www.marriott.com/",
-    "checked": "2026-12-22",
+    "checked": "2026-12-23",
     "hubble": {
       "pct": 7.0,
       "brand_name": "Marriot Hotels",
@@ -28489,7 +28427,7 @@
     "slug": "the-leela",
     "name": "The Leela",
     "website": "https://www.theleela.com/",
-    "checked": "2026-12-22",
+    "checked": "2026-12-23",
     "hubble": {
       "pct": 7.0,
       "brand_name": "Moments by The Leela",
@@ -28561,7 +28499,7 @@
     "slug": "apollo-pharmacy",
     "name": "Apollo Pharmacy",
     "website": "https://www.apollopharmacy.in/",
-    "checked": "2026-12-22",
+    "checked": "2026-12-23",
     "hubble": {
       "pct": 10.0,
       "brand_name": "Apollo",
@@ -28706,7 +28644,7 @@
     "slug": "o2-spa",
     "name": "O2 Spa",
     "website": "https://www.o2spa.in/",
-    "checked": "2026-12-22",
+    "checked": "2026-12-23",
     "hubble": {
       "pct": 10.0,
       "brand_name": "O2 Spa Salon",
@@ -28751,7 +28689,7 @@
     "slug": "kalyan-jewellers",
     "name": "Kalyan Jewellers",
     "website": "https://www.kalyanjewellers.net/",
-    "checked": "2026-12-22",
+    "checked": "2026-12-23",
     "hubble": {
       "pct": 3.5,
       "brand_name": "Kalyan Jewellers",
@@ -28797,7 +28735,7 @@
     "slug": "joyalukkas",
     "name": "Joyalukkas",
     "website": "https://www.joyalukkas.in/",
-    "checked": "2026-12-22",
+    "checked": "2026-12-23",
     "hubble": {
       "pct": 3.5,
       "brand_name": "Joyalukkas",
