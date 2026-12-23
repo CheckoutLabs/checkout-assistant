@@ -32,6 +32,7 @@ export const CHANNELS = {
   em: 'email',
   c: 'creator',
   dd: 'dd', // owner's dad's WhatsApp broadcast, Dec 2026
+  b: 'billboard', // Kolkata hoardings, Dec 2026: the QR on each board (see CAMPAIGNS)
 };
 
 /**
@@ -43,6 +44,12 @@ export const CAMPAIGNS = [
   // Shop-first Reddit and Quora replies (Dec 2026): one tag per niche, so the
   // reports show which kind of community brings visitors and buyers.
   ...['rd', 'qa'].flatMap((code) => ['parenting', 'hotels', 'home', 'fashion'].map((niche) => `${code}/${niche}`)),
+  // Kolkata billboards (Balaji Ads, Dec 2026): the QR on each board. The
+  // number is the board's site number in Balaji's list; kept to one digit so
+  // the QR stays as simple (and as easy to scan from far) as possible.
+  'b/2', // Park Street / Mullick Bazar crossing: "Pay less on Park Street."
+  'b/3', // Theatre Road / Loudon Street crossing: "Pay less on Camac Street."
+  'b/4', // Lake Garden, towards South City: "Pay less at South City."
 ];
 
 const NAME = /^[a-z0-9][a-z0-9-]{0,39}$/;
