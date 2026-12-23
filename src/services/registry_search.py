@@ -226,7 +226,7 @@ _CATCH_RULES = [
     ("Cannot be combined with other offers", _re(r"(cannot|can'?t|not) (be )?(clubbed|combined)[^.]{0,60}(offer|coupon|discount|promotion|voucher)|no other (offer|coupon)")),
     ("Several vouchers can be used together", _re(r"(multiple|several|up to \d+)[^.]{0,30}(cards|vouchers)[^.]{0,40}(can be|may be)[^.]{0,20}(combined|used|clubbed|redeemed)|multiple (gift )?(cards|vouchers) can be used")),
     ("Online only", _re(r"\b(only|exclusively)\b[^.]{0,40}\b(online|website|app|apps)\b|cannot be (used|redeemed) (at|in)[^.]{0,30}(store|outlet|brick)|not (valid|allowed)[^.]{0,30}(store|outlet)")),
-    ("In stores only", _re(r"cannot be (used|redeemed) online|not (valid|redeemable|allowed)[^.]{0,30}online|(only|exclusively) (at|in)[^.]{0,20}(store|outlet)|at all listed outlets")),
+    ("In stores only", _re(r"cannot be (used|redeemed) online|only be (used|redeemed) (at|in)[^.]{0,30}\b(stores?|outlets?)\b|not (valid|redeemable|allowed)[^.]{0,30}online|(only|exclusively) (at|in)[^.]{0,20}(store|outlet)|at all listed outlets")),
     ("One-time use", _re(r"one[- ]time (use|redemption)|single[- ]use")),
     ("Unused balance is lost", _re(r"no (credit|refund)[^.]{0,40}unused|unused[^.]{0,30}(forfeit|lapse)|balance[^.]{0,30}(forfeit|lapse)")),
     ("Cannot be cancelled or refunded", _re(r"(cannot|can'?t|not) be (cancel|refund|return)|non[- ]refundable|not cancellable")),
@@ -235,6 +235,11 @@ _CATCH_RULES = [
 # unless the sentence itself says stores are not allowed.
 _ONLINE_VETO = _re(r"offline|(?<!online )\b(stores?|outlets?|showrooms?)\b")
 _STORE_BAN = _re(r"cannot be (used|redeemed) (at|in)|not (valid|allowed|redeemable) (at|in)")
+# "cannot be redeemed in Factory Outlets, Multi Brand Outlets or puma.com" bans the shop's website too: not online-only.
+_WEB_BAN = _re(r"(cannot be|not) (used|redeemed|valid|allowed|redeemable)[^.]{0,80}(\w\.com\b|\bwebsite\b)")
+_WEB_ONLY = _re(r"only (on|at|through|via)[^.]{0,40}(website|web ?store|online|\bapp\b|\w\.com\b)")
+# "only at the web store" or "in-store and on the website" is not stores-only.
+_WEB_OK = _re(r"web ?store|website|online|\bapp\b|application")
 _VALID_A = _re(r"valid(?:ity)?[^.\n]{0,40}?(\d+)\s*(day|month|year)s?")
 _VALID_B = _re(r"(\d+)[- ](day|month|year)s? validity")
 _SPLIT = re.compile(r"\n|(?<=[.;])\s+")
@@ -247,9 +252,13 @@ def _catches(terms: str | None) -> list[dict]:
     out: list[dict] = []
     for label, rx in _CATCH_RULES:
         e = next((x for x in sents if rx.search(x)
-                  and not (label == "Online only" and _ONLINE_VETO.search(x) and not _STORE_BAN.search(x))
+                  and not (label == "Online only" and ((_ONLINE_VETO.search(x) and not _STORE_BAN.search(x))
+                                                       or (_WEB_BAN.search(x) and not _WEB_ONLY.search(x))))
+                  and not (label == "In stores only" and re.search(r"only be (used|redeemed)", x, re.I) and _WEB_OK.search(x)
+                           and not re.search(r"(cannot|not)[^.]{0,40}(online|website|web|\bapp\b|\w\.com\b)", x, re.I))
                   # "Multi-Use or Single Use?: Can be used multiple times" is a question and its answer, not a restriction
-                  and not (label == "One-time use" and re.search(r"multi-?use or single|multiple times", x, re.I))), None)
+                  # (but "Multi-Use or Single Use?: Must use the full balance in one go" is one-time use)
+                  and not (label == "One-time use" and re.search(r"multiple times", x, re.I))), None)
         if e and not any(o["label"] == label for o in out):
             out.append({"label": label, "evidence": e})
     v = _VALID_A.search(t) or _VALID_B.search(t)
