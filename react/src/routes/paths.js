@@ -27,6 +27,9 @@ export const ROUTES = {
   // Buy a voucher inside Dealo. The address every other surface sends people to.
   buy: '/buy/:slug',
   buyFor: (slug) => `/buy/${slug}`,
+  // Shops around one spot, for a billboard's QR (src/seo/places.js).
+  place: '/near/:slug',
+  placeFor: (slug) => `/near/${slug}`,
   about: '/about',
   contact: '/contact',
   join: '/join',

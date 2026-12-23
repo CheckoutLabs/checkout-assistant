@@ -20,6 +20,7 @@ const SaleCalendarPage = lazy(() => import('@/pages/SaleCalendarPage'));
 const ExclusiveDealsPage = lazy(() => import('@/pages/ExclusiveDealsPage'));
 const BrandPage = lazy(() => import('@/pages/BrandPage'));
 const CategoryPage = lazy(() => import('@/pages/CategoryPage'));
+const PlacePage = lazy(() => import('@/pages/PlacePage'));
 const GuidePage = lazy(() => import('@/pages/GuidePage'));
 const AboutPage = lazy(() => import('@/pages/AboutPage'));
 const ContactPage = lazy(() => import('@/pages/ContactPage'));
@@ -54,6 +55,7 @@ export const router = createBrowserRouter([
       { path: ROUTES.exclusiveDeal, element: lazyPage(ExclusiveDealsPage) },
       { path: ROUTES.brand, element: lazyPage(BrandPage) },
       { path: ROUTES.category, element: lazyPage(CategoryPage) },
+      { path: ROUTES.place, element: lazyPage(PlacePage) },
       { path: ROUTES.guide, element: lazyPage(GuidePage) },
       { path: ROUTES.about, element: lazyPage(AboutPage) },
       { path: ROUTES.contact, element: lazyPage(ContactPage) },
