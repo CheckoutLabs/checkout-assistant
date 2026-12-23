@@ -443,7 +443,7 @@ export const SHOP_QUESTIONS = {
     "questions": [
       {
         "q": "Where can I use an Armani Exchange gift card?",
-        "a": "Online and in Armani Exchange stores."
+        "a": "In Armani Exchange stores only, not online and not at airport stores. The card's terms say \"in-store use only\" and that it works on full-priced merchandise only."
       },
       {
         "q": "What can't I buy with an Armani Exchange gift card?",
@@ -1021,7 +1021,7 @@ export const SHOP_QUESTIONS = {
     "questions": [
       {
         "q": "Where can I use a Brooks Brothers gift card?",
-        "a": "Online and in Brooks Brothers stores."
+        "a": "In Brooks Brothers stores only, not online and not at airport stores. The card's terms say \"in-store use only\" and that it works on full-priced merchandise only."
       },
       {
         "q": "What can't I buy with a Brooks Brothers gift card?",
@@ -1503,7 +1503,7 @@ export const SHOP_QUESTIONS = {
     "questions": [
       {
         "q": "Where can I use a Diesel gift card?",
-        "a": "Online and in Diesel stores."
+        "a": "In Diesel stores only, not online and not at airport stores. The card's terms say \"in-store use only\" and that it works on full-priced merchandise only."
       },
       {
         "q": "What can't I buy with a Diesel gift card?",
@@ -2116,7 +2116,7 @@ export const SHOP_QUESTIONS = {
     "questions": [
       {
         "q": "Where can I use a GAS gift card?",
-        "a": "Online and in GAS stores."
+        "a": "In GAS stores only, not online and not at airport stores. The card's terms say \"in-store use only\" and that it works on full-priced merchandise only."
       },
       {
         "q": "Does a GAS gift card work with GAS's sale and offers?",
@@ -2256,7 +2256,7 @@ export const SHOP_QUESTIONS = {
     "questions": [
       {
         "q": "Where can I use a Hamleys gift card?",
-        "a": "Online and in Hamleys stores."
+        "a": "In Hamleys stores only, not online and not at airport stores. The card's terms say \"in-store use only\" and that it works on full-priced merchandise only."
       },
       {
         "q": "How many Hamleys gift cards can I use in one order?",
@@ -2485,7 +2485,7 @@ export const SHOP_QUESTIONS = {
     "questions": [
       {
         "q": "Where can I use a Hunkemöller gift card?",
-        "a": "Online and in Hunkemöller stores."
+        "a": "In Hunkemöller stores only, not online and not at airport stores. The card's terms say \"in-store use only\" and that it works on full-priced merchandise only."
       },
       {
         "q": "Does a Hunkemöller gift card work with Hunkemöller's sale and offers?",
@@ -3326,7 +3326,7 @@ export const SHOP_QUESTIONS = {
     "questions": [
       {
         "q": "Where can I use a Mothercare gift card?",
-        "a": "Online and in Mothercare stores."
+        "a": "In Mothercare stores only, not online and not at airport stores. The card's terms say \"in-store use only\" and that it works on full-priced merchandise only."
       },
       {
         "q": "What can't I buy with a Mothercare gift card?",
@@ -3350,7 +3350,7 @@ export const SHOP_QUESTIONS = {
     "questions": [
       {
         "q": "Where can I use a Muji gift card?",
-        "a": "Online and in Muji stores."
+        "a": "In Muji stores only, not online and not at airport stores. The card's terms say \"in-store use only\" and that it works on full-priced merchandise only."
       },
       {
         "q": "What can't I buy with a Muji gift card?",
@@ -3910,7 +3910,7 @@ export const SHOP_QUESTIONS = {
     "questions": [
       {
         "q": "Where can I use a Pottery Barn gift card?",
-        "a": "Online and in Pottery Barn stores."
+        "a": "In Pottery Barn stores only, not online and not at airport stores. The card's terms say \"in-store use only\" and that it works on full-priced merchandise only."
       },
       {
         "q": "What can't I buy with a Pottery Barn gift card?",
@@ -4188,7 +4188,7 @@ export const SHOP_QUESTIONS = {
     "questions": [
       {
         "q": "Where can I use a Ritu Kumar gift card?",
-        "a": "Online and in Ritu Kumar stores."
+        "a": "In Ritu Kumar stores only, not online and not at airport stores. The card's terms say \"in-store use only\" and that it works on full-priced merchandise only."
       },
       {
         "q": "What can't I buy with a Ritu Kumar gift card?",
@@ -4243,7 +4243,7 @@ export const SHOP_QUESTIONS = {
     "questions": [
       {
         "q": "Where can I use a Satya Paul gift card?",
-        "a": "Online and in Satya Paul stores."
+        "a": "In Satya Paul stores only, not online and not at airport stores. The card's terms say \"in-store use only\" and that it works on full-priced merchandise only."
       },
       {
         "q": "What can't I buy with a Satya Paul gift card?",
@@ -4574,7 +4574,7 @@ export const SHOP_QUESTIONS = {
     "questions": [
       {
         "q": "Where can I use a Steve Madden gift card?",
-        "a": "Online and in Steve Madden stores."
+        "a": "In Steve Madden stores only, not online and not at airport stores. The card's terms say \"in-store use only\" and that it works on full-priced merchandise only."
       },
       {
         "q": "What can't I buy with a Steve Madden gift card?",
@@ -4622,7 +4622,7 @@ export const SHOP_QUESTIONS = {
     "questions": [
       {
         "q": "Where can I use a Sunglass Hut gift card?",
-        "a": "Online and in Sunglass Hut stores."
+        "a": "In Sunglass Hut stores only, not online and not at airport stores. The card's terms say \"in-store use only\" and that it works on full-priced merchandise only."
       },
       {
         "q": "What can't I buy with a Sunglass Hut gift card?",
@@ -4646,7 +4646,7 @@ export const SHOP_QUESTIONS = {
     "questions": [
       {
         "q": "Where can I use a Superdry gift card?",
-        "a": "Online and in Superdry stores."
+        "a": "In Superdry stores only, not online and not at airport stores. The card's terms say \"in-store use only\" and that it works on full-priced merchandise only."
       },
       {
         "q": "What can't I buy with a Superdry gift card?",
@@ -5041,7 +5041,7 @@ export const SHOP_QUESTIONS = {
     "questions": [
       {
         "q": "Where can I use a Tumi gift card?",
-        "a": "Online and in Tumi stores."
+        "a": "In Tumi stores only, not online and not at airport stores. The card's terms say \"in-store use only\" and that it works on full-priced merchandise only."
       },
       {
         "q": "What can't I buy with a Tumi gift card?",
@@ -5352,7 +5352,7 @@ export const SHOP_QUESTIONS = {
     "questions": [
       {
         "q": "Where can I use a West Elm gift card?",
-        "a": "Online and in West Elm stores."
+        "a": "In West Elm stores only, not online and not at airport stores. The card's terms say \"in-store use only\" and that it works on full-priced merchandise only."
       },
       {
         "q": "What can't I buy with a West Elm gift card?",

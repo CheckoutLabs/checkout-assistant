@@ -576,6 +576,8 @@ def apply_card_rules(page: dict) -> dict:
         page["multiUse"] = False
     if r["clubOffers"] is False:
         page["canClub"] = False
+    elif r["clubOffers"] is True and not r["fullPriceOnly"] and not r["noSale"]:
+        page["canClub"] = True
     page["ruleEvidence"] = r["evidence"]
     return page
 

@@ -209,7 +209,7 @@ function shopBody(shop) {
   const history = rateHistory(shop);
   const terms = cardTerms(shop);
   const multi = typeof shop.multiUse === 'string' ? shop.multiUse : shop.multiUse === true ? 'Multi-use, spend it across orders' : shop.multiUse === false ? 'Must use the full value in one go' : 'Not stated by the shop';
-  const club = shop.canClub === true ? 'Yes, it pays the price after sale and coupons' : shop.canClub === false ? 'No, not with other offers' : 'Not stated, treat it as store credit';
+  const club = shop.fullPriceOnly ? 'No, full-price items only, not sale items' : shop.noSale ? 'No, not while a sale is on' : shop.canClub === true ? 'Yes, it pays the price after sale and coupons' : shop.canClub === false ? 'No, not with other offers' : 'Not stated, treat it as store credit';
   return [
     head(meta),
     // Where it works is in the opening lines (quickAnswer); not said twice.

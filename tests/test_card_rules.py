@@ -68,3 +68,9 @@ def test_every_answer_has_its_sentence():
     r = C.read(["Valid for 1 year and in-store use only", "Luxe Gift Card can only be redeemed against full-priced merchandise"])
     assert r["evidence"]["where"].startswith("Valid for 1 year")
     assert "full-priced" in r["evidence"]["fullPriceOnly"]
+
+
+def test_no_offers_can_be_clubbed_is_a_no():
+    # Skinn, 23 Dec 2026: read backwards before this test
+    assert C.read(["Gift Vouchers can be used in-store only and no offers can be clubbed with this card"])["clubOffers"] is False
+    assert C.read(["All brand-funded offers can be clubbed during the purchase"])["clubOffers"] is True

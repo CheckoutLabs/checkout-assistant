@@ -41,8 +41,8 @@ _FULL_PRICE = re.compile(r"full[- ]?price(d)? (merchandise|items?|products?|good
 _NO_SALE = re.compile(r"(cannot|can not|not)( be)? (used|valid|redeemable) during (the |any |end of season )?(sale|eoss)\b", _I)
 _ONE_TIME = re.compile(r"one[- ]time use|single[- ]use|for one time use|cannot be redeemed partially|partial redemption (is )?not (allowed|available|permitted)|(must|has to) (be )?use[d]? (the )?full (balance|value)|full balance in one go", _I)
 _MULTI_USE = re.compile(r"multiple times|partially redeem|partial redemption (is )?(allowed|available|permitted)|balance (remains|can be used)|multi[- ]use(?! or single)", _I)
-_NO_CLUB = re.compile(r"(cannot|can'?t|can not|not) (be )?(club(bed)?|combined?)[^.]{0,40}(offer|coupon|discount|promotion|promo)|no other (offer|coupon)s? (can|may) be (used|applied|clubbed)", _I)
-_CLUB_OK = re.compile(r"can be (clubbed|combined|used)[^.]{0,30}(offers?|coupons?|promotions?|during (the )?sale)|(clubbed|used) (with|during) (on-?going |ongoing )?(promotions?|offers?|sale)", _I)
+_NO_CLUB = re.compile(r"(cannot|can'?t|can not|not) (be )?(club(bed)?|combined?)[^.]{0,40}(offer|coupon|discount|promotion|promo)|\bno (other )?(offer|coupon|promotion|discount)s? (can|may|shall|will) be (used|applied|clubbed|combined)", _I)
+_CLUB_OK = re.compile(r"(offers?|promotions?|discounts?) can be (clubbed|combined)|can be (clubbed|combined|used)[^.]{0,30}(offers?|coupons?|promotions?|during (the )?sale)|(clubbed|used) (with|during) (on-?going |ongoing )?(promotions?|offers?|sale)", _I)
 
 
 def _sentences(lines) -> list[str]:
