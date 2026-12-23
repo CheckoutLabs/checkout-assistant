@@ -7,13 +7,6 @@
     "redemptionType": "Offline"
   },
   {
-    "name": "Abraham Thakore Luxe In Store",
-    "pct": 10.84,
-    "source": "buyhatke",
-    "url": "https://buyhatke.com/gift-cards/abraham-thakore-luxe-%28in-store%29-gift-card",
-    "redemptionType": "Offline"
-  },
-  {
     "name": "Absolute Barbeque",
     "pct": 6.0,
     "source": "dealo",
@@ -28,13 +21,6 @@
     "redemptionType": "Online"
   },
   {
-    "name": "Adidas Kids Luxe In Store",
-    "pct": 10.84,
-    "source": "buyhatke",
-    "url": "https://buyhatke.com/gift-cards/adidas-kids-luxe-%28in-store%29-gift-card",
-    "redemptionType": "Offline"
-  },
-  {
     "name": "Adidas Kids-Luxe Gift Card",
     "pct": 10.0,
     "source": "dealo",
@@ -46,13 +32,6 @@
     "pct": 10.0,
     "source": "dealo",
     "url": "/buy/adventra-sports",
-    "redemptionType": "Online"
-  },
-  {
-    "name": "Aeropostale BAGLINE",
-    "pct": 9.99,
-    "source": "buyhatke",
-    "url": "https://buyhatke.com/gift-cards/aeropostale-bagline-gift-card",
     "redemptionType": "Online"
   },
   {
@@ -105,13 +84,6 @@
     "redemptionType": "Offline"
   },
   {
-    "name": "Air UK Route (1 Day Wait)",
-    "pct": 40.0,
-    "source": "buyhatke",
-    "url": "https://buyhatke.com/gift-cards/air-uk-route-%281-day-wait%29-gift-card",
-    "redemptionType": "Online"
-  },
-  {
     "name": "Airport Sim",
     "pct": 13.0,
     "source": "maximize",
@@ -147,20 +119,6 @@
     "redemptionType": "Online"
   },
   {
-    "name": "Aliste",
-    "pct": 26.14,
-    "source": "buyhatke",
-    "url": "https://buyhatke.com/gift-cards/aliste-gift-card",
-    "redemptionType": "Online"
-  },
-  {
-    "name": "Aliste (In Store)",
-    "pct": 40.0,
-    "source": "buyhatke",
-    "url": "https://buyhatke.com/gift-cards/aliste-%28in-store%29-gift-card",
-    "redemptionType": "Offline"
-  },
-  {
     "name": "Allen Solly",
     "pct": 3.0,
     "source": "maximize",
@@ -172,13 +130,6 @@
     "pct": 2.0,
     "source": "gyftr",
     "url": "https://www.gyftr.com/allen-solly-gift-voucher",
-    "redemptionType": "Offline"
-  },
-  {
-    "name": "Allen Solly In Store",
-    "pct": 2.01,
-    "source": "buyhatke",
-    "url": "https://buyhatke.com/gift-cards/allen-solly-%28in-store%29-gift-card",
     "redemptionType": "Offline"
   },
   {
@@ -217,13 +168,6 @@
     "redemptionType": "Online"
   },
   {
-    "name": "Amazon Prime 3 months",
-    "pct": 10.0,
-    "source": "buyhatke",
-    "url": "https://buyhatke.com/gift-cards/amazon-prime-3-months-gift-card",
-    "redemptionType": "Online"
-  },
-  {
     "name": "Amazon Prime Lite Edition",
     "pct": 15.0,
     "source": "maximize",
@@ -235,13 +179,6 @@
     "pct": 10.0,
     "source": "gyftr",
     "url": "https://www.gyftr.com/amazon-prime-membership",
-    "redemptionType": "Online"
-  },
-  {
-    "name": "Amazon Prime Shopping Edition",
-    "pct": 13.52,
-    "source": "buyhatke",
-    "url": "https://buyhatke.com/gift-cards/amazon-prime-shopping-edition-gift-card",
     "redemptionType": "Online"
   },
   {
@@ -266,24 +203,10 @@
     "redemptionType": "In-store"
   },
   {
-    "name": "American Tourister In Store",
-    "pct": 4.89,
-    "source": "buyhatke",
-    "url": "https://buyhatke.com/gift-cards/american-tourister-%28in-store%29-gift-card",
-    "redemptionType": "Offline"
-  },
-  {
     "name": "Apollo Diagnostics",
     "pct": 13.0,
     "source": "dealo",
     "url": "/buy/apollo-diagnostics",
-    "redemptionType": "Online"
-  },
-  {
-    "name": "Apollo Healing",
-    "pct": 10.76,
-    "source": "buyhatke",
-    "url": "https://buyhatke.com/gift-cards/apollo-healing-gift-card",
     "redemptionType": "Online"
   },
   {
@@ -301,32 +224,11 @@
     "redemptionType": "Offline"
   },
   {
-    "name": "Apple Premium 6M In Store 3 Day Wait",
-    "pct": 5.0,
-    "source": "buyhatke",
-    "url": "https://buyhatke.com/gift-cards/apple-premium-6m-%28in-store%252C-3-day-wait%29-gift-card",
-    "redemptionType": "Offline"
-  },
-  {
-    "name": "Apple Premium In Store",
-    "pct": 3.76,
-    "source": "buyhatke",
-    "url": "https://buyhatke.com/gift-cards/apple-premium-%28in-store%29-gift-card",
-    "redemptionType": "Offline"
-  },
-  {
     "name": "Apple Premium Reseller Voucher",
     "pct": 3.0,
     "source": "dealo",
     "url": "/buy/apple-premium-reseller",
     "redemptionType": "In-store"
-  },
-  {
-    "name": "Appreciate (1 Day Wait)",
-    "pct": 40.0,
-    "source": "buyhatke",
-    "url": "https://buyhatke.com/gift-cards/appreciate-%281-day-wait%29-gift-card",
-    "redemptionType": "Online"
   },
   {
     "name": "AppyHigh Prime",
@@ -343,31 +245,17 @@
     "redemptionType": "Online"
   },
   {
-    "name": "Armani Exchange Luxe",
-    "pct": 11.71,
-    "source": "buyhatke",
-    "url": "https://buyhatke.com/gift-cards/armani-exchange-luxe-gift-card",
-    "redemptionType": "Online"
-  },
-  {
-    "name": "Armani Exchange Luxe In Store",
-    "pct": 11.61,
-    "source": "buyhatke",
-    "url": "https://buyhatke.com/gift-cards/armani-exchange-luxe-%28in-store%29-gift-card",
-    "redemptionType": "Offline"
+    "name": "Armani Exchange-Luxe",
+    "pct": 10.0,
+    "source": "maximize",
+    "url": "https://www.maximize.money/gift-cards/Armani%20Exchange-Luxe/451",
+    "redemptionType": "Online + In-store"
   },
   {
     "name": "Armani Exchange-Luxe Gift Card",
     "pct": 10.0,
     "source": "dealo",
     "url": "/buy/armani-exchange-luxe-gift-card",
-    "redemptionType": "Offline"
-  },
-  {
-    "name": "Arrow (In Store)",
-    "pct": 40.0,
-    "source": "buyhatke",
-    "url": "https://buyhatke.com/gift-cards/arrow-%28in-store%29-gift-card",
     "redemptionType": "Offline"
   },
   {
@@ -420,20 +308,6 @@
     "redemptionType": "Online"
   },
   {
-    "name": "AZA Fashions",
-    "pct": 40.0,
-    "source": "buyhatke",
-    "url": "https://buyhatke.com/gift-cards/aza-fashions-gift-card",
-    "redemptionType": "Online"
-  },
-  {
-    "name": "Baazar Kolkata (In Store)",
-    "pct": 40.0,
-    "source": "buyhatke",
-    "url": "https://buyhatke.com/gift-cards/baazar-kolkata-%28in-store%29-gift-card",
-    "redemptionType": "Offline"
-  },
-  {
     "name": "BAGLINE",
     "pct": 13.25,
     "source": "maximize",
@@ -455,20 +329,6 @@
     "redemptionType": "Offline"
   },
   {
-    "name": "Balenciaga Luxe In Store",
-    "pct": 10.84,
-    "source": "buyhatke",
-    "url": "https://buyhatke.com/gift-cards/balenciaga-luxe-%28in-store%29-gift-card",
-    "redemptionType": "Offline"
-  },
-  {
-    "name": "Bally Luxe In Store",
-    "pct": 11.76,
-    "source": "buyhatke",
-    "url": "https://buyhatke.com/gift-cards/bally-luxe-%28in-store%29-gift-card",
-    "redemptionType": "Offline"
-  },
-  {
     "name": "Bally-Luxe Gift Card",
     "pct": 10.0,
     "source": "dealo",
@@ -484,9 +344,9 @@
   },
   {
     "name": "Bare Anatomy",
-    "pct": 40.0,
-    "source": "buyhatke",
-    "url": "https://buyhatke.com/gift-cards/bare-anatomy-gift-card",
+    "pct": 20.0,
+    "source": "gyftr",
+    "url": "https://www.gyftr.com/bare-anatomy",
     "redemptionType": "Online"
   },
   {
@@ -567,13 +427,6 @@
     "redemptionType": "In-store"
   },
   {
-    "name": "Beverly Hills Polo Club In Store",
-    "pct": 11.61,
-    "source": "buyhatke",
-    "url": "https://buyhatke.com/gift-cards/beverly-hills-polo-club-%28in-store%29-gift-card",
-    "redemptionType": "Offline"
-  },
-  {
     "name": "Beyoung",
     "pct": 13.0,
     "source": "dealo",
@@ -593,20 +446,6 @@
     "source": "maximize",
     "url": "https://www.maximize.money/gift-cards/Bhima%20Jewellers%20-%20Coin/934",
     "redemptionType": "In-store"
-  },
-  {
-    "name": "Bhima Jewellers Coin In Store",
-    "pct": 1.07,
-    "source": "buyhatke",
-    "url": "https://buyhatke.com/gift-cards/bhima-jewellers-coin-%28in-store%29-gift-card",
-    "redemptionType": "Offline"
-  },
-  {
-    "name": "Bhima Jewellers Jewellery In Store",
-    "pct": 1.76,
-    "source": "buyhatke",
-    "url": "https://buyhatke.com/gift-cards/bhima-jewellers-jewellery-%28in-store%29-gift-card",
-    "redemptionType": "Offline"
   },
   {
     "name": "Bhima Jewellery",
@@ -693,13 +532,6 @@
     "redemptionType": "Online + In-store"
   },
   {
-    "name": "Bluestone",
-    "pct": 40.0,
-    "source": "buyhatke",
-    "url": "https://buyhatke.com/gift-cards/bluestone-gift-card",
-    "redemptionType": "Both"
-  },
-  {
     "name": "BlueStone Diamond",
     "pct": 6.75,
     "source": "maximize",
@@ -735,18 +567,18 @@
     "redemptionType": "Online"
   },
   {
+    "name": "Body Craft (Clinic)",
+    "pct": 13.25,
+    "source": "maximize",
+    "url": "https://www.maximize.money/gift-cards/Body%20Craft%20%28Clinic%29/1052",
+    "redemptionType": "In-store"
+  },
+  {
     "name": "Body Craft (Salon)",
     "pct": 13.25,
     "source": "maximize",
     "url": "https://www.maximize.money/gift-cards/Body%20Craft%20%28Salon%29/374",
     "redemptionType": "In-store"
-  },
-  {
-    "name": "Body Craft Clinic",
-    "pct": 40.0,
-    "source": "buyhatke",
-    "url": "https://buyhatke.com/gift-cards/body-craft-clinic-gift-card",
-    "redemptionType": null
   },
   {
     "name": "Body Craft In Store",
@@ -770,13 +602,6 @@
     "redemptionType": "Both"
   },
   {
-    "name": "Bottega Veneta Luxe In Store",
-    "pct": 11.76,
-    "source": "buyhatke",
-    "url": "https://buyhatke.com/gift-cards/bottega-veneta-luxe-%28in-store%29-gift-card",
-    "redemptionType": "Offline"
-  },
-  {
     "name": "BOTTEGA VENETA- Luxe Gift Card",
     "pct": 10.0,
     "source": "dealo",
@@ -798,25 +623,11 @@
     "redemptionType": "Online"
   },
   {
-    "name": "BPCL",
-    "pct": 0.4,
-    "source": "buyhatke",
-    "url": "https://buyhatke.com/gift-cards/bpcl-gift-card",
-    "redemptionType": "Online"
-  },
-  {
     "name": "BPCL SmartDrive Fuel",
     "pct": 0.5,
     "source": "maximize",
     "url": "https://www.maximize.money/gift-cards/BPCL%20SmartDrive%20Fuel/631",
     "redemptionType": "In-store"
-  },
-  {
-    "name": "BrainGymJr",
-    "pct": 11.99,
-    "source": "buyhatke",
-    "url": "https://buyhatke.com/gift-cards/braingymjr-gift-card",
-    "redemptionType": "Online"
   },
   {
     "name": "BrainGymJr Gift Voucher",
@@ -833,18 +644,11 @@
     "redemptionType": "Both"
   },
   {
-    "name": "Brooks Brothers Luxe",
-    "pct": 12.63,
-    "source": "buyhatke",
-    "url": "https://buyhatke.com/gift-cards/brooks-brothers-luxe-gift-card",
-    "redemptionType": "Online"
-  },
-  {
-    "name": "Brooks Brothers Luxe In Store",
-    "pct": 11.76,
-    "source": "buyhatke",
-    "url": "https://buyhatke.com/gift-cards/brooks-brothers-luxe-%28in-store%29-gift-card",
-    "redemptionType": "Offline"
+    "name": "Brooks Brothers-Luxe",
+    "pct": 10.0,
+    "source": "maximize",
+    "url": "https://www.maximize.money/gift-cards/Brooks%20Brothers-Luxe/376",
+    "redemptionType": "Online + In-store"
   },
   {
     "name": "Bubbles",
@@ -903,20 +707,6 @@
     "redemptionType": "Both"
   },
   {
-    "name": "Campus Sutra",
-    "pct": 8.29,
-    "source": "buyhatke",
-    "url": "https://buyhatke.com/gift-cards/campus-sutra-gift-card",
-    "redemptionType": "Online"
-  },
-  {
-    "name": "Canali Luxe In Store",
-    "pct": 11.76,
-    "source": "buyhatke",
-    "url": "https://buyhatke.com/gift-cards/canali-luxe-%28in-store%29-gift-card",
-    "redemptionType": "Offline"
-  },
-  {
     "name": "Canali- Luxe Gift Card",
     "pct": 10.0,
     "source": "dealo",
@@ -973,13 +763,6 @@
     "redemptionType": "Offline"
   },
   {
-    "name": "Charles Tyrwhitt Luxe In Store",
-    "pct": 10.84,
-    "source": "buyhatke",
-    "url": "https://buyhatke.com/gift-cards/charles-tyrwhitt-luxe-%28in-store%29-gift-card",
-    "redemptionType": "Offline"
-  },
-  {
     "name": "CHARLES TYRWHITT- Luxe Gift Card",
     "pct": 10.0,
     "source": "dealo",
@@ -994,13 +777,6 @@
     "redemptionType": "Online"
   },
   {
-    "name": "Chicago Pizza In Store",
-    "pct": 40.0,
-    "source": "buyhatke",
-    "url": "https://buyhatke.com/gift-cards/chicago-pizza-%28in-store%29-gift-card",
-    "redemptionType": "Offline"
-  },
-  {
     "name": "Chicco",
     "pct": 11.0,
     "source": "dealo",
@@ -1012,13 +788,6 @@
     "pct": 10.0,
     "source": "dealo",
     "url": "/buy/chumbak",
-    "redemptionType": "Offline"
-  },
-  {
-    "name": "Chunmun In Store",
-    "pct": 40.0,
-    "source": "buyhatke",
-    "url": "https://buyhatke.com/gift-cards/chunmun-%28in-store%29-gift-card",
     "redemptionType": "Offline"
   },
   {
@@ -1092,32 +861,11 @@
     "redemptionType": "Online + In-store"
   },
   {
-    "name": "Coach Luxe",
-    "pct": 11.67,
-    "source": "buyhatke",
-    "url": "https://buyhatke.com/gift-cards/coach-luxe-gift-card",
-    "redemptionType": "Online"
-  },
-  {
-    "name": "Coach luxe In Store",
-    "pct": 10.84,
-    "source": "buyhatke",
-    "url": "https://buyhatke.com/gift-cards/coach-luxe-%28in-store%29-gift-card",
-    "redemptionType": "Offline"
-  },
-  {
     "name": "ColorPlus",
     "pct": 10.75,
     "source": "maximize",
     "url": "https://www.maximize.money/gift-cards/ColorPlus/325",
     "redemptionType": "In-store"
-  },
-  {
-    "name": "ColorPlus In Store",
-    "pct": 9.76,
-    "source": "buyhatke",
-    "url": "https://buyhatke.com/gift-cards/colorplus-%28in-store%29-gift-card",
-    "redemptionType": "Offline"
   },
   {
     "name": "Columbia Sportswear",
@@ -1155,13 +903,6 @@
     "redemptionType": "In-store"
   },
   {
-    "name": "Credit Masterclass",
-    "pct": 40.0,
-    "source": "buyhatke",
-    "url": "https://buyhatke.com/gift-cards/credit-masterclass-gift-card",
-    "redemptionType": "Online"
-  },
-  {
     "name": "Croma",
     "pct": 2.0,
     "source": "dealo",
@@ -1180,13 +921,6 @@
     "pct": 2.0,
     "source": "gyftr",
     "url": "https://www.gyftr.com/cult-gift-card",
-    "redemptionType": "Online"
-  },
-  {
-    "name": "CultFit",
-    "pct": 40.0,
-    "source": "buyhatke",
-    "url": "https://buyhatke.com/gift-cards/cultfit-gift-card",
     "redemptionType": "Online"
   },
   {
@@ -1239,20 +973,6 @@
     "redemptionType": "Online + In-store"
   },
   {
-    "name": "DeVagabond",
-    "pct": 11.88,
-    "source": "buyhatke",
-    "url": "https://buyhatke.com/gift-cards/devagabond-gift-card",
-    "redemptionType": "Online"
-  },
-  {
-    "name": "DIESEL Luxe In Store",
-    "pct": 10.84,
-    "source": "buyhatke",
-    "url": "https://buyhatke.com/gift-cards/diesel-luxe-%28in-store%29-gift-card",
-    "redemptionType": "Offline"
-  },
-  {
     "name": "Diesel- Luxe Gift Card",
     "pct": 10.0,
     "source": "dealo",
@@ -1261,16 +981,9 @@
   },
   {
     "name": "Discord",
-    "pct": 40.0,
-    "source": "buyhatke",
-    "url": "https://buyhatke.com/gift-cards/discord-gift-card",
-    "redemptionType": null
-  },
-  {
-    "name": "Discovery",
-    "pct": 12.88,
-    "source": "buyhatke",
-    "url": "https://buyhatke.com/gift-cards/discovery-gift-card",
+    "pct": 1.75,
+    "source": "maximize",
+    "url": "https://www.maximize.money/gift-cards/Discord/1081",
     "redemptionType": "Online"
   },
   {
@@ -1288,13 +1001,6 @@
     "redemptionType": "Online"
   },
   {
-    "name": "District Pass",
-    "pct": 7.02,
-    "source": "buyhatke",
-    "url": "https://buyhatke.com/gift-cards/district-pass-gift-card",
-    "redemptionType": "Online"
-  },
-  {
     "name": "Dog Man: Mission Impawsible",
     "pct": 6.0,
     "source": "maximize",
@@ -1306,13 +1012,6 @@
     "pct": 16.0,
     "source": "dealo",
     "url": "/buy/dominos",
-    "redemptionType": "Online"
-  },
-  {
-    "name": "Dominos App Only",
-    "pct": 17.27,
-    "source": "buyhatke",
-    "url": "https://buyhatke.com/gift-cards/dominos-app-only-gift-card",
     "redemptionType": "Online"
   },
   {
@@ -1341,13 +1040,6 @@
     "pct": 9.5,
     "source": "gyftr",
     "url": "https://www.gyftr.com/dreamfolks-club-membership",
-    "redemptionType": "Offline"
-  },
-  {
-    "name": "Dune London Luxe In Store",
-    "pct": 10.84,
-    "source": "buyhatke",
-    "url": "https://buyhatke.com/gift-cards/dune-london-luxe-%28in-store%29-gift-card",
     "redemptionType": "Offline"
   },
   {
@@ -1414,13 +1106,6 @@
     "redemptionType": "Offline"
   },
   {
-    "name": "EA7 In Store",
-    "pct": 10.84,
-    "source": "buyhatke",
-    "url": "https://buyhatke.com/gift-cards/ea7-%28in-store%29-gift-card",
-    "redemptionType": "Offline"
-  },
-  {
     "name": "EaseMyTrip",
     "pct": 6.0,
     "source": "dealo",
@@ -1484,25 +1169,11 @@
     "redemptionType": "In-store"
   },
   {
-    "name": "Elleven In Store",
-    "pct": 9.44,
-    "source": "buyhatke",
-    "url": "https://buyhatke.com/gift-cards/elleven-%28in-store%29-gift-card",
-    "redemptionType": "Offline"
-  },
-  {
     "name": "Elver",
     "pct": 28.75,
     "source": "maximize",
     "url": "https://www.maximize.money/gift-cards/Elver/513",
     "redemptionType": "Online"
-  },
-  {
-    "name": "Emporio Armani Luxe In Store",
-    "pct": 11.76,
-    "source": "buyhatke",
-    "url": "https://buyhatke.com/gift-cards/emporio-armani-luxe-%28in-store%29-gift-card",
-    "redemptionType": "Offline"
   },
   {
     "name": "Emporio Armani- Luxe Gift Card",
@@ -1561,13 +1232,6 @@
     "redemptionType": "Online"
   },
   {
-    "name": "Esbeda In Store",
-    "pct": 33.89,
-    "source": "buyhatke",
-    "url": "https://buyhatke.com/gift-cards/esbeda-%28in-store%29-gift-card",
-    "redemptionType": "Offline"
-  },
-  {
     "name": "Estele",
     "pct": 10.0,
     "source": "dealo",
@@ -1589,31 +1253,10 @@
     "redemptionType": "Online"
   },
   {
-    "name": "Euphoria Diamond Jewellery",
-    "pct": 5.32,
-    "source": "buyhatke",
-    "url": "https://buyhatke.com/gift-cards/euphoria-diamond-jewellery-gift-card",
-    "redemptionType": "Online"
-  },
-  {
     "name": "Euphoria Gold Coin",
     "pct": 1.5,
     "source": "dealo",
     "url": "/buy/euphoria-gold-coin",
-    "redemptionType": "Online"
-  },
-  {
-    "name": "Euphoria Gold Jewellery",
-    "pct": 4.01,
-    "source": "buyhatke",
-    "url": "https://buyhatke.com/gift-cards/euphoria-gold-jewellery-gift-card",
-    "redemptionType": "Online"
-  },
-  {
-    "name": "Euphoria Jewellery",
-    "pct": 40.0,
-    "source": "buyhatke",
-    "url": "https://buyhatke.com/gift-cards/euphoria-jewellery-gift-card",
     "redemptionType": "Online"
   },
   {
@@ -1673,32 +1316,11 @@
     "redemptionType": "In-store"
   },
   {
-    "name": "Fastrack Bags In Store 3 Day Wait",
-    "pct": 7.31,
-    "source": "buyhatke",
-    "url": "https://buyhatke.com/gift-cards/fastrack-bags-%28in-store%252C-3-day-wait%29-gift-card",
-    "redemptionType": "Offline"
-  },
-  {
-    "name": "Fastrack In Store 1 Day Wait",
-    "pct": 8.0,
-    "source": "buyhatke",
-    "url": "https://buyhatke.com/gift-cards/fastrack-%28in-store%252C-1-day-wait%29-gift-card",
-    "redemptionType": "Offline"
-  },
-  {
     "name": "Fastrack SmartWatch",
     "pct": 8.0,
     "source": "maximize",
     "url": "https://www.maximize.money/gift-cards/Fastrack%20SmartWatch/580",
     "redemptionType": "Online + In-store"
-  },
-  {
-    "name": "Fastrack SmartWatch 8 Hr Wait",
-    "pct": 7.23,
-    "source": "buyhatke",
-    "url": "https://buyhatke.com/gift-cards/fastrack-smartwatch-%288-hr-wait%29-gift-card",
-    "redemptionType": "Online"
   },
   {
     "name": "Fastrack Smartwatches",
@@ -1883,25 +1505,11 @@
     "redemptionType": "Offline"
   },
   {
-    "name": "G STAR RAW Luxe (In Store, 1 Hr Wait)",
-    "pct": 40.0,
-    "source": "buyhatke",
-    "url": "https://buyhatke.com/gift-cards/g-star-raw-luxe-%28in-store%252C-1-hr-wait%29-gift-card",
-    "redemptionType": "Offline"
-  },
-  {
     "name": "Gaana",
     "pct": 15.0,
     "source": "dealo",
     "url": "/buy/gaana",
     "redemptionType": "Online"
-  },
-  {
-    "name": "Gas Luxe In Store",
-    "pct": 11.76,
-    "source": "buyhatke",
-    "url": "https://buyhatke.com/gift-cards/gas-luxe-%28in-store%29-gift-card",
-    "redemptionType": "Offline"
   },
   {
     "name": "Gas-Luxe",
@@ -1932,13 +1540,6 @@
     "redemptionType": "Online"
   },
   {
-    "name": "Giorgio Armani Luxe In Store",
-    "pct": 10.84,
-    "source": "buyhatke",
-    "url": "https://buyhatke.com/gift-cards/giorgio-armani-luxe-%28in-store%29-gift-card",
-    "redemptionType": "Offline"
-  },
-  {
     "name": "Giorgio Armani- Luxe Gift Card",
     "pct": 10.0,
     "source": "dealo",
@@ -1950,13 +1551,6 @@
     "pct": 12.0,
     "source": "dealo",
     "url": "/buy/giva",
-    "redemptionType": "Online"
-  },
-  {
-    "name": "GIVA Gold Jewellery",
-    "pct": 11.14,
-    "source": "buyhatke",
-    "url": "https://buyhatke.com/gift-cards/giva-gold-jewellery-gift-card",
     "redemptionType": "Online"
   },
   {
@@ -1974,13 +1568,6 @@
     "redemptionType": "Online"
   },
   {
-    "name": "Giva Jewellery RDM",
-    "pct": 11.67,
-    "source": "buyhatke",
-    "url": "https://buyhatke.com/gift-cards/giva-jewellery-rdm-gift-card",
-    "redemptionType": "Online"
-  },
-  {
     "name": "GIVA Silver Coin",
     "pct": 3.0,
     "source": "dealo",
@@ -1993,6 +1580,13 @@
     "source": "maximize",
     "url": "https://www.maximize.money/gift-cards/GIVA%2520Silver%2520Coin/1166",
     "redemptionType": "Online + In-store"
+  },
+  {
+    "name": "Giva-Gold Jewellery",
+    "pct": 4.5,
+    "source": "gyftr",
+    "url": "https://www.gyftr.com/giva-gold-jewellery",
+    "redemptionType": "Both"
   },
   {
     "name": "GIVA Gold Jewellery (Custom)",
@@ -2030,13 +1624,6 @@
     "redemptionType": "Online"
   },
   {
-    "name": "Gong",
-    "pct": 40.0,
-    "source": "buyhatke",
-    "url": "https://buyhatke.com/gift-cards/gong-gift-card",
-    "redemptionType": "Online"
-  },
-  {
     "name": "Google Play",
     "pct": 3.25,
     "source": "maximize",
@@ -2051,13 +1638,6 @@
     "redemptionType": "In-store"
   },
   {
-    "name": "Guhantara (In Store)",
-    "pct": 40.0,
-    "source": "buyhatke",
-    "url": "https://buyhatke.com/gift-cards/guhantara-%28in-store%29-gift-card",
-    "redemptionType": "Offline"
-  },
-  {
     "name": "Gupta Distributors In Store",
     "pct": 2.0,
     "source": "dealo",
@@ -2070,13 +1650,6 @@
     "source": "maximize",
     "url": "https://www.maximize.money/gift-cards/Hamleys%20-%20LUXE/405",
     "redemptionType": "Online + In-store"
-  },
-  {
-    "name": "Hamleys Luxe In Store",
-    "pct": 11.59,
-    "source": "buyhatke",
-    "url": "https://buyhatke.com/gift-cards/hamleys-luxe-%28in-store%29-gift-card",
-    "redemptionType": "Offline"
   },
   {
     "name": "Hamleys-Luxe Gift Card",
@@ -2140,13 +1713,6 @@
     "source": "dealo",
     "url": "/buy/helios",
     "redemptionType": "In-store"
-  },
-  {
-    "name": "Helios In Store 1 Day Wait",
-    "pct": 7.02,
-    "source": "buyhatke",
-    "url": "https://buyhatke.com/gift-cards/helios-%28in-store%252C-1-day-wait%29-gift-card",
-    "redemptionType": "Offline"
   },
   {
     "name": "HERO MOTO",
@@ -2233,20 +1799,6 @@
     "redemptionType": "Online"
   },
   {
-    "name": "Hopscotch",
-    "pct": 2.34,
-    "source": "buyhatke",
-    "url": "https://buyhatke.com/gift-cards/hopscotch-gift-card",
-    "redemptionType": "Online"
-  },
-  {
-    "name": "House of Vaaree",
-    "pct": 40.0,
-    "source": "buyhatke",
-    "url": "https://buyhatke.com/gift-cards/house-of-vaaree-gift-card",
-    "redemptionType": "Online"
-  },
-  {
     "name": "HP Pay",
     "pct": 0.5,
     "source": "maximize",
@@ -2254,32 +1806,11 @@
     "redemptionType": "Online"
   },
   {
-    "name": "HP Pay 250 300",
-    "pct": 40.0,
-    "source": "buyhatke",
-    "url": "https://buyhatke.com/gift-cards/hp-pay-250-300-gift-card",
-    "redemptionType": "Online"
-  },
-  {
-    "name": "HP Pay In App",
-    "pct": 0.43,
-    "source": "buyhatke",
-    "url": "https://buyhatke.com/gift-cards/hp-pay-in-app-gift-card",
-    "redemptionType": "Online"
-  },
-  {
-    "name": "Hugo Boss Luxe",
-    "pct": 11.59,
-    "source": "buyhatke",
-    "url": "https://buyhatke.com/gift-cards/hugo-boss-luxe-gift-card",
-    "redemptionType": "Online"
-  },
-  {
-    "name": "Hugo Boss Luxe In Store",
-    "pct": 10.84,
-    "source": "buyhatke",
-    "url": "https://buyhatke.com/gift-cards/hugo-boss-luxe-%28in-store%29-gift-card",
-    "redemptionType": "Offline"
+    "name": "Hugo Boss-Luxe",
+    "pct": 10.0,
+    "source": "maximize",
+    "url": "https://www.maximize.money/gift-cards/Hugo%20Boss-Luxe/899",
+    "redemptionType": "Online + In-store"
   },
   {
     "name": "Hugo Boss-Luxe Gift Card",
@@ -2315,13 +1846,6 @@
     "source": "dealo",
     "url": "/buy/hush-puppies",
     "redemptionType": "In-store"
-  },
-  {
-    "name": "Hyatt (In Store)",
-    "pct": 40.0,
-    "source": "buyhatke",
-    "url": "https://buyhatke.com/gift-cards/hyatt-%28in-store%29-gift-card",
-    "redemptionType": "Offline"
   },
   {
     "name": "IGP",
@@ -2373,27 +1897,6 @@
     "redemptionType": "Offline"
   },
   {
-    "name": "Indriya Jewellery (In Store)",
-    "pct": 3.99,
-    "source": "buyhatke",
-    "url": "https://buyhatke.com/gift-cards/indriya-jewellery-%28in-store%29-gift-card",
-    "redemptionType": "Offline"
-  },
-  {
-    "name": "Indriya Open (In Store)",
-    "pct": 1.92,
-    "source": "buyhatke",
-    "url": "https://buyhatke.com/gift-cards/indriya-open-%28in-store%29-gift-card",
-    "redemptionType": "Offline"
-  },
-  {
-    "name": "Indriya Studded (In Store)",
-    "pct": 5.32,
-    "source": "buyhatke",
-    "url": "https://buyhatke.com/gift-cards/indriya-studded-%28in-store%29-gift-card",
-    "redemptionType": "Offline"
-  },
-  {
     "name": "INDRIYA – Aditya Birla Gold Jewellery",
     "pct": 4.0,
     "source": "maximize",
@@ -2434,13 +1937,6 @@
     "source": "dealo",
     "url": "/buy/instafab-plus",
     "redemptionType": "Online"
-  },
-  {
-    "name": "IOCL In Store",
-    "pct": 0.4,
-    "source": "buyhatke",
-    "url": "https://buyhatke.com/gift-cards/iocl-%28in-store%29-gift-card",
-    "redemptionType": "Offline"
   },
   {
     "name": "IRTH",
@@ -2485,13 +1981,6 @@
     "redemptionType": "Online"
   },
   {
-    "name": "JACK JONES (In Store)",
-    "pct": 40.0,
-    "source": "buyhatke",
-    "url": "https://buyhatke.com/gift-cards/jack-jones-%28in-store%29-gift-card",
-    "redemptionType": "Offline"
-  },
-  {
     "name": "Jawed Habib",
     "pct": 10.0,
     "source": "maximize",
@@ -2527,13 +2016,6 @@
     "redemptionType": "Offline"
   },
   {
-    "name": "Jimmy Choo Luxe In Store",
-    "pct": 11.76,
-    "source": "buyhatke",
-    "url": "https://buyhatke.com/gift-cards/jimmy-choo-luxe-%28in-store%29-gift-card",
-    "redemptionType": "Offline"
-  },
-  {
     "name": "JIMMY CHOO- Luxe Gift Card",
     "pct": 10.0,
     "source": "dealo",
@@ -2559,13 +2041,6 @@
     "pct": 7.5,
     "source": "dealo",
     "url": "/buy/jiohotstar",
-    "redemptionType": "Online"
-  },
-  {
-    "name": "Jockey",
-    "pct": 13.51,
-    "source": "buyhatke",
-    "url": "https://buyhatke.com/gift-cards/jockey-gift-card",
     "redemptionType": "Online"
   },
   {
@@ -2632,13 +2107,6 @@
     "redemptionType": "Online + In-store"
   },
   {
-    "name": "Joyalukkas Gold and Diamond 12 Hr Wait",
-    "pct": 2.89,
-    "source": "buyhatke",
-    "url": "https://buyhatke.com/gift-cards/joyalukkas-gold-and-diamond-%2812-hr-wait%29-gift-card",
-    "redemptionType": "Online"
-  },
-  {
     "name": "Joyalukkas Pure Gold",
     "pct": 2.0,
     "source": "dealo",
@@ -2650,13 +2118,6 @@
     "pct": 13.0,
     "source": "maximize",
     "url": "https://www.maximize.money/gift-cards/BAGLINE/593",
-    "redemptionType": "Online"
-  },
-  {
-    "name": "Jungle Safari",
-    "pct": 40.0,
-    "source": "buyhatke",
-    "url": "https://buyhatke.com/gift-cards/jungle-safari-gift-card",
     "redemptionType": "Online"
   },
   {
@@ -2703,10 +2164,10 @@
   },
   {
     "name": "Kalyan Gold Jewellery",
-    "pct": 40.0,
-    "source": "buyhatke",
-    "url": "https://buyhatke.com/gift-cards/kalyan-gold-jewellery-gift-card",
-    "redemptionType": "Both"
+    "pct": 2.0,
+    "source": "gyftr",
+    "url": "https://www.gyftr.com/kalyan-gold-jewellery",
+    "redemptionType": "Offline"
   },
   {
     "name": "Kalyan Jewellery",
@@ -2723,32 +2184,18 @@
     "redemptionType": "Both"
   },
   {
-    "name": "KANCHIPURAM NARAYANI SILKS",
-    "pct": 40.0,
-    "source": "buyhatke",
-    "url": "https://buyhatke.com/gift-cards/kanchipuram-narayani-silks-gift-card",
-    "redemptionType": "Online"
-  },
-  {
-    "name": "Kate Spade Luxe",
-    "pct": 11.59,
-    "source": "buyhatke",
-    "url": "https://buyhatke.com/gift-cards/kate-spade-luxe-gift-card",
-    "redemptionType": "Online"
-  },
-  {
-    "name": "Kate Spade Luxe In Store",
-    "pct": 10.84,
-    "source": "buyhatke",
-    "url": "https://buyhatke.com/gift-cards/kate-spade-luxe-%28in-store%29-gift-card",
-    "redemptionType": "Offline"
-  },
-  {
     "name": "Kate Spade- Luxe Gift Card",
     "pct": 10.0,
     "source": "dealo",
     "url": "/buy/kate-spade-luxe-gift-card",
     "redemptionType": "Offline"
+  },
+  {
+    "name": "Kate Spade-Luxe",
+    "pct": 10.0,
+    "source": "maximize",
+    "url": "https://www.maximize.money/gift-cards/Kate%20Spade-Luxe/560",
+    "redemptionType": "Online + In-store"
   },
   {
     "name": "Ketan Diamonds - Diamond Only",
@@ -2777,20 +2224,6 @@
     "source": "dealo",
     "url": "/buy/kfc",
     "redemptionType": "Online + In-store"
-  },
-  {
-    "name": "Khadims (In Store)",
-    "pct": 40.0,
-    "source": "buyhatke",
-    "url": "https://buyhatke.com/gift-cards/khadims-%28in-store%29-gift-card",
-    "redemptionType": "Offline"
-  },
-  {
-    "name": "Kiehls In Store",
-    "pct": 3.29,
-    "source": "buyhatke",
-    "url": "https://buyhatke.com/gift-cards/kiehls-%28in-store%29-gift-card",
-    "redemptionType": "Offline"
   },
   {
     "name": "Kimirica",
@@ -2884,34 +2317,6 @@
     "redemptionType": "In-store"
   },
   {
-    "name": "Leaf Studios",
-    "pct": 40.0,
-    "source": "buyhatke",
-    "url": "https://buyhatke.com/gift-cards/leaf-studios-gift-card",
-    "redemptionType": "Online"
-  },
-  {
-    "name": "Lee",
-    "pct": 40.0,
-    "source": "buyhatke",
-    "url": "https://buyhatke.com/gift-cards/lee-gift-card",
-    "redemptionType": "Online"
-  },
-  {
-    "name": "Lee 3 Day Wait",
-    "pct": 40.0,
-    "source": "buyhatke",
-    "url": "https://buyhatke.com/gift-cards/lee-%283-day-wait%29-gift-card",
-    "redemptionType": "Online"
-  },
-  {
-    "name": "Lee In Store",
-    "pct": 40.0,
-    "source": "buyhatke",
-    "url": "https://buyhatke.com/gift-cards/lee-%28in-store%29-gift-card",
-    "redemptionType": "Offline"
-  },
-  {
     "name": "Lego",
     "pct": 2.5,
     "source": "dealo",
@@ -2924,27 +2329,6 @@
     "source": "dealo",
     "url": "/buy/lenskart",
     "redemptionType": "Both"
-  },
-  {
-    "name": "Levis",
-    "pct": 4.62,
-    "source": "buyhatke",
-    "url": "https://buyhatke.com/gift-cards/levis-gift-card",
-    "redemptionType": "Online"
-  },
-  {
-    "name": "Levis (3 Day Wait)",
-    "pct": 4.89,
-    "source": "buyhatke",
-    "url": "https://buyhatke.com/gift-cards/levis-%283-day-wait%29-gift-card",
-    "redemptionType": "Both"
-  },
-  {
-    "name": "Levis In Store",
-    "pct": 9.0,
-    "source": "buyhatke",
-    "url": "https://buyhatke.com/gift-cards/levis-%28in-store%29-gift-card",
-    "redemptionType": "Offline"
   },
   {
     "name": "Libas",
@@ -2997,9 +2381,9 @@
   },
   {
     "name": "Live Hindustan",
-    "pct": 40.59,
-    "source": "buyhatke",
-    "url": "https://buyhatke.com/gift-cards/live-hindustan-gift-card",
+    "pct": 40.0,
+    "source": "gyftr",
+    "url": "https://www.gyftr.com/live-hindustan",
     "redemptionType": "Online"
   },
   {
@@ -3045,20 +2429,6 @@
     "redemptionType": "Offline"
   },
   {
-    "name": "Louis Philippe In Store",
-    "pct": 5.76,
-    "source": "buyhatke",
-    "url": "https://buyhatke.com/gift-cards/louis-philippe-%28in-store%29-gift-card",
-    "redemptionType": "Offline"
-  },
-  {
-    "name": "Love Beauty Planet",
-    "pct": 40.0,
-    "source": "buyhatke",
-    "url": "https://buyhatke.com/gift-cards/love-beauty-planet-gift-card",
-    "redemptionType": "Online"
-  },
-  {
     "name": "Lulu Daily",
     "pct": 2.0,
     "source": "dealo",
@@ -3085,13 +2455,6 @@
     "source": "dealo",
     "url": "/buy/lunch-box",
     "redemptionType": "Online"
-  },
-  {
-    "name": "Luxe",
-    "pct": 11.69,
-    "source": "buyhatke",
-    "url": "https://buyhatke.com/gift-cards/luxe-gift-card",
-    "redemptionType": "Both"
   },
   {
     "name": "Luxe Gift Card",
@@ -3122,13 +2485,6 @@
     "redemptionType": "Offline"
   },
   {
-    "name": "Madame In Store",
-    "pct": 7.39,
-    "source": "buyhatke",
-    "url": "https://buyhatke.com/gift-cards/madame-%28in-store%29-gift-card",
-    "redemptionType": "Offline"
-  },
-  {
     "name": "Made in Punjab",
     "pct": 16.0,
     "source": "maximize",
@@ -3141,13 +2497,6 @@
     "source": "dealo",
     "url": "/buy/mainland-china",
     "redemptionType": "In-store"
-  },
-  {
-    "name": "Maje Luxe In Store",
-    "pct": 10.84,
-    "source": "buyhatke",
-    "url": "https://buyhatke.com/gift-cards/maje-luxe-%28in-store%29-gift-card",
-    "redemptionType": "Offline"
   },
   {
     "name": "MAJE- Luxe Gift Card",
@@ -3227,11 +2576,11 @@
     "redemptionType": "Both"
   },
   {
-    "name": "Malabar Gold Jewellery",
-    "pct": 2.1,
-    "source": "buyhatke",
-    "url": "https://buyhatke.com/gift-cards/malabar-gold-jewellery-gift-card",
-    "redemptionType": "Online"
+    "name": "Malabar Gold jewellery",
+    "pct": 2.0,
+    "source": "maximize",
+    "url": "https://www.maximize.money/gift-cards/Malabar/879",
+    "redemptionType": "Online + In-store"
   },
   {
     "name": "Malabar Jewellery",
@@ -3242,16 +2591,16 @@
   },
   {
     "name": "Malabar Silver Coin",
-    "pct": 40.0,
-    "source": "buyhatke",
-    "url": "https://buyhatke.com/gift-cards/malabar-silver-coin-gift-card",
+    "pct": 2.0,
+    "source": "gyftr",
+    "url": "https://www.gyftr.com/malabar-silver-coin",
     "redemptionType": "Both"
   },
   {
     "name": "Mamaearth",
-    "pct": 40.0,
-    "source": "buyhatke",
-    "url": "https://buyhatke.com/gift-cards/mamaearth-gift-card",
+    "pct": 15.0,
+    "source": "gyftr",
+    "url": "https://www.gyftr.com/mamaearth",
     "redemptionType": "Online"
   },
   {
@@ -3260,20 +2609,6 @@
     "source": "dealo",
     "url": "/buy/mango",
     "redemptionType": "Offline"
-  },
-  {
-    "name": "Manyavar In Store",
-    "pct": 5.74,
-    "source": "buyhatke",
-    "url": "https://buyhatke.com/gift-cards/manyavar-%28in-store%29-gift-card",
-    "redemptionType": "Offline"
-  },
-  {
-    "name": "Maple",
-    "pct": 40.0,
-    "source": "buyhatke",
-    "url": "https://buyhatke.com/gift-cards/maple-gift-card",
-    "redemptionType": "Both"
   },
   {
     "name": "Marks & Spencer",
@@ -3304,34 +2639,6 @@
     "redemptionType": "Offline"
   },
   {
-    "name": "Marriott Dining 2 (In Store)",
-    "pct": 40.0,
-    "source": "buyhatke",
-    "url": "https://buyhatke.com/gift-cards/marriott-dining-2-%28in-store%29-gift-card",
-    "redemptionType": "Offline"
-  },
-  {
-    "name": "Marriott Dining In Store",
-    "pct": 6.59,
-    "source": "buyhatke",
-    "url": "https://buyhatke.com/gift-cards/marriott-dining-%28in-store%29-gift-card",
-    "redemptionType": "Offline"
-  },
-  {
-    "name": "Marriott E Dining In Store",
-    "pct": 40.0,
-    "source": "buyhatke",
-    "url": "https://buyhatke.com/gift-cards/marriott-e-dining-%28in-store%29-gift-card",
-    "redemptionType": "Offline"
-  },
-  {
-    "name": "Marriott Hotels In Store",
-    "pct": 6.59,
-    "source": "buyhatke",
-    "url": "https://buyhatke.com/gift-cards/marriott-hotels-%28in-store%29-gift-card",
-    "redemptionType": "Offline"
-  },
-  {
     "name": "Marriott Hotels India",
     "pct": 7.75,
     "source": "maximize",
@@ -3351,13 +2658,6 @@
     "source": "maximize",
     "url": "https://www.maximize.money/gift-cards/Marriott%20India%20-Spa/1097",
     "redemptionType": "In-store"
-  },
-  {
-    "name": "Marriott SPA In Store",
-    "pct": 6.59,
-    "source": "buyhatke",
-    "url": "https://buyhatke.com/gift-cards/marriott-spa-%28in-store%29-gift-card",
-    "redemptionType": "Offline"
   },
   {
     "name": "Maruti Suzuki",
@@ -3388,13 +2688,6 @@
     "redemptionType": "Offline"
   },
   {
-    "name": "McDonalds In Store",
-    "pct": 40.0,
-    "source": "buyhatke",
-    "url": "https://buyhatke.com/gift-cards/mcdonalds-%28in-store%29-gift-card",
-    "redemptionType": "Offline"
-  },
-  {
     "name": "Me N Moms",
     "pct": 8.0,
     "source": "dealo",
@@ -3420,13 +2713,6 @@
     "pct": 4.0,
     "source": "dealo",
     "url": "/buy/mia",
-    "redemptionType": "Offline"
-  },
-  {
-    "name": "Michael Kors Luxe In Store",
-    "pct": 10.84,
-    "source": "buyhatke",
-    "url": "https://buyhatke.com/gift-cards/michael-kors-luxe-%28in-store%29-gift-card",
     "redemptionType": "Offline"
   },
   {
@@ -3549,13 +2835,6 @@
     "redemptionType": "Online + In-store"
   },
   {
-    "name": "Mothercare Luxe In Store",
-    "pct": 10.84,
-    "source": "buyhatke",
-    "url": "https://buyhatke.com/gift-cards/mothercare-luxe-%28in-store%29-gift-card",
-    "redemptionType": "Offline"
-  },
-  {
     "name": "Mothercare-Luxe Gift Card",
     "pct": 10.0,
     "source": "dealo",
@@ -3589,13 +2868,6 @@
     "source": "gyftr",
     "url": "https://www.gyftr.com/ms-xbox-game-pass-ultimate",
     "redemptionType": "Online"
-  },
-  {
-    "name": "Muji Luxe In Store",
-    "pct": 10.84,
-    "source": "buyhatke",
-    "url": "https://buyhatke.com/gift-cards/muji-luxe-%28in-store%29-gift-card",
-    "redemptionType": "Offline"
   },
   {
     "name": "MUJI- Luxe Gift Card",
@@ -3724,24 +2996,10 @@
     "redemptionType": "In-store"
   },
   {
-    "name": "Neerus In Store",
-    "pct": 40.0,
-    "source": "buyhatke",
-    "url": "https://buyhatke.com/gift-cards/neerus-%28in-store%29-gift-card",
-    "redemptionType": "Offline"
-  },
-  {
     "name": "Nestasia",
-    "pct": 40.0,
-    "source": "buyhatke",
-    "url": "https://buyhatke.com/gift-cards/nestasia-gift-card",
-    "redemptionType": null
-  },
-  {
-    "name": "Nestasia (In Store)",
-    "pct": 9.99,
-    "source": "buyhatke",
-    "url": "https://buyhatke.com/gift-cards/nestasia-%28in-store%29-gift-card",
+    "pct": 13.0,
+    "source": "gyftr",
+    "url": "https://www.gyftr.com/nestasia",
     "redemptionType": "Offline"
   },
   {
@@ -3843,13 +3101,6 @@
     "redemptionType": "Online + In-store"
   },
   {
-    "name": "Ode Spa Salon In Store",
-    "pct": 10.84,
-    "source": "buyhatke",
-    "url": "https://buyhatke.com/gift-cards/ode-spa-salon-%28in-store%29-gift-card",
-    "redemptionType": "Offline"
-  },
-  {
     "name": "Oh! Calcutta",
     "pct": 8.0,
     "source": "dealo",
@@ -3864,32 +3115,11 @@
     "redemptionType": "Online"
   },
   {
-    "name": "OM BOOK SHOP",
-    "pct": 40.0,
-    "source": "buyhatke",
-    "url": "https://buyhatke.com/gift-cards/om-book-shop-gift-card",
-    "redemptionType": "Online"
-  },
-  {
-    "name": "Organic In Store",
-    "pct": 9.76,
-    "source": "buyhatke",
-    "url": "https://buyhatke.com/gift-cards/organic-%28in-store%29-gift-card",
-    "redemptionType": "Offline"
-  },
-  {
     "name": "Organic India",
     "pct": 6.0,
     "source": "dealo",
     "url": "/buy/organic-india",
     "redemptionType": "In-store"
-  },
-  {
-    "name": "Origin Nutrition",
-    "pct": 15.88,
-    "source": "buyhatke",
-    "url": "https://buyhatke.com/gift-cards/origin-nutrition-gift-card",
-    "redemptionType": "Online"
   },
   {
     "name": "Ornaz",
@@ -3934,13 +3164,6 @@
     "redemptionType": "In-store"
   },
   {
-    "name": "Park Avenue In Store",
-    "pct": 10.11,
-    "source": "buyhatke",
-    "url": "https://buyhatke.com/gift-cards/park-avenue-%28in-store%29-gift-card",
-    "redemptionType": "Offline"
-  },
-  {
     "name": "Parx",
     "pct": 10.75,
     "source": "maximize",
@@ -3948,32 +3171,11 @@
     "redemptionType": "In-store"
   },
   {
-    "name": "Parx In Store",
-    "pct": 10.11,
-    "source": "buyhatke",
-    "url": "https://buyhatke.com/gift-cards/parx-%28in-store%29-gift-card",
-    "redemptionType": "Offline"
-  },
-  {
     "name": "Paul and Shark - Luxe",
     "pct": 9.75,
     "source": "maximize",
     "url": "https://www.maximize.money/gift-cards/Paul%20and%20Shark%20-%20Luxe/35",
     "redemptionType": "In-store"
-  },
-  {
-    "name": "Paul and Shark Luxe In Store",
-    "pct": 40.0,
-    "source": "buyhatke",
-    "url": "https://buyhatke.com/gift-cards/paul-and-shark-luxe-%28in-store%29-gift-card",
-    "redemptionType": "Offline"
-  },
-  {
-    "name": "Paul Shark Luxe In Store",
-    "pct": 10.84,
-    "source": "buyhatke",
-    "url": "https://buyhatke.com/gift-cards/paul-shark-luxe-%28in-store%29-gift-card",
-    "redemptionType": "Offline"
   },
   {
     "name": "PAUL SHARK- Luxe Gift Card",
@@ -3997,13 +3199,6 @@
     "redemptionType": "Offline"
   },
   {
-    "name": "PC Chandra Gems Gold Coin",
-    "pct": 40.0,
-    "source": "buyhatke",
-    "url": "https://buyhatke.com/gift-cards/pc-chandra-gems-gold-coin-gift-card",
-    "redemptionType": "Both"
-  },
-  {
     "name": "PC Chandra Gold Coin",
     "pct": 1.0,
     "source": "maximize",
@@ -4025,20 +3220,6 @@
     "redemptionType": "Offline"
   },
   {
-    "name": "PCJ Diamond",
-    "pct": 2.98,
-    "source": "buyhatke",
-    "url": "https://buyhatke.com/gift-cards/pcj-diamond-gift-card",
-    "redemptionType": "Online"
-  },
-  {
-    "name": "PCJ Diamond (In Store)",
-    "pct": 2.34,
-    "source": "buyhatke",
-    "url": "https://buyhatke.com/gift-cards/pcj-diamond-%28in-store%29-gift-card",
-    "redemptionType": "Offline"
-  },
-  {
     "name": "PCJ Diamond Jewellery",
     "pct": 2.0,
     "source": "dealo",
@@ -4051,13 +3232,6 @@
     "source": "maximize",
     "url": "https://www.maximize.money/gift-cards/PCJ%20Gold%20Coin/909",
     "redemptionType": "In-store"
-  },
-  {
-    "name": "PCJ Gold Coin In Store",
-    "pct": 0.64,
-    "source": "buyhatke",
-    "url": "https://buyhatke.com/gift-cards/pcj-gold-coin-%28in-store%29-gift-card",
-    "redemptionType": "Offline"
   },
   {
     "name": "PCJ Gold Coin Jewellery",
@@ -4081,38 +3255,10 @@
     "redemptionType": null
   },
   {
-    "name": "Peora Fashions In Store",
-    "pct": 12.61,
-    "source": "buyhatke",
-    "url": "https://buyhatke.com/gift-cards/peora-fashions-%28in-store%29-gift-card",
-    "redemptionType": "Offline"
-  },
-  {
-    "name": "PEORA In Store",
-    "pct": 10.84,
-    "source": "buyhatke",
-    "url": "https://buyhatke.com/gift-cards/peora-%28in-store%29-gift-card",
-    "redemptionType": "Offline"
-  },
-  {
     "name": "Pepperfry",
     "pct": 3.0,
     "source": "dealo",
     "url": "/buy/pepperfry",
-    "redemptionType": "Online"
-  },
-  {
-    "name": "Pepperfry Luxury",
-    "pct": 40.0,
-    "source": "buyhatke",
-    "url": "https://buyhatke.com/gift-cards/pepperfry-luxury-gift-card",
-    "redemptionType": "Online"
-  },
-  {
-    "name": "Perfume2Order",
-    "pct": 40.0,
-    "source": "buyhatke",
-    "url": "https://buyhatke.com/gift-cards/perfume2order-gift-card",
     "redemptionType": "Online"
   },
   {
@@ -4130,24 +3276,10 @@
     "redemptionType": "Offline"
   },
   {
-    "name": "Peter England In Store",
-    "pct": 5.76,
-    "source": "buyhatke",
-    "url": "https://buyhatke.com/gift-cards/peter-england-%28in-store%29-gift-card",
-    "redemptionType": "Offline"
-  },
-  {
     "name": "Philips",
     "pct": 6.0,
     "source": "dealo",
     "url": "/buy/philips",
-    "redemptionType": "Online"
-  },
-  {
-    "name": "PhonePe",
-    "pct": 40.0,
-    "source": "buyhatke",
-    "url": "https://buyhatke.com/gift-cards/phonepe-gift-card",
     "redemptionType": "Online"
   },
   {
@@ -4173,9 +3305,9 @@
   },
   {
     "name": "Pixel Go",
-    "pct": 15.39,
-    "source": "buyhatke",
-    "url": "https://buyhatke.com/gift-cards/pixel-go-gift-card",
+    "pct": 14.75,
+    "source": "maximize",
+    "url": "https://www.maximize.money/gift-cards/Pixel%20Go/664",
     "redemptionType": "Online"
   },
   {
@@ -4207,24 +3339,10 @@
     "redemptionType": "Offline"
   },
   {
-    "name": "Planet Fashion In Store",
-    "pct": 2.76,
-    "source": "buyhatke",
-    "url": "https://buyhatke.com/gift-cards/planet-fashion-%28in-store%29-gift-card",
-    "redemptionType": "Offline"
-  },
-  {
     "name": "Playo",
     "pct": 4.5,
     "source": "dealo",
     "url": "/buy/playo",
-    "redemptionType": "Online"
-  },
-  {
-    "name": "Playstation",
-    "pct": 40.0,
-    "source": "buyhatke",
-    "url": "https://buyhatke.com/gift-cards/playstation-gift-card",
     "redemptionType": "Online"
   },
   {
@@ -4249,32 +3367,11 @@
     "redemptionType": "In-store"
   },
   {
-    "name": "Polaroid",
-    "pct": 40.0,
-    "source": "buyhatke",
-    "url": "https://buyhatke.com/gift-cards/polaroid-gift-card",
-    "redemptionType": "Online"
-  },
-  {
     "name": "Porter",
     "pct": 6.0,
     "source": "dealo",
     "url": "/buy/porter",
     "redemptionType": "Online"
-  },
-  {
-    "name": "Pothys In Store",
-    "pct": 1.38,
-    "source": "buyhatke",
-    "url": "https://buyhatke.com/gift-cards/pothys-%28in-store%29-gift-card",
-    "redemptionType": "Offline"
-  },
-  {
-    "name": "Pottery Barn Luxe In Store",
-    "pct": 10.84,
-    "source": "buyhatke",
-    "url": "https://buyhatke.com/gift-cards/pottery-barn-luxe-%28in-store%29-gift-card",
-    "redemptionType": "Offline"
   },
   {
     "name": "Pottery Barn- Luxe Gift Card",
@@ -4305,13 +3402,6 @@
     "redemptionType": "Online"
   },
   {
-    "name": "Pret A Manger Luxe In Store",
-    "pct": 10.84,
-    "source": "buyhatke",
-    "url": "https://buyhatke.com/gift-cards/pret-a-manger-luxe-%28in-store%29-gift-card",
-    "redemptionType": "Offline"
-  },
-  {
     "name": "Pret A Manger-Luxe Gift Card",
     "pct": 10.0,
     "source": "dealo",
@@ -4330,13 +3420,6 @@
     "pct": 11.0,
     "source": "gyftr",
     "url": "https://www.gyftr.com/puma",
-    "redemptionType": "Offline"
-  },
-  {
-    "name": "Puma In Store",
-    "pct": 10.11,
-    "source": "buyhatke",
-    "url": "https://buyhatke.com/gift-cards/puma-%28in-store%29-gift-card",
     "redemptionType": "Offline"
   },
   {
@@ -4366,13 +3449,6 @@
     "source": "gyftr",
     "url": "https://www.gyftr.com/quick-heal",
     "redemptionType": "Online"
-  },
-  {
-    "name": "R B In Store",
-    "pct": 12.76,
-    "source": "buyhatke",
-    "url": "https://buyhatke.com/gift-cards/r-b-%28in-store%29-gift-card",
-    "redemptionType": "Offline"
   },
   {
     "name": "R&B",
@@ -4445,13 +3521,6 @@
     "redemptionType": "In-store"
   },
   {
-    "name": "Raymond Ready to Wear In Store",
-    "pct": 8.72,
-    "source": "buyhatke",
-    "url": "https://buyhatke.com/gift-cards/raymond-ready-to-wear-%28in-store%29-gift-card",
-    "redemptionType": "Offline"
-  },
-  {
     "name": "Razer Gold",
     "pct": 0.4,
     "source": "dealo",
@@ -4473,13 +3542,6 @@
     "redemptionType": "Online"
   },
   {
-    "name": "Real Cricket",
-    "pct": 9.86,
-    "source": "buyhatke",
-    "url": "https://buyhatke.com/gift-cards/real-cricket-gift-card",
-    "redemptionType": "Online"
-  },
-  {
     "name": "redBus",
     "pct": 2.5,
     "source": "dealo",
@@ -4498,20 +3560,6 @@
     "pct": 0.5,
     "source": "gyftr",
     "url": "https://www.gyftr.com/reliance-digital",
-    "redemptionType": "Offline"
-  },
-  {
-    "name": "Reliance In Store",
-    "pct": 0.64,
-    "source": "buyhatke",
-    "url": "https://buyhatke.com/gift-cards/reliance-%28in-store%29-gift-card",
-    "redemptionType": "Offline"
-  },
-  {
-    "name": "Reliance Jewels In Store",
-    "pct": 0.64,
-    "source": "buyhatke",
-    "url": "https://buyhatke.com/gift-cards/reliance-jewels-%28in-store%29-gift-card",
     "redemptionType": "Offline"
   },
   {
@@ -4613,25 +3661,11 @@
     "redemptionType": "Online"
   },
   {
-    "name": "Ritu Kumar Luxe In Store",
-    "pct": 10.84,
-    "source": "buyhatke",
-    "url": "https://buyhatke.com/gift-cards/ritu-kumar-luxe-%28in-store%29-gift-card",
-    "redemptionType": "Offline"
-  },
-  {
     "name": "RITU KUMAR- Luxe Gift Card",
     "pct": 10.0,
     "source": "dealo",
     "url": "/buy/ritu-kumar-luxe-gift-card",
     "redemptionType": "Both"
-  },
-  {
-    "name": "River Roost In Store",
-    "pct": 40.0,
-    "source": "buyhatke",
-    "url": "https://buyhatke.com/gift-cards/river-roost-%28in-store%29-gift-card",
-    "redemptionType": "Offline"
   },
   {
     "name": "Roblox",
@@ -4663,51 +3697,16 @@
   },
   {
     "name": "Samsonite",
-    "pct": 40.0,
-    "source": "buyhatke",
-    "url": "https://buyhatke.com/gift-cards/samsonite-gift-card",
-    "redemptionType": "Online"
-  },
-  {
-    "name": "Samsonite In Store",
-    "pct": 4.89,
-    "source": "buyhatke",
-    "url": "https://buyhatke.com/gift-cards/samsonite-%28in-store%29-gift-card",
-    "redemptionType": "Offline"
-  },
-  {
-    "name": "Sandro Luxe In Store",
-    "pct": 10.84,
-    "source": "buyhatke",
-    "url": "https://buyhatke.com/gift-cards/sandro-luxe-%28in-store%29-gift-card",
-    "redemptionType": "Offline"
+    "pct": 6.25,
+    "source": "maximize",
+    "url": "https://www.maximize.money/gift-cards/Samsonite/251",
+    "redemptionType": "In-store"
   },
   {
     "name": "Sandro-Luxe Gift Card",
     "pct": 10.0,
     "source": "dealo",
     "url": "/buy/sandro-luxe-gift-card",
-    "redemptionType": "Offline"
-  },
-  {
-    "name": "Sathya In Store",
-    "pct": 1.38,
-    "source": "buyhatke",
-    "url": "https://buyhatke.com/gift-cards/sathya-%28in-store%29-gift-card",
-    "redemptionType": "Offline"
-  },
-  {
-    "name": "Satya Paul Luxe",
-    "pct": 11.16,
-    "source": "buyhatke",
-    "url": "https://buyhatke.com/gift-cards/satya-paul-luxe-gift-card",
-    "redemptionType": "Online"
-  },
-  {
-    "name": "Satya Paul Luxe In Store",
-    "pct": 11.76,
-    "source": "buyhatke",
-    "url": "https://buyhatke.com/gift-cards/satya-paul-luxe-%28in-store%29-gift-card",
     "redemptionType": "Offline"
   },
   {
@@ -4718,17 +3717,17 @@
     "redemptionType": "Both"
   },
   {
+    "name": "Satya Paul-Luxe",
+    "pct": 10.0,
+    "source": "maximize",
+    "url": "https://www.maximize.money/gift-cards/Satya%20Paul-Luxe/475",
+    "redemptionType": "Online + In-store"
+  },
+  {
     "name": "Scotch & Soda -Luxe Gift Card",
     "pct": 10.0,
     "source": "dealo",
     "url": "/buy/scotch-soda-luxe-gift-card",
-    "redemptionType": "Offline"
-  },
-  {
-    "name": "Scotch and Soda Luxe In Store",
-    "pct": 11.67,
-    "source": "buyhatke",
-    "url": "https://buyhatke.com/gift-cards/scotch-and-soda-luxe-%28in-store%29-gift-card",
     "redemptionType": "Offline"
   },
   {
@@ -4739,39 +3738,11 @@
     "redemptionType": "Online + In-store"
   },
   {
-    "name": "Scotch Soda Luxe In Store",
-    "pct": 11.76,
-    "source": "buyhatke",
-    "url": "https://buyhatke.com/gift-cards/scotch-soda-luxe-%28in-store%29-gift-card",
-    "redemptionType": "Offline"
-  },
-  {
-    "name": "SELECTED HOMME (In Store)",
-    "pct": 40.0,
-    "source": "buyhatke",
-    "url": "https://buyhatke.com/gift-cards/selected-homme-%28in-store%29-gift-card",
-    "redemptionType": "Offline"
-  },
-  {
     "name": "Senco Gold",
     "pct": 3.25,
     "source": "maximize",
     "url": "https://www.maximize.money/gift-cards/Senco%20Gold/726",
     "redemptionType": "In-store"
-  },
-  {
-    "name": "Senco Gold In Store",
-    "pct": 40.0,
-    "source": "buyhatke",
-    "url": "https://buyhatke.com/gift-cards/senco-gold-%28in-store%29-gift-card",
-    "redemptionType": "Offline"
-  },
-  {
-    "name": "Seniority (In Store)",
-    "pct": 40.0,
-    "source": "buyhatke",
-    "url": "https://buyhatke.com/gift-cards/seniority-%28in-store%29-gift-card",
-    "redemptionType": "Offline"
   },
   {
     "name": "Shell (1 Day Wait)",
@@ -4809,13 +3780,6 @@
     "redemptionType": "Online"
   },
   {
-    "name": "Shoppers Stop",
-    "pct": 1.76,
-    "source": "buyhatke",
-    "url": "https://buyhatke.com/gift-cards/shoppers-stop-gift-card",
-    "redemptionType": "Both"
-  },
-  {
     "name": "Shopy Vision",
     "pct": 3.0,
     "source": "dealo",
@@ -4828,13 +3792,6 @@
     "source": "maximize",
     "url": "https://www.maximize.money/gift-cards/SIGREE/678",
     "redemptionType": "In-store"
-  },
-  {
-    "name": "SIGREE In Store",
-    "pct": 12.86,
-    "source": "buyhatke",
-    "url": "https://buyhatke.com/gift-cards/sigree-%28in-store%29-gift-card",
-    "redemptionType": "Offline"
   },
   {
     "name": "Simon Carter",
@@ -4863,13 +3820,6 @@
     "source": "dealo",
     "url": "/buy/skinn",
     "redemptionType": "In-store"
-  },
-  {
-    "name": "Skinn In Store 3 Day Wait",
-    "pct": 7.31,
-    "source": "buyhatke",
-    "url": "https://buyhatke.com/gift-cards/skinn-%28in-store%252C-3-day-wait%29-gift-card",
-    "redemptionType": "Offline"
   },
   {
     "name": "Skullcandy",
@@ -4914,13 +3864,6 @@
     "redemptionType": "Online"
   },
   {
-    "name": "SonyLiv 6 Months",
-    "pct": 40.0,
-    "source": "buyhatke",
-    "url": "https://buyhatke.com/gift-cards/sonyliv-6-months-gift-card",
-    "redemptionType": "Online"
-  },
-  {
     "name": "SOTC Travel",
     "pct": 4.0,
     "source": "dealo",
@@ -4949,17 +3892,10 @@
     "redemptionType": "Online"
   },
   {
-    "name": "Spencers (In Store)",
-    "pct": 3.76,
-    "source": "buyhatke",
-    "url": "https://buyhatke.com/gift-cards/spencers-%28in-store%29-gift-card",
-    "redemptionType": "Offline"
-  },
-  {
     "name": "SpiceJet",
-    "pct": 40.0,
-    "source": "buyhatke",
-    "url": "https://buyhatke.com/gift-cards/spicejet-gift-card",
+    "pct": 5.5,
+    "source": "maximize",
+    "url": "https://www.maximize.money/gift-cards/SpiceJet/924",
     "redemptionType": "Online"
   },
   {
@@ -5005,13 +3941,6 @@
     "redemptionType": "Online"
   },
   {
-    "name": "Steam Lysto",
-    "pct": 40.0,
-    "source": "buyhatke",
-    "url": "https://buyhatke.com/gift-cards/steam-lysto-gift-card",
-    "redemptionType": "Online"
-  },
-  {
     "name": "Sterling Holidays",
     "pct": 10.0,
     "source": "dealo",
@@ -5019,18 +3948,11 @@
     "redemptionType": "Online + In-store"
   },
   {
-    "name": "Steve Madde Luxe",
-    "pct": 12.51,
-    "source": "buyhatke",
-    "url": "https://buyhatke.com/gift-cards/steve-madde-luxe-gift-card",
-    "redemptionType": "Online"
-  },
-  {
-    "name": "Steve Madden Luxe In Store",
-    "pct": 40.0,
-    "source": "buyhatke",
-    "url": "https://buyhatke.com/gift-cards/steve-madden-luxe-%28in-store%29-gift-card",
-    "redemptionType": "Offline"
+    "name": "Steve Madde-Luxe",
+    "pct": 10.0,
+    "source": "maximize",
+    "url": "https://www.maximize.money/gift-cards/Steve%20Madde-Luxe/901",
+    "redemptionType": "Online + In-store"
   },
   {
     "name": "Steve Madden-Luxe Gift Card",
@@ -5061,13 +3983,6 @@
     "redemptionType": "In-store"
   },
   {
-    "name": "Sun Scoop",
-    "pct": 40.0,
-    "source": "buyhatke",
-    "url": "https://buyhatke.com/gift-cards/sun-scoop-gift-card",
-    "redemptionType": "Online"
-  },
-  {
     "name": "Sunglass Hut In Store",
     "pct": 10.0,
     "source": "dealo",
@@ -5082,10 +3997,10 @@
     "redemptionType": "Offline"
   },
   {
-    "name": "SUPA",
-    "pct": 40.0,
-    "source": "buyhatke",
-    "url": "https://buyhatke.com/gift-cards/supa-gift-card",
+    "name": "Sunscoop",
+    "pct": 22.0,
+    "source": "gyftr",
+    "url": "https://www.gyftr.com/sunscoop",
     "redemptionType": "Online"
   },
   {
@@ -5096,25 +4011,18 @@
     "redemptionType": "Online"
   },
   {
-    "name": "Superdry Luxe",
-    "pct": 11.59,
-    "source": "buyhatke",
-    "url": "https://buyhatke.com/gift-cards/superdry-luxe-gift-card",
-    "redemptionType": "Online"
-  },
-  {
-    "name": "Superdry Luxe In Store",
-    "pct": 11.76,
-    "source": "buyhatke",
-    "url": "https://buyhatke.com/gift-cards/superdry-luxe-%28in-store%29-gift-card",
-    "redemptionType": "Offline"
-  },
-  {
     "name": "SUPERDRY SPORT- Luxe Gift Card",
     "pct": 10.0,
     "source": "gyftr",
     "url": "https://www.gyftr.com/superdry-sport",
     "redemptionType": "Offline"
+  },
+  {
+    "name": "Superdry-Luxe",
+    "pct": 10.0,
+    "source": "maximize",
+    "url": "https://www.maximize.money/gift-cards/Superdry-Luxe/902",
+    "redemptionType": "Online + In-store"
   },
   {
     "name": "Superdry-Luxe Gift Card",
@@ -5195,9 +4103,9 @@
   },
   {
     "name": "SWISS BEAUTY",
-    "pct": 40.0,
-    "source": "buyhatke",
-    "url": "https://buyhatke.com/gift-cards/swiss-beauty-gift-card",
+    "pct": 15.0,
+    "source": "gyftr",
+    "url": "https://www.gyftr.com/swiss-beauty",
     "redemptionType": "Online"
   },
   {
@@ -5222,20 +4130,6 @@
     "redemptionType": "In-store"
   },
   {
-    "name": "Taco Bell In Store",
-    "pct": 7.76,
-    "source": "buyhatke",
-    "url": "https://buyhatke.com/gift-cards/taco-bell-%28in-store%29-gift-card",
-    "redemptionType": "Offline"
-  },
-  {
-    "name": "Tagg",
-    "pct": 40.0,
-    "source": "buyhatke",
-    "url": "https://buyhatke.com/gift-cards/tagg-gift-card",
-    "redemptionType": "Online"
-  },
-  {
     "name": "Taj Dining",
     "pct": 11.0,
     "source": "dealo",
@@ -5247,13 +4141,6 @@
     "pct": 11.0,
     "source": "dealo",
     "url": "/buy/taj-experiences",
-    "redemptionType": "Offline"
-  },
-  {
-    "name": "Taj Hotels (In Store)",
-    "pct": 40.0,
-    "source": "buyhatke",
-    "url": "https://buyhatke.com/gift-cards/taj-hotels-%28in-store%29-gift-card",
     "redemptionType": "Offline"
   },
   {
@@ -5271,25 +4158,11 @@
     "redemptionType": "In-store"
   },
   {
-    "name": "Taj Hotels J Wellness Circle Bliss Duo In Store",
-    "pct": 8.0,
-    "source": "buyhatke",
-    "url": "https://buyhatke.com/gift-cards/taj-hotels-j-wellness-circle-bliss-duo-%28in-store%29-gift-card",
-    "redemptionType": "Offline"
-  },
-  {
     "name": "Taj Hotels J Wellness Circle Bliss Solo",
     "pct": 11.25,
     "source": "maximize",
     "url": "https://www.maximize.money/gift-cards/Taj%20Hotels%20J%20Wellness%20Circle%20Bliss%20Solo/747",
     "redemptionType": "In-store"
-  },
-  {
-    "name": "Taj Hotels J Wellness Circle Bliss Solo In Store",
-    "pct": 9.86,
-    "source": "buyhatke",
-    "url": "https://buyhatke.com/gift-cards/taj-hotels-j-wellness-circle-bliss-solo-%28in-store%29-gift-card",
-    "redemptionType": "Offline"
   },
   {
     "name": "Taj Spa",
@@ -5341,13 +4214,6 @@
     "redemptionType": "In-store"
   },
   {
-    "name": "Tanishq Gold Jewellery In Store",
-    "pct": 2.21,
-    "source": "buyhatke",
-    "url": "https://buyhatke.com/gift-cards/tanishq-gold-jewellery-%28in-store%29-gift-card",
-    "redemptionType": "Offline"
-  },
-  {
     "name": "Tanishq Studded In Store",
     "pct": 3.5,
     "source": "dealo",
@@ -5381,13 +4247,6 @@
     "source": "dealo",
     "url": "/buy/tattva-spa",
     "redemptionType": "Online"
-  },
-  {
-    "name": "TBZ (In Store)",
-    "pct": 40.0,
-    "source": "buyhatke",
-    "url": "https://buyhatke.com/gift-cards/tbz-%28in-store%29-gift-card",
-    "redemptionType": "Offline"
   },
   {
     "name": "TEGO",
@@ -5430,13 +4289,6 @@
     "source": "dealo",
     "url": "/buy/the-body-shop",
     "redemptionType": "Online + In-store"
-  },
-  {
-    "name": "The Body Shop (3 Day Wait)",
-    "pct": 4.04,
-    "source": "buyhatke",
-    "url": "https://buyhatke.com/gift-cards/the-body-shop-%283-day-wait%29-gift-card",
-    "redemptionType": "Both"
   },
   {
     "name": "The Collective",
@@ -5486,27 +4338,6 @@
     "source": "dealo",
     "url": "/buy/the-raymond-shop",
     "redemptionType": "In-store"
-  },
-  {
-    "name": "The Raymond Shop In Store",
-    "pct": 9.61,
-    "source": "buyhatke",
-    "url": "https://buyhatke.com/gift-cards/the-raymond-shop-%28in-store%29-gift-card",
-    "redemptionType": "Offline"
-  },
-  {
-    "name": "The Reading Habit",
-    "pct": 40.0,
-    "source": "buyhatke",
-    "url": "https://buyhatke.com/gift-cards/the-reading-habit-gift-card",
-    "redemptionType": "Online"
-  },
-  {
-    "name": "The Sleep Company In Store",
-    "pct": 40.0,
-    "source": "buyhatke",
-    "url": "https://buyhatke.com/gift-cards/the-sleep-company-%28in-store%29-gift-card",
-    "redemptionType": "Offline"
   },
   {
     "name": "The White Crow-Luxe Gift Card",
@@ -5600,25 +4431,11 @@
     "redemptionType": "Offline"
   },
   {
-    "name": "Titan (In Store)",
-    "pct": 6.59,
-    "source": "buyhatke",
-    "url": "https://buyhatke.com/gift-cards/titan-%28in-store%29-gift-card",
-    "redemptionType": "Offline"
-  },
-  {
     "name": "Titan Eye Plus",
     "pct": 5.0,
     "source": "dealo",
     "url": "/buy/titan-eye",
     "redemptionType": null
-  },
-  {
-    "name": "Titan In Store 3 Day Wait",
-    "pct": 7.23,
-    "source": "buyhatke",
-    "url": "https://buyhatke.com/gift-cards/titan-%28in-store%252C-3-day-wait%29-gift-card",
-    "redemptionType": "Offline"
   },
   {
     "name": "Titan Minimals",
@@ -5628,24 +4445,10 @@
     "redemptionType": "In-store"
   },
   {
-    "name": "Titan Minimals In Store 3 Day Wait",
-    "pct": 7.95,
-    "source": "buyhatke",
-    "url": "https://buyhatke.com/gift-cards/titan-minimals-%28in-store%252C-3-day-wait%29-gift-card",
-    "redemptionType": "Offline"
-  },
-  {
     "name": "Titan Smartwatches",
     "pct": 8.0,
     "source": "gyftr",
     "url": "https://www.gyftr.com/titan-smartwatches",
-    "redemptionType": "Offline"
-  },
-  {
-    "name": "Tods Luxe In Store",
-    "pct": 10.84,
-    "source": "buyhatke",
-    "url": "https://buyhatke.com/gift-cards/tods-luxe-%28in-store%29-gift-card",
     "redemptionType": "Offline"
   },
   {
@@ -5668,13 +4471,6 @@
     "source": "maximize",
     "url": "https://www.maximize.money/gift-cards/TONIANDGUY/1271",
     "redemptionType": "Online"
-  },
-  {
-    "name": "Tory Burch Luxe In Store",
-    "pct": 10.84,
-    "source": "buyhatke",
-    "url": "https://buyhatke.com/gift-cards/tory-burch-luxe-%28in-store%29-gift-card",
-    "redemptionType": "Offline"
   },
   {
     "name": "TORY BURCH- Luxe Gift Card",
@@ -5712,13 +4508,6 @@
     "redemptionType": "In-store"
   },
   {
-    "name": "Trends Man In Store",
-    "pct": 4.25,
-    "source": "buyhatke",
-    "url": "https://buyhatke.com/gift-cards/trends-man-%28in-store%29-gift-card",
-    "redemptionType": "Offline"
-  },
-  {
     "name": "Trends Women",
     "pct": 4.0,
     "source": "dealo",
@@ -5752,13 +4541,6 @@
     "source": "maximize",
     "url": "https://www.maximize.money/gift-cards/Tumi%20-%20Luxe/991",
     "redemptionType": "Online + In-store"
-  },
-  {
-    "name": "Tumi Luxe Brand In Store",
-    "pct": 10.84,
-    "source": "buyhatke",
-    "url": "https://buyhatke.com/gift-cards/tumi-luxe-brand-%28in-store%29-gift-card",
-    "redemptionType": "Offline"
   },
   {
     "name": "TUMI- Luxe Gift Card",
@@ -5796,13 +4578,6 @@
     "redemptionType": "Online"
   },
   {
-    "name": "Unicorn Apple Premium In Store",
-    "pct": 1.61,
-    "source": "buyhatke",
-    "url": "https://buyhatke.com/gift-cards/unicorn-apple-premium-%28in-store%29-gift-card",
-    "redemptionType": "Offline"
-  },
-  {
     "name": "Unicorn Apple Premium Partner",
     "pct": 2.5,
     "source": "maximize",
@@ -5824,10 +4599,10 @@
     "redemptionType": "Online"
   },
   {
-    "name": "United Colors of Benetton BAGLINE",
-    "pct": 40.0,
-    "source": "buyhatke",
-    "url": "https://buyhatke.com/gift-cards/united-colors-of-benetton-bagline-gift-card",
+    "name": "United Colors of Benetton-BAGLINE",
+    "pct": 12.75,
+    "source": "maximize",
+    "url": "https://www.maximize.money/gift-cards/UnitedColorsofBenetton/587",
     "redemptionType": "Online"
   },
   {
@@ -5859,13 +4634,6 @@
     "redemptionType": "Online"
   },
   {
-    "name": "US Polo Assn (In Store)",
-    "pct": 40.0,
-    "source": "buyhatke",
-    "url": "https://buyhatke.com/gift-cards/us-polo-assn-%28in-store%29-gift-card",
-    "redemptionType": "Offline"
-  },
-  {
     "name": "V Mart",
     "pct": 6.0,
     "source": "dealo",
@@ -5878,13 +4646,6 @@
     "source": "dealo",
     "url": "/buy/vaango",
     "redemptionType": "In-store"
-  },
-  {
-    "name": "Valentino Luxe In Store",
-    "pct": 10.84,
-    "source": "buyhatke",
-    "url": "https://buyhatke.com/gift-cards/valentino-luxe-%28in-store%29-gift-card",
-    "redemptionType": "Offline"
   },
   {
     "name": "VALENTINO- Luxe Gift Card",
@@ -5922,32 +4683,11 @@
     "redemptionType": "Offline"
   },
   {
-    "name": "Van Heusen In Store",
-    "pct": 5.76,
-    "source": "buyhatke",
-    "url": "https://buyhatke.com/gift-cards/van-heusen-%28in-store%29-gift-card",
-    "redemptionType": "Offline"
-  },
-  {
-    "name": "Vaya",
-    "pct": 15.88,
-    "source": "buyhatke",
-    "url": "https://buyhatke.com/gift-cards/vaya-gift-card",
-    "redemptionType": "Online"
-  },
-  {
     "name": "Veridicus",
     "pct": 16.0,
     "source": "dealo",
     "url": "/buy/veridicus",
     "redemptionType": "Online"
-  },
-  {
-    "name": "Versace Luxe In Store",
-    "pct": 10.84,
-    "source": "buyhatke",
-    "url": "https://buyhatke.com/gift-cards/versace-luxe-%28in-store%29-gift-card",
-    "redemptionType": "Offline"
   },
   {
     "name": "VERSACE- Luxe Gift Card",
@@ -5989,13 +4729,6 @@
     "pct": 10.0,
     "source": "gyftr",
     "url": "https://www.gyftr.com/villeroy-and-boch",
-    "redemptionType": "Offline"
-  },
-  {
-    "name": "Villeroy Boch Luxe In Store",
-    "pct": 10.84,
-    "source": "buyhatke",
-    "url": "https://buyhatke.com/gift-cards/villeroy-boch-luxe-%28in-store%29-gift-card",
     "redemptionType": "Offline"
   },
   {
@@ -6048,13 +4781,6 @@
     "redemptionType": "Online"
   },
   {
-    "name": "West Elm Luxe In Store",
-    "pct": 10.84,
-    "source": "buyhatke",
-    "url": "https://buyhatke.com/gift-cards/west-elm-luxe-%28in-store%29-gift-card",
-    "redemptionType": "Offline"
-  },
-  {
     "name": "WEST ELM- Luxe Gift Card",
     "pct": 10.0,
     "source": "dealo",
@@ -6066,13 +4792,6 @@
     "pct": 10.0,
     "source": "dealo",
     "url": "/buy/westside",
-    "redemptionType": "Offline"
-  },
-  {
-    "name": "Westside In Store 8 Hr Wait",
-    "pct": 40.0,
-    "source": "buyhatke",
-    "url": "https://buyhatke.com/gift-cards/westside-%28in-store%252C-8-hr-wait%29-gift-card",
     "redemptionType": "Offline"
   },
   {
@@ -6104,13 +4823,6 @@
     "redemptionType": "Offline"
   },
   {
-    "name": "Woggles",
-    "pct": 19.21,
-    "source": "buyhatke",
-    "url": "https://buyhatke.com/gift-cards/woggles-gift-card",
-    "redemptionType": "Online"
-  },
-  {
     "name": "Wonderchef",
     "pct": 10.0,
     "source": "dealo",
@@ -6130,13 +4842,6 @@
     "source": "dealo",
     "url": "/buy/world-of-titan",
     "redemptionType": "Online + In-store"
-  },
-  {
-    "name": "World of Titan In Store 1 Day Wait",
-    "pct": 8.0,
-    "source": "buyhatke",
-    "url": "https://buyhatke.com/gift-cards/world-of-titan-%28in-store%252C-1-day-wait%29-gift-card",
-    "redemptionType": "Offline"
   },
   {
     "name": "World of Titan SmartWatch",
@@ -6172,13 +4877,6 @@
     "source": "maximize",
     "url": "https://www.maximize.money/gift-cards/Wrangler/485",
     "redemptionType": "In-store"
-  },
-  {
-    "name": "Wrangler In Store",
-    "pct": 40.0,
-    "source": "buyhatke",
-    "url": "https://buyhatke.com/gift-cards/wrangler-%28in-store%29-gift-card",
-    "redemptionType": "Offline"
   },
   {
     "name": "Xbox Essential Game Pass",
@@ -6269,20 +4967,6 @@
     "pct": 10.0,
     "source": "dealo",
     "url": "/buy/yatra-hotels-holidays",
-    "redemptionType": "Online"
-  },
-  {
-    "name": "Yatra Prime",
-    "pct": 40.0,
-    "source": "buyhatke",
-    "url": "https://buyhatke.com/gift-cards/yatra-prime-gift-card",
-    "redemptionType": "Online"
-  },
-  {
-    "name": "Yatra Special",
-    "pct": 40.0,
-    "source": "buyhatke",
-    "url": "https://buyhatke.com/gift-cards/yatra-special-gift-card",
     "redemptionType": "Online"
   },
   {

@@ -609,7 +609,7 @@ export function buildGuides(shopPages) {
           h: 'Who sells the voucher?',
           p: [
             'A gift card has two sides: the shop that honours it, and the seller that issues it to you. For cards sold on Dealo, the seller is Hubble, an official gift card issuer. You pay from your bank app and the code arrives in seconds.',
-            'For some shops, Dealo shows the price of Gyftr, Maximize or BuyHatke, which are official gift voucher sellers. If you buy there, you pay that seller, not Dealo, and you ask that seller for help.',
+            'For some shops, Dealo shows the price of Gyftr, Maximize or Woohoo, which are official gift voucher sellers. If you buy there, you pay that seller, not Dealo, and you ask that seller for help.',
           ],
         },
         {
@@ -672,7 +672,7 @@ export function buildGuides(shopPages) {
         },
         {
           q: 'Who sells the gift card when I buy on Dealo?',
-          a: 'Hubble, an official gift card issuer, for the cards Dealo sells. You pay from your bank app and the code arrives in seconds. For some shops Dealo shows Gyftr, Maximize or BuyHatke prices, and then you pay that seller.',
+          a: 'Hubble, an official gift card issuer, for the cards Dealo sells. You pay from your bank app and the code arrives in seconds. For some shops Dealo shows Gyftr, Maximize or Woohoo prices, and then you pay that seller.',
         },
         {
           q: 'What should I do if I was scammed buying a gift card?',

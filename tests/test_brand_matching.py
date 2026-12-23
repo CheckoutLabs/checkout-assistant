@@ -11,6 +11,7 @@ Run:  .venv/bin/python -m pytest tests/test_brand_matching.py -q
 
 from __future__ import annotations
 
+import pytest
 import sys
 from pathlib import Path
 
@@ -48,6 +49,7 @@ def test_a_short_brand_is_found_from_its_web_address_name():
     assert find_best_match("EA.com", _RECORDS + [{"brand_name": "EatSure"}]) is None
 
 
+@pytest.mark.skipif(not __import__("repositories.buyhatke_repository", fromlist=["x"]).ENABLED, reason="BuyHatke switched off 23 Dec 2026 (owner)")
 def test_igp_dot_com_finds_igp_on_every_voucher_source():
     assert (voucher_repository.get_by_merchant("IGP.com") or {}).get("brand_name") == "IGP"
     assert (maximize_repository.get_by_merchant("IGP.com") or {}).get("brand_name") == "IGP"

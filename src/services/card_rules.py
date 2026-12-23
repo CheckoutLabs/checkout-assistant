@@ -88,3 +88,27 @@ def read(lines) -> dict:
     if no_club or club_ok:
         ev["clubOffers"] = no_club or club_ok
     return {"where": where, "fullPriceOnly": bool(full), "noSale": bool(no_sale), "oneTime": one_time, "clubOffers": club, "evidence": ev}
+
+
+def labels(lines, limit: int = 3) -> list[dict]:
+    """The few plain rules a shopper must know, most important first, each with
+    its sentence: shown beside every seller on the shop pages (23 Dec 2026), so
+    a shop whose sellers' cards differ shows each card's own rules."""
+    r = read(lines)
+    ev = r["evidence"]
+    out = []
+    if r["where"] == "stores":
+        out.append({"label": "In stores only", "quote": ev["where"]})
+    elif r["where"] == "online":
+        out.append({"label": "Online only", "quote": ev["where"]})
+    if r["fullPriceOnly"]:
+        out.append({"label": "Full-price items only", "quote": ev["fullPriceOnly"]})
+    elif r["noSale"]:
+        out.append({"label": "Not during sales", "quote": ev["noSale"]})
+    if r["oneTime"] is True:
+        out.append({"label": "Use it all in one go", "quote": ev["oneTime"]})
+    if r["clubOffers"] is False and not r["fullPriceOnly"]:
+        out.append({"label": "No other offers", "quote": ev["clubOffers"]})
+    elif r["clubOffers"] is True:
+        out.append({"label": "Works with offers", "quote": ev["clubOffers"]})
+    return out[:limit]

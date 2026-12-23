@@ -18,6 +18,12 @@ from ._brand_matching import find_best_match
 
 _BUYHATKE_PATH = DATA_DIR / "buyhatke_master.json"
 
+# 23 Dec 2026, owner: BuyHatke is no longer shown anywhere on Dealo (website,
+# WhatsApp, ChatGPT/Claude). Dealo compares Dealo, Gyftr, Maximize and Woohoo.
+# Loading nothing here takes BuyHatke out of every route, price list and reply
+# at once; the data file is kept, so turning it back on is one line.
+ENABLED = False
+
 _brands_by_slug: dict[str, dict] | None = None
 _brands_list: list[dict] | None = None
 
@@ -25,6 +31,9 @@ _brands_list: list[dict] | None = None
 def _load() -> None:
     global _brands_by_slug, _brands_list
     if _brands_by_slug is not None:
+        return
+    if not ENABLED:
+        _brands_by_slug, _brands_list = {}, []
         return
     with open(_BUYHATKE_PATH) as f:
         data = json.load(f)

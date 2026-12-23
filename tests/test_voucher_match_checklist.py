@@ -18,6 +18,7 @@ Run:  .venv/bin/python -m pytest tests/test_voucher_match_checklist.py -q
 
 from __future__ import annotations
 
+import pytest
 import glob
 import json
 import re
@@ -101,6 +102,7 @@ def test_every_known_shop_finds_its_voucher():
         f"  {k}: {v}" for k, v in sorted(new.items()))
 
 
+@pytest.mark.skipif(not __import__("repositories.buyhatke_repository", fromlist=["x"]).ENABLED, reason="BuyHatke switched off 23 Dec 2026 (owner)")
 def test_the_igp_link_finds_igp_everywhere():
     for src in SOURCES:
         assert (SOURCES[src].get_by_merchant("IGP.com") or {}).get("brand_name") == "IGP", src

@@ -63,7 +63,7 @@ export default function ChatAppsPage() {
     <InfoPageShell title="Dealo in ChatGPT and Claude" subtitle="The cheapest way to pay at a shop, inside the chat.">
       <Section title="What it does">
         Tell ChatGPT or Claude which Indian shop you’re buying from, and roughly how much. Dealo checks whether
-        that shop’s own gift card is sold below face value on Gyftr, Maximize or BuyHatke, and shows the
+        that shop’s own gift card is sold below face value on Gyftr, Maximize or Woohoo, and shows the
         discount, how much gift card to buy, and what you actually pay. It’s free, and there’s nothing to sign up for.
       </Section>
 

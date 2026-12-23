@@ -41,7 +41,7 @@ OUT_PATH = REPO_ROOT / "react" / "src" / "data" / "allBrandDeals.json"
 SOURCES = [
     ("gyftr", DATA_DIR / "gyftr_master.json"),
     ("maximize", DATA_DIR / "maximize_master.json"),
-    ("buyhatke", DATA_DIR / "buyhatke_master.json"),
+    # BuyHatke dropped 23 Dec 2026 (owner)
 ]
 
 

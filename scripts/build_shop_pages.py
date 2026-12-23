@@ -405,7 +405,7 @@ SUBSCRIPTIONS = {
     "jiohotstar": "subscription", "epic-on": "subscription",
 }
 
-SOURCES = [("gyftr", "Gyftr"), ("maximize", "Maximize"), ("buyhatke", "BuyHatke")]
+SOURCES = [("gyftr", "Gyftr"), ("maximize", "Maximize")]  # BuyHatke dropped 23 Dec 2026 (owner)
 _SUFFIX = re.compile(r"(egiftcard|giftcard|egiftvoucher|giftvoucher|evoucher|voucher|ecard|online)$")
 
 
@@ -417,6 +417,18 @@ def norm(name: str | None) -> str:
 def load(source: str) -> dict:
     with open(DATA / f"{source}_master.json") as f:
         return json.load(f)
+
+
+def brand_terms(brand: dict) -> list[str]:
+    """A seller's own terms for this card, as lines."""
+    out: list[str] = []
+    for key in ("full_terms_and_conditions", "important_instructions_raw"):
+        v = brand.get(key)
+        if isinstance(v, list):
+            out += [x for x in v if isinstance(x, str)]
+        elif isinstance(v, str):
+            out += v.splitlines()
+    return out
 
 
 def partner_row(source: str, label: str, brand: dict, slug: str) -> dict | None:
@@ -455,6 +467,8 @@ def partner_row(source: str, label: str, brand: dict, slug: str) -> dict | None:
         # The day this seller's rate was last read (the voucher refresh), shown
         # beside its row: only Dealo's own rate is re-read every morning.
         "checked": str(best.get("last_scraped") or "")[:10] or None,
+        # This seller's card's own rules: sellers' cards for one shop can differ.
+        "labels": card_rules.labels(brand_terms(brand)),
     }
 
 
@@ -579,6 +593,7 @@ def apply_card_rules(page: dict) -> dict:
     elif r["clubOffers"] is True and not r["fullPriceOnly"] and not r["noSale"]:
         page["canClub"] = True
     page["ruleEvidence"] = r["evidence"]
+    h["labels"] = card_rules.labels(h["terms"])
     return page
 
 
