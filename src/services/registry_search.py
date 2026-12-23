@@ -246,7 +246,10 @@ def _catches(terms: str | None) -> list[dict]:
     sents = [x for x in sents if 8 < len(x) < 260]
     out: list[dict] = []
     for label, rx in _CATCH_RULES:
-        e = next((x for x in sents if rx.search(x) and not (label == "Online only" and _ONLINE_VETO.search(x) and not _STORE_BAN.search(x))), None)
+        e = next((x for x in sents if rx.search(x)
+                  and not (label == "Online only" and _ONLINE_VETO.search(x) and not _STORE_BAN.search(x))
+                  # "Multi-Use or Single Use?: Can be used multiple times" is a question and its answer, not a restriction
+                  and not (label == "One-time use" and re.search(r"multi-?use or single|multiple times", x, re.I))), None)
         if e and not any(o["label"] == label for o in out):
             out.append({"label": label, "evidence": e})
     v = _VALID_A.search(t) or _VALID_B.search(t)

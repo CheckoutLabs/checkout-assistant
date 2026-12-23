@@ -238,3 +238,10 @@ def test_a_shop_abbreviation_is_still_a_shop_search():
         r = S(q)
         if r.get("found"):
             assert r["unmatchedWords"] == [], q
+
+
+def test_multi_use_question_is_not_a_one_time_use_warning():
+    labels = [c["label"] for c in R._catches("Multi-Use or Single Use?: Can be used multiple times\n- The voucher is valid for single use only.")]
+    assert "One-time use" in labels  # a real sentence still counts
+    labels = [c["label"] for c in R._catches("Multi-Use or Single Use?: Can be used multiple times")]
+    assert "One-time use" not in labels
