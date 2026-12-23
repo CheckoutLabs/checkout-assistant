@@ -245,3 +245,17 @@ def test_multi_use_question_is_not_a_one_time_use_warning():
     assert "One-time use" in labels  # a real sentence still counts
     labels = [c["label"] for c in R._catches("Multi-Use or Single Use?: Can be used multiple times")]
     assert "One-time use" not in labels
+
+
+def test_store_and_website_labels_read_the_whole_sentence():
+    L = lambda t: [c["label"] for c in R._catches(t)]
+    # Puma: full-price stores only; outlets AND puma.com are banned -> stores only, never "Online only"
+    puma = L("Puma Vouchers can only be redeemed at any 'full price' PUMA stores.\nPuma Vouchers cannot be redeemed in 'Factory Outlets', 'Multi Brand Outlets' or puma.com")
+    assert "In stores only" in puma and "Online only" not in puma
+    # Speedo: website only, stores banned -> still "Online only"
+    assert "Online only" in L("The Gift Card is redeemable only on the official Speedo India website at www.speedo.in and is not valid at exclusive Speedo stores.")
+    # "only at the web store" and "in-store and on the website" are not stores-only
+    assert "In stores only" not in L("Gift Cards can only be redeemed at the web store (https://india.ray-ban.com/) and not at any marketplaces or offline retail.")
+    assert "In stores only" not in L("Gift card can only be used in-store and on the IKEA website and IKEA Application for purchases.")
+    # A single-use answer to the "Multi-Use or Single Use?" question still counts
+    assert "One-time use" in L("Multi-Use or Single Use?: Must use the full balance in one go")
