@@ -73,7 +73,8 @@ import {
   similarShops,
 } from '../src/seo/categories.js';
 import { buildGuides, guideJsonLd } from '../src/seo/guides.js';
-import { CAMPAIGNS, CHANNELS } from '../src/seo/shortLinks.js';
+import { CAMPAIGNS, CHANNELS, LINK_TARGETS } from '../src/seo/shortLinks.js';
+import { PLACES, placeAreas, placeMeta, walkLabel } from '../src/seo/places.js';
 
 const HERE = import.meta.dirname;
 const DIST = path.join(HERE, '..', 'dist');
@@ -467,6 +468,22 @@ const ROUTES = [
         list(CATEGORIES.filter((o) => o.slug !== c.slug).map((o) => link(`/gift-cards/${o.slug}/`, o.name))),
     };
   }),
+  // Billboard QR pages (src/seo/places.js). Kept out of the sitemap: they are
+  // for people standing near the board, not for search.
+  ...PLACES.map((pl) => {
+    const areas = placeAreas(pl, SHOP_PAGES);
+    const meta = placeMeta(pl, areas);
+    return {
+      path: `/near/${pl.slug}/`,
+      sitemap: false,
+      meta,
+      body: () =>
+        head(meta) +
+        areas
+          .map((a) => `<h2>${esc(a.name)}</h2>${list(a.shops.map((x) => link(`/brands/${x.slug}/`, `${x.name}: ${x.pct}% off, ${x.where}, ${walkLabel(x.km)}`)))}`)
+          .join(''),
+    };
+  }),
   ...GUIDES.map((g) => ({
     path: `/guides/${g.slug}/`,
     lastmod: LAST_CHECKED,
@@ -548,11 +565,13 @@ const ROUTES = [
 const SHOP_BY_SLUG = new Map(SHOP_PAGES.map((s) => [s.slug, s]));
 const shortRoute = (code, name) => {
   const shop = name ? SHOP_BY_SLUG.get(name) : null;
+  const own = name ? LINK_TARGETS[`${code}/${name}`] : null;
+  const ownRoute = own ? ROUTES.find((r) => r.path === own) : null;
   return {
     path: name ? `/${code}/${name}/` : `/${code}/`,
     sitemap: false,
-    canonical: shop ? `/brands/${shop.slug}/` : '/',
-    meta: shop ? shopPageMeta(shop) : PAGE_META.home,
+    canonical: own || (shop ? `/brands/${shop.slug}/` : '/'),
+    meta: ownRoute ? ownRoute.meta : shop ? shopPageMeta(shop) : PAGE_META.home,
   };
 };
 const PREVIEW_CHANNELS = ['ig', 'wa', 'rd'];

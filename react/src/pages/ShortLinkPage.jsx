@@ -2,7 +2,7 @@ import { useEffect, useState } from 'react';
 import { Navigate, useLocation } from 'react-router-dom';
 
 import { ROUTES } from '@/routes/paths';
-import { readShortLink } from '@/seo/shortLinks';
+import { linkTarget, readShortLink } from '@/seo/shortLinks';
 
 /**
  * A short link (getdealo.in/ig, /ig/dominos, see seo/shortLinks.js) lands
@@ -15,10 +15,12 @@ export default function ShortLinkPage() {
   const { pathname } = useLocation();
   const link = readShortLink(pathname);
   // No second part: the homepage, with nothing to look up.
-  const [target, setTarget] = useState(link?.name ? null : ROUTES.home);
+  // A link with a page of its own (a billboard QR) opens that page.
+  const own = linkTarget(link);
+  const [target, setTarget] = useState(own || (link?.name ? null : ROUTES.home));
 
   useEffect(() => {
-    if (!link?.name) return undefined;
+    if (!link?.name || own) return undefined;
     let live = true;
     // The shop list is large and the shop page needs it anyway, so it is
     // fetched only for a link that might name a shop.
@@ -31,7 +33,7 @@ export default function ShortLinkPage() {
     return () => {
       live = false;
     };
-  }, [link?.name]);
+  }, [link?.name, own]);
 
   return target ? <Navigate to={target} replace /> : null;
 }

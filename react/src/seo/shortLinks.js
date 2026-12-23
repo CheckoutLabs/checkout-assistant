@@ -52,6 +52,19 @@ export const CAMPAIGNS = [
   'b/4', // Lake Garden, towards South City: "Pay less at South City."
 ];
 
+/**
+ * Short links that open a page of their own instead of the homepage or a
+ * shop page: "<code>/<name>" -> the address it opens. The billboard QR codes
+ * are printed, so their links never change; only where they lead does.
+ */
+export const LINK_TARGETS = {
+  'b/2': '/near/park-street/', // Park Street board -> shops around Park Street (seo/places.js)
+  'b/4': '/near/south-city/', // Lake Gardens board -> South City Mall first, then the shops around it
+};
+
+/** The page a short link opens when it has its own (LINK_TARGETS), else null. */
+export const linkTarget = (link) => (link?.name ? LINK_TARGETS[`${link.code}/${link.name}`] || null : null);
+
 const NAME = /^[a-z0-9][a-z0-9-]{0,39}$/;
 
 /** { code, source, name } for a short-link address, else null. */
