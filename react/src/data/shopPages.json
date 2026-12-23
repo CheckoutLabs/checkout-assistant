@@ -146,6 +146,9 @@
         "2026-07-02": 2.5,
         "2026-08-26": 3.0
       }
+    },
+    "ruleEvidence": {
+      "oneTime": "Upto 15 virtual cards can be clubbed in a single order and gift card can be used multiple times as long as it carries a balance"
     }
   },
   {
@@ -292,7 +295,8 @@
       "gyftr": {
         "2026-07-02": 5.0
       }
-    }
+    },
+    "ruleEvidence": {}
   },
   {
     "slug": "nykaa",
@@ -433,6 +437,9 @@
         "2026-08-20": 5.38,
         "2026-10-19": 5.26
       }
+    },
+    "ruleEvidence": {
+      "oneTime": "Gift card can be used multiple times"
     }
   },
   {
@@ -574,6 +581,9 @@
       "gyftr": {
         "2026-07-02": 4.0
       }
+    },
+    "ruleEvidence": {
+      "oneTime": "Gift card can be used multiple times"
     }
   },
   {
@@ -683,6 +693,9 @@
       "maximize": {
         "2026-10-19": 3.5
       }
+    },
+    "ruleEvidence": {
+      "oneTime": "Comes with 1 year validity. The gift card can be used multiple times"
     }
   },
   {
@@ -754,6 +767,9 @@
       "dealo": {
         "2026-11-03": 3.0
       }
+    },
+    "ruleEvidence": {
+      "oneTime": "The gift card can be used multiple times as long as it carries a balance"
     }
   },
   {
@@ -888,7 +904,8 @@
       "maximize": {
         "2026-07-26": 1.25
       }
-    }
+    },
+    "ruleEvidence": {}
   },
   {
     "slug": "amazon-pay",
@@ -937,7 +954,8 @@
       "dealo": {
         "2026-12-10": 1.25
       }
-    }
+    },
+    "ruleEvidence": {}
   },
   {
     "slug": "jiomart",
@@ -1072,6 +1090,9 @@
       "gyftr": {
         "2026-08-26": 0.5
       }
+    },
+    "ruleEvidence": {
+      "oneTime": "This is a one-time use card and any unused balance will lapse"
     }
   },
   {
@@ -1298,7 +1319,8 @@
         "2026-10-19": 2.0,
         "2026-11-09": 1.5
       }
-    }
+    },
+    "ruleEvidence": {}
   },
   {
     "slug": "croma",
@@ -1436,6 +1458,9 @@
         "2026-08-13": 2.08,
         "2026-10-19": 1.96
       }
+    },
+    "ruleEvidence": {
+      "oneTime": "Comes with 1 year validity, and the gift card can used multiple times"
     }
   },
   {
@@ -1604,6 +1629,9 @@
       "maximize": {
         "2026-10-19": 5.5
       }
+    },
+    "ruleEvidence": {
+      "clubOffers": "No other offers can be clubbed while purchasing with this virtual card. Gift Cards does not apply on mybiz accounts"
     }
   },
   {
@@ -1715,6 +1743,9 @@
         "2026-08-13": 4.38,
         "2026-10-19": 4.26
       }
+    },
+    "ruleEvidence": {
+      "clubOffers": "No other offers can be clubbed while purchasing with this virtual card"
     }
   },
   {
@@ -1855,6 +1886,9 @@
         "2026-08-20": 6.27,
         "2026-10-19": 6.17
       }
+    },
+    "ruleEvidence": {
+      "clubOffers": "Gift Cards cannot be clubbed with any other offer, including but not limited to cashback, discounts, etc., on a particular credit/debit card"
     }
   },
   {
@@ -1996,6 +2030,9 @@
         "2026-09-28": 6.0,
         "2026-11-05": 10.0
       }
+    },
+    "ruleEvidence": {
+      "oneTime": "Can only be used once offline; can be used multiple times online"
     }
   },
   {
@@ -2083,6 +2120,9 @@
         "2026-07-26": 3.75,
         "2026-08-27": 4.0
       }
+    },
+    "ruleEvidence": {
+      "oneTime": "Comes with 6 months validity and a gift card can be used multiple times"
     }
   },
   {
@@ -2212,7 +2252,8 @@
       "gyftr": {
         "2026-07-02": 3.0
       }
-    }
+    },
+    "ruleEvidence": {}
   },
   {
     "slug": "bigbasket",
@@ -2352,6 +2393,9 @@
         "2026-09-04": 3.08,
         "2026-10-19": 2.61
       }
+    },
+    "ruleEvidence": {
+      "oneTime": "Comes with 1 year validity. Gift card can be used multiple times."
     }
   },
   {
@@ -2503,6 +2547,10 @@
         "2026-09-28": 1.38,
         "2026-10-19": 2.16
       }
+    },
+    "ruleEvidence": {
+      "oneTime": "This is a one-time use GV/GC. Once the GV/GC is added to the Blinkit Wallet, you can partially redeem the balance as per your convenience.",
+      "clubOffers": "The Gift card can be clubbed with the existing offers."
     }
   },
   {
@@ -2633,7 +2681,8 @@
         "2026-08-20": 0.74,
         "2026-10-19": 0.64
       }
-    }
+    },
+    "ruleEvidence": {}
   },
   {
     "slug": "tata-cliq",
@@ -2788,6 +2837,9 @@
         "2026-10-19": 8.76,
         "2026-11-05": 9.76
       }
+    },
+    "ruleEvidence": {
+      "oneTime": "Comes with 1 year validity, and gift cards can be used multiple times"
     }
   },
   {
@@ -2892,6 +2944,9 @@
         "2026-08-13": 5.73,
         "2026-10-19": 5.61
       }
+    },
+    "ruleEvidence": {
+      "oneTime": "This gift card can be used multiple times"
     }
   },
   {
@@ -3005,7 +3060,8 @@
         "2026-09-04": 4.99,
         "2026-10-19": 4.87
       }
-    }
+    },
+    "ruleEvidence": {}
   },
   {
     "slug": "urban-ladder",
@@ -3118,6 +3174,9 @@
         "2026-08-13": 1.13,
         "2026-10-19": 1.01
       }
+    },
+    "ruleEvidence": {
+      "oneTime": "Comes with 1-year validity, and the gift card can be used multiple times"
     }
   },
   {
@@ -3261,6 +3320,10 @@
         "2026-10-19": 16.77,
         "2026-11-05": 12.0
       }
+    },
+    "ruleEvidence": {
+      "oneTime": "After conversion into e-Pay, partial redemption is allowed. The remaining balance will stay in the e-Pay account for future transactions within the validity period.",
+      "clubOffers": "Gift card/e-Pay can be clubbed with existing offers. However, it cannot be redeemed on specific block-out dates as updated by Jubilant FoodWorks Ltd./Domino’s on its website."
     }
   },
   {
@@ -3406,7 +3469,8 @@
       "gyftr": {
         "2026-07-02": 8.5
       }
-    }
+    },
+    "ruleEvidence": {}
   },
   {
     "slug": "kfc",
@@ -3547,6 +3611,9 @@
       "gyftr": {
         "2026-07-02": 3.0
       }
+    },
+    "ruleEvidence": {
+      "oneTime": "This E-Gift Card is a one-time use card & any unused balance cannot be used again or be exchanged for Cash."
     }
   },
   {
@@ -3655,7 +3722,8 @@
         "2026-07-02": 25.0,
         "2026-09-18": 7.0
       }
-    }
+    },
+    "ruleEvidence": {}
   },
   {
     "slug": "starbucks",
@@ -3781,6 +3849,9 @@
         "2026-10-19": 5.26,
         "2026-11-05": 5.76
       }
+    },
+    "ruleEvidence": {
+      "oneTime": "Comes with 1 year validity. The gift card can be used multiple times."
     }
   },
   {
@@ -3916,6 +3987,9 @@
         "2026-10-19": 6.59,
         "2026-11-05": 6.84
       }
+    },
+    "ruleEvidence": {
+      "oneTime": "Comes with 6 month validity; Gift Cards can be partially redeemed"
     }
   },
   {
@@ -4058,6 +4132,9 @@
         "2026-08-13": 3.78,
         "2026-08-20": 4.0
       }
+    },
+    "ruleEvidence": {
+      "oneTime": "Comes with 1-year validity. Gift card can be used multiple times"
     }
   },
   {
@@ -4171,6 +4248,11 @@
       "maximize": {
         "2026-07-26": 10.75
       }
+    },
+    "ruleEvidence": {
+      "where": "Gift card can only be redeemed at any ‘full price’ PUMA stores and cannot be redeemed in ‘Factory Outlets’, ‘Multi Brand Outlets’ or puma.com",
+      "oneTime": "E-Gift Voucher is for one time use only, partial redemption option not available. The remaining balance, if any, will not be refunded in any medium.",
+      "clubOffers": "Puma Vouchers can be clubbed with the on-going offers/schemes"
     }
   },
   {
@@ -4303,7 +4385,8 @@
         "2026-09-28": 9.89,
         "2026-10-19": 9.76
       }
-    }
+    },
+    "ruleEvidence": {}
   },
   {
     "slug": "bata",
@@ -4409,6 +4492,9 @@
       "gyftr": {
         "2026-07-02": 7.0
       }
+    },
+    "ruleEvidence": {
+      "clubOffers": "The Gift card can be clubbed with the existing offers."
     }
   },
   {
@@ -4557,6 +4643,9 @@
       "gyftr": {
         "2026-07-02": 10.0
       }
+    },
+    "ruleEvidence": {
+      "clubOffers": "The Gift cards can be clubbed with existing offers on its website/app/store."
     }
   },
   {
@@ -4661,6 +4750,9 @@
         "2026-08-20": 6.13,
         "2026-10-19": 6.01
       }
+    },
+    "ruleEvidence": {
+      "clubOffers": "Boat Gift cards can be clubbed with selected offer & promotion"
     }
   },
   {
@@ -4898,6 +4990,9 @@
         "2026-08-20": 5.38,
         "2026-11-05": 5.51
       }
+    },
+    "ruleEvidence": {
+      "clubOffers": "This E-Gift Card cannot be clubbed with other offers"
     }
   },
   {
@@ -5032,7 +5127,8 @@
       "gyftr": {
         "2026-07-02": 10.0
       }
-    }
+    },
+    "ruleEvidence": {}
   },
   {
     "slug": "jockey",
@@ -5225,6 +5321,9 @@
         "2026-08-20": 13.92,
         "2026-10-19": 12.54
       }
+    },
+    "ruleEvidence": {
+      "clubOffers": "GC is valid on slashed prices and can be clubbed with bank offers. But it cannot be clubbed with any brand promo code applicable on the website(s)"
     }
   },
   {
@@ -5356,7 +5455,8 @@
         "2026-08-20": 11.88,
         "2026-10-19": 11.76
       }
-    }
+    },
+    "ruleEvidence": {}
   },
   {
     "slug": "beyoung",
@@ -5490,6 +5590,10 @@
         "2026-09-04": 20.29,
         "2026-10-19": 20.19
       }
+    },
+    "ruleEvidence": {
+      "where": "Comes with 6 months validity and will be accepted only on the website at www.beyoung.in",
+      "clubOffers": "The GV/e-Pay can be clubbed with the existing offers."
     }
   },
   {
@@ -5627,6 +5731,10 @@
         "2026-08-13": 7.98,
         "2026-10-19": 7.86
       }
+    },
+    "ruleEvidence": {
+      "where": "Comes with 3 months validy; can be redeemed only on ixigo website/app",
+      "clubOffers": "Gift card cannot be clubbed with existing offers on the ixigo website/app"
     }
   },
   {
@@ -5725,6 +5833,9 @@
       "maximize": {
         "2026-10-19": 10.25
       }
+    },
+    "ruleEvidence": {
+      "oneTime": "The gift card can be used multiple times as long as it carries a balance"
     }
   },
   {
@@ -5861,7 +5972,8 @@
         "2026-08-13": 8.39,
         "2026-10-19": 8.29
       }
-    }
+    },
+    "ruleEvidence": {}
   },
   {
     "slug": "birkenstock",
@@ -6013,7 +6125,7 @@
     ],
     "restrictions": [],
     "multiUse": true,
-    "canClub": null,
+    "canClub": false,
     "history": {
       "dealo": {
         "2026-11-10": 5.0
@@ -6022,6 +6134,9 @@
         "2026-08-20": 4.99,
         "2026-10-19": 4.89
       }
+    },
+    "ruleEvidence": {
+      "clubOffers": "This Gift Card/voucher cannot be clubbed with any other ongoing offer, discount, cashback, or promotion run by goibibo on the app or website"
     }
   },
   {
@@ -6135,6 +6250,9 @@
         "2026-08-13": 5.88,
         "2026-10-19": 5.76
       }
+    },
+    "ruleEvidence": {
+      "clubOffers": "Gift Cards cannot be clubbed with any other offer including but not limited to cashbacks, discounts etc. on a particular credit/debit card."
     }
   },
   {
@@ -6273,7 +6391,8 @@
       "gyftr": {
         "2026-07-02": 10.0
       }
-    }
+    },
+    "ruleEvidence": {}
   },
   {
     "slug": "giva",
@@ -6322,6 +6441,9 @@
       "dealo": {
         "2026-11-10": 12.0
       }
+    },
+    "ruleEvidence": {
+      "clubOffers": "The gift card can be used during the sale."
     }
   },
   {
@@ -6426,7 +6548,8 @@
         "2026-08-13": 7.64,
         "2026-10-19": 7.51
       }
-    }
+    },
+    "ruleEvidence": {}
   },
   {
     "slug": "snitch",
@@ -6543,7 +6666,8 @@
       "gyftr": {
         "2026-08-05": 7.0
       }
-    }
+    },
+    "ruleEvidence": {}
   },
   {
     "slug": "max-fashion",
@@ -6647,7 +6771,8 @@
       "buyhatke": {
         "2026-11-05": 7.44
       }
-    }
+    },
+    "ruleEvidence": {}
   },
   {
     "slug": "biba",
@@ -6751,6 +6876,9 @@
       "gyftr": {
         "2026-07-02": 8.0
       }
+    },
+    "ruleEvidence": {
+      "oneTime": "This is a one-time use gift card"
     }
   },
   {
@@ -6830,6 +6958,9 @@
         "2026-08-20": 4.99,
         "2026-10-19": 4.89
       }
+    },
+    "ruleEvidence": {
+      "oneTime": "Gift card can be used multiple times"
     }
   },
   {
@@ -6983,6 +7114,9 @@
         "2026-09-04": 8.52,
         "2026-10-19": 8.4
       }
+    },
+    "ruleEvidence": {
+      "oneTime": "Comes with 1 year validity, and gift cards can be used multiple times"
     }
   },
   {
@@ -7130,7 +7264,8 @@
       "gyftr": {
         "2026-08-05": 14.0
       }
-    }
+    },
+    "ruleEvidence": {}
   },
   {
     "slug": "duroflex",
@@ -7267,7 +7402,8 @@
         "2026-10-19": 9.14,
         "2026-11-05": 8.29
       }
-    }
+    },
+    "ruleEvidence": {}
   },
   {
     "slug": "archies",
@@ -7351,7 +7487,7 @@
       "Click on Add voucher to top-up balance and pay remaining balance(If any) by another payment modes."
     ],
     "restrictions": [],
-    "multiUse": true,
+    "multiUse": false,
     "canClub": null,
     "history": {
       "dealo": {
@@ -7361,6 +7497,9 @@
         "2026-08-13": 9.89,
         "2026-10-19": 9.76
       }
+    },
+    "ruleEvidence": {
+      "oneTime": "Partial redemption is not allowed, and no refund or credit note would be issued against an unused or partially used Instant Gift Voucher at the outlet."
     }
   },
   {
@@ -7392,17 +7531,23 @@
       "source": "dealo",
       "pct": 10.0
     },
-    "online": true,
+    "online": false,
     "offline": true,
     "stack": null,
     "steps": [],
     "restrictions": [],
-    "multiUse": null,
-    "canClub": null,
+    "multiUse": false,
+    "canClub": false,
     "history": {
       "dealo": {
         "2026-11-18": 10.0
       }
+    },
+    "fullPriceOnly": true,
+    "ruleEvidence": {
+      "where": "Valid for 1 year and in-store use only; not redeemable at airport stores",
+      "fullPriceOnly": "Luxe Gift Card can only be redeemed against full-priced merchandise",
+      "oneTime": "This is a one-time use giftcard; multiple cards can be used in 1 transaction"
     }
   },
   {
@@ -7536,7 +7681,8 @@
       "gyftr": {
         "2026-07-02": 3.0
       }
-    }
+    },
+    "ruleEvidence": {}
   },
   {
     "slug": "eazydiner",
@@ -7695,6 +7841,10 @@
       "gyftr": {
         "2026-07-02": 20.0
       }
+    },
+    "ruleEvidence": {
+      "oneTime": "This is a one-time use card and any unused balance will lapse",
+      "clubOffers": "Card cannot be clubbed with other offers on the Bakingo website"
     }
   },
   {
@@ -7779,7 +7929,8 @@
         "2026-08-20": 13.63,
         "2026-10-19": 13.51
       }
-    }
+    },
+    "ruleEvidence": {}
   },
   {
     "slug": "baskin-robbins",
@@ -7884,6 +8035,11 @@
       "maximize": {
         "2026-07-26": 12.0
       }
+    },
+    "fullPriceOnly": true,
+    "ruleEvidence": {
+      "where": "Gift cards cannot be used online. Multiple gift cards can be used in a single bill.",
+      "fullPriceOnly": "Gift cards are not valid on discounted items, offer items, merchandise, cakes, sticks and pre-packed sundaes. The card is not valid at non-connected parlours, multiplexes, airports, shop-in-shops and select food courts where payments are made using food court cash cards."
     }
   },
   {
@@ -7989,7 +8145,8 @@
         "2026-08-13": 11.73,
         "2026-10-19": 11.61
       }
-    }
+    },
+    "ruleEvidence": {}
   },
   {
     "slug": "makemytrip-hotels",
@@ -8102,6 +8259,10 @@
       "maximize": {
         "2026-07-26": 10.25
       }
+    },
+    "ruleEvidence": {
+      "oneTime": "Comes with 3 month validity. Gift card can be used multiple times.",
+      "clubOffers": "This Gift card/voucher cannot be clubbed with any other ongoing offer discount/cash back/promotion run by Makemytrip.com on app or website"
     }
   },
   {
@@ -8213,6 +8374,9 @@
       "maximize": {
         "2026-07-26": 10.25
       }
+    },
+    "ruleEvidence": {
+      "clubOffers": "This Gift card/voucher cannot be clubbed with any other ongoing offer discount/cash back/promotion run by Goibibo on app or website."
     }
   },
   {
@@ -8345,6 +8509,10 @@
       "maximize": {
         "2026-10-19": 14.75
       }
+    },
+    "ruleEvidence": {
+      "where": "Comes with 6 months validity and is redeemable only at igp.com",
+      "clubOffers": "Gift Vouchers CAN be used during Sale"
     }
   },
   {
@@ -8476,7 +8644,8 @@
         "2026-07-02": 18.0,
         "2026-10-19": 13.0
       }
-    }
+    },
+    "ruleEvidence": {}
   },
   {
     "slug": "rare-rabbit",
@@ -8598,6 +8767,9 @@
         "2026-10-19": 9.0,
         "2026-11-05": 11.0
       }
+    },
+    "ruleEvidence": {
+      "clubOffers": "E-Gift Vouchers can be clubbed with the on-going offers & schemes"
     }
   },
   {
@@ -8675,6 +8847,10 @@
       "gyftr": {
         "2026-07-02": 10.0
       }
+    },
+    "ruleEvidence": {
+      "oneTime": "This is a one-time use gift card, any unused balance after redemption will lapse",
+      "clubOffers": "More than one GV / GC can be used in one bill and can be used during sale"
     }
   },
   {
@@ -8791,7 +8967,7 @@
     ],
     "restrictions": [],
     "multiUse": false,
-    "canClub": true,
+    "canClub": false,
     "history": {
       "dealo": {
         "2026-11-23": 10.0
@@ -8810,6 +8986,10 @@
         "2026-09-04": 15.64,
         "2026-10-19": 15.54
       }
+    },
+    "ruleEvidence": {
+      "oneTime": "This is a one-time use code and multiple cards cannot be used in a single transaction",
+      "clubOffers": "Comes with 1 year of validity and cannot be combined or used alongside brand funded offers or promos"
     }
   },
   {
@@ -8934,6 +9114,10 @@
       "gyftr": {
         "2026-07-02": 20.0
       }
+    },
+    "ruleEvidence": {
+      "oneTime": "This is a one-time use gift card, any unused balance after redemption will lapse",
+      "clubOffers": "Freecultr gift card cannot be clubbed with any one of the existing offers on its website and a Maximum 1 Gift Voucher can be used in one purchase"
     }
   },
   {
@@ -9080,6 +9264,9 @@
       "maximize": {
         "2026-07-26": 17.75
       }
+    },
+    "ruleEvidence": {
+      "clubOffers": "Gift Voucher CANNOT be clubbed with any offer"
     }
   },
   {
@@ -9147,7 +9334,7 @@
     ],
     "restrictions": [],
     "multiUse": false,
-    "canClub": null,
+    "canClub": false,
     "history": {
       "dealo": {
         "2026-11-23": 8.0
@@ -9156,6 +9343,10 @@
         "2026-08-13": 10.88,
         "2026-10-19": 10.76
       }
+    },
+    "ruleEvidence": {
+      "oneTime": "This is a one-time use Gift card and comes with 6 months of validity",
+      "clubOffers": "Gift Vouchers cannot be clubbed with any ongoing promotions/offers"
     }
   },
   {
@@ -9259,7 +9450,8 @@
         "2026-08-13": 7.39,
         "2026-10-19": 7.76
       }
-    }
+    },
+    "ruleEvidence": {}
   },
   {
     "slug": "wonderchef",
@@ -9397,6 +9589,9 @@
       "gyftr": {
         "2026-07-02": 12.0
       }
+    },
+    "ruleEvidence": {
+      "oneTime": "This is a one-time use card and any unused amount will lapse"
     }
   },
   {
@@ -9514,7 +9709,7 @@
     ],
     "restrictions": [],
     "multiUse": true,
-    "canClub": true,
+    "canClub": false,
     "history": {
       "dealo": {
         "2026-11-23": 15.0
@@ -9528,6 +9723,10 @@
       "gyftr": {
         "2026-07-02": 15.0
       }
+    },
+    "ruleEvidence": {
+      "oneTime": "This is a Healthians Gift Card (GC) and would be accepted on the Website/App and partial redemption is allowed",
+      "clubOffers": "Gift card cannot be clubbed with any ongoing coupon or offer. Also, it cannot be used on doctor appointments."
     }
   },
   {
@@ -9666,6 +9865,10 @@
       "maximize": {
         "2026-10-19": 20.0
       }
+    },
+    "ruleEvidence": {
+      "oneTime": "This is a ONE time use GV / GC with an expiration date",
+      "clubOffers": "Sony LIV GV or GC cannot be clubbed with any one of the existing offer on its website."
     }
   },
   {
@@ -9804,7 +10007,8 @@
         "2026-09-28": 21.19,
         "2026-10-19": 19.25
       }
-    }
+    },
+    "ruleEvidence": {}
   },
   {
     "slug": "amazon-prime",
@@ -9882,6 +10086,9 @@
         "2026-10-19": 15.18,
         "2026-11-05": 14.68
       }
+    },
+    "ruleEvidence": {
+      "oneTime": "This is a one-time use Gift Card and is not eligible for use on Amazon Business marketplace"
     }
   },
   {
@@ -9932,7 +10139,8 @@
       "dealo": {
         "2026-11-23": 77.9
       }
-    }
+    },
+    "ruleEvidence": {}
   },
   {
     "slug": "times-prime-lite",
@@ -10091,7 +10299,8 @@
         "2026-09-04": 15.19,
         "2026-10-19": 15.1
       }
-    }
+    },
+    "ruleEvidence": {}
   },
   {
     "slug": "gaana",
@@ -10198,7 +10407,8 @@
         "2026-08-13": 15.28,
         "2026-10-19": 12.54
       }
-    }
+    },
+    "ruleEvidence": {}
   },
   {
     "slug": "lionsgate-play",
@@ -10329,6 +10539,10 @@
         "2026-09-28": 19.64,
         "2026-10-19": 19.54
       }
+    },
+    "ruleEvidence": {
+      "oneTime": "This is a one-time use gift card.",
+      "clubOffers": "Multiple Gift Cards cannot be clubbed with ongoing offers."
     }
   },
   {
@@ -10399,7 +10613,7 @@
     ],
     "restrictions": [],
     "multiUse": false,
-    "canClub": true,
+    "canClub": false,
     "kind": "subscription",
     "noun": "subscription",
     "history": {
@@ -10411,6 +10625,9 @@
         "2026-08-20": 58.88,
         "2026-10-19": 58.76
       }
+    },
+    "ruleEvidence": {
+      "clubOffers": "Offer cannot be clubbed with the existing offer running on the plan page."
     }
   },
   {
@@ -10538,6 +10755,10 @@
         "2026-07-02": 22.0,
         "2026-11-09": 15.0
       }
+    },
+    "ruleEvidence": {
+      "where": "Comes with 6 months validity and would be accepted only on FITPASS app",
+      "oneTime": "This is a one-time use card and any unused balance will lapse"
     }
   },
   {
@@ -10648,7 +10869,8 @@
         "2026-10-19": 23.68,
         "2026-11-05": 19.35
       }
-    }
+    },
+    "ruleEvidence": {}
   },
   {
     "slug": "auric",
@@ -10752,6 +10974,11 @@
         "2026-10-19": 36.61,
         "2026-11-05": 34.76
       }
+    },
+    "ruleEvidence": {
+      "where": "Comes with 6 months validity would be accepted only on the website https://www.theauric.com",
+      "oneTime": "This is a one-time use card and any unused balance will lapse",
+      "clubOffers": "Vouchers cannot be clubbed with any other coupon or voucher"
     }
   },
   {
@@ -10852,7 +11079,8 @@
         "2026-08-13": 18.88,
         "2026-10-19": 18.77
       }
-    }
+    },
+    "ruleEvidence": {}
   },
   {
     "slug": "shiva-organic",
@@ -10952,7 +11180,8 @@
       "gyftr": {
         "2026-07-02": 16.0
       }
-    }
+    },
+    "ruleEvidence": {}
   },
   {
     "slug": "hammer",
@@ -11084,6 +11313,10 @@
         "2026-09-04": 23.88,
         "2026-10-19": 23.76
       }
+    },
+    "ruleEvidence": {
+      "where": "Comes with 6 months validity and would be accepted only on hammeronline.in",
+      "clubOffers": "Vouchers cannot be clubbed with any other coupon or voucher"
     }
   },
   {
@@ -11222,6 +11455,9 @@
         "2026-09-28": 13.49,
         "2026-10-19": 13.39
       }
+    },
+    "ruleEvidence": {
+      "clubOffers": "The Gift card can be clubbed with existing offers."
     }
   },
   {
@@ -11298,7 +11534,7 @@
     ],
     "restrictions": [],
     "multiUse": false,
-    "canClub": null,
+    "canClub": false,
     "history": {
       "dealo": {
         "2026-11-23": 15.0
@@ -11307,6 +11543,10 @@
         "2026-08-13": 15.88,
         "2026-10-19": 15.77
       }
+    },
+    "ruleEvidence": {
+      "oneTime": "This is a one-time use card and any unused balance will lapse",
+      "clubOffers": "VOUCHER cannot be clubbed with existing offers at website. Multiple E-GIFT VOUCHER’s cannot be used"
     }
   },
   {
@@ -11490,6 +11730,9 @@
         "2026-10-19": 16.61,
         "2026-11-05": 14.76
       }
+    },
+    "ruleEvidence": {
+      "oneTime": "This is a one-time use card and any unused balance will lapse"
     }
   },
   {
@@ -11630,7 +11873,8 @@
         "2026-09-28": 14.34,
         "2026-10-19": 14.25
       }
-    }
+    },
+    "ruleEvidence": {}
   },
   {
     "slug": "hoora",
@@ -11738,6 +11982,9 @@
         "2026-09-28": 12.64,
         "2026-10-19": 12.54
       }
+    },
+    "ruleEvidence": {
+      "oneTime": "The Gift card is valid for one-time use only. Any unused balance will not be carried forward, credited, or issued as a credit note."
     }
   },
   {
@@ -11849,6 +12096,9 @@
         "2026-09-28": 16.89,
         "2026-10-19": 16.8
       }
+    },
+    "ruleEvidence": {
+      "clubOffers": "The Gift Voucher can be clubbed with the existing offers."
     }
   },
   {
@@ -11955,6 +12205,9 @@
         "2026-09-28": 12.12,
         "2026-10-19": 12.01
       }
+    },
+    "ruleEvidence": {
+      "clubOffers": "This gift card cannot be clubbed with any other voucher, coupon, or promotional offer"
     }
   },
   {
@@ -12061,7 +12314,8 @@
         "2026-09-04": 21.14,
         "2026-10-19": 21.05
       }
-    }
+    },
+    "ruleEvidence": {}
   },
   {
     "slug": "soch",
@@ -12178,7 +12432,7 @@
       "Share the registered mobile number with the cashier after your items are scanned. The Cashier will inform you of your available ePay Gift Voucher balance. Confirm the amount you'd like to redeem, and pay any remaining balance if needed. The Cashier will then complete the invoicing."
     ],
     "restrictions": [],
-    "multiUse": true,
+    "multiUse": false,
     "canClub": true,
     "history": {
       "dealo": {
@@ -12197,6 +12451,10 @@
         "2026-08-26": 12.0,
         "2026-09-04": 8.0
       }
+    },
+    "ruleEvidence": {
+      "where": "Comes with a validity of 6 months and can be redeemed only at Soch stores.",
+      "oneTime": "Partial redemption is not allowed."
     }
   },
   {
@@ -12328,6 +12586,10 @@
       "maximize": {
         "2026-07-26": 14.0
       }
+    },
+    "ruleEvidence": {
+      "oneTime": "This is a one-time use card and any unused balance will lapse",
+      "clubOffers": "Voucher cannot be clubbed with existing offers"
     }
   },
   {
@@ -12438,6 +12700,9 @@
         "2026-09-28": 10.53,
         "2026-10-19": 10.42
       }
+    },
+    "ruleEvidence": {
+      "oneTime": "Partial redemption is allowed; the remaining balance must be used within the validity period."
     }
   },
   {
@@ -12570,7 +12835,8 @@
         "2026-09-28": 10.88,
         "2026-10-19": 10.76
       }
-    }
+    },
+    "ruleEvidence": {}
   },
   {
     "slug": "wellbeing-nutrition",
@@ -12708,7 +12974,8 @@
         "2026-08-13": 11.37,
         "2026-10-19": 11.27
       }
-    }
+    },
+    "ruleEvidence": {}
   },
   {
     "slug": "cgh-earth",
@@ -12783,7 +13050,8 @@
       "maximize": {
         "2026-07-26": 12.75
       }
-    }
+    },
+    "ruleEvidence": {}
   },
   {
     "slug": "chicco",
@@ -12884,7 +13152,8 @@
         "2026-08-20": 10.09,
         "2026-10-19": 9.99
       }
-    }
+    },
+    "ruleEvidence": {}
   },
   {
     "slug": "kalki",
@@ -13024,6 +13293,9 @@
         "2026-10-19": 11.05,
         "2026-11-05": 10.84
       }
+    },
+    "ruleEvidence": {
+      "clubOffers": "The Gift card/E-Pay can be used over and above any discounts offered by the brand on its website."
     }
   },
   {
@@ -13128,7 +13400,8 @@
       "maximize": {
         "2026-07-26": 15.75
       }
-    }
+    },
+    "ruleEvidence": {}
   },
   {
     "slug": "boditive",
@@ -13228,7 +13501,8 @@
         "2026-08-20": 8.39,
         "2026-10-19": 8.29
       }
-    }
+    },
+    "ruleEvidence": {}
   },
   {
     "slug": "cosmus",
@@ -13312,6 +13586,9 @@
         "2026-08-13": 10.88,
         "2026-10-19": 10.76
       }
+    },
+    "ruleEvidence": {
+      "oneTime": "This is a one-time use card and any unused balance will lapse"
     }
   },
   {
@@ -13420,6 +13697,9 @@
         "2026-10-19": 20.61,
         "2026-11-05": 18.77
       }
+    },
+    "ruleEvidence": {
+      "oneTime": "This is a one-time use card and any unused balance will lapse"
     }
   },
   {
@@ -13548,7 +13828,8 @@
         "2026-10-19": 13.61,
         "2026-11-05": 7.26
       }
-    }
+    },
+    "ruleEvidence": {}
   },
   {
     "slug": "ornaz",
@@ -13624,6 +13905,9 @@
         "2026-08-13": 9.89,
         "2026-10-19": 9.76
       }
+    },
+    "ruleEvidence": {
+      "where": "Comes with 1-year validity and can be redeemed on purchase of any jewellery products only on Ornaz.com and Ornaz mobile app"
     }
   },
   {
@@ -13703,6 +13987,9 @@
         "2026-08-13": 10.88,
         "2026-10-19": 10.76
       }
+    },
+    "ruleEvidence": {
+      "oneTime": "This is a one-time use card and any unused balance will lapse"
     }
   },
   {
@@ -13806,6 +14093,9 @@
         "2026-09-28": 9.24,
         "2026-10-19": 9.14
       }
+    },
+    "ruleEvidence": {
+      "clubOffers": "The Gift card can be used over and above any discounts offered by the brand on its website. However, only one code can be redeemed, either a Gift Voucher or a promo code, along with a Brand offer."
     }
   },
   {
@@ -13912,6 +14202,9 @@
         "2026-09-04": 10.09,
         "2026-10-19": 9.99
       }
+    },
+    "ruleEvidence": {
+      "oneTime": "This is a one-time use card and any unused balance will lapse"
     }
   },
   {
@@ -14040,7 +14333,8 @@
       "gyftr": {
         "2026-07-02": 10.0
       }
-    }
+    },
+    "ruleEvidence": {}
   },
   {
     "slug": "cello",
@@ -14170,6 +14464,9 @@
       "gyftr": {
         "2026-07-02": 13.0
       }
+    },
+    "ruleEvidence": {
+      "oneTime": "This is a one-time use gift card any balance left after the transaction will lapse"
     }
   },
   {
@@ -14313,7 +14610,8 @@
         "2026-09-28": 7.55,
         "2026-10-19": 7.44
       }
-    }
+    },
+    "ruleEvidence": {}
   },
   {
     "slug": "lohono-stays",
@@ -14452,6 +14750,9 @@
         "2026-10-19": 9.35,
         "2026-11-05": 7.44
       }
+    },
+    "ruleEvidence": {
+      "clubOffers": "Gift card/e-Pay can be clubbed with deals and offers on the Lohono website."
     }
   },
   {
@@ -14585,7 +14886,8 @@
         "2026-10-19": 9.14,
         "2026-11-05": 8.29
       }
-    }
+    },
+    "ruleEvidence": {}
   },
   {
     "slug": "haute-sauce",
@@ -14664,7 +14966,8 @@
         "2026-08-20": 6.69,
         "2026-10-19": 6.59
       }
-    }
+    },
+    "ruleEvidence": {}
   },
   {
     "slug": "french-accent",
@@ -14743,6 +15046,9 @@
         "2026-08-20": 6.69,
         "2026-10-19": 6.59
       }
+    },
+    "ruleEvidence": {
+      "where": "Comes with 6 months validity and will be accepted only on getfrenchaccent.com"
     }
   },
   {
@@ -14821,6 +15127,9 @@
         "2026-08-13": 7.39,
         "2026-10-19": 7.26
       }
+    },
+    "ruleEvidence": {
+      "where": "Comes with 1-year validity and is only valid at only at Cloud Tailor M-App"
     }
   },
   {
@@ -14912,7 +15221,7 @@
     ],
     "restrictions": [],
     "multiUse": false,
-    "canClub": true,
+    "canClub": false,
     "history": {
       "dealo": {
         "2026-11-23": 15.0
@@ -14925,6 +15234,9 @@
         "2026-09-04": 21.88,
         "2026-10-19": 21.76
       }
+    },
+    "ruleEvidence": {
+      "clubOffers": "Gift card cannot be clubbed with any existing offer on its website"
     }
   },
   {
@@ -15029,6 +15341,9 @@
         "2026-09-28": 8.39,
         "2026-10-19": 8.29
       }
+    },
+    "ruleEvidence": {
+      "clubOffers": "The Gift card can be clubbed with discounts offered by Pure Home + Living."
     }
   },
   {
@@ -15110,6 +15425,9 @@
         "2026-08-13": 6.88,
         "2026-10-19": 6.76
       }
+    },
+    "ruleEvidence": {
+      "oneTime": "This is a one-time use gift card any balance left after the transaction will lapse"
     }
   },
   {
@@ -15182,6 +15500,9 @@
       "buyhatke": {
         "2026-11-05": 9.99
       }
+    },
+    "ruleEvidence": {
+      "oneTime": "This is a one time use gift card"
     }
   },
   {
@@ -15253,7 +15574,7 @@
     ],
     "restrictions": [],
     "multiUse": null,
-    "canClub": null,
+    "canClub": false,
     "history": {
       "dealo": {
         "2026-11-23": 11.0
@@ -15262,6 +15583,9 @@
         "2026-08-20": 11.28,
         "2026-10-19": 11.43
       }
+    },
+    "ruleEvidence": {
+      "clubOffers": "This Gift card/voucher cannot be clubbed with any other ongoing offer discount/cash back/promotion run by Makemytrip.com on the app or website"
     }
   },
   {
@@ -15341,7 +15665,8 @@
         "2026-08-20": 8.39,
         "2026-10-19": 8.29
       }
-    }
+    },
+    "ruleEvidence": {}
   },
   {
     "slug": "easemytrip-hotels",
@@ -15446,6 +15771,10 @@
         "2026-08-13": 9.04,
         "2026-10-19": 8.93
       }
+    },
+    "ruleEvidence": {
+      "where": "Comes with 1-year Validity.Gift cards are valid for booking Hotels (Domestic/International) only at Easemytrip.com.",
+      "oneTime": "Vouchers can be applied multiple times within the validity period till its balance is exhausted."
     }
   },
   {
@@ -15493,7 +15822,8 @@
       "dealo": {
         "2026-11-23": 10.0
       }
-    }
+    },
+    "ruleEvidence": {}
   },
   {
     "slug": "bath-and-body-works",
@@ -15584,6 +15914,9 @@
       "gyftr": {
         "2026-07-02": 10.0
       }
+    },
+    "ruleEvidence": {
+      "where": "Gift Voucher cannot be used Online."
     }
   },
   {
@@ -15733,6 +16066,9 @@
       "gyftr": {
         "2026-07-02": 10.0
       }
+    },
+    "ruleEvidence": {
+      "where": "Gift Voucher cannot be used Online."
     }
   },
   {
@@ -15853,6 +16189,9 @@
       "gyftr": {
         "2026-07-02": 10.0
       }
+    },
+    "ruleEvidence": {
+      "where": "Gift Voucher cannot be used Online."
     }
   },
   {
@@ -15944,6 +16283,9 @@
       "gyftr": {
         "2026-07-02": 10.0
       }
+    },
+    "ruleEvidence": {
+      "where": "Gift Voucher cannot be used Online."
     }
   },
   {
@@ -15996,7 +16338,7 @@
       "source": "dealo",
       "pct": 10.0
     },
-    "online": true,
+    "online": false,
     "offline": true,
     "stack": null,
     "steps": [
@@ -16006,7 +16348,7 @@
     ],
     "restrictions": [],
     "multiUse": false,
-    "canClub": null,
+    "canClub": false,
     "history": {
       "dealo": {
         "2026-11-23": 10.0
@@ -16015,6 +16357,12 @@
         "2026-07-02": 13.0,
         "2026-09-28": 10.0
       }
+    },
+    "fullPriceOnly": true,
+    "ruleEvidence": {
+      "where": "Valid for 1 year and in-store use only; not redeemable at airport stores",
+      "fullPriceOnly": "Luxe Gift Card can only be redeemed against full-priced merchandise",
+      "oneTime": "This is a one-time use giftcard; multiple cards can be used in 1 transaction"
     }
   },
   {
@@ -16067,7 +16415,7 @@
       "source": "dealo",
       "pct": 10.0
     },
-    "online": true,
+    "online": false,
     "offline": true,
     "stack": null,
     "steps": [
@@ -16077,7 +16425,7 @@
     ],
     "restrictions": [],
     "multiUse": false,
-    "canClub": null,
+    "canClub": false,
     "history": {
       "dealo": {
         "2026-11-23": 10.0
@@ -16085,6 +16433,12 @@
       "gyftr": {
         "2026-08-26": 10.0
       }
+    },
+    "fullPriceOnly": true,
+    "ruleEvidence": {
+      "where": "Valid for 1 year and in-store use only; not redeemable at airport stores",
+      "fullPriceOnly": "Luxe Gift Card can only be redeemed against full-priced merchandise",
+      "oneTime": "This is a one-time use giftcard; multiple cards can be used in 1 transaction"
     }
   },
   {
@@ -16137,7 +16491,7 @@
       "source": "dealo",
       "pct": 10.0
     },
-    "online": true,
+    "online": false,
     "offline": true,
     "stack": null,
     "steps": [
@@ -16147,7 +16501,7 @@
     ],
     "restrictions": [],
     "multiUse": false,
-    "canClub": null,
+    "canClub": false,
     "history": {
       "dealo": {
         "2026-11-23": 10.0
@@ -16155,6 +16509,12 @@
       "gyftr": {
         "2026-07-02": 10.0
       }
+    },
+    "fullPriceOnly": true,
+    "ruleEvidence": {
+      "where": "Valid for 1 year and in-store use only; not redeemable at airport stores",
+      "fullPriceOnly": "Luxe Gift Card can only be redeemed against full-priced merchandise",
+      "oneTime": "This is a one-time use giftcard; multiple cards can be used in 1 transaction"
     }
   },
   {
@@ -16186,7 +16546,7 @@
       "source": "dealo",
       "pct": 10.0
     },
-    "online": true,
+    "online": false,
     "offline": true,
     "stack": null,
     "steps": [
@@ -16196,11 +16556,17 @@
     ],
     "restrictions": [],
     "multiUse": false,
-    "canClub": null,
+    "canClub": false,
     "history": {
       "dealo": {
         "2026-11-23": 10.0
       }
+    },
+    "fullPriceOnly": true,
+    "ruleEvidence": {
+      "where": "Valid for 1 year and in-store use only; not redeemable at airport stores",
+      "fullPriceOnly": "Luxe Gift Card can only be redeemed against full-priced merchandise",
+      "oneTime": "This is a one-time use giftcard; multiple cards can be used in 1 transaction"
     }
   },
   {
@@ -16267,7 +16633,7 @@
     ],
     "restrictions": [],
     "multiUse": false,
-    "canClub": null,
+    "canClub": false,
     "history": {
       "dealo": {
         "2026-11-23": 10.0
@@ -16275,6 +16641,12 @@
       "gyftr": {
         "2026-09-04": 10.0
       }
+    },
+    "fullPriceOnly": true,
+    "ruleEvidence": {
+      "where": "Valid for 1 year and in-store use only; not redeemable at airport stores",
+      "fullPriceOnly": "Luxe Gift Card can only be redeemed against full-priced merchandise",
+      "oneTime": "This is a one-time use giftcard; multiple cards can be used in 1 transaction"
     }
   },
   {
@@ -16342,7 +16714,7 @@
     ],
     "restrictions": [],
     "multiUse": false,
-    "canClub": null,
+    "canClub": false,
     "history": {
       "dealo": {
         "2026-11-23": 10.0
@@ -16350,6 +16722,12 @@
       "maximize": {
         "2026-10-19": 10.0
       }
+    },
+    "fullPriceOnly": true,
+    "ruleEvidence": {
+      "where": "Valid for 1 year and in-store use only; not redeemable at airport stores",
+      "fullPriceOnly": "Luxe Gift Card can only be redeemed against full-priced merchandise",
+      "oneTime": "This is a one-time use giftcard; multiple cards can be used in 1 transaction"
     }
   },
   {
@@ -16416,7 +16794,7 @@
     ],
     "restrictions": [],
     "multiUse": false,
-    "canClub": null,
+    "canClub": false,
     "history": {
       "dealo": {
         "2026-11-23": 10.0
@@ -16424,6 +16802,12 @@
       "gyftr": {
         "2026-08-26": 10.0
       }
+    },
+    "fullPriceOnly": true,
+    "ruleEvidence": {
+      "where": "Valid for 1 year and in-store use only; not redeemable at airport stores",
+      "fullPriceOnly": "Luxe Gift Card can only be redeemed against full-priced merchandise",
+      "oneTime": "This is a one-time use giftcard; multiple cards can be used in 1 transaction"
     }
   },
   {
@@ -16490,7 +16874,7 @@
     ],
     "restrictions": [],
     "multiUse": false,
-    "canClub": null,
+    "canClub": false,
     "history": {
       "dealo": {
         "2026-11-23": 10.0
@@ -16498,6 +16882,12 @@
       "gyftr": {
         "2026-08-26": 10.0
       }
+    },
+    "fullPriceOnly": true,
+    "ruleEvidence": {
+      "where": "Valid for 1 year and in-store use only; not redeemable at airport stores",
+      "fullPriceOnly": "Luxe Gift Card can only be redeemed against full-priced merchandise",
+      "oneTime": "This is a one-time use giftcard; multiple cards can be used in 1 transaction"
     }
   },
   {
@@ -16529,17 +16919,23 @@
       "source": "dealo",
       "pct": 10.0
     },
-    "online": true,
+    "online": false,
     "offline": true,
     "stack": null,
     "steps": [],
     "restrictions": [],
-    "multiUse": null,
-    "canClub": null,
+    "multiUse": false,
+    "canClub": false,
     "history": {
       "dealo": {
         "2026-11-23": 10.0
       }
+    },
+    "fullPriceOnly": true,
+    "ruleEvidence": {
+      "where": "Valid for 1 year and in-store use only; not redeemable at airport stores",
+      "fullPriceOnly": "Luxe Gift Card can only be redeemed against full-priced merchandise",
+      "oneTime": "This is a one-time use giftcard; multiple cards can be used in 1 transaction"
     }
   },
   {
@@ -16592,7 +16988,7 @@
       "source": "dealo",
       "pct": 10.0
     },
-    "online": true,
+    "online": false,
     "offline": true,
     "stack": null,
     "steps": [
@@ -16602,7 +16998,7 @@
     ],
     "restrictions": [],
     "multiUse": false,
-    "canClub": null,
+    "canClub": false,
     "history": {
       "dealo": {
         "2026-11-23": 10.0
@@ -16610,6 +17006,12 @@
       "gyftr": {
         "2026-10-19": 10.0
       }
+    },
+    "fullPriceOnly": true,
+    "ruleEvidence": {
+      "where": "Valid for 1 year and in-store use only; not redeemable at airport stores",
+      "fullPriceOnly": "Luxe Gift Card can only be redeemed against full-priced merchandise",
+      "oneTime": "This is a one-time use giftcard; multiple cards can be used in 1 transaction"
     }
   },
   {
@@ -16662,7 +17064,7 @@
       "source": "dealo",
       "pct": 10.0
     },
-    "online": true,
+    "online": false,
     "offline": true,
     "stack": null,
     "steps": [
@@ -16672,7 +17074,7 @@
     ],
     "restrictions": [],
     "multiUse": false,
-    "canClub": null,
+    "canClub": false,
     "history": {
       "dealo": {
         "2026-11-23": 10.0
@@ -16680,6 +17082,12 @@
       "gyftr": {
         "2026-08-26": 10.0
       }
+    },
+    "fullPriceOnly": true,
+    "ruleEvidence": {
+      "where": "Valid for 1 year and in-store use only; not redeemable at airport stores",
+      "fullPriceOnly": "Luxe Gift Card can only be redeemed against full-priced merchandise",
+      "oneTime": "This is a one-time use giftcard; multiple cards can be used in 1 transaction"
     }
   },
   {
@@ -16731,7 +17139,7 @@
       "source": "dealo",
       "pct": 10.0
     },
-    "online": true,
+    "online": false,
     "offline": true,
     "stack": null,
     "steps": [
@@ -16741,7 +17149,7 @@
     ],
     "restrictions": [],
     "multiUse": false,
-    "canClub": null,
+    "canClub": false,
     "history": {
       "dealo": {
         "2026-11-23": 10.0
@@ -16749,6 +17157,12 @@
       "gyftr": {
         "2026-10-19": 10.0
       }
+    },
+    "fullPriceOnly": true,
+    "ruleEvidence": {
+      "where": "Valid for 1 year and in-store use only; not redeemable at airport stores",
+      "fullPriceOnly": "Luxe Gift Card can only be redeemed against full-priced merchandise",
+      "oneTime": "This is a one-time use giftcard; multiple cards can be used in 1 transaction"
     }
   },
   {
@@ -16801,7 +17215,7 @@
       "source": "dealo",
       "pct": 10.0
     },
-    "online": true,
+    "online": false,
     "offline": true,
     "stack": null,
     "steps": [
@@ -16811,7 +17225,7 @@
     ],
     "restrictions": [],
     "multiUse": false,
-    "canClub": null,
+    "canClub": false,
     "history": {
       "dealo": {
         "2026-11-23": 10.0
@@ -16819,6 +17233,12 @@
       "gyftr": {
         "2026-10-19": 10.0
       }
+    },
+    "fullPriceOnly": true,
+    "ruleEvidence": {
+      "where": "Valid for 1 year and in-store use only; not redeemable at airport stores",
+      "fullPriceOnly": "Luxe Gift Card can only be redeemed against full-priced merchandise",
+      "oneTime": "This is a one-time use giftcard; multiple cards can be used in 1 transaction"
     }
   },
   {
@@ -16870,7 +17290,7 @@
       "source": "dealo",
       "pct": 10.0
     },
-    "online": true,
+    "online": false,
     "offline": true,
     "stack": null,
     "steps": [
@@ -16880,7 +17300,7 @@
     ],
     "restrictions": [],
     "multiUse": false,
-    "canClub": null,
+    "canClub": false,
     "history": {
       "dealo": {
         "2026-11-23": 10.0
@@ -16888,6 +17308,12 @@
       "gyftr": {
         "2026-08-26": 10.0
       }
+    },
+    "fullPriceOnly": true,
+    "ruleEvidence": {
+      "where": "Valid for 1 year and in-store use only; not redeemable at airport stores",
+      "fullPriceOnly": "Luxe Gift Card can only be redeemed against full-priced merchandise",
+      "oneTime": "This is a one-time use giftcard; multiple cards can be used in 1 transaction"
     }
   },
   {
@@ -16940,7 +17366,7 @@
       "source": "dealo",
       "pct": 10.0
     },
-    "online": true,
+    "online": false,
     "offline": true,
     "stack": null,
     "steps": [
@@ -16950,7 +17376,7 @@
     ],
     "restrictions": [],
     "multiUse": false,
-    "canClub": null,
+    "canClub": false,
     "history": {
       "dealo": {
         "2026-11-23": 10.0
@@ -16958,6 +17384,12 @@
       "gyftr": {
         "2026-08-26": 10.0
       }
+    },
+    "fullPriceOnly": true,
+    "ruleEvidence": {
+      "where": "Valid for 1 year and in-store use only; not redeemable at airport stores",
+      "fullPriceOnly": "Luxe Gift Card can only be redeemed against full-priced merchandise",
+      "oneTime": "This is a one-time use giftcard; multiple cards can be used in 1 transaction"
     }
   },
   {
@@ -17010,7 +17442,7 @@
       "source": "dealo",
       "pct": 10.0
     },
-    "online": true,
+    "online": false,
     "offline": true,
     "stack": null,
     "steps": [
@@ -17020,7 +17452,7 @@
     ],
     "restrictions": [],
     "multiUse": false,
-    "canClub": null,
+    "canClub": false,
     "history": {
       "dealo": {
         "2026-11-23": 10.0
@@ -17028,6 +17460,12 @@
       "gyftr": {
         "2026-08-26": 10.0
       }
+    },
+    "fullPriceOnly": true,
+    "ruleEvidence": {
+      "where": "Valid for 1 year and in-store use only; not redeemable at airport stores",
+      "fullPriceOnly": "Luxe Gift Card can only be redeemed against full-priced merchandise",
+      "oneTime": "This is a one-time use giftcard; multiple cards can be used in 1 transaction"
     }
   },
   {
@@ -17059,17 +17497,23 @@
       "source": "dealo",
       "pct": 10.0
     },
-    "online": true,
+    "online": false,
     "offline": true,
     "stack": null,
     "steps": [],
     "restrictions": [],
-    "multiUse": null,
-    "canClub": null,
+    "multiUse": false,
+    "canClub": false,
     "history": {
       "dealo": {
         "2026-11-23": 10.0
       }
+    },
+    "fullPriceOnly": true,
+    "ruleEvidence": {
+      "where": "Valid for 1 year and in-store use only; not redeemable at airport stores",
+      "fullPriceOnly": "Luxe Gift Card can only be redeemed against full-priced merchandise",
+      "oneTime": "This is a one-time use giftcard; multiple cards can be used in 1 transaction"
     }
   },
   {
@@ -17146,6 +17590,9 @@
       "gyftr": {
         "2026-08-05": 8.0
       }
+    },
+    "ruleEvidence": {
+      "oneTime": "Comes with 1 year validity. Gift card can be used multiple times"
     }
   },
   {
@@ -17224,6 +17671,10 @@
       "maximize": {
         "2026-07-26": 13.25
       }
+    },
+    "ruleEvidence": {
+      "oneTime": "Vouchers has to be redeemed FULL in a single billing. PARTIAL REDEMPTION is not allowed. Unutilized balance, if any, will not be refunded in any medium.",
+      "clubOffers": "Vouchers cannot be clubbed with on-going offers. Not Applicable on & above store discount & End of Season Sale ( EOSS) Offers."
     }
   },
   {
@@ -17303,6 +17754,10 @@
       "maximize": {
         "2026-07-26": 10.25
       }
+    },
+    "ruleEvidence": {
+      "oneTime": "This is a one-time use gift card, any unused balance after redemption will lapse",
+      "clubOffers": "This gift card redemption cannot be combined with any existing discount or offer. Valid on MRP sale only"
     }
   },
   {
@@ -17406,6 +17861,9 @@
       "gyftr": {
         "2026-07-02": 10.0
       }
+    },
+    "ruleEvidence": {
+      "where": "Gift Vouchers cannot be used Online"
     }
   },
   {
@@ -17509,7 +17967,8 @@
       "maximize": {
         "2026-07-26": 13.0
       }
-    }
+    },
+    "ruleEvidence": {}
   },
   {
     "slug": "naturals-salon",
@@ -17559,11 +18018,14 @@
     "steps": [],
     "restrictions": [],
     "multiUse": null,
-    "canClub": null,
+    "canClub": false,
     "history": {
       "dealo": {
         "2026-11-23": 16.0
       }
+    },
+    "ruleEvidence": {
+      "clubOffers": "Offers cannot be combined—you can’t use multiple discounts or vouchers together"
     }
   },
   {
@@ -17664,6 +18126,10 @@
         "2026-08-13": 12.13,
         "2026-10-19": 12.01
       }
+    },
+    "ruleEvidence": {
+      "where": "Cannot be used online",
+      "clubOffers": "Gift Voucher cannot be clubbed with on-going promotions/offers"
     }
   },
   {
@@ -17745,6 +18211,9 @@
       "maximize": {
         "2026-07-26": 8.5
       }
+    },
+    "ruleEvidence": {
+      "clubOffers": "This voucher cannot be club with any other offers running at outlets."
     }
   },
   {
@@ -17829,6 +18298,9 @@
       "maximize": {
         "2026-07-26": 13.0
       }
+    },
+    "ruleEvidence": {
+      "oneTime": "This is a one-time use gift card any balance left after the transaction will lapse"
     }
   },
   {
@@ -17935,6 +18407,9 @@
       "gyftr": {
         "2026-07-02": 5.0
       }
+    },
+    "ruleEvidence": {
+      "oneTime": "Voucher Partial redemption is not allowed and is redeemable only once"
     }
   },
   {
@@ -18045,6 +18520,10 @@
       "gyftr": {
         "2026-07-02": 10.0
       }
+    },
+    "ruleEvidence": {
+      "where": "Gift Card cannot be used online and cannot be clubbed with any other offers",
+      "clubOffers": "Gift Card cannot be used online and cannot be clubbed with any other offers"
     }
   },
   {
@@ -18156,6 +18635,10 @@
       "gyftr": {
         "2026-07-02": 10.0
       }
+    },
+    "ruleEvidence": {
+      "where": "Gift Card cannot be used online and cannot be clubbed with any other offers",
+      "clubOffers": "Gift Card cannot be used online and cannot be clubbed with any other offers"
     }
   },
   {
@@ -18201,7 +18684,8 @@
       "dealo": {
         "2026-11-24": 8.0
       }
-    }
+    },
+    "ruleEvidence": {}
   },
   {
     "slug": "cafe-delhi-heights",
@@ -18304,6 +18788,9 @@
       "maximize": {
         "2026-10-19": 10.0
       }
+    },
+    "ruleEvidence": {
+      "oneTime": "This is a one-time use card and any unused balance will lapse"
     }
   },
   {
@@ -18437,6 +18924,9 @@
         "2026-10-19": 9.14,
         "2026-11-05": 9.01
       }
+    },
+    "ruleEvidence": {
+      "oneTime": "The EatSure Gift Card can be redeemed multiple times until the value of the Gift Card is exhausted"
     }
   },
   {
@@ -18571,6 +19061,9 @@
         "2026-09-28": 9.24,
         "2026-10-19": 9.14
       }
+    },
+    "ruleEvidence": {
+      "oneTime": "The EatSure Gift Card can be redeemed multiple times until the value of the Gift Card is exhausted"
     }
   },
   {
@@ -18704,6 +19197,9 @@
         "2026-09-28": 8.89,
         "2026-10-19": 9.14
       }
+    },
+    "ruleEvidence": {
+      "oneTime": "The EatSure Gift Card can be redeemed multiple times until the value of the Gift Card is exhausted"
     }
   },
   {
@@ -18837,6 +19333,9 @@
         "2026-09-28": 9.24,
         "2026-10-19": 9.14
       }
+    },
+    "ruleEvidence": {
+      "oneTime": "The EatSure Gift Card can be redeemed multiple times until the value of the Gift Card is exhausted"
     }
   },
   {
@@ -18969,6 +19468,9 @@
         "2026-10-19": 9.49,
         "2026-11-05": 9.14
       }
+    },
+    "ruleEvidence": {
+      "oneTime": "The EatSure Gift Card can be redeemed multiple times until the value of the Gift Card is exhausted"
     }
   },
   {
@@ -19075,6 +19577,10 @@
       "gyftr": {
         "2026-07-02": 3.0
       }
+    },
+    "ruleEvidence": {
+      "where": "Comes with 6-month validity and gift voucher cannot be used online",
+      "oneTime": "This is a one-time use gift card, any unused balance after redemption will lapse"
     }
   },
   {
@@ -19206,6 +19712,9 @@
         "2026-09-28": 9.24,
         "2026-10-19": 9.14
       }
+    },
+    "ruleEvidence": {
+      "oneTime": "The EatSure Gift Card can be redeemed multiple times until the value of the Gift Card is exhausted"
     }
   },
   {
@@ -19280,6 +19789,9 @@
       "maximize": {
         "2026-07-26": 10.0
       }
+    },
+    "ruleEvidence": {
+      "oneTime": "This is a one-time use gift card any balance left after the transaction will lapse"
     }
   },
   {
@@ -19382,6 +19894,9 @@
       "gyftr": {
         "2026-07-02": 5.0
       }
+    },
+    "ruleEvidence": {
+      "oneTime": "This a one time use card and Multiple gift cards can be used against 1 bill"
     }
   },
   {
@@ -19492,6 +20007,9 @@
       "gyftr": {
         "2026-07-02": 5.0
       }
+    },
+    "ruleEvidence": {
+      "clubOffers": "The Beer Cafe Gift card cannot be clubbed with ongoing promotions at the outlet"
     }
   },
   {
@@ -19590,6 +20108,9 @@
       "maximize": {
         "2026-07-26": 7.5
       }
+    },
+    "ruleEvidence": {
+      "clubOffers": "The Gift Voucher can be clubbed with the existing offers."
     }
   },
   {
@@ -19672,6 +20193,9 @@
       "gyftr": {
         "2026-07-02": 9.0
       }
+    },
+    "ruleEvidence": {
+      "oneTime": "This is a one-time use card and any unused balance will lapse"
     }
   },
   {
@@ -19782,6 +20306,9 @@
       "gyftr": {
         "2026-07-02": 9.0
       }
+    },
+    "ruleEvidence": {
+      "oneTime": "This is a one-time use gift card any balance left after the transaction will lapse"
     }
   },
   {
@@ -19888,6 +20415,9 @@
         "2026-09-28": 8.39,
         "2026-10-19": 8.29
       }
+    },
+    "ruleEvidence": {
+      "oneTime": "This is a one-time use gift card any balance left after the transaction will lapse"
     }
   },
   {
@@ -19977,7 +20507,8 @@
       "maximize": {
         "2026-07-26": 8.75
       }
-    }
+    },
+    "ruleEvidence": {}
   },
   {
     "slug": "freshmenu",
@@ -20090,7 +20621,8 @@
         "2026-08-13": 3.24,
         "2026-10-19": 3.12
       }
-    }
+    },
+    "ruleEvidence": {}
   },
   {
     "slug": "organic-india",
@@ -20190,6 +20722,9 @@
       "gyftr": {
         "2026-07-02": 10.0
       }
+    },
+    "ruleEvidence": {
+      "clubOffers": "Gift Vouchers cannot be clubbed with on-going promotions."
     }
   },
   {
@@ -20241,6 +20776,9 @@
       "dealo": {
         "2026-11-24": 4.5
       }
+    },
+    "ruleEvidence": {
+      "where": "This E-Gift Card is redeemable only at SPAR Hypermarkets Stores within India"
     }
   },
   {
@@ -20359,7 +20897,8 @@
       "maximize": {
         "2026-10-19": 3.5
       }
-    }
+    },
+    "ruleEvidence": {}
   },
   {
     "slug": "aeropostale",
@@ -20399,12 +20938,15 @@
     "stack": null,
     "steps": [],
     "restrictions": [],
-    "multiUse": null,
+    "multiUse": false,
     "canClub": null,
     "history": {
       "dealo": {
         "2026-11-24": 8.0
       }
+    },
+    "ruleEvidence": {
+      "oneTime": "This is a one-time use gift card any balance left after the transaction will lapse"
     }
   },
   {
@@ -20525,6 +21067,9 @@
       "gyftr": {
         "2026-07-02": 10.0
       }
+    },
+    "ruleEvidence": {
+      "where": "Gift Voucher cannot be used Online."
     }
   },
   {
@@ -20632,7 +21177,8 @@
         "2026-09-28": 7.39,
         "2026-10-19": 7.26
       }
-    }
+    },
+    "ruleEvidence": {}
   },
   {
     "slug": "hush-puppies",
@@ -20747,6 +21293,9 @@
       "gyftr": {
         "2026-07-02": 7.0
       }
+    },
+    "ruleEvidence": {
+      "clubOffers": "The Gift card can be clubbed with the existing offers."
     }
   },
   {
@@ -20798,6 +21347,9 @@
       "dealo": {
         "2026-11-24": 6.0
       }
+    },
+    "ruleEvidence": {
+      "clubOffers": "The Gift Card can be clubbed with the existing offers."
     }
   },
   {
@@ -20903,7 +21455,8 @@
       "gyftr": {
         "2026-07-02": 7.0
       }
-    }
+    },
+    "ruleEvidence": {}
   },
   {
     "slug": "aurelia",
@@ -21005,6 +21558,9 @@
       "gyftr": {
         "2026-07-02": 9.0
       }
+    },
+    "ruleEvidence": {
+      "oneTime": "This is a one time use gift card"
     }
   },
   {
@@ -21133,7 +21689,8 @@
         "2026-08-13": 11.38,
         "2026-10-19": 11.26
       }
-    }
+    },
+    "ruleEvidence": {}
   },
   {
     "slug": "fastrack",
@@ -21239,6 +21796,11 @@
       "maximize": {
         "2026-07-26": 8.0
       }
+    },
+    "fullPriceOnly": true,
+    "ruleEvidence": {
+      "fullPriceOnly": "Voucher is not applicable on discounted products and cannot be clubbed with any other offer in the store",
+      "clubOffers": "Voucher is not applicable on discounted products and cannot be clubbed with any other offer in the store"
     }
   },
   {
@@ -21369,7 +21931,8 @@
         "2026-08-13": 9.13,
         "2026-10-19": 9.01
       }
-    }
+    },
+    "ruleEvidence": {}
   },
   {
     "slug": "rangriti",
@@ -21510,6 +22073,9 @@
       "maximize": {
         "2026-07-26": 7.5
       }
+    },
+    "ruleEvidence": {
+      "clubOffers": "Gift Vouchers can be clubbed with any on-going promotions on website"
     }
   },
   {
@@ -21618,7 +22184,8 @@
       "maximize": {
         "2026-07-26": 8.0
       }
-    }
+    },
+    "ruleEvidence": {}
   },
   {
     "slug": "taneira",
@@ -21722,7 +22289,8 @@
       "maximize": {
         "2026-07-26": 8.0
       }
-    }
+    },
+    "ruleEvidence": {}
   },
   {
     "slug": "v-mart",
@@ -21802,7 +22370,8 @@
       "maximize": {
         "2026-07-26": 9.25
       }
-    }
+    },
+    "ruleEvidence": {}
   },
   {
     "slug": "new-balance",
@@ -21857,6 +22426,9 @@
       "dealo": {
         "2026-11-24": 5.5
       }
+    },
+    "ruleEvidence": {
+      "clubOffers": "The gift card can be clubbed with any one of the existing offers."
     }
   },
   {
@@ -21979,6 +22551,9 @@
         "2026-10-19": 9.0,
         "2026-11-05": 11.0
       }
+    },
+    "ruleEvidence": {
+      "clubOffers": "E-Gift Vouchers can be clubbed with the on-going offers & schemes."
     }
   },
   {
@@ -22086,7 +22661,8 @@
         "2026-07-02": 13.0,
         "2026-09-18": 11.0
       }
-    }
+    },
+    "ruleEvidence": {}
   },
   {
     "slug": "hidesign",
@@ -22219,6 +22795,9 @@
       "gyftr": {
         "2026-07-02": 6.0
       }
+    },
+    "ruleEvidence": {
+      "oneTime": "This is a one-time use card and any balance will lapse automatically."
     }
   },
   {
@@ -22336,6 +22915,9 @@
       "gyftr": {
         "2026-07-02": 5.0
       }
+    },
+    "ruleEvidence": {
+      "where": "Gift Vouchers CANNOT be used online"
     }
   },
   {
@@ -22445,6 +23027,11 @@
       "maximize": {
         "2026-07-26": 6.25
       }
+    },
+    "ruleEvidence": {
+      "where": "Comes with the validity of 6 months and it’s redeemable only at the listed stores.",
+      "oneTime": "This is a one-time use Gift card. The remaining balance in the Gift card will be forfeited once the card is redeemed. No Credit note/Refund for the unused amount of the Gift card will be given.",
+      "clubOffers": "The Gift card can be clubbed with the existing offers."
     }
   },
   {
@@ -22520,7 +23107,8 @@
       "gyftr": {
         "2026-07-02": 9.0
       }
-    }
+    },
+    "ruleEvidence": {}
   },
   {
     "slug": "wildcraft",
@@ -22629,6 +23217,9 @@
       "gyftr": {
         "2026-07-02": 7.0
       }
+    },
+    "ruleEvidence": {
+      "clubOffers": "Multiple vouchers can be used against one bill and Gift Vouchers can be used during Sale"
     }
   },
   {
@@ -22709,7 +23300,8 @@
         "2026-08-13": 3.38,
         "2026-10-19": 3.26
       }
-    }
+    },
+    "ruleEvidence": {}
   },
   {
     "slug": "libas",
@@ -22822,6 +23414,9 @@
       "maximize": {
         "2026-10-19": 8.0
       }
+    },
+    "ruleEvidence": {
+      "clubOffers": "The Gift card can be clubbed with the existing offers."
     }
   },
   {
@@ -22910,6 +23505,9 @@
         "2026-09-28": 2.87,
         "2026-10-19": 2.77
       }
+    },
+    "ruleEvidence": {
+      "oneTime": "Upto 15 virtual cards can be clubbed in a single order and gift card can be used multiple times as long as it carries a balance"
     }
   },
   {
@@ -23018,6 +23616,9 @@
         "2026-07-02": 3.5,
         "2026-08-26": 3.0
       }
+    },
+    "ruleEvidence": {
+      "clubOffers": "The Gift card can be clubbed with the existing offers."
     }
   },
   {
@@ -23133,6 +23734,9 @@
       "maximize": {
         "2026-08-27": 3.0
       }
+    },
+    "ruleEvidence": {
+      "clubOffers": "The Gift card can be clubbed with the existing offers."
     }
   },
   {
@@ -23246,6 +23850,9 @@
       "maximize": {
         "2026-08-27": 3.0
       }
+    },
+    "ruleEvidence": {
+      "clubOffers": "The Gift card can be clubbed with the existing offers."
     }
   },
   {
@@ -23357,7 +23964,8 @@
         "2026-08-13": 7.42,
         "2026-10-19": 7.31
       }
-    }
+    },
+    "ruleEvidence": {}
   },
   {
     "slug": "hunkemoller",
@@ -23388,17 +23996,23 @@
       "source": "dealo",
       "pct": 10.0
     },
-    "online": true,
+    "online": false,
     "offline": true,
     "stack": null,
     "steps": [],
     "restrictions": [],
-    "multiUse": null,
-    "canClub": null,
+    "multiUse": false,
+    "canClub": false,
     "history": {
       "dealo": {
         "2026-12-23": 10.0
       }
+    },
+    "fullPriceOnly": true,
+    "ruleEvidence": {
+      "where": "Valid for 1 year and in-store use only; not redeemable at airport stores",
+      "fullPriceOnly": "Luxe Gift Card can only be redeemed against full-priced merchandise",
+      "oneTime": "This is a one-time use giftcard; multiple cards can be used in 1 transaction"
     }
   },
   {
@@ -23439,12 +24053,18 @@
     "stack": null,
     "steps": [],
     "restrictions": [],
-    "multiUse": null,
-    "canClub": null,
+    "multiUse": false,
+    "canClub": false,
     "history": {
       "dealo": {
         "2026-11-28": 10.0
       }
+    },
+    "fullPriceOnly": true,
+    "ruleEvidence": {
+      "where": "Valid for 1 year and in-store use only; not redeemable at airport stores",
+      "fullPriceOnly": "Luxe Gift Card can only be redeemed against full-priced merchandise",
+      "oneTime": "This is a one-time use giftcard; multiple cards can be used in 1 transaction"
     }
   },
   {
@@ -23518,6 +24138,10 @@
       "gyftr": {
         "2026-08-26": 10.0
       }
+    },
+    "ruleEvidence": {
+      "where": "Comes with 1 year validity and can only be used in-store",
+      "oneTime": "This is a one time use card and not redeemable at airport stores"
     }
   },
   {
@@ -23584,7 +24208,7 @@
     ],
     "restrictions": [],
     "multiUse": false,
-    "canClub": null,
+    "canClub": false,
     "history": {
       "dealo": {
         "2026-11-24": 10.0
@@ -23592,6 +24216,12 @@
       "gyftr": {
         "2026-07-02": 10.0
       }
+    },
+    "fullPriceOnly": true,
+    "ruleEvidence": {
+      "where": "Valid for 1 year and in-store use only; not redeemable at airport stores",
+      "fullPriceOnly": "Luxe Gift Card can only be redeemed against full-priced merchandise",
+      "oneTime": "This is a one-time use giftcard; multiple cards can be used in 1 transaction"
     }
   },
   {
@@ -23658,7 +24288,7 @@
     ],
     "restrictions": [],
     "multiUse": false,
-    "canClub": null,
+    "canClub": false,
     "history": {
       "dealo": {
         "2026-11-24": 10.0
@@ -23666,6 +24296,12 @@
       "gyftr": {
         "2026-08-26": 10.0
       }
+    },
+    "fullPriceOnly": true,
+    "ruleEvidence": {
+      "where": "Valid for 1 year and in-store use only; not redeemable at airport stores",
+      "fullPriceOnly": "Luxe Gift Card can only be redeemed against full-priced merchandise",
+      "oneTime": "This is a one-time use giftcard; multiple cards can be used in 1 transaction"
     }
   },
   {
@@ -23732,7 +24368,7 @@
     ],
     "restrictions": [],
     "multiUse": false,
-    "canClub": null,
+    "canClub": false,
     "history": {
       "dealo": {
         "2026-11-24": 10.0
@@ -23740,6 +24376,12 @@
       "gyftr": {
         "2026-08-26": 10.0
       }
+    },
+    "fullPriceOnly": true,
+    "ruleEvidence": {
+      "where": "Valid for 1 year and in-store use only; not redeemable at airport stores",
+      "fullPriceOnly": "Luxe Gift Card can only be redeemed against full-priced merchandise",
+      "oneTime": "This is a one-time use giftcard; multiple cards can be used in 1 transaction"
     }
   },
   {
@@ -23780,12 +24422,18 @@
     "stack": null,
     "steps": [],
     "restrictions": [],
-    "multiUse": null,
-    "canClub": null,
+    "multiUse": false,
+    "canClub": false,
     "history": {
       "dealo": {
         "2026-11-28": 10.0
       }
+    },
+    "fullPriceOnly": true,
+    "ruleEvidence": {
+      "where": "Valid for 1 year and in-store use only; not redeemable at airport stores",
+      "fullPriceOnly": "Luxe Gift Card can only be redeemed against full-priced merchandise",
+      "oneTime": "This is a one-time use giftcard; multiple cards can be used in 1 transaction"
     }
   },
   {
@@ -23852,7 +24500,7 @@
     ],
     "restrictions": [],
     "multiUse": false,
-    "canClub": null,
+    "canClub": false,
     "history": {
       "dealo": {
         "2026-11-24": 10.0
@@ -23860,6 +24508,12 @@
       "gyftr": {
         "2026-08-26": 10.0
       }
+    },
+    "fullPriceOnly": true,
+    "ruleEvidence": {
+      "where": "Valid for 1 year and in-store use only; not redeemable at airport stores",
+      "fullPriceOnly": "Luxe Gift Card can only be redeemed against full-priced merchandise",
+      "oneTime": "This is a one-time use giftcard; multiple cards can be used in 1 transaction"
     }
   },
   {
@@ -23926,7 +24580,7 @@
     ],
     "restrictions": [],
     "multiUse": false,
-    "canClub": null,
+    "canClub": false,
     "history": {
       "dealo": {
         "2026-11-24": 10.0
@@ -23934,6 +24588,12 @@
       "gyftr": {
         "2026-08-26": 10.0
       }
+    },
+    "fullPriceOnly": true,
+    "ruleEvidence": {
+      "where": "Valid for 1 year and in-store use only; not redeemable at airport stores",
+      "fullPriceOnly": "Luxe Gift Card can only be redeemed against full-priced merchandise",
+      "oneTime": "This is a one-time use giftcard; multiple cards can be used in 1 transaction"
     }
   },
   {
@@ -23974,12 +24634,18 @@
     "stack": null,
     "steps": [],
     "restrictions": [],
-    "multiUse": null,
-    "canClub": null,
+    "multiUse": false,
+    "canClub": false,
     "history": {
       "dealo": {
         "2026-11-28": 10.0
       }
+    },
+    "fullPriceOnly": true,
+    "ruleEvidence": {
+      "where": "Valid for 1 year and in-store use only; not redeemable at airport stores",
+      "fullPriceOnly": "Luxe Gift Card can only be redeemed against full-priced merchandise",
+      "oneTime": "This is a one-time use giftcard; multiple cards can be used in 1 transaction"
     }
   },
   {
@@ -24046,7 +24712,7 @@
     ],
     "restrictions": [],
     "multiUse": false,
-    "canClub": null,
+    "canClub": false,
     "history": {
       "dealo": {
         "2026-11-24": 10.0
@@ -24054,6 +24720,12 @@
       "gyftr": {
         "2026-08-26": 10.0
       }
+    },
+    "fullPriceOnly": true,
+    "ruleEvidence": {
+      "where": "Valid for 1 year and in-store use only; not redeemable at airport stores",
+      "fullPriceOnly": "Luxe Gift Card can only be redeemed against full-priced merchandise",
+      "oneTime": "This is a one-time use giftcard; multiple cards can be used in 1 transaction"
     }
   },
   {
@@ -24120,7 +24792,7 @@
     ],
     "restrictions": [],
     "multiUse": false,
-    "canClub": null,
+    "canClub": false,
     "history": {
       "dealo": {
         "2026-11-24": 10.0
@@ -24128,6 +24800,12 @@
       "gyftr": {
         "2026-10-19": 10.0
       }
+    },
+    "fullPriceOnly": true,
+    "ruleEvidence": {
+      "where": "Valid for 1 year and in-store use only; not redeemable at airport stores",
+      "fullPriceOnly": "Luxe Gift Card can only be redeemed against full-priced merchandise",
+      "oneTime": "This is a one-time use giftcard; multiple cards can be used in 1 transaction"
     }
   },
   {
@@ -24194,7 +24872,7 @@
     ],
     "restrictions": [],
     "multiUse": false,
-    "canClub": null,
+    "canClub": false,
     "history": {
       "dealo": {
         "2026-11-24": 10.0
@@ -24202,6 +24880,12 @@
       "gyftr": {
         "2026-08-26": 10.0
       }
+    },
+    "fullPriceOnly": true,
+    "ruleEvidence": {
+      "where": "Valid for 1 year and in-store use only; not redeemable at airport stores",
+      "fullPriceOnly": "Luxe Gift Card can only be redeemed against full-priced merchandise",
+      "oneTime": "This is a one-time use giftcard; multiple cards can be used in 1 transaction"
     }
   },
   {
@@ -24242,12 +24926,18 @@
     "stack": null,
     "steps": [],
     "restrictions": [],
-    "multiUse": null,
-    "canClub": null,
+    "multiUse": false,
+    "canClub": false,
     "history": {
       "dealo": {
         "2026-11-28": 10.0
       }
+    },
+    "fullPriceOnly": true,
+    "ruleEvidence": {
+      "where": "Valid for 1 year and in-store use only; not redeemable at airport stores",
+      "fullPriceOnly": "Luxe Gift Card can only be redeemed against full-priced merchandise",
+      "oneTime": "This is a one-time use giftcard; multiple cards can be used in 1 transaction"
     }
   },
   {
@@ -24314,7 +25004,7 @@
     ],
     "restrictions": [],
     "multiUse": false,
-    "canClub": null,
+    "canClub": false,
     "history": {
       "dealo": {
         "2026-11-24": 10.0
@@ -24322,6 +25012,12 @@
       "gyftr": {
         "2026-08-26": 10.0
       }
+    },
+    "fullPriceOnly": true,
+    "ruleEvidence": {
+      "where": "Valid for 1 year and in-store use only; not redeemable at airport stores",
+      "fullPriceOnly": "Luxe Gift Card can only be redeemed against full-priced merchandise",
+      "oneTime": "This is a one-time use giftcard; multiple cards can be used in 1 transaction"
     }
   },
   {
@@ -24388,7 +25084,7 @@
     ],
     "restrictions": [],
     "multiUse": false,
-    "canClub": null,
+    "canClub": false,
     "history": {
       "dealo": {
         "2026-11-24": 10.0
@@ -24396,6 +25092,12 @@
       "gyftr": {
         "2026-10-19": 10.0
       }
+    },
+    "fullPriceOnly": true,
+    "ruleEvidence": {
+      "where": "Valid for 1 year and in-store use only; not redeemable at airport stores",
+      "fullPriceOnly": "Luxe Gift Card can only be redeemed against full-priced merchandise",
+      "oneTime": "This is a one-time use giftcard; multiple cards can be used in 1 transaction"
     }
   },
   {
@@ -24462,7 +25164,7 @@
     ],
     "restrictions": [],
     "multiUse": false,
-    "canClub": null,
+    "canClub": false,
     "history": {
       "dealo": {
         "2026-11-24": 10.0
@@ -24470,6 +25172,12 @@
       "gyftr": {
         "2026-08-26": 10.0
       }
+    },
+    "fullPriceOnly": true,
+    "ruleEvidence": {
+      "where": "Valid for 1 year and in-store use only; not redeemable at airport stores",
+      "fullPriceOnly": "Luxe Gift Card can only be redeemed against full-priced merchandise",
+      "oneTime": "This is a one-time use giftcard; multiple cards can be used in 1 transaction"
     }
   },
   {
@@ -24536,7 +25244,7 @@
     ],
     "restrictions": [],
     "multiUse": false,
-    "canClub": null,
+    "canClub": false,
     "history": {
       "dealo": {
         "2026-11-24": 10.0
@@ -24544,6 +25252,12 @@
       "gyftr": {
         "2026-08-26": 10.0
       }
+    },
+    "fullPriceOnly": true,
+    "ruleEvidence": {
+      "where": "Valid for 1 year and in-store use only; not redeemable at airport stores",
+      "fullPriceOnly": "Luxe Gift Card can only be redeemed against full-priced merchandise",
+      "oneTime": "This is a one-time use giftcard; multiple cards can be used in 1 transaction"
     }
   },
   {
@@ -24610,7 +25324,7 @@
     ],
     "restrictions": [],
     "multiUse": false,
-    "canClub": null,
+    "canClub": false,
     "history": {
       "dealo": {
         "2026-11-24": 10.0
@@ -24618,6 +25332,12 @@
       "gyftr": {
         "2026-08-26": 10.0
       }
+    },
+    "fullPriceOnly": true,
+    "ruleEvidence": {
+      "where": "Valid for 1 year and in-store use only; not redeemable at airport stores",
+      "fullPriceOnly": "Luxe Gift Card can only be redeemed against full-priced merchandise",
+      "oneTime": "This is a one-time use giftcard; multiple cards can be used in 1 transaction"
     }
   },
   {
@@ -24684,7 +25404,7 @@
     ],
     "restrictions": [],
     "multiUse": false,
-    "canClub": null,
+    "canClub": false,
     "history": {
       "dealo": {
         "2026-11-24": 10.0
@@ -24692,6 +25412,12 @@
       "gyftr": {
         "2026-10-19": 10.0
       }
+    },
+    "fullPriceOnly": true,
+    "ruleEvidence": {
+      "where": "Valid for 1 year and in-store use only; not redeemable at airport stores",
+      "fullPriceOnly": "Luxe Gift Card can only be redeemed against full-priced merchandise",
+      "oneTime": "This is a one-time use giftcard; multiple cards can be used in 1 transaction"
     }
   },
   {
@@ -24732,12 +25458,18 @@
     "stack": null,
     "steps": [],
     "restrictions": [],
-    "multiUse": null,
-    "canClub": null,
+    "multiUse": false,
+    "canClub": false,
     "history": {
       "dealo": {
         "2026-11-28": 10.0
       }
+    },
+    "fullPriceOnly": true,
+    "ruleEvidence": {
+      "where": "Valid for 1 year and in-store use only; not redeemable at airport stores",
+      "fullPriceOnly": "Luxe Gift Card can only be redeemed against full-priced merchandise",
+      "oneTime": "This is a one-time use giftcard; multiple cards can be used in 1 transaction"
     }
   },
   {
@@ -24778,12 +25510,18 @@
     "stack": null,
     "steps": [],
     "restrictions": [],
-    "multiUse": null,
-    "canClub": null,
+    "multiUse": false,
+    "canClub": false,
     "history": {
       "dealo": {
         "2026-11-28": 10.0
       }
+    },
+    "fullPriceOnly": true,
+    "ruleEvidence": {
+      "where": "Valid for 1 year and in-store use only; not redeemable at airport stores",
+      "fullPriceOnly": "Luxe Gift Card can only be redeemed against full-priced merchandise",
+      "oneTime": "This is a one-time use giftcard; multiple cards can be used in 1 transaction"
     }
   },
   {
@@ -24824,12 +25562,18 @@
     "stack": null,
     "steps": [],
     "restrictions": [],
-    "multiUse": null,
-    "canClub": null,
+    "multiUse": false,
+    "canClub": false,
     "history": {
       "dealo": {
         "2026-11-28": 10.0
       }
+    },
+    "fullPriceOnly": true,
+    "ruleEvidence": {
+      "where": "Valid for 1 year and in-store use only; not redeemable at airport stores",
+      "fullPriceOnly": "Luxe Gift Card can only be redeemed against full-priced merchandise",
+      "oneTime": "This is a one-time use giftcard; multiple cards can be used in 1 transaction"
     }
   },
   {
@@ -24882,7 +25626,7 @@
       "source": "dealo",
       "pct": 10.0
     },
-    "online": true,
+    "online": false,
     "offline": true,
     "stack": null,
     "steps": [
@@ -24892,7 +25636,7 @@
     ],
     "restrictions": [],
     "multiUse": false,
-    "canClub": null,
+    "canClub": false,
     "history": {
       "dealo": {
         "2026-11-24": 10.0
@@ -24900,6 +25644,12 @@
       "gyftr": {
         "2026-10-19": 10.0
       }
+    },
+    "fullPriceOnly": true,
+    "ruleEvidence": {
+      "where": "Valid for 1 year and in-store use only; not redeemable at airport stores",
+      "fullPriceOnly": "Luxe Gift Card can only be redeemed against full-priced merchandise",
+      "oneTime": "This is a one-time use giftcard; multiple cards can be used in 1 transaction"
     }
   },
   {
@@ -25072,6 +25822,9 @@
       "gyftr": {
         "2026-07-02": 10.0
       }
+    },
+    "ruleEvidence": {
+      "where": "Gift Voucher cannot be used Online."
     }
   },
   {
@@ -25158,6 +25911,11 @@
       "maximize": {
         "2026-10-19": 5.0
       }
+    },
+    "ruleEvidence": {
+      "where": "Gift Vouchers can be used in-store only and no offers can be clubbed with this card",
+      "oneTime": "This is a one-time use card and comes with 6 months validity",
+      "clubOffers": "Gift Vouchers can be used in-store only and no offers can be clubbed with this card"
     }
   },
   {
@@ -25292,6 +26050,10 @@
         "2026-08-13": 14.34,
         "2026-10-19": 14.25
       }
+    },
+    "ruleEvidence": {
+      "where": "Comes with the validity of 6 months and will be accepted only on the app or the website through this URL:https://www.themancompany.com/.",
+      "clubOffers": "The Gift card /e-Pay can be clubbed with discounts/offers on their website."
     }
   },
   {
@@ -25335,11 +26097,14 @@
     "steps": [],
     "restrictions": [],
     "multiUse": null,
-    "canClub": null,
+    "canClub": false,
     "history": {
       "dealo": {
         "2026-11-28": 6.0
       }
+    },
+    "ruleEvidence": {
+      "clubOffers": "Gift card cannot be clubbed with any offers during the purchase."
     }
   },
   {
@@ -25448,6 +26213,9 @@
       "gyftr": {
         "2026-07-02": 4.0
       }
+    },
+    "ruleEvidence": {
+      "oneTime": "Gift card can be used multiple times"
     }
   },
   {
@@ -25493,7 +26261,8 @@
       "dealo": {
         "2026-12-02": 4.0
       }
-    }
+    },
+    "ruleEvidence": {}
   },
   {
     "slug": "mia-by-tanishq",
@@ -25595,6 +26364,9 @@
       "gyftr": {
         "2026-08-26": 3.5
       }
+    },
+    "ruleEvidence": {
+      "oneTime": "This is a one-time use card and any unused amount will lapse"
     }
   },
   {
@@ -25737,6 +26509,9 @@
       "gyftr": {
         "2026-07-02": 3.0
       }
+    },
+    "ruleEvidence": {
+      "oneTime": "This is a one-time use Gift Card and needs to be used in full during purchase. Any unused amount will lapse automatically"
     }
   },
   {
@@ -25787,7 +26562,8 @@
       "dealo": {
         "2026-12-10": 6.0
       }
-    }
+    },
+    "ruleEvidence": {}
   },
   {
     "slug": "titan-eye-plus",
@@ -25838,12 +26614,18 @@
     "stack": null,
     "steps": [],
     "restrictions": [],
-    "multiUse": null,
-    "canClub": null,
+    "multiUse": false,
+    "canClub": false,
     "history": {
       "dealo": {
         "2026-12-10": 5.0
       }
+    },
+    "fullPriceOnly": true,
+    "ruleEvidence": {
+      "fullPriceOnly": "Comes with 6 month validity. This voucher is not applicable on discounted products and cannot be clubbed with any other offer in the store.",
+      "oneTime": "Voucher Partial redemption is not allowed and is redeemable only once.",
+      "clubOffers": "Comes with 6 month validity. This voucher is not applicable on discounted products and cannot be clubbed with any other offer in the store."
     }
   },
   {
@@ -25884,12 +26666,15 @@
     "stack": null,
     "steps": [],
     "restrictions": [],
-    "multiUse": null,
+    "multiUse": false,
     "canClub": null,
     "history": {
       "dealo": {
         "2026-12-10": 7.0
       }
+    },
+    "ruleEvidence": {
+      "oneTime": "This is a one-time use card and any unused amount will lapse"
     }
   },
   {
@@ -25935,7 +26720,8 @@
       "dealo": {
         "2026-12-10": 10.0
       }
-    }
+    },
+    "ruleEvidence": {}
   },
   {
     "slug": "truefitt-and-hill",
@@ -26011,7 +26797,8 @@
       "gyftr": {
         "2026-07-02": 20.0
       }
-    }
+    },
+    "ruleEvidence": {}
   },
   {
     "slug": "black-and-decker",
@@ -26091,6 +26878,9 @@
         "2026-08-20": 3.72,
         "2026-10-19": 3.62
       }
+    },
+    "ruleEvidence": {
+      "oneTime": "This is a one-time use card and any unused balance will lapse"
     }
   },
   {
@@ -26224,6 +27014,10 @@
         "2026-10-19": 6.7,
         "2026-11-05": 5.95
       }
+    },
+    "ruleEvidence": {
+      "oneTime": "Comes with 1 year validity. The gift card can be used multiple times.",
+      "clubOffers": "Gift Cards cannot be clubbed with any other offer including but not limited to cashbacks, discounts etc. on a particular credit/debit card"
     }
   },
   {
@@ -26357,6 +27151,10 @@
         "2026-09-28": 8.39,
         "2026-10-19": 8.29
       }
+    },
+    "ruleEvidence": {
+      "oneTime": "This is a one-time use Gift card. Multiple Gift cards can be added to a customer’s account as ZCash, and the balance can be used partially or fully for multiple transactions.",
+      "clubOffers": "The Gift card can be clubbed with the existing offers."
     }
   },
   {
@@ -26491,6 +27289,10 @@
         "2026-08-20": 4.13,
         "2026-10-19": 4.01
       }
+    },
+    "ruleEvidence": {
+      "where": "Comes with 1-year validity and is valid only on the Air India website or Air India mobile app",
+      "clubOffers": "A Gift Card can be combined with any offer, such as a discount, cash back, or promotion, offered on Air India’s website, www.airindia.com"
     }
   },
   {
@@ -26598,6 +27400,10 @@
         "2026-10-19": 5.74,
         "2026-11-05": 4.89
       }
+    },
+    "ruleEvidence": {
+      "oneTime": "This is a one-time use Gift Card",
+      "clubOffers": "This Gift voucher cannot be combined with existing offers on its website or any other promo coded."
     }
   },
   {
@@ -26637,12 +27443,16 @@
     "stack": null,
     "steps": [],
     "restrictions": [],
-    "multiUse": null,
-    "canClub": null,
+    "multiUse": false,
+    "canClub": false,
     "history": {
       "dealo": {
         "2026-12-10": 4.0
       }
+    },
+    "ruleEvidence": {
+      "oneTime": "This is a one-time use card and any unused balance will lapse and Holiday card cannot be redeemed against group discounted packages",
+      "clubOffers": "The above offer cannot be clubbed with any other program/scheme offered by SOTC Travel Limited"
     }
   },
   {
@@ -26735,6 +27545,11 @@
         "2026-07-26": 7.75,
         "2026-08-27": 10.75
       }
+    },
+    "ruleEvidence": {
+      "where": "Comes with a validity of 6 months and can be redeemed only on the Porter app for Packers & Movers services.",
+      "oneTime": "This is a one-time use only Gift card, and it cannot be partially redeemed or revalidated once expired.",
+      "clubOffers": "The Gift cards CANNOT be clubbed with the existing offers."
     }
   },
   {
@@ -26835,6 +27650,9 @@
         "2026-09-28": 3.74,
         "2026-10-19": 3.62
       }
+    },
+    "ruleEvidence": {
+      "where": "Comes with 12 months validity and is redeemable only on District website and app."
     }
   },
   {
@@ -26946,7 +27764,8 @@
       "buyhatke": {
         "2026-11-05": 4.47
       }
-    }
+    },
+    "ruleEvidence": {}
   },
   {
     "slug": "jiohotstar",
@@ -27079,6 +27898,9 @@
       "gyftr": {
         "2026-07-02": 7.0
       }
+    },
+    "ruleEvidence": {
+      "oneTime": "This is a one-time use gift card and cannot be used/clubbed with an existing subscription/offer"
     }
   },
   {
@@ -27133,7 +27955,8 @@
       "dealo": {
         "2026-12-11": 3.0
       }
-    }
+    },
+    "ruleEvidence": {}
   },
   {
     "slug": "home-centre",
@@ -27244,6 +28067,9 @@
       "gyftr": {
         "2026-08-05": 8.0
       }
+    },
+    "ruleEvidence": {
+      "oneTime": "The gift card can be used multiple times"
     }
   },
   {
@@ -27328,6 +28154,9 @@
       "maximize": {
         "2026-07-26": 8.25
       }
+    },
+    "ruleEvidence": {
+      "where": "One voucher can be redeemed against one bill only at any Le Creuset Store in India."
     }
   },
   {
@@ -27407,6 +28236,9 @@
         "2026-09-28": 7.55,
         "2026-10-19": 7.44
       }
+    },
+    "ruleEvidence": {
+      "oneTime": "This E- Gift Card can be redeemed multiple times until the value is exhausted."
     }
   },
   {
@@ -27509,7 +28341,8 @@
       "maximize": {
         "2026-10-19": 9.75
       }
-    }
+    },
+    "ruleEvidence": {}
   },
   {
     "slug": "prestige",
@@ -27573,7 +28406,7 @@
       "pct": 10.0
     },
     "online": true,
-    "offline": true,
+    "offline": false,
     "stack": null,
     "steps": [
       "Select products of your choice, add to cart. Proceed to checkout.",
@@ -27591,6 +28424,10 @@
         "2026-08-13": 9.39,
         "2026-10-19": 9.29
       }
+    },
+    "ruleEvidence": {
+      "where": "Once the GV/GC has been added to the e-Pay, it can be redeemed only at the Prestige website and not at any listed outlet.",
+      "clubOffers": "The GV/e-Pay can be used during sale periods."
     }
   },
   {
@@ -27631,12 +28468,18 @@
     "stack": null,
     "steps": [],
     "restrictions": [],
-    "multiUse": null,
-    "canClub": null,
+    "multiUse": false,
+    "canClub": false,
     "history": {
       "dealo": {
         "2026-12-11": 10.0
       }
+    },
+    "fullPriceOnly": true,
+    "ruleEvidence": {
+      "where": "Valid for 1 year and in-store use only; not redeemable at airport stores",
+      "fullPriceOnly": "Luxe Gift Card can only be redeemed against full-priced merchandise",
+      "oneTime": "This is a one-time use giftcard; multiple cards can be used in 1 transaction"
     }
   },
   {
@@ -27762,6 +28605,10 @@
         "2026-09-28": 12.02,
         "2026-10-19": 12.69
       }
+    },
+    "ruleEvidence": {
+      "where": "Comes with 6 months validity and would be accepted only at https://superbottoms.com/",
+      "oneTime": "This is a one-time use card and any unused balance will lapse"
     }
   },
   {
@@ -27870,6 +28717,9 @@
         "2026-07-26": 6.75,
         "2026-08-27": 9.25
       }
+    },
+    "ruleEvidence": {
+      "oneTime": "This is a one-time use card and any unused balance will lapse"
     }
   },
   {
@@ -27997,6 +28847,9 @@
         "2026-08-20": 6.38,
         "2026-10-19": 6.26
       }
+    },
+    "ruleEvidence": {
+      "oneTime": "The E-Gift card can be redeemed multiple times on www.crossword.in. But it will get blocked once used in stores."
     }
   },
   {
@@ -28124,6 +28977,9 @@
         "2026-08-13": 11.88,
         "2026-10-19": 11.76
       }
+    },
+    "ruleEvidence": {
+      "oneTime": "This is a one-time use card and redeemable at Miniklub online and exclusive stores"
     }
   },
   {
@@ -28201,7 +29057,8 @@
       "maximize": {
         "2026-07-26": 13.0
       }
-    }
+    },
+    "ruleEvidence": {}
   },
   {
     "slug": "taj-hotels",
@@ -28308,6 +29165,9 @@
         "2026-07-26": 11.75,
         "2026-08-27": 12.0
       }
+    },
+    "ruleEvidence": {
+      "oneTime": "Comes with 1 year validity. The gift card can be used multiple times."
     }
   },
   {
@@ -28410,7 +29270,8 @@
       "maximize": {
         "2026-10-19": 8.25
       }
-    }
+    },
+    "ruleEvidence": {}
   },
   {
     "slug": "marriott-hotels",
@@ -28485,6 +29346,9 @@
       "maximize": {
         "2026-07-26": 7.75
       }
+    },
+    "ruleEvidence": {
+      "oneTime": "This is a one-time use card and cannot be used outside of India"
     }
   },
   {
@@ -28557,6 +29421,9 @@
       "maximize": {
         "2026-07-26": 10.0
       }
+    },
+    "ruleEvidence": {
+      "oneTime": "Comes with 1 year validity and can be redeemed multiple times until value of the Gift Card is exhausted"
     }
   },
   {
@@ -28702,6 +29569,10 @@
         "2026-09-28": 6.69,
         "2026-10-19": 6.59
       }
+    },
+    "ruleEvidence": {
+      "oneTime": "This voucher is valid for one-time use only and is Non-transferable and non-refundable",
+      "clubOffers": "It cannot be combined with other offers, promotional codes, corporate credits Partial redemption is not allowed. If the bill is lower than the voucher amount, the balance will be forfeited"
     }
   },
   {
@@ -28747,7 +29618,8 @@
       "dealo": {
         "2026-12-11": 10.0
       }
-    }
+    },
+    "ruleEvidence": {}
   },
   {
     "slug": "kalyan-jewellers",
@@ -28793,7 +29665,8 @@
       "dealo": {
         "2026-12-11": 3.5
       }
-    }
+    },
+    "ruleEvidence": {}
   },
   {
     "slug": "joyalukkas",
@@ -28872,6 +29745,9 @@
         "2026-08-13": 2.13,
         "2026-10-19": 2.01
       }
+    },
+    "ruleEvidence": {
+      "oneTime": "Comes with 1 year validity. Can be used multiple times."
     }
   }
 ]

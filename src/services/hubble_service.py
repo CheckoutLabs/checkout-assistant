@@ -19,6 +19,8 @@ import html
 import json
 import math
 import re
+
+from . import card_rules
 import time
 from functools import lru_cache
 from pathlib import Path
@@ -374,14 +376,22 @@ def _yes_no(terms: list[str], yes: re.Pattern, no: re.Pattern, no_wins: bool = F
 
 def _facts(terms: list[str], modes: set[str], in_store: bool, per_bill: dict | None = None) -> list[dict]:
     facts = []
-    if in_store:
+    if in_store or card_rules.read(terms)["where"] == "stores":
         facts.append({"icon": "store", "title": "In store", "sub": "show the code", "tone": "info"})
-    elif "OFFLINE" in modes:
+    elif "OFFLINE" in modes and card_rules.read(terms)["where"] != "online":
         facts.append({"icon": "globe", "title": "Online", "sub": "& in store", "tone": "info"})
     else:
         facts.append({"icon": "globe", "title": "Online", "sub": "shopping", "tone": "info"})
     if per_bill:
         facts.append(per_bill)
+    # Same reading as the shop pages and the comparison page (services/card_rules).
+    rules = card_rules.read(terms)
+    if rules["fullPriceOnly"]:
+        facts.append({"icon": "tag", "title": "Full price", "sub": "items only", "tone": "no",
+                      "quote": rules["evidence"]["fullPriceOnly"]})
+    elif rules["noSale"]:
+        facts.append({"icon": "tag", "title": "No sales", "sub": "not during a sale", "tone": "no",
+                      "quote": rules["evidence"]["noSale"]})
     reuse, quote = _yes_no(terms, _REUSE, _ONE_USE)
     if reuse is not None:
         facts.append({"icon": "repeat", "title": "Reuse" if reuse else "One use",

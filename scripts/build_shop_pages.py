@@ -39,6 +39,9 @@ from datetime import date
 from pathlib import Path
 from urllib.parse import quote
 
+sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "src"))
+from services import card_rules  # noqa: E402  one reading of a card's terms, shared with the comparison page
+
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "scripts"))
 from shop_rate_history import add_history  # noqa: E402
@@ -549,6 +552,34 @@ def pick_terms(brands: list[dict]) -> dict:
     return {"steps": steps, "restrictions": restrictions[:3], "multiUse": None if one_time is None else not one_time, "canClub": can_club}
 
 
+def apply_card_rules(page: dict) -> dict:
+    """Where Dealo sells the card, its own terms decide what the page says, and
+    the stricter reading wins over a seller's tick-box (23 Dec 2026: Hamleys
+    said "online and in store" from Hubble's tick-box; its terms say
+    "in-store use only" and "full-priced merchandise only"). The owner's own
+    answers (DEALO_CARD_USE / DEALO_CARD_CLUB) are applied after this and win."""
+    h = page.get("hubble") or {}
+    if not h.get("terms"):
+        return page
+    r = card_rules.read(h["terms"])
+    if r["where"] == "stores":
+        page["online"], page["offline"] = False, True
+    elif r["where"] == "online":
+        page["online"], page["offline"] = True, False
+    if r["fullPriceOnly"]:
+        page["fullPriceOnly"] = True
+        page["canClub"] = False
+    if r["noSale"]:
+        page["noSale"] = True
+        page["canClub"] = False
+    if r["oneTime"] is True and page.get("multiUse") is not False and not isinstance(page.get("multiUse"), str):
+        page["multiUse"] = False
+    if r["clubOffers"] is False:
+        page["canClub"] = False
+    page["ruleEvidence"] = r["evidence"]
+    return page
+
+
 def main() -> None:
     masters = {src: load(src) for src, _ in SOURCES}
     previous = {}
@@ -588,6 +619,8 @@ def main() -> None:
             print(f"  skip {name}: no seller")
             continue
         terms = pick_terms(matched_brands)
+        page_rules = apply_card_rules({"hubble": h, **terms}) if h else terms
+        terms = {k: page_rules[k] for k in ("steps", "restrictions", "multiUse", "canClub")}
         if h and slug in DEALO_CARD_USE:
             terms["multiUse"] = DEALO_CARD_USE[slug]
         if h and slug in DEALO_CARD_CLUB:
@@ -614,10 +647,13 @@ def main() -> None:
             # Where Dealo sells the voucher the page shows Dealo's card alone,
             # so "works online / in store" must be true of that card, not of
             # a partner's (Superdry: Gyftr's works online, Dealo's is in store).
-            "online": ("ONLINE" in h["works"]) if h and h.get("works") else (any(r["online"] for r in sellers) or bool(h and not h["in_store"])),
-            "offline": ("OFFLINE" in h["works"]) if h and h.get("works") else (any(r["offline"] for r in sellers) or bool(h and h["in_store"])),
+            "online": page_rules["online"] if "online" in page_rules else (("ONLINE" in h["works"]) if h and h.get("works") else (any(r["online"] for r in sellers) or bool(h and not h["in_store"]))),
+            "offline": page_rules["offline"] if "offline" in page_rules else (("OFFLINE" in h["works"]) if h and h.get("works") else (any(r["offline"] for r in sellers) or bool(h and h["in_store"]))),
             "stack": stack,
             **terms,
+            **({"fullPriceOnly": True} if page_rules.get("fullPriceOnly") else {}),
+            **({"noSale": True} if page_rules.get("noSale") else {}),
+            **({"ruleEvidence": page_rules["ruleEvidence"]} if page_rules.get("ruleEvidence") else {}),
             **({"kind": "subscription", "noun": SUBSCRIPTIONS[slug]} if slug in SUBSCRIPTIONS else {}),
         })
         print(f"  {name}: dealo {h['pct'] if h else '-'}%  " + "  ".join(f"{r['label']} {r['pct']}%" for r in sellers))

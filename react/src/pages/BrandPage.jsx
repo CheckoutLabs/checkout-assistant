@@ -493,7 +493,7 @@ export default function BrandPage() {
         <FactRow
           icon={<I.check size={15} />}
           q="Can it be clubbed with other offers?"
-          a={shop.canClub === true ? 'Yes, it pays the price after sale and coupons' : shop.canClub === false ? 'No, not with other offers' : 'Not stated, treat it as store credit'}
+          a={shop.fullPriceOnly ? 'No, full-price items only, not sale items' : shop.noSale ? 'No, not while a sale is on' : shop.canClub === true ? 'Yes, it pays the price after sale and coupons' : shop.canClub === false ? 'No, not with other offers' : 'Not stated, treat it as store credit'}
         />
         {shop.stack && <FactRow icon={<I.ticket size={15} />} q="Several vouchers in one order?" a={shop.stack} />}
         {shop.restrictions.length > 0 && <FactRow icon={<I.alert size={15} />} q="Not valid for" a={shop.restrictions.join(' · ')} />}

@@ -121,6 +121,8 @@ export function multiUseText(brand) {
 }
 
 export function canClubText(brand) {
+  if (brand.fullPriceOnly) return 'No — full-price items only, not sale items or other offers';
+  if (brand.noSale) return 'No — it cannot be used while a sale is on';
   if (brand.canClub === true) return 'Yes — can be combined with other running offers';
   if (brand.canClub === false) return 'No — cannot be combined with other offers';
   return 'Not stated — treat as store credit only';
@@ -281,8 +283,11 @@ export function quickAnswer(shop) {
       : shop.offline
       ? `Use it in person at ${shop.name}; it does not work online.`
       : `Use it for online orders at ${shop.name}.`;
-  const club =
-    shop.canClub === true
+  const club = shop.fullPriceOnly
+    ? 'It works on full-price items only, not on sale items.'
+    : shop.noSale
+    ? 'It cannot be used while a sale is on.'
+    : shop.canClub === true
       ? 'It can be used together with other offers.'
       : shop.canClub === false
       ? 'It cannot be combined with other offers.'
@@ -640,7 +645,11 @@ function generalFaqs(shop) {
     {
       id: 'club',
       q: `Does the ${shop.name} gift card work with sale prices and coupon codes?`,
-      a: shop.canClub === false
+      a: shop.fullPriceOnly
+        ? `No. The ${shop.name} gift card works on full-price items only, not on sale items or with other offers.`
+        : shop.noSale
+        ? `No. The ${shop.name} gift card cannot be used while a sale is on.`
+        : shop.canClub === false
         ? `No. ${shop.name} does not let a gift voucher be combined with other offers; the voucher pays the final price only.`
         : `A gift voucher is store credit, so it pays whatever price is on screen, after any sale or coupon ${shop.name} itself applies.`,
     },

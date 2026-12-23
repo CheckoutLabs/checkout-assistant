@@ -18,6 +18,8 @@ import json
 import math
 import os
 import re
+
+from . import card_rules
 import time
 from pathlib import Path
 from typing import Any
@@ -252,6 +254,9 @@ def _catches(terms: str | None) -> list[dict]:
     out: list[dict] = []
     for label, rx in _CATCH_RULES:
         e = next((x for x in sents if rx.search(x)
+                  # "not valid at airport stores" bans some stores, not all of them
+                  and not (label == "Online only" and re.search(r"airport|factory|franchise|multi[- ]brand|shop[- ]in[- ]shop|kiosk|duty[- ]free", x, re.I)
+                           and not re.search(r"offline (retail )?(stores?|outlets?)", x, re.I))
                   and not (label == "Online only" and ((_ONLINE_VETO.search(x) and not _STORE_BAN.search(x))
                                                        or (_WEB_BAN.search(x) and not _WEB_ONLY.search(x))))
                   and not (label == "In stores only" and re.search(r"only be (used|redeemed)", x, re.I) and _WEB_OK.search(x)
@@ -261,6 +266,27 @@ def _catches(terms: str | None) -> list[dict]:
                   and not (label == "One-time use" and re.search(r"multiple times", x, re.I))), None)
         if e and not any(o["label"] == label for o in out):
             out.append({"label": label, "evidence": e})
+    # The same reading the shop pages use (services/card_rules), so both say the same
+    # thing about a card; where the two disagree, the stricter one wins.
+    r = card_rules.read(t)
+    ev = r["evidence"]
+    has = {o["label"] for o in out}
+    if r["where"] == "stores":
+        out = [o for o in out if o["label"] != "Online only"]
+        if "In stores only" not in has:
+            out.insert(0, {"label": "In stores only", "evidence": ev["where"]})
+    elif r["where"] == "online":
+        out = [o for o in out if o["label"] != "In stores only"]
+        if "Online only" not in has:
+            out.insert(0, {"label": "Online only", "evidence": ev["where"]})
+    if r["fullPriceOnly"]:
+        out.insert(0, {"label": "Full-price items only", "evidence": ev["fullPriceOnly"]})
+    if r["noSale"]:
+        out.insert(0, {"label": "Not during sales", "evidence": ev["noSale"]})
+    if r["clubOffers"] is False and "Cannot be combined with other offers" not in has:
+        out.append({"label": "Cannot be combined with other offers", "evidence": ev["clubOffers"]})
+    if r["oneTime"] is True and "One-time use" not in has:
+        out.append({"label": "One-time use", "evidence": ev["oneTime"]})
     v = _VALID_A.search(t) or _VALID_B.search(t)
     if v:
         n = v.group(1)
