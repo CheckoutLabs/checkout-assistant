@@ -23360,6 +23360,48 @@
     }
   },
   {
+    "slug": "hunkemoller",
+    "name": "Hunkemöller",
+    "website": "https://www.hunkemoller.in/",
+    "checked": "2026-12-23",
+    "hubble": {
+      "pct": 10.0,
+      "brand_name": "Hunkemoller",
+      "in_store": false,
+      "works": [
+        "OFFLINE",
+        "ONLINE"
+      ],
+      "cards": [],
+      "min_amount": 1000,
+      "max_amount": 10000,
+      "typed": true,
+      "steps": [],
+      "terms": [
+        "Valid for 1 year and in-store use only; not redeemable at airport stores",
+        "This is a one-time use giftcard; multiple cards can be used in 1 transaction",
+        "Luxe Gift Card can only be redeemed against full-priced merchandise"
+      ]
+    },
+    "sellers": [],
+    "best": {
+      "source": "dealo",
+      "pct": 10.0
+    },
+    "online": true,
+    "offline": true,
+    "stack": null,
+    "steps": [],
+    "restrictions": [],
+    "multiUse": null,
+    "canClub": null,
+    "history": {
+      "dealo": {
+        "2026-12-23": 10.0
+      }
+    }
+  },
+  {
     "slug": "balenciaga",
     "name": "Balenciaga",
     "website": "https://www.balenciaga.com/",
@@ -23410,7 +23452,29 @@
     "name": "Bally",
     "website": "https://www.bally.com/",
     "checked": "2026-12-23",
-    "hubble": null,
+    "hubble": {
+      "pct": 10.0,
+      "brand_name": "Bally-Luxe Gift Card",
+      "in_store": true,
+      "works": [
+        "OFFLINE"
+      ],
+      "cards": [],
+      "min_amount": 1000,
+      "max_amount": 10000,
+      "typed": true,
+      "steps": [
+        "Activate this gift card : SMS ACT [space] [16-Digit Card Number] [space] [CardPin] to 9704200300",
+        "Locate the nearest outlet that accepts this gift voucher.",
+        "Select your choice of products",
+        "Share your gift voucher with the cashier at the time of billing & pay the remaining amount by cash or card if required."
+      ],
+      "terms": [
+        "Comes with 1 year validity and can only be used in-store",
+        "This is a one time use card and not redeemable at airport stores",
+        "Multiple gift cards can be used against 1 transaction"
+      ]
+    },
     "sellers": [
       {
         "source": "gyftr",
@@ -23433,7 +23497,7 @@
       }
     ],
     "best": {
-      "source": "gyftr",
+      "source": "dealo",
       "pct": 10.0
     },
     "online": false,
