@@ -3333,10 +3333,17 @@
         "OFFLINE"
       ],
       "cards": [
-        3000
+        100,
+        250,
+        500,
+        1500,
+        2000,
+        2500,
+        4000,
+        5000
       ],
-      "min_amount": 3000,
-      "max_amount": 3000,
+      "min_amount": 100,
+      "max_amount": 15000,
       "typed": false,
       "steps": [],
       "terms": [
