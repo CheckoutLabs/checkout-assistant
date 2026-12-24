@@ -134,6 +134,10 @@ export default function PlacePage() {
     .sort()
     .pop();
   const shown = picked ? areas.filter((a) => a.key === picked) : areas;
+  // The banner reads like the board for the place picked ("Pay less on Park
+  // Street."), else like the board that was scanned.
+  const pickedArea = picked ? shown[0] : null;
+  const [prep, headName] = pickedArea?.board || [place.prep, place.name];
   // Search: the shop's nearest store across every area, else any Dealo shop of that name.
   const q = query
     .trim()
@@ -186,7 +190,8 @@ export default function PlacePage() {
           textTransform="uppercase"
           letterSpacing=".04em"
         >
-          ● You’re near · {place.name}, {place.city}
+          ● {pickedArea ? "Showing" : "You’re near"} ·{" "}
+          {pickedArea ? headName : place.name}, {place.city}
         </Text>
         <Text
           as="h1"
@@ -196,13 +201,21 @@ export default function PlacePage() {
           fontWeight={800}
           letterSpacing="-.045em"
         >
-          Pay less {place.prep}
-          <Text as="span" display="block" color={BOARD_YELLOW}>
-            {place.name}.
+          Pay less {prep}
+          <Text
+            key={headName}
+            as="span"
+            display="block"
+            color={BOARD_YELLOW}
+            className="place-board-name"
+          >
+            {headName}.
           </Text>
         </Text>
         <Text mt="12px" fontSize="16px" lineHeight="1.35" color="#C9D3F2">
-          {meta.intro}
+          {pickedArea
+            ? `${pickedArea.shops.length} shops here where a Dealo gift card saves you money. Pick your shop.`
+            : meta.intro}
         </Text>
         <Grid mt="18px" templateColumns="repeat(3, minmax(0, 1fr))" gap="8px">
           {STEPS.map((s, i) => (
@@ -295,26 +308,48 @@ export default function PlacePage() {
         </Box>
       ) : (
         <>
-          <Text
-            mt="20px"
-            mb="8px"
-            fontFamily="mono"
-            fontSize="12px"
-            fontWeight={600}
-            color="text3"
-            textTransform="uppercase"
-          >
-            Where are you shopping?
-          </Text>
-          <Grid templateColumns="repeat(2, minmax(0, 1fr))" gap="8px">
+          <Flex mt="22px" mb="10px" justify="space-between" align="baseline">
+            <Box>
+              <Text
+                as="h2"
+                fontSize="20px"
+                fontWeight={800}
+                letterSpacing="-.02em"
+              >
+                Where are you shopping?
+              </Text>
+              <Text fontSize="13px" color="text3">
+                Tap one to see only its shops.
+              </Text>
+            </Box>
+            {picked && (
+              <Text
+                as="button"
+                type="button"
+                onClick={() => setPicked(null)}
+                fontSize="14px"
+                fontWeight={700}
+                color="brand"
+                whiteSpace="nowrap"
+                flex="none"
+              >
+                Show all
+              </Text>
+            )}
+          </Flex>
+          <Grid gap="8px">
             {areas.map((a) => {
               const on = picked === a.key;
               return (
-                <Box
+                <Flex
                   key={a.key}
                   as="button"
                   type="button"
+                  aria-pressed={on}
+                  className="dealo-press"
                   textAlign="left"
+                  align="center"
+                  gap="12px"
                   onClick={() => {
                     setPicked(on ? null : a.key);
                     if (!on)
@@ -325,25 +360,43 @@ export default function PlacePage() {
                   }}
                   bg={on ? BOARD_BLUE : "surface"}
                   color={on ? "white" : "text"}
-                  border="1.5px solid"
-                  borderColor={on ? BOARD_BLUE : "border"}
+                  border="2px solid"
+                  borderColor={on ? BOARD_BLUE : "borderStrong"}
                   borderRadius="14px"
-                  px="12px"
-                  py="11px"
+                  px="14px"
+                  py="12px"
+                  minH="60px"
+                  transition="background-color .15s ease, border-color .15s ease"
                 >
-                  <Text fontWeight={800} fontSize="15px" lineHeight="1.15">
-                    {a.name}
-                  </Text>
-                  <Text
-                    mt="4px"
-                    fontFamily="mono"
-                    fontSize="11px"
-                    fontWeight={600}
-                    color={on ? BOARD_YELLOW : "text3"}
+                  <Flex
+                    w="22px"
+                    h="22px"
+                    flex="none"
+                    borderRadius="full"
+                    border="2px solid"
+                    borderColor={on ? BOARD_YELLOW : "borderStrong"}
+                    bg={on ? BOARD_YELLOW : "transparent"}
+                    align="center"
+                    justify="center"
                   >
-                    {a.shops.length} shops · {areaNote(a)}
-                  </Text>
-                </Box>
+                    {on && (
+                      <Box w="8px" h="8px" borderRadius="full" bg={BOARD_BLUE} />
+                    )}
+                  </Flex>
+                  <Box minW={0}>
+                    <Text fontWeight={800} fontSize="17px" lineHeight="1.2">
+                      {a.name}
+                    </Text>
+                    <Text
+                      mt="2px"
+                      fontSize="13px"
+                      fontWeight={600}
+                      color={on ? BOARD_YELLOW : "text3"}
+                    >
+                      {a.shops.length} shops · {areaNote(a)}
+                    </Text>
+                  </Box>
+                </Flex>
               );
             })}
           </Grid>

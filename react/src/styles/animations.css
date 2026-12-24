@@ -80,3 +80,16 @@
     opacity: 0.85;
   }
 }
+
+/* Billboard QR page (PlacePage.jsx): the yellow place name slides in when the
+   visitor picks another area, like the board changing. */
+@keyframes placeBoardName {
+  from { opacity: 0; transform: translateY(8px); }
+  to { opacity: 1; transform: none; }
+}
+.place-board-name {
+  animation: placeBoardName .25s cubic-bezier(.2, .8, .2, 1);
+}
+@media (prefers-reduced-motion: reduce) {
+  .place-board-name { animation: none; }
+}

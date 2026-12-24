@@ -27,6 +27,8 @@ export const PLACES = [
     {
       key: 'ps',
       name: "Park Street",
+
+      board: ["on", "Park Street"], // headline when picked: "Pay less on Park Street."
       oneBuilding: false,
       shops: [
       { slug: "giva", where: "12D Park St", km: 1.25, logo: "https://cdn.myhubble.money/voucher-products/giva/square-logo/active.webp" },
@@ -59,6 +61,8 @@ export const PLACES = [
     {
       key: 'nm',
       name: "New Market & Esplanade",
+
+      board: ["at", "New Market"], // headline when picked: "Pay less at New Market."
       oneBuilding: false,
       shops: [
       { slug: "cafe-coffee-day", where: "6 Chittaranjan Ave", km: 2.34, logo: "https://cdn.myhubble.money/voucher-products/cafe-coffee-day/square-logo/active.webp" },
@@ -84,6 +88,8 @@ export const PLACES = [
     {
       key: 'qm',
       name: "Quest Mall",
+
+      board: ["at", "Quest Mall"], // headline when picked: "Pay less at Quest Mall."
       oneBuilding: true,
       shops: [
       { slug: "pvr", where: "4th floor", km: 0.97, logo: "https://cdn.myhubble.money/voucher-products/pvr/square-logo/active.webp" },
@@ -129,6 +135,8 @@ export const PLACES = [
     {
       key: 'pc',
       name: "Park Circus & Ballygunge",
+
+      board: ["at", "Park Circus"], // headline when picked: "Pay less at Park Circus."
       oneBuilding: false,
       shops: [
       { slug: "archies", where: "18A Syed Amir Ali Ave", km: 0.73, logo: "https://cdn.myhubble.money/voucher-products/archies/square-logo/active.webp" },
@@ -159,6 +167,8 @@ export const PLACES = [
       {
         key: 'sc',
         name: "South City Mall",
+
+        board: ["at", "South City"], // headline when picked: "Pay less at South City."
         oneBuilding: true,
         shops: [
           { slug: "pvr", where: "2nd floor", km: 1.04, logo: "https://cdn.myhubble.money/voucher-products/pvr/square-logo/active.webp" },
@@ -215,6 +225,8 @@ export const PLACES = [
       {
         key: 'lm',
         name: "Lake Mall & Rashbehari",
+
+        board: ["at", "Lake Mall"], // headline when picked: "Pay less at Lake Mall."
         oneBuilding: false,
         shops: [
           { slug: "giva", where: "Lake Mall", km: 1.19, logo: "https://cdn.myhubble.money/voucher-products/giva/square-logo/active.webp" },
@@ -246,6 +258,8 @@ export const PLACES = [
       {
         key: 'gh',
         name: "Gariahat & Golpark",
+
+        board: ["at", "Gariahat"], // headline when picked: "Pay less at Gariahat."
         oneBuilding: false,
         shops: [
           { slug: "naturals-salon", where: "Purna Das Rd", km: 1.5, logo: "https://cdn.myhubble.money/voucher-products/naturals/square-logo/active.webp" },
@@ -273,6 +287,8 @@ export const PLACES = [
       {
         key: 'tg',
         name: "Prince Anwar Shah Rd & Tollygunge",
+
+        board: ["at", "Tollygunge"], // headline when picked: "Pay less at Tollygunge."
         oneBuilding: false,
         shops: [
           { slug: "baskin-robbins", where: "369 Prince Anwar Shah Rd", km: 0.58, logo: "https://cdn.myhubble.money/voucher-products/baskin-robbins/square-logo/active.webp" },
@@ -302,6 +318,8 @@ export const PLACES = [
       {
         key: 'cs',
         name: "Camac Street & Shakespeare Sarani",
+
+        board: ["on", "Camac Street"], // headline when picked: "Pay less on Camac Street."
         oneBuilding: false,
         shops: [
           { slug: "truefitt-and-hill", where: "28B Shakespeare Sarani", km: 0.22, logo: "https://cdn.myhubble.money/voucher-products/truefitt-and-hill/square-logo/active.webp" },
@@ -331,6 +349,8 @@ export const PLACES = [
       {
         key: 'fm',
         name: "Forum Mall & Elgin Road",
+
+        board: ["at", "Forum Mall"], // headline when picked: "Pay less at Forum Mall."
         oneBuilding: false,
         shops: [
           { slug: "archies", where: "18 Sarat Bose Rd", km: 1.05, logo: "https://cdn.myhubble.money/voucher-products/archies/square-logo/active.webp" },
@@ -359,6 +379,8 @@ export const PLACES = [
       {
         key: 'ps',
         name: "Park Street",
+
+        board: ["on", "Park Street"], // headline when picked: "Pay less on Park Street."
         oneBuilding: false,
         shops: [
           { slug: "giva", where: "12D Park St", km: 1.14, logo: "https://cdn.myhubble.money/voucher-products/giva/square-logo/active.webp" },
@@ -392,6 +414,8 @@ export const PLACES = [
       {
         key: 'qm',
         name: "Quest Mall & Park Circus",
+
+        board: ["at", "Quest Mall"], // headline when picked: "Pay less at Quest Mall."
         oneBuilding: false,
         shops: [
           { slug: "pvr", where: "Park Circus", km: 1.07, logo: "https://cdn.myhubble.money/voucher-products/pvr/square-logo/active.webp" },
