@@ -53,6 +53,7 @@ export const PLACES = [
       { slug: "bata", where: "7B Middleton St", km: 0.88, logo: "https://cdn.myhubble.money/voucher-products/bata/square-logo/active.webp" },
       { slug: "tasva", where: "24/1 Park St", km: 0.97, logo: "https://cdn.myhubble.money/voucher-products/tasva/square-logo/active.webp" },
       { slug: "titan-eye-plus", where: "20G Park St", km: 1.07, logo: "https://cdn.myhubble.money/voucher-products/titaneyeplus/square-logo/active.webp" },
+      { slug: "westside", where: "57B Mirza Ghalib St", km: 1.2, logo: "https://cdn.myhubble.money/voucher-products/westside/square-logo/active.webp" },
       ],
     },
     {
@@ -315,6 +316,7 @@ export const PLACES = [
           { slug: "starbucks", where: "8/3 Loudon Street", km: 0.25, logo: "https://cdn.myhubble.money/voucher-products/starbucks/square-logo/active.webp" },
           { slug: "pizza-hut", where: "8/3 Sir UN Brahmachari Sarani", km: 0.26, logo: "https://cdn.myhubble.money/voucher-products/pizza-hut/square-logo/active.webp" },
           { slug: "pantaloons", where: "22 Camac St", km: 0.47, logo: "https://cdn.myhubble.money/voucher-products/pantaloons/square-logo/active.webp" },
+          { slug: "westside", where: "22 Camac St", km: 0.47, logo: "https://cdn.myhubble.money/voucher-products/westside/square-logo/active.webp" },
           { slug: "organic-india", where: "Camac Street area", km: 0.13, logo: "https://cdn.myhubble.money/voucher-products/organic-india/square-logo/active.webp" },
           { slug: "himalaya", where: "8/1 Sir UN Brahmachari Sarani", km: 0.14, logo: "https://cdn.myhubble.money/voucher-products/himalaya/square-logo/active.webp" },
           { slug: "taneira", where: "Camac St", km: 0.46, logo: "https://cdn.myhubble.money/voucher-products/taneira/square-logo/active.webp" },
