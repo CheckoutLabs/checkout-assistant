@@ -278,3 +278,85 @@ def test_bluestone_cant_club_label():
 def test_offline_ban_with_multi_brand_is_still_online_only():
     terms = "This card cannot be redeemed at any offline stores, Multi Brand Store, or any other websites (marketplaces) such as amazon.com."
     assert "Online only" in [c["label"] for c in R._catches(terms)]
+
+
+# ---- reloading the price list must never freeze the server (25 Dec 2026)
+def _bundled():
+    import json
+
+    return json.loads(R.BUNDLED.read_text(encoding="utf-8"))
+
+
+def test_one_per_order_matches_the_full_reading():
+    for terms in {l.get("terms") for l in _bundled()["ls"]}:
+        full = any(c["label"] == "One voucher per order" for c in R._catches(terms))
+        assert R._one_per_order(terms) == full
+
+
+def test_reload_lets_other_requests_in():
+    import time
+
+    raw = _bundled()
+    R._one_per_order.cache_clear()
+    R._redeem_cap.cache_clear()
+
+    async def run() -> tuple[float, float]:
+        worst, done = 0.0, False
+
+        async def shopper():
+            nonlocal worst
+            last = time.perf_counter()
+            while not done:
+                await asyncio.sleep(0)
+                now = time.perf_counter()
+                worst, last = max(worst, now - last), now
+
+        t = asyncio.create_task(shopper())
+        await asyncio.sleep(0)
+        await R._read_terms(raw)
+        done = True
+        await t
+        start = time.perf_counter()
+        R._Data(raw)
+        return worst, time.perf_counter() - start
+
+    worst, build = asyncio.run(run())
+    assert worst < 0.5
+    assert build < 0.5
+
+
+def test_unchanged_price_list_is_not_downloaded_again(monkeypatch):
+    asked = []
+
+    class Resp:
+        def __init__(self, rows):
+            self.rows = rows
+
+        def raise_for_status(self):
+            pass
+
+        def json(self):
+            return self.rows
+
+    class Client:
+        def __init__(self, **_):
+            pass
+
+        async def __aenter__(self):
+            return self
+
+        async def __aexit__(self, *_):
+            pass
+
+        async def get(self, url, params, headers):
+            asked.append(params["select"])
+            return Resp([{"id": 7}] if params["select"] == "id" else [{"data": _bundled()}])
+
+    monkeypatch.setattr(R.httpx, "AsyncClient", Client)
+    monkeypatch.setattr(R, "_data", R._data)
+    monkeypatch.setattr(R, "_loaded_at", 0.0)
+    monkeypatch.setattr(R, "_snapshot_id", None)
+    asyncio.run(R._refresh())
+    asyncio.run(R._refresh())
+    assert asked == ["id", "data", "id"]
+    assert R._snapshot_id == 7
