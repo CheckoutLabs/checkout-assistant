@@ -15,7 +15,7 @@ import { I } from "@/components/common/icons";
 import SHOP_PAGES from "@/data/shopPages.json";
 import { usePageTitle } from "@/hooks/usePageTitle";
 import { ROUTES } from "@/routes/paths";
-import { placeAreas, placeBySlug, placeMeta, walkLabel } from "@/seo/places";
+import { placeAreas, placeBuyPath, placeBySlug, placeMeta, walkLabel } from "@/seo/places";
 import { shortDate } from "@/seo/pageMeta";
 import { track } from "@/utils/analytics";
 
@@ -44,7 +44,7 @@ function TopTile({ shop, place }) {
   return (
     <Flex
       as={RouterLink}
-      to={`${ROUTES.brandFor(shop.slug)}/`}
+      to={placeBuyPath(shop)}
       onClick={() =>
         track("Place Shop Tapped", {
           place: place.slug,
@@ -183,7 +183,7 @@ function ShopRow({ shop, place, area }) {
   return (
     <Flex
       as={RouterLink}
-      to={`${ROUTES.brandFor(shop.slug)}/`}
+      to={placeBuyPath(shop)}
       onClick={() =>
         track("Place Shop Tapped", {
           place: place.slug,
