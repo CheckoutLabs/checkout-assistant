@@ -1,11 +1,14 @@
 import { useEffect, useState } from 'react';
-import { Box, Button, Flex, Input, Link, Text } from '@chakra-ui/react';
+import {
+  Box, Button, Drawer, DrawerBody, DrawerCloseButton, DrawerContent, DrawerHeader, DrawerOverlay, Flex, Input, Link, Text, VisuallyHidden,
+} from '@chakra-ui/react';
 import { Link as RouterLink, useNavigate, useSearchParams } from 'react-router-dom';
 
 import { shopSearchApi } from '@/api/shopSearch.api';
 import BackButton from '@/components/common/BackButton';
 import Card from '@/components/common/Card';
 import Chip from '@/components/common/Chip';
+import { I } from '@/components/common/icons';
 import { usePageHeader } from '@/hooks/usePageHeader';
 import { usePageTitle } from '@/hooks/usePageTitle';
 import { ROUTES } from '@/routes/paths';
@@ -173,6 +176,7 @@ function Compare({ data, mode, amountText, onAmount, onMode, onProducts }) {
   // empty, and the page still shows the tabs and the amount box so the shopper can change it.
   const option = data.options[0] || null;
   const [variant, setVariant] = useState(null);
+  const [sheet, setSheet] = useState(null); // 'rules' | 'how' | null
   const typed = Number(amountText) || 0;
   const showVariants = Boolean(option?.variants) && !typed;
   const rows = !option
@@ -183,23 +187,36 @@ function Compare({ data, mode, amountText, onAmount, onMode, onProducts }) {
         ? option.variants.flatMap((v) => v.platforms).sort((a, b) => b.rateForMode - a.rateForMode).slice(0, 6)
         : option.platforms;
 
+  // Rupees first: the shopper's own amount, or ₹1,000 as an example until they type one.
+  const face = typed > 0 ? typed : 1000;
+  const payFor = (p) => (typed > 0 && p.youPay != null ? p.youPay : Math.round(face * (100 - p.rateForMode)) / 100);
+  // "Cheapest" goes to the highest real rate whose price was checked in the last 30 days, Dealo or not.
+  const bestRow = rows.find((r) => !r.greyed && daysOld(r.checkedOn) <= 30);
+  const dealo = rows.find((r) => r.platform === 'Dealo');
+  const others = rows.filter((r) => r.platform !== 'Dealo');
+  const latest = rows.map((r) => r.checkedOn).filter(Boolean).sort().pop();
+  const title = `${data.brand}${option?.option && !['Standard', data.brand].includes(option.option) ? ` · ${option.option}` : ''}`;
+  const shown = amountText ? Number(amountText).toLocaleString('en-IN') : '';
+
   return (
     <>
-      <Text as="h1" fontSize="22px" fontWeight={800} mb="2px">{data.brand}{option?.option && option.option !== 'Standard' ? ` · ${option.option}` : ''}</Text>
-      {option?.worksFor && <Text color="text2" fontSize="14px" mb="12px">{option.worksFor}</Text>}
+      <Flex align="center" gap="10px" mb="10px">
+        <Text as="h1" flex="1" minW={0} fontSize="24px" fontWeight={800} lineHeight={1.15} sx={{ textWrap: 'balance' }}>{title}</Text>
+        <Flex as="label" align="center" gap="4px" h="48px" px="12px" flex="none" bg="surface" border="1.5px solid" borderColor="brand" borderRadius="12px"
+          _focusWithin={{ boxShadow: '0 0 0 3px #7FA6D9' }}>
+          <Text color="text2" fontSize="14px">Bill</Text>
+          <Text fontFamily="mono" fontWeight={600} fontSize="17px">₹</Text>
+          <Input variant="unstyled" name="bill" inputMode="numeric" autoComplete="off" aria-label="Your bill amount in rupees" placeholder="1,000"
+            value={shown} onChange={(e) => onAmount(e.target.value.replace(/[^\d]/g, ''))} w="78px" fontFamily="mono" fontWeight={600} fontSize="17px" />
+        </Flex>
+      </Flex>
 
-      <Flex bg="surface3" borderRadius="12px" p="3px" mb="10px" role="tablist" aria-label="How will you pay?">
+      <Flex bg="surface3" borderRadius="12px" p="3px" mb="12px" role="tablist" aria-label="How will you pay?">
         {MODES.map((m) => (
-          <Button key={m.key} role="tab" aria-selected={mode === m.key} flex="1" h="34px" fontSize="13px" fontWeight={mode === m.key ? 700 : 500}
+          <Button key={m.key} role="tab" aria-selected={mode === m.key} flex="1" h="40px" fontSize="14px" fontWeight={mode === m.key ? 700 : 500}
             bg={mode === m.key ? 'surface' : 'transparent'} color={mode === m.key ? 'text' : 'text2'} boxShadow={mode === m.key ? 'sm' : 'none'}
             borderRadius="10px" onClick={() => onMode(m.key)}>{m.label}</Button>
         ))}
-      </Flex>
-
-      <Flex align="center" gap="8px" bg="surface" border="1px solid" borderColor="border" borderRadius="12px" px="12px" mb="14px">
-        <Text color="text2">₹</Text>
-        <Input variant="unstyled" inputMode="numeric" aria-label="Your bill amount" placeholder="Your bill amount (we show ₹1,000 until you type)"
-          value={amountText} onChange={(e) => onAmount(e.target.value.replace(/[^\d]/g, ''))} h="44px" fontSize="16px" />
       </Flex>
 
       {showVariants && (
@@ -219,139 +236,232 @@ function Compare({ data, mode, amountText, onAmount, onMode, onProducts }) {
             : 'No voucher is available for this payment method right now.'}
         </Text>
       )}
-      {/* Dealo's own voucher always sits on top, in its own colour. "Best rate" still goes to the highest real rate. */}
-      {(() => {
-        const bestRow = rows.find((r) => !r.greyed && daysOld(r.checkedOn) <= 30);
-        const ordered = [...rows.filter((r) => r.platform === 'Dealo'), ...rows.filter((r) => r.platform !== 'Dealo')];
-        return ordered.map((p) => (
-          <SellerCard key={`${p.platform}-${p.voucher}-${(p.amounts.fixed || []).join(',')}`} p={p} best={p === bestRow} amount={typed} shop={data.brand} />
-        ));
-      })()}
 
-      <Text color="text2" fontSize="13px" lineHeight={1.5} mt="6px">
-        Dealo&apos;s own card is always shown first, and Dealo earns a small share when you buy it. <Text as="b" color="text">&quot;Best rate&quot; always marks the cheapest.</Text> Prices are shown as they were on the date checked.
-      </Text>
+      {/* Dealo's own voucher always sits on top, in its own colour; every other seller is a row underneath. */}
+      {dealo && (
+        <DealoCard p={dealo} best={dealo === bestRow} cheapestPay={bestRow ? payFor(bestRow) : null} pay={payFor(dealo)}
+          typed={typed} face={face} shop={data.brand} onSheet={setSheet} />
+      )}
+
+      {others.length > 0 && (
+        <>
+          <Text as="h2" fontSize="14px" fontWeight={700} color="text2" mt={dealo ? '18px' : 0} mb="8px">{dealo ? 'Other sites' : 'Where to buy'}</Text>
+          <Card p="0" overflow="hidden">
+            {others.map((p, i) => (
+              <OtherRow key={`${p.platform}-${p.voucher}-${(p.amounts.fixed || []).join(',')}`} p={p} best={p === bestRow} pay={payFor(p)}
+                shop={data.brand} last={i === others.length - 1} />
+            ))}
+          </Card>
+        </>
+      )}
+
+      {latest && <Text color="text2" fontSize="13px" mt="8px">Prices checked {checkedOn(latest)}</Text>}
       <Button variant="ghost" mt="10px" fontSize="13px" onClick={onProducts}>Looking for a specific product instead?</Button>
+
+      {dealo && <RulesSheet open={sheet === 'rules'} onClose={() => setSheet(null)} p={dealo} worksFor={option?.worksFor} />}
+      {dealo && <HowSheet open={sheet === 'how'} onClose={() => setSheet(null)} shop={data.brand} />}
     </>
   );
 }
 
-// Plain words for the catches the price list names.
-const PLAIN = {
-  'One-time use': 'Use it all in one go',
-  'Cannot be cancelled or refunded': "Can't be refunded",
-  'Unused balance is lost': 'Leftover balance is lost',
-};
-const plain = (label) => PLAIN[label] || label;
+const GOLD = '#F2C14E'; // Dealo's buy button on the navy card, as in the approved mockups (ink text: 10:1).
 const DAY = 86400000;
 const daysOld = (iso) => {
   const d = iso ? new Date(iso) : null;
   return d && !Number.isNaN(d.getTime()) ? Math.floor((Date.now() - d.getTime()) / DAY) : 0;
 };
 
-function SellerCard({ p, best, amount, shop }) {
-  const [open, setOpen] = useState(false);
-  const grey = Boolean(p.greyed);
-  const isDealo = p.platform === 'Dealo';
-  const ctx = `shop-${p.platform.toLowerCase()}`;
-  const href = !p.link ? null : isDealo ? p.link : outboundLink(p.link, 'voucher', ctx);
-  const onClick = () => track('Shop Voucher Clicked', { shop, platform: p.platform, voucher: p.voucher, rate: p.rateForMode });
+// Every fact the price list can name (registry_search._catches), as an icon and two or three words.
+// ok = helps the shopper, no = a limit, where = where it works. Anything new falls back to its own label.
+const FACTS = {
+  'Online only': { icon: 'monitor', short: 'Online only', kind: 'where' },
+  'In stores only': { icon: 'store', short: 'In store only', kind: 'where' },
+  'Several vouchers can be used together': { icon: 'layers', short: 'Combine cards', kind: 'ok' },
+  'One voucher per order': { icon: 'ticket', short: '1 card per order', kind: 'no' },
+  'Cannot be combined with other offers': { icon: 'tag', short: 'No other offers', kind: 'no' },
+  'No other offers': { icon: 'tag', short: 'No other offers', kind: 'no' },
+  'Full-price items only': { icon: 'tag', short: 'No sale items', kind: 'no' },
+  'Not during sales': { icon: 'tag', short: 'Not in sales', kind: 'no' },
+  'One-time use': { icon: 'zap', short: 'Use in one go', kind: 'no' },
+  'Use it all in one go': { icon: 'zap', short: 'Use in one go', kind: 'no' },
+  'Unused balance is lost': { icon: 'alert', short: 'Balance lost', kind: 'no' },
+  'Cannot be cancelled or refunded': { icon: 'undo', short: 'No refund', kind: 'no' },
+};
+const fact = (label) => {
+  const v = /^Valid (\d+) (\w+)/.exec(label);
+  if (v) return { icon: 'calendar', short: v[1] === '12' && /^month/.test(v[2]) ? '1 year' : `${v[1]} ${v[2]}`, kind: 'ok' };
+  return FACTS[label] || { icon: 'info', short: label, kind: 'where' };
+};
 
-  // Rupees first: the shopper's own amount, or ₹1,000 as an example until they type one.
-  const face = amount > 0 ? amount : 1000;
-  const pay = amount > 0 && p.youPay != null ? p.youPay : Math.round(face * (100 - p.rateForMode)) / 100;
-  const save = Math.round((face - pay) * 100) / 100;
-  const ctaLabel = isDealo
-    ? (amount > 0 ? `Pay ${rupees(pay)} with UPI` : 'Pay with UPI')
-    : (amount > 0 ? `Buy on ${p.platform} for ${rupees(pay)} ↗` : `Buy on ${p.platform} ↗`);
-  // Dealo's own buy page takes ?amount=, so the shopper's typed bill carries over instead of resetting to ₹1,000.
-  const dealoTo = isDealo && p.link && amount > 0 ? withAmount(p.link, amount) : p.link;
-  const cta = isDealo ? { as: RouterLink, to: dealoTo } : { as: Link, href, isExternal: true };
-  const age = daysOld(p.checkedOn);
-
-  const dark = isDealo && !grey; // Dealo's own card: navy, light text
-  const soft = dark ? 'rgba(247,245,239,0.8)' : undefined;
+function Pill({ children, ...rest }) {
   return (
-    <Card p="16px" mb="12px" opacity={grey ? 0.6 : 1} borderColor={dark ? 'brand' : best ? 'green' : 'border'} borderWidth={best && !dark ? '1.5px' : '1px'}
-      bg={dark ? 'brand' : undefined} color={dark ? 'onBrand' : undefined}>
-      <Flex justify="space-between" align="center" gap="10px">
-        <Flex align="center" gap="8px" wrap="wrap">
-          <Text fontWeight={800} fontSize="17px">{p.platform}</Text>
-          {dark && <Box as="span" px="8px" py="2px" borderRadius="999px" border="1px solid" borderColor="rgba(247,245,239,0.5)" fontSize="11px" fontWeight={700}>Sold by Dealo</Box>}
-          {best && (dark
-            ? <Box as="span" px="8px" py="2px" borderRadius="999px" bg="onBrand" color="brand" fontSize="11px" fontWeight={700}>Best rate</Box>
-            : <Chip tone="green" mono={false}>Best rate</Chip>)}
-        </Flex>
-        <Text fontFamily="mono" fontSize="13px" color={soft || 'text2'}>{grey ? '' : `${p.rateForMode}% off`}</Text>
+    <Box as="span" display="inline-flex" alignItems="center" gap="4px" px="9px" py="3px" borderRadius="999px" fontSize="13px" fontWeight={700} whiteSpace="nowrap" {...rest}>
+      {children}
+    </Box>
+  );
+}
+
+function DealoCard({ p, best, cheapestPay, pay, typed, face, shop, onSheet }) {
+  const grey = Boolean(p.greyed);
+  const save = Math.round((face - pay) * 100) / 100;
+  const extra = !best && cheapestPay != null ? Math.round((pay - cheapestPay) * 100) / 100 : 0;
+  const to = p.link && typed > 0 ? withAmount(p.link, typed) : p.link;
+  const age = daysOld(p.checkedOn);
+  const soft = 'rgba(247,245,239,0.8)';
+  const facts = (p.catches || []).map((c) => fact(c.label)).slice(0, 4);
+  const onBuy = () => track('Shop Voucher Clicked', { shop, platform: p.platform, voucher: p.voucher, rate: p.rateForMode });
+
+  if (grey) {
+    return (
+      <Card p="16px" opacity={0.6}>
+        <Text fontWeight={800} fontSize="17px">Dealo</Text>
+        <Text color="text2" fontSize="14px" mt="6px">{p.greyed === 'UPI only' ? 'Only sold for UPI payments.' : 'No discount with this payment.'}</Text>
+      </Card>
+    );
+  }
+  return (
+    <Box as="section" aria-label="Dealo" bg="brand" color="onBrand" borderRadius="20px" p="18px" display="flex" flexDirection="column" gap="16px">
+      <Flex align="center" gap="8px" wrap="wrap">
+        <Text fontWeight={800} fontSize="17px">Dealo</Text>
+        <Pill bg={GOLD} color="text"><I.zap size={12} />1 tap</Pill>
+        {best ? <Pill bg="greenSoft" color="green">Cheapest</Pill> : <Pill bg="rgba(247,245,239,0.14)">No sign-up</Pill>}
       </Flex>
 
-      {grey ? (
-        <Text color="text2" fontSize="13px" mt="8px">{p.greyed === 'UPI only' ? 'Only sold for UPI payments.' : 'No discount with this payment.'}</Text>
-      ) : (
-        <Box mt="8px">
-          <Text fontSize="13px" color={soft || 'text2'}>You pay</Text>
-          <Text fontFamily="mono" fontWeight={700} fontSize={dark ? '32px' : '28px'} lineHeight={1.1}>{rupees(pay)}</Text>
-          <Text fontSize="14px" mt="2px">
-            {amount > 0 ? `for ${rupees(face)} of ${shop} shopping` : `for a ${rupees(face)} ${shop} card`} · <Text as="b" color={dark ? 'onBrand' : 'green'}>you save {rupees(save)}</Text>
-          </Text>
+      <Flex align="flex-end" justify="space-between" gap="10px">
+        <Box minW={0}>
+          <Flex align="baseline" gap="8px">
+            <Text fontFamily="mono" fontWeight={600} fontSize="40px" lineHeight={1}>{rupees(pay)}</Text>
+            {extra > 0 && <Text fontFamily="mono" fontSize="14px" color={soft}>+{rupees(extra)}</Text>}
+          </Flex>
+          {!(typed > 0) && <Text fontSize="13px" color={soft} mt="6px">for a {rupees(face)} card</Text>}
+        </Box>
+        {save > 0 && <Box flex="none" bg="green" color="white" fontWeight={800} fontSize="16px" borderRadius="10px" px="10px" py="6px">Save {rupees(save)}</Box>}
+      </Flex>
+
+      {facts.length > 0 && (
+        <Box as="ul" listStyleType="none" display="grid" gridTemplateColumns="repeat(4, minmax(0, 1fr))" gap="6px">
+          {facts.map((f) => {
+            const Icon = I[f.icon] || I.info;
+            return (
+              <Flex as="li" key={f.short} direction="column" align="center" gap="6px" textAlign="center" fontSize="12.5px" fontWeight={600} lineHeight={1.25}>
+                <Flex w="40px" h="40px" borderRadius="12px" bg="rgba(247,245,239,0.12)" align="center" justify="center"><Icon size={20} aria-hidden="true" /></Flex>
+                {f.short}
+              </Flex>
+            );
+          })}
         </Box>
       )}
 
-      {!grey && p.catches.length > 0 && (
-        <Flex wrap="wrap" gap="6px" mt="10px">
-          {p.catches.slice(0, 3).map((c) => (dark
-            ? <Box key={c.label} as="span" px="9px" py="3px" borderRadius="999px" bg="rgba(247,245,239,0.12)" fontSize="12px">{plain(c.label)}</Box>
-            : <Box key={c.label} as="span" px="9px" py="3px" borderRadius="999px" bg="amberSoft" color="text" fontSize="12px">{plain(c.label)}</Box>))}
-        </Flex>
-      )}
-
-      {!grey && age > 7 && (
-        <Box mt="10px" bg={dark ? 'rgba(247,245,239,0.12)' : 'amberSoft'} borderRadius="10px" px="12px" py="8px" fontSize="13px" lineHeight={1.4}>
-          <b>Checked {checkedOn(p.checkedOn)}, {age} days ago.</b> The price may have changed.
+      {age > 7 && (
+        <Box bg="rgba(247,245,239,0.12)" borderRadius="10px" px="12px" py="8px" fontSize="13px">
+          <b>Price from {checkedOn(p.checkedOn)}.</b> It may have changed.
         </Box>
       )}
 
-      {!grey && (href || (isDealo && p.link)) && (
-        <Button mt="14px" w="100%" h={dark ? '52px' : '48px'} borderRadius="12px" fontSize={dark ? '16px' : '15px'} fontWeight={800} onClick={onClick}
-          {...(dark
-            ? { bg: 'onBrand', color: 'brand', _hover: { bg: 'brandSoft' } }
-            : { variant: 'outline', borderColor: 'brand', borderWidth: '1.5px', color: 'brand', bg: 'transparent' })}
-          {...cta}>{ctaLabel}</Button>
-      )}
+      <Flex gap="8px">
+        {[['rules', 'Rules', I.info], ['how', 'How it works', I.arrowRight]].map(([k, label, Icon]) => (
+          <Button key={k} flex="1" h="44px" borderRadius="12px" variant="outline" borderColor="rgba(247,245,239,0.35)" borderWidth="1.5px" color="onBrand"
+            bg="transparent" _hover={{ bg: 'rgba(247,245,239,0.08)' }} _active={{ bg: 'rgba(247,245,239,0.14)' }} fontSize="15px" fontWeight={700}
+            leftIcon={<Icon size={16} aria-hidden="true" />} onClick={() => onSheet(k)}>{label}</Button>
+        ))}
+      </Flex>
 
-      {dark && (
-        <Flex mt="12px" gap="6px" textAlign="center" fontSize="12px" lineHeight={1.3}>
-          {['Pay in your UPI app', 'Code shows here in seconds', `Show it at ${shop}`].map((t, i) => (
-            <Flex key={t} flex="1" direction="column" align="center" gap="4px">
-              <Box as="span" fontFamily="mono" w="24px" h="24px" borderRadius="999px" bg="rgba(247,245,239,0.18)" display="flex" alignItems="center" justifyContent="center">{i + 1}</Box>
-              {t}
-            </Flex>
-          ))}
+      {p.link && (
+        <Button as={RouterLink} to={to} onClick={onBuy} h="56px" borderRadius="14px" bg={GOLD} color="text" fontWeight={800} fontSize="17px"
+          _hover={{ bg: '#E8B53C' }} _active={{ bg: '#DDA92F', transform: 'scale(0.98)' }}>
+          {typed > 0 ? `Buy for ${rupees(pay)}` : 'Buy now'}
+        </Button>
+      )}
+    </Box>
+  );
+}
+
+function OtherRow({ p, best, pay, shop, last }) {
+  const grey = Boolean(p.greyed);
+  const age = daysOld(p.checkedOn);
+  const href = p.link ? outboundLink(p.link, 'voucher', `shop-${p.platform.toLowerCase()}`) : null;
+  const onClick = () => track('Shop Voucher Clicked', { shop, platform: p.platform, voucher: p.voucher, rate: p.rateForMode });
+  const linked = !grey && href;
+  return (
+    <Flex as={linked ? Link : 'div'} {...(linked ? { href, isExternal: true, onClick } : {})} align="center" gap="10px" minH="64px" px="14px" py="10px"
+      borderBottom={last ? 'none' : '1px solid'} borderColor="surface3" opacity={grey ? 0.6 : 1} color="text"
+      _hover={linked ? { bg: 'surface2', textDecoration: 'none' } : undefined} _active={linked ? { bg: 'surface3' } : undefined}>
+      <Flex flex="1" minW={0} direction="column" gap="4px">
+        <Text fontWeight={700} fontSize="16px">{p.platform}</Text>
+        <Flex gap="6px" wrap="wrap">
+          {best && <Pill bg="greenSoft" color="green">Cheapest</Pill>}
+          {!grey && <Pill bg="surface3" color="text2"><I.user size={12} aria-hidden="true" />Sign-up required</Pill>}
+          {!grey && age > 7 && <Pill bg="amberSoft" color="text">Price from {checkedOn(p.checkedOn)}</Pill>}
+          {grey && <Text color="text2" fontSize="13px">{p.greyed === 'UPI only' ? 'UPI only' : 'No discount with this payment'}</Text>}
         </Flex>
-      )}
+      </Flex>
+      {!grey && <Text fontFamily="mono" fontWeight={600} fontSize="16px" flex="none">{rupees(pay)}</Text>}
+      {linked && <I.external size={16} color="text2" aria-label="Opens their site" />}
+    </Flex>
+  );
+}
 
-      <Box as="button" type="button" color={dark ? 'onBrand' : 'brandText'} textDecoration="underline" fontSize="13px" fontWeight={700} mt="12px" minH="32px" aria-expanded={open} onClick={() => setOpen(!open)}>
-        {open ? 'Hide the full terms' : 'Full terms, word for word'}
-      </Box>
-      {open && (
-        <Box mt="4px">
-          {p.catches.map((c) => (
-            <Box key={c.label} borderLeft="3px solid" borderColor="amber" pl="9px" mt="8px">
-              <Text fontWeight={600} fontSize="13px">{plain(c.label)}</Text>
-              <Text color={soft || 'text2'} fontSize="12.5px">“{c.evidence}”</Text>
-            </Box>
-          ))}
-          <Box borderLeft="3px solid" borderColor="amber" pl="9px" mt="8px">
-            <Text fontWeight={600} fontSize="13px">Amounts</Text>
-            <Text color={soft || 'text2'} fontSize="12.5px">{p.amounts.fixed ? p.amounts.fixed.map(rupees).join(', ') : `${rupees(p.amounts.min || 0)} to ${rupees(p.amounts.max || 0)}`}</Text>
+function RulesSheet({ open, onClose, p, worksFor }) {
+  const [full, setFull] = useState(false);
+  const items = (p.catches || []).map((c) => ({ ...fact(c.label), label: c.label, evidence: c.evidence }));
+  return (
+    <Drawer isOpen={open} placement="bottom" onClose={onClose}>
+      <DrawerOverlay />
+      <DrawerContent borderTopRadius="20px" bg="bg" maxW="560px" mx="auto" sx={{ overscrollBehavior: 'contain' }}>
+        <DrawerCloseButton size="lg" top="12px" />
+        <DrawerHeader fontSize="24px" fontWeight={800} pb="6px">Rules</DrawerHeader>
+        <DrawerBody pb="24px">
+          {worksFor && <Text color="text2" fontSize="15px" mb="10px">{worksFor}</Text>}
+          <Box as="ul" listStyleType="none">
+            {items.map((f) => {
+              const Icon = f.kind === 'no' ? I.x : f.kind === 'ok' ? I.check : (I[f.icon] || I.info);
+              const color = f.kind === 'no' ? 'danger' : f.kind === 'ok' ? 'green' : 'brand';
+              return (
+                <Flex as="li" key={f.label} align="flex-start" gap="12px" py="8px">
+                  <Icon size={22} color={color} sw={2.4} aria-hidden="true" />
+                  <Box>
+                    <Text fontSize="17px">
+                      <VisuallyHidden>{f.kind === 'no' ? 'Not allowed: ' : f.kind === 'ok' ? 'Allowed: ' : ''}</VisuallyHidden>{f.short}
+                    </Text>
+                    {full && <Text color="text2" fontSize="13px" mt="2px">“{f.evidence}”</Text>}
+                  </Box>
+                </Flex>
+              );
+            })}
           </Box>
-        </Box>
-      )}
+          <Button variant="link" color="brandText" fontSize="15px" fontWeight={700} mt="8px" minH="44px" aria-expanded={full} onClick={() => setFull(!full)}>
+            {full ? 'Hide the full terms' : 'Full terms, word for word'}
+          </Button>
+        </DrawerBody>
+      </DrawerContent>
+    </Drawer>
+  );
+}
 
-      <Flex justify="space-between" mt="10px" pt={dark ? '10px' : 0} borderTop={dark ? '1px solid rgba(247,245,239,0.18)' : 'none'} fontSize="12px" color={soft || 'text2'} gap="10px">
-        <Text>{isDealo ? 'No sign-up · no other website' : `You finish payment on ${p.platform}`}</Text>
-        <Text flex="none">{checkedOn(p.checkedOn) && `Checked ${checkedOn(p.checkedOn)}`}</Text>
-      </Flex>
-    </Card>
+function HowSheet({ open, onClose, shop }) {
+  const steps = [
+    { icon: I.user, label: 'Your number' },
+    { icon: I.pay, label: 'Pay in UPI app' },
+    { icon: I.ticket, label: 'Voucher here' },
+  ];
+  return (
+    <Drawer isOpen={open} placement="bottom" onClose={onClose}>
+      <DrawerOverlay />
+      <DrawerContent borderTopRadius="20px" bg="bg" maxW="560px" mx="auto" sx={{ overscrollBehavior: 'contain' }}>
+        <DrawerCloseButton size="lg" top="12px" />
+        <DrawerHeader fontSize="24px" fontWeight={800} pb="6px">About 1 minute</DrawerHeader>
+        <DrawerBody pb="28px">
+          <Box as="ol" listStyleType="none" display="grid" gridTemplateColumns="repeat(3, minmax(0, 1fr))" gap="8px" textAlign="center">
+            {steps.map(({ icon: Icon, label }) => (
+              <Flex as="li" key={label} direction="column" align="center" gap="8px" fontSize="15px" fontWeight={700}>
+                <Flex w="56px" h="56px" borderRadius="16px" bg="greenSoft" color="green" align="center" justify="center"><Icon size={26} aria-hidden="true" /></Flex>
+                {label}
+              </Flex>
+            ))}
+          </Box>
+          <Text color="text2" fontSize="15px" textAlign="center" mt="16px">Issued by Hubble, {shop}&apos;s voucher partner</Text>
+        </DrawerBody>
+      </DrawerContent>
+    </Drawer>
   );
 }

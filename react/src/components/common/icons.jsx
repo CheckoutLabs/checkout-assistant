@@ -239,6 +239,43 @@ export const I = {
       <path d="M12 2a7 7 0 0 0-4 12.7c.6.5 1 1.2 1 2.05V17h6v-.25c0-.85.4-1.55 1-2.05A7 7 0 0 0 12 2Z" />
     </BaseIcon>
   ),
+  // Shop-search fact icons (compare page): online, combine cards, offers, refund, sign-up.
+  monitor: (p) => (
+    <BaseIcon {...p}>
+      <rect x="3" y="4" width="18" height="12" rx="2" />
+      <path d="M8 20h8M12 16v4" />
+    </BaseIcon>
+  ),
+  layers: (p) => (
+    <BaseIcon {...p}>
+      <path d="m12 3 9 5-9 5-9-5 9-5Z" />
+      <path d="m3 13 9 5 9-5" />
+    </BaseIcon>
+  ),
+  tag: (p) => (
+    <BaseIcon {...p}>
+      <path d="M3 12V3h9l9 9-9 9-9-9Z" />
+      <path d="M7.5 7.5h.01" />
+    </BaseIcon>
+  ),
+  undo: (p) => (
+    <BaseIcon {...p}>
+      <path d="M4 9h11a5 5 0 0 1 0 10H8" />
+      <path d="m8 5-4 4 4 4" />
+    </BaseIcon>
+  ),
+  external: (p) => (
+    <BaseIcon {...p}>
+      <path d="M7 17 17 7" />
+      <path d="M8 7h9v9" />
+    </BaseIcon>
+  ),
+  user: (p) => (
+    <BaseIcon {...p}>
+      <circle cx="12" cy="8" r="4" />
+      <path d="M4 21c1.2-4 4.4-6 8-6s6.8 2 8 6" />
+    </BaseIcon>
+  ),
   // Square note with lines — the feedback icon. Deliberately not a round
   // speech bubble: that reads as WhatsApp, whose button sits right beside it.
   feedback: (p) => (
