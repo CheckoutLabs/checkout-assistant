@@ -333,6 +333,15 @@ def _buy_limit(l: dict) -> int | None:
     return l.get("maxQuantity")
 
 
+# "Only 1 Gift Card per order" often comes with a way round it: several cards loaded into the shop's wallet or
+# e-Pay balance are spent together (Nykaa Wallet, per Hubble, Gyftr, Woohoo and Maximize). Only an explicit
+# "several cards ... added to the wallet / e-Pay balance" counts, not "the balance can be used for multiple purchases".
+_WALLET_COMBINE = _re(
+    r"(multiple|several|more than one)\s+(\w+\s+){0,2}(gift\s*)?(cards?|vouchers?|gvs?|gcs?)\b[^.\n]{0,60}\b(add|added|adding|load|loaded)\b"
+    r"[^.\n]{0,40}(wallet|e-?pay balance)"
+    r"|\badd(ed)?\s+(multiple|several)\s+(\w+\s+){0,2}(gift\s*)?(cards?|vouchers?)\s+to\s+(their|the|your)?\s*(\w+\s+)?(wallet|e-?pay balance)")
+
+
 def _merge_bill_rules(ls: list[dict]) -> None:
     """How many vouchers the SHOP accepts on one bill is the shop's rule, not the seller's, so it is the same on
     every platform selling that voucher. Several sellers quote it; when they disagree the restriction wins (a shop
@@ -340,6 +349,8 @@ def _merge_bill_rules(ls: list[dict]) -> None:
     oneBill (one voucher per bill), billCap (the shop's own per-bill card limit, if any), and maxPerBill =
     the fewer of what this platform sells in one go and what the shop takes on one bill."""
     one = any(l.get("onePerOrder") or l.get("stacking") is False for l in ls)
+    if one and any(_WALLET_COMBINE.search(l.get("terms") or "") for l in ls):
+        one = False  # one card per checkout, but several add up in the shop's wallet first
     caps = [l["redeemCap"] for l in ls if l.get("redeemCap")]
     cap = min(caps) if caps else None
     for l in ls:
