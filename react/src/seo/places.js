@@ -499,7 +499,7 @@ export function placeAreas(place, shopPages) {
 // Dealo's own voucher page for a shop: /buy/<slug>, slug as buySlug() in BrandPage.jsx
 // and buy_slug() in src/services/hubble_service.py. src tells BuyPage the visit came from a board.
 export const placeBuyPath = (shop) =>
-  `/buy/${shop.buyName.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '')}?amount=2000&src=billboard`;
+  `/buy/${shop.buyName.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '')}?amount=2000&store=1&src=billboard`;
 
 export const walkLabel = (km) => (km < 1.6 ? `${Math.max(1, Math.round(km * 13))} min walk` : `${km.toFixed(1)} km`);
 
