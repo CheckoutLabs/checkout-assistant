@@ -29,6 +29,37 @@ const openHubbleLink = (link) => {
  *   inside Dealo → voucher ready.
  * A shopper already logged in on this browser skips straight to payment.
  */
+// Where the shopper is in the purchase: number -> pay -> voucher, as three icons joined by a line.
+const STEPS = [
+  { key: 'phone', label: 'Your number', icon: (p) => <I.user {...p} /> },
+  { key: 'pay', label: 'Pay', icon: (p) => <Box as="span" fontFamily="mono" fontWeight={700} fontSize="15px" {...p}>₹</Box> },
+  { key: 'voucher', label: 'Voucher', icon: (p) => <I.ticket {...p} /> },
+];
+
+function StepBar({ at, pay }) {
+  return (
+    <Flex as="ol" listStyleType="none" align="flex-start" aria-label={`Step ${at + 1} of 3: ${STEPS[at].label}`}>
+      {STEPS.map((st, i) => {
+        const Icon = st.icon;
+        const now = i === at;
+        const done = i < at;
+        return (
+          <Flex as="li" key={st.key} align="flex-start" flex={i < STEPS.length - 1 ? '1' : 'none'} aria-current={now ? 'step' : undefined}>
+            <Flex direction="column" align="center" gap="4px">
+              <Flex w="36px" h="36px" borderRadius="50%" align="center" justify="center"
+                bg={now ? 'brand' : done ? 'greenSoft' : 'surface2'} color={now ? 'onBrand' : done ? 'green' : 'text2'}>
+                {done ? <I.check size={16} aria-hidden="true" /> : <Icon size={16} aria-hidden="true" />}
+              </Flex>
+              {st.key === 'pay' && pay && <Text fontFamily="mono" fontSize="12px" fontWeight={700} color="text2">{pay}</Text>}
+            </Flex>
+            {i < STEPS.length - 1 && <Box flex="1" h="2px" mx="8px" mt="17px" bg={done ? 'green' : 'border'} />}
+          </Flex>
+        );
+      })}
+    </Flex>
+  );
+}
+
 export default function BuyFlow({ offer, merchant, storeLink, price, shopLink, placement, bestPct, src, overLimit = false, onClose, onBought }) {
   // The same facts on every event of this purchase, so Mixpanel can line
   // them up as one funnel (see soldEventProps).
@@ -319,14 +350,7 @@ export default function BuyFlow({ offer, merchant, storeLink, price, shopLink, p
 
           {step === 'details' && (
             <Flex direction="column" gap="16px">
-              <Flex justify="space-between" align="center">
-                <Text fontSize="24px" fontWeight={800} letterSpacing="-.02em">
-                  Almost there
-                </Text>
-                <Text fontFamily="mono" fontWeight={700} fontSize="13px" bg="surface2" border="1px solid" borderColor="border" borderRadius="pill" px="10px" py="4px">
-                  {offer.brand_name} · {fmt(Math.round(offer.you_pay))}
-                </Text>
-              </Flex>
+              <StepBar at={0} pay={fmt(Math.round(offer.you_pay))} />
               {busy ? (
                 <Text textAlign="center" py="24px" fontSize="15px" fontWeight={700} color="brand">
                   Opening payment…
@@ -337,9 +361,10 @@ export default function BuyFlow({ offer, merchant, storeLink, price, shopLink, p
                   trackProps={ev}
                   phoneExtra={
                     <Checkbox isChecked={optin} onChange={(e) => setOptin(e.target.checked)} size="lg" colorScheme="blue">
-                      <Text fontSize="13px" fontWeight={600}>
-                        Send me deals and updates on WhatsApp
-                      </Text>
+                      <Flex as="span" align="center" gap="6px" fontSize="14px" fontWeight={600}>
+                        <Box as="span" w="8px" h="8px" borderRadius="50%" bg="#25D366" aria-hidden="true" />
+                        Deals on WhatsApp
+                      </Flex>
                     </Checkbox>
                   }
                   onDone={({ token, name: buyerName }) => {

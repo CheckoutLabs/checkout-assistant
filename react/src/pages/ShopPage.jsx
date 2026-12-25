@@ -562,7 +562,7 @@ function OtherRow({ p, best, pay, split, shop, last }) {
         )}
       </Flex>
       {!grey && <Text fontFamily="mono" fontWeight={600} fontSize="16px" flex="none">{rupees(pay)}</Text>}
-      {linked && <I.external size={16} color="text2" aria-label="Opens their site" />}
+      {linked && <I.arrowOut size={16} color="text2" aria-label="Opens their site" />}
     </Flex>
   );
 }

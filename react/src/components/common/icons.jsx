@@ -264,10 +264,17 @@ export const I = {
       <path d="m8 5-4 4 4 4" />
     </BaseIcon>
   ),
-  external: (p) => (
+  // Plain diagonal arrow: "opens their site" on the compare page rows.
+  arrowOut: (p) => (
     <BaseIcon {...p}>
       <path d="M7 17 17 7" />
       <path d="M8 7h9v9" />
+    </BaseIcon>
+  ),
+  lock: (p) => (
+    <BaseIcon {...p}>
+      <rect x="5" y="11" width="14" height="10" rx="2" />
+      <path d="M8 11V8a4 4 0 0 1 8 0v3" />
     </BaseIcon>
   ),
   user: (p) => (

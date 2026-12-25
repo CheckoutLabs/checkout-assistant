@@ -43,14 +43,13 @@ function PrimaryButton({ children, isLoading, isDisabled }) {
       isDisabled={isDisabled}
       h="56px"
       w="100%"
-      borderRadius="pill"
-      bg="amber"
-      color="white"
+      borderRadius="14px"
+      bg="#F2C14E"
+      color="text"
       fontSize="17px"
       fontWeight={800}
-      rightIcon={<I.arrowRight size={18} />}
-      _hover={{ bg: 'amber', _disabled: { bg: 'amber' } }}
-      _active={{ transform: 'scale(0.97)' }}
+      _hover={{ bg: '#E8B53C', _disabled: { bg: '#F2C14E' } }}
+      _active={{ bg: '#DDA92F', transform: 'scale(0.98)' }}
     >
       {children}
     </Button>
@@ -82,6 +81,7 @@ export default function PhoneLogin({ intro, phoneExtra, place, trackProps, onDon
   const [busy, setBusy] = useState(false);
   const [checking, setChecking] = useState(false);
   const [wrong, setWrong] = useState(0);
+  const [codeFocus, setCodeFocus] = useState(false);
   const holder = useRef(null);
   const confirmation = useRef(null);
   const token = useRef(null);
@@ -198,7 +198,10 @@ export default function PhoneLogin({ intro, phoneExtra, place, trackProps, onDon
               }}
             >
               {intro}
-              <Field label="Mobile number" htmlFor="login-phone">
+              <Text as="label" htmlFor="login-phone" fontSize="24px" fontWeight={800} letterSpacing="-.01em">
+                Your number
+              </Text>
+              <Box mt="-6px">
                 <Flex
                   align="center"
                   h="58px"
@@ -224,7 +227,7 @@ export default function PhoneLogin({ intro, phoneExtra, place, trackProps, onDon
                     value={spaced(phone)}
                     onChange={(e) => setPhone(tenDigits(e.target.value))}
                     aria-invalid={badStart}
-                    aria-describedby="login-phone-note"
+                    aria-describedby={badStart ? 'login-phone-note' : undefined}
                     h="100%"
                     px="14px"
                     fontFamily="mono"
@@ -234,18 +237,21 @@ export default function PhoneLogin({ intro, phoneExtra, place, trackProps, onDon
                     _placeholder={{ color: 'text3', fontWeight: 500 }}
                   />
                 </Flex>
-                <Text id="login-phone-note" fontSize="12.5px" mt="6px" color={badStart ? 'danger' : 'text3'}>
-                  {badStart ? 'Indian mobile numbers start with 6, 7, 8 or 9' : 'We’ll text you a 6-digit code'}
-                </Text>
-              </Field>
+                {badStart && (
+                  <Text id="login-phone-note" fontSize="13px" mt="6px" color="danger" fontWeight={600}>
+                    Indian mobile numbers start with 6, 7, 8 or 9
+                  </Text>
+                )}
+              </Box>
               {phoneExtra}
               {error && <Text {...ERROR_TEXT}>{error}</Text>}
               <PrimaryButton isLoading={busy} isDisabled={!phoneOk(phone)}>
                 Get code
               </PrimaryButton>
-              <Text fontSize="12.5px" color="text3" textAlign="center">
-                New here? The same step signs you up · <a href="/privacy">Privacy</a>
-              </Text>
+              <Flex align="center" justify="center" gap="6px" fontSize="13px" color="text2">
+                <I.lock size={14} aria-hidden="true" />
+                <Text>No password · no card details · <a href="/privacy">Privacy</a></Text>
+              </Flex>
             </Flex>
           )}
 
@@ -260,25 +266,38 @@ export default function PhoneLogin({ intro, phoneExtra, place, trackProps, onDon
                 verify(code);
               }}
             >
-              <Field
-                label="Enter the 6-digit code"
-                htmlFor="login-code"
-                hint={
-                  <Flex id="login-code-hint" align="center" justify="space-between" mb="8px" gap="8px">
-                    <Text fontSize="13px" color="text2">
-                      Sent to <Text as="span" fontFamily="mono" fontWeight={600} color="text">+91 {spaced(phone)}</Text>
-                    </Text>
-                    <Button variant="link" size="sm" color="brand" onClick={() => setStep('phone')}>
-                      Change
-                    </Button>
-                  </Flex>
-                }
+              <Box>
+                <Text as="label" htmlFor="login-code" display="block" fontSize="24px" fontWeight={800} letterSpacing="-.01em">
+                  Enter code
+                </Text>
+                <Flex id="login-code-hint" align="center" gap="6px" mt="2px" fontSize="14px" color="text2">
+                  <Text fontFamily="mono" fontWeight={600} color="text">+91 {spaced(phone)}</Text>
+                  <Text aria-hidden="true">·</Text>
+                  <Button variant="link" size="sm" color="brand" fontSize="14px" textDecoration="underline" minH="32px" onClick={() => setStep('phone')}>
+                    Change
+                  </Button>
+                </Flex>
+              </Box>
+              <MotionBox
+                key={wrong}
+                animate={wrong && !reduce ? { transform: ['translateX(0px)', 'translateX(-6px)', 'translateX(6px)', 'translateX(-3px)', 'translateX(0px)'] } : undefined}
+                transition={{ duration: 0.28, ease: 'easeOut' }}
               >
-                <MotionBox
-                  key={wrong}
-                  animate={wrong && !reduce ? { transform: ['translateX(0px)', 'translateX(-6px)', 'translateX(6px)', 'translateX(-3px)', 'translateX(0px)'] } : undefined}
-                  transition={{ duration: 0.28, ease: 'easeOut' }}
-                >
+                {/* Six boxes to look at, one real field underneath: the phone's "code from SMS" autofill and
+                    pasting a whole code keep working (Google's SMS form guide: never six separate fields). */}
+                <Box position="relative" h="60px">
+                  <Flex gap="8px" h="100%" aria-hidden="true">
+                    {Array.from({ length: 6 }, (_, i) => {
+                      const active = codeFocus && i === Math.min(code.length, 5) && !checking;
+                      return (
+                        <Flex key={i} flex="1" align="center" justify="center" borderRadius="12px" bg="surface" border="1.5px solid"
+                          borderColor={error ? 'danger' : active ? 'brand' : code[i] ? 'borderStrong' : 'border'}
+                          boxShadow={active ? '0 0 0 3px #7FA6D9' : 'none'} fontFamily="mono" fontSize="26px" fontWeight={600}>
+                          {code[i] || ''}
+                        </Flex>
+                      );
+                    })}
+                  </Flex>
                   <Input
                     id="login-code"
                     name="otp"
@@ -291,33 +310,38 @@ export default function PhoneLogin({ intro, phoneExtra, place, trackProps, onDon
                     aria-describedby="login-code-hint"
                     aria-invalid={Boolean(error)}
                     value={code}
+                    onFocus={() => setCodeFocus(true)}
+                    onBlur={() => setCodeFocus(false)}
                     onChange={(e) => {
                       const digits = e.target.value.replace(/\D/g, '').slice(0, 6);
                       setCode(digits);
                       if (digits.length === 6) verify(digits);
                     }}
-                    placeholder="••••••"
-                    textAlign="center"
-                    letterSpacing=".5em"
-                    fontFamily="mono"
-                    fontSize="26px"
-                    fontWeight={700}
-                    h="64px"
-                    borderRadius="14px"
-                    borderColor={error ? 'danger' : 'border'}
+                    position="absolute"
+                    inset={0}
+                    h="100%"
+                    w="100%"
+                    opacity={0.01}
+                    color="transparent"
+                    sx={{ caretColor: 'transparent' }}
+                    border="none"
                     isDisabled={checking}
                   />
-                </MotionBox>
-              </Field>
+                </Box>
+              </MotionBox>
               {error && <Text {...ERROR_TEXT}>{error}</Text>}
               {checking ? (
-                <Flex align="center" justify="center" gap="8px" fontSize="14px" fontWeight={700} color="brand">
+                <Flex align="center" justify="center" gap="8px" fontSize="14px" fontWeight={700} color="brand" role="status">
                   <Box className="dealo-spin" w="14px" h="14px" borderRadius="50%" border="2px solid" borderColor="brand" borderTopColor="transparent" />
                   Checking…
                 </Flex>
               ) : (
                 <ResendCode onResend={getCode} />
               )}
+              {/* The code checks itself at the sixth digit; Next is there for anyone who looks for a button. */}
+              <PrimaryButton isLoading={checking} isDisabled={code.length !== 6}>
+                Next
+              </PrimaryButton>
             </Flex>
           )}
 
