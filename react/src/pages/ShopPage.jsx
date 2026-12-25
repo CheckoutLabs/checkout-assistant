@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState } from 'react';
 import {
-  Box, Button, Drawer, DrawerBody, DrawerCloseButton, DrawerContent, DrawerHeader, DrawerOverlay, Flex, Input, Link, Skeleton, Text, VisuallyHidden,
+  Box, Button, Flex, Input, Link, Portal, Skeleton, Text, VisuallyHidden,
 } from '@chakra-ui/react';
 import { Link as RouterLink, useNavigate, useSearchParams } from 'react-router-dom';
 
@@ -10,13 +10,14 @@ import BackButton from '@/components/common/BackButton';
 import Card from '@/components/common/Card';
 import Chip from '@/components/common/Chip';
 import { I } from '@/components/common/icons';
+import BuyFlow from '@/components/hubble/BuyFlow';
 import HowToRedeem from '@/components/hubble/HowToRedeem';
 import { Glyph } from '@/components/hubble/VoucherFacts';
 import { usePageHeader } from '@/hooks/usePageHeader';
 import { usePageTitle } from '@/hooks/usePageTitle';
 import { ROUTES } from '@/routes/paths';
 import { useSearchStore } from '@/store/searchStore';
-import { outboundLink, track } from '@/utils/analytics';
+import { outboundLink, soldEventProps, track } from '@/utils/analytics';
 
 const MODES = [
   { key: 'UPI', label: 'UPI' },
@@ -218,7 +219,8 @@ function Compare({ data, mode, amountText, onAmount, onMode, onProducts, refresh
   const others = rows.filter((r) => r.platform !== 'Dealo');
   const latest = rows.map((r) => r.checkedOn).filter(Boolean).sort().pop();
   // Dealo's own card facts (the same ones the buy page shows: where it works, how many per order, offers, validity, what it can't buy).
-  const card = useDealoCard(dealo?.link);
+  const dealoBrand = useDealoBrand(dealo?.link);
+  const card = dealoBrand?.card || null;
   const title = `${data.brand}${option?.option && !['Standard', data.brand].includes(option.option) ? ` · ${option.option}` : ''}`;
   const shown = amountText ? Number(amountText).toLocaleString('en-IN') : '';
 
@@ -265,7 +267,7 @@ function Compare({ data, mode, amountText, onAmount, onMode, onProducts, refresh
       <Box opacity={refreshing ? 0.45 : 1} pointerEvents={refreshing ? 'none' : 'auto'} aria-busy={refreshing} transition="opacity .15s">
       {/* Dealo's own voucher always sits on top, in its own colour; every other seller is a row underneath. */}
       {dealo && (
-        <DealoCard p={dealo} card={card} best={dealo === bestRow} pay={payFor(dealo)} typed={typed} face={face} shop={data.brand}
+        <DealoCard p={dealo} card={card} brand={dealoBrand} best={dealo === bestRow} pay={payFor(dealo)} typed={typed} face={face} shop={data.brand}
           mode={mode} onUpi={() => onMode('UPI')} onSheet={setSheet} />
       )}
 
@@ -328,22 +330,22 @@ function Pill({ children, ...rest }) {
 }
 
 // /buy/myntra -> myntra: the buy page's own voucher, so the compare page shows the same facts.
-function useDealoCard(link) {
-  const [card, setCard] = useState(null);
+function useDealoBrand(link) {
+  const [brand, setBrand] = useState(null);
   const slug = link && link.startsWith('/buy/') ? link.slice(5).split(/[?#]/)[0] : null;
   useEffect(() => {
     let live = true;
-    setCard(null);
+    setBrand(null);
     if (!slug) return undefined;
     hubbleApi
       .brand(null, null, { slug })
-      .then((res) => live && res?.available && setCard(res.brand?.card || null))
+      .then((res) => live && res?.available && setBrand(res.brand || null))
       .catch(() => {});
     return () => {
       live = false;
     };
   }, [slug]);
-  return card;
+  return brand;
 }
 
 const SOFT = 'rgba(247,245,239,0.8)';
@@ -397,11 +399,32 @@ function SheetButtons({ onSheet, card, shop }) {
   );
 }
 
-function DealoCard({ p, card, best, pay, typed, face, shop, mode, onUpi, onSheet }) {
+function DealoCard({ p, card, brand, best, pay, typed, face, shop, mode, onUpi, onSheet }) {
   const save = Math.round((face - pay) * 100) / 100;
   const to = p.link && typed > 0 ? withAmount(p.link, typed) : p.link;
   const age = daysOld(p.checkedOn);
-  const onBuy = () => track('Shop Voucher Clicked', { shop, platform: p.platform, voucher: p.voucher, rate: p.rateForMode });
+  const navigate = useNavigate();
+  const [offer, setOffer] = useState(null); // set = the phone/UPI steps are open, right here
+  const [starting, setStarting] = useState(false);
+  // Buy goes straight to the phone number and UPI steps (the same ones the buy page opens), skipping the buy page.
+  // Falls back to the buy page when the amount needs its card-limit notice, or Dealo's card hasn't loaded.
+  const onBuy = async (e) => {
+    track('Shop Voucher Clicked', { shop, platform: p.platform, voucher: p.voucher, rate: p.rateForMode });
+    if (!(typed > 0) || !brand) return; // the link itself opens the buy page
+    e.preventDefault();
+    setStarting(true);
+    try {
+      const res = await hubbleApi.offer(brand.brand_name, typed, brand.in_store);
+      if (res?.available && !res.offer?.card_limit) {
+        track('Buy Voucher Tapped', soldEventProps(res.offer, { merchant: brand.brand_name, placement: 'shop_compare', amount: typed }));
+        setOffer(res.offer);
+      } else navigate(to);
+    } catch {
+      navigate(to);
+    } finally {
+      setStarting(false);
+    }
+  };
   // Dealo only sells for UPI today: on the card tabs the same box says the card is coming, and offers UPI instead.
   const soon = Boolean(p.greyed) && mode !== 'UPI';
 
@@ -444,10 +467,13 @@ function DealoCard({ p, card, best, pay, typed, face, shop, mode, onUpi, onSheet
           Pay by UPI instead
         </Button>
       ) : p.link && (
-        <Button as={RouterLink} to={to} onClick={onBuy} h="56px" borderRadius="14px" bg={GOLD} color="text" fontWeight={800} fontSize="17px"
+        <Button as={RouterLink} to={to} onClick={onBuy} isLoading={starting} loadingText="Opening…" h="56px" borderRadius="14px" bg={GOLD} color="text" fontWeight={800} fontSize="17px"
           _hover={{ bg: '#E8B53C' }} _active={{ bg: '#DDA92F', transform: 'scale(0.98)' }}>
           {typed > 0 ? `Buy for ${rupees(pay)}` : 'Buy now'}
         </Button>
+      )}
+      {offer && brand && (
+        <BuyFlow offer={offer} merchant={brand.brand_name} price={typed} placement="shop_compare" onClose={() => setOffer(null)} />
       )}
     </Box>
   );
@@ -480,6 +506,12 @@ function OtherRow({ p, best, pay, shop, last }) {
 
 function RulesSheet({ open, onClose, p, card, shop }) {
   const [full, setFull] = useState(false);
+  useEffect(() => {
+    if (!open) return undefined;
+    const onKey = (e) => e.key === 'Escape' && onClose();
+    window.addEventListener('keydown', onKey);
+    return () => window.removeEventListener('keydown', onKey);
+  }, [open, onClose]);
   const TONES = { yes: 'green', no: 'danger', info: 'brand' };
   // Dealo's card facts when loaded; otherwise the price list's own facts.
   const facts = card?.facts?.length
@@ -489,14 +521,22 @@ function RulesSheet({ open, onClose, p, card, shop }) {
         return { key: c.label, icon: f.icon, text: f.short, color: f.kind === 'no' ? 'danger' : f.kind === 'ok' ? 'green' : 'brand', quote: c.evidence };
       });
   const cant = card?.cant || [];
+  if (!open) return null;
   const terms = card?.terms?.length ? card.terms : facts.map((f) => f.quote).filter(Boolean);
   return (
-    <Drawer isOpen={open} placement="bottom" onClose={onClose}>
-      <DrawerOverlay />
-      <DrawerContent borderTopRadius="20px" bg="bg" maxW="560px" mx="auto" maxH="85vh" sx={{ overscrollBehavior: 'contain' }}>
-        <DrawerCloseButton size="lg" top="12px" />
-        <DrawerHeader fontSize="24px" fontWeight={800} pb="6px">{shop} voucher rules</DrawerHeader>
-        <DrawerBody pb="24px">
+    // The same panel as "How to redeem" (HowToRedeem.jsx), so both buttons open alike.
+    <Portal>
+      <Box position="fixed" inset={0} zIndex={1700} bg="rgba(22,32,43,.45)" onClick={onClose}>
+        <Box role="dialog" aria-modal="true" aria-label={`${shop} voucher rules`} position="absolute" left={0} right={0} bottom={0} maxW="520px" mx="auto"
+          maxH="82vh" overflowY="auto" bg="surface" color="text" borderTopRadius="22px" px="16px" pt="10px" pb="calc(18px + env(safe-area-inset-bottom, 0px))"
+          textAlign="left" sx={{ overscrollBehavior: 'contain' }} onClick={(e) => e.stopPropagation()}>
+          <Box w="36px" h="4px" borderRadius="2px" bg="surface3" mx="auto" mb="12px" />
+          <Flex justify="space-between" align="center" mb="12px" gap="10px">
+            <Text fontSize="17px" fontWeight={800} minW={0}>{shop} voucher rules</Text>
+            <Button size="sm" w="30px" h="30px" minW="30px" p={0} borderRadius="50%" bg="surface3" onClick={onClose} aria-label="Close" autoFocus>
+              <I.x size={14} />
+            </Button>
+          </Flex>
           <Box as="ul" listStyleType="none">
             {facts.map((f) => {
               const Icon = f.icon ? I[f.icon] || I.info : null;
@@ -505,7 +545,7 @@ function RulesSheet({ open, onClose, p, card, shop }) {
                   <Flex w="36px" h="36px" flex="none" borderRadius="10px" bg="surface2" color={f.color} align="center" justify="center">
                     {Icon ? <Icon size={19} aria-hidden="true" /> : <Glyph name={f.glyph} size={19} />}
                   </Flex>
-                  <Text fontSize="17px" fontWeight={600}>{f.text}</Text>
+                  <Text fontSize="15px" fontWeight={600}>{f.text}</Text>
                 </Flex>
               );
             })}
@@ -532,8 +572,12 @@ function RulesSheet({ open, onClose, p, card, shop }) {
               )}
             </>
           )}
-        </DrawerBody>
-      </DrawerContent>
-    </Drawer>
+          <Text fontSize="11.5px" color="text3" mt="14px">From {shop}&apos;s own terms.</Text>
+          <Button onClick={onClose} w="100%" h="48px" mt="12px" borderRadius="pill" bg="text" color="onBrand" fontWeight={800} _hover={{ bg: 'text' }}>
+            Got it
+          </Button>
+        </Box>
+      </Box>
+    </Portal>
   );
 }
