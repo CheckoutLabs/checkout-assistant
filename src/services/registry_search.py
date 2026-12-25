@@ -104,6 +104,8 @@ class _Data:
             l["redeemCap"] = cap
             l["onePerOrder"] = any(c["label"] == "One voucher per order" for c in _catches(l.get("terms")))
             self.list_by.setdefault(l["optionId"], []).append(l)
+        for ls in self.list_by.values():
+            _merge_bill_rules(ls)
         aliases: dict[int, list[str]] = {}
         for a in raw.get("aliases") or []:
             aliases.setdefault(a["brandId"], []).append(a["alias"])
@@ -320,26 +322,64 @@ def _summary(terms: str | None) -> list[str]:
     return [x[2:] for x in (terms or "").split("\n") if x.startswith("- ")][:3]
 
 
+# How many vouchers one platform sells in one purchase, when its own listing doesn't say.
+# Gyftr: up to 10 in one cart, any mix of fixed values, but only one custom-amount card (owner, 25 Dec 2026).
+_PLATFORM_BUY_LIMIT = {"GYFTR": 10}
+
+
+def _buy_limit(l: dict) -> int | None:
+    if l["platform"] == "GYFTR":
+        return 1 if l["amountKind"] == "RANGE" else _PLATFORM_BUY_LIMIT["GYFTR"]
+    return l.get("maxQuantity")
+
+
+def _merge_bill_rules(ls: list[dict]) -> None:
+    """How many vouchers the SHOP accepts on one bill is the shop's rule, not the seller's, so it is the same on
+    every platform selling that voucher. Several sellers quote it; when they disagree the restriction wins (a shop
+    that refuses a second card makes a two-card plan wrong, on whichever site it was bought). Sets on each listing:
+    oneBill (one voucher per bill), billCap (the shop's own per-bill card limit, if any), and maxPerBill =
+    the fewer of what this platform sells in one go and what the shop takes on one bill."""
+    one = any(l.get("onePerOrder") or l.get("stacking") is False for l in ls)
+    caps = [l["redeemCap"] for l in ls if l.get("redeemCap")]
+    cap = min(caps) if caps else None
+    for l in ls:
+        l["oneBill"] = one
+        l["billCap"] = cap
+        limits = [x for x in (_buy_limit(l), cap) if x]
+        l["maxPerBill"] = 1 if one else (min(limits) if limits else None)
+
+
 # ---------------------------------------------------------------- building the answer
 def _fits(l: dict, amount: float | None) -> bool:
     """Can this listing pay a bill of `amount`? Several cards add up only when the terms allow clubbing them,
     up to the platform's buy limit and the terms' own per-bill limit."""
     if not amount:
         return True
-    cards = 1 if (l.get("onePerOrder") or l.get("stacking") is False) else (l.get("maxPerBill") or 1)
+    cards = 1 if l.get("oneBill") else (l.get("maxPerBill") or 1)
     if l["amountKind"] == "FIXED":
         d = l.get("amountsFixed") or []
         if not d:
             return True
-        if cards == 1:
-            return amount in d
-        if len(d) == 1:
-            return amount % d[0] == 0 and amount / d[0] <= cards
-        if l.get("redeemCap") and amount > max(d) * l["redeemCap"]:
-            return False
+        # Cards smaller than the bill still help: they pay part of it and the rest is paid on the shop as usual
+        # (the website prices the whole bill that way). A bill smaller than every card is left out.
         return amount >= min(d)
     # A range card ("any amount from 500 to 50,000") can be bought several times, each up to the maximum.
     return (not l.get("amountMin") or amount >= l["amountMin"]) and (not l.get("amountMax") or amount <= l["amountMax"] * cards)
+
+
+def _cover(l: dict, amount: float) -> float:
+    """How much of the bill this listing's cards pay. Range cards pay all of it (_fits checked the limits); fixed
+    cards go biggest first, never above what is left, up to the cards one bill takes. The rest is paid on the shop."""
+    d = sorted(l.get("amountsFixed") or [], reverse=True) if l["amountKind"] == "FIXED" else []
+    if not d:
+        return amount
+    most = 1 if l.get("oneBill") else min(l.get("maxPerBill") or 10, 10)
+    left, n = amount, 0
+    for c in d:
+        while c <= left and n < most:
+            left -= c
+            n += 1
+    return amount - left
 
 
 def _rate(l: dict, mode: str) -> float:
@@ -363,9 +403,10 @@ def _card(l: dict, mode: str, amount: float | None) -> dict:
         "platform": _PLATFORM_NAME[l["platform"]], "voucher": l["platformName"],
         "rate": {"upi": r.get("UPI"), "debit": r.get("DEBIT"), "credit": r.get("CREDIT")}, "rateForMode": m,
         "amounts": {"fixed": l.get("amountsFixed")} if l["amountKind"] == "FIXED" else {"min": l.get("amountMin"), "max": l.get("amountMax")},
-        "maxPerOrder": 1 if l.get("onePerOrder") else (l.get("maxPerBill") or l.get("maxQuantity")), "stacking": l.get("stacking"), "singleUse": l.get("singleUse"),
-        "youPay": _round(amount * (1 - m / 100) * 100) / 100 if amount else None,
-        "saves": _round(amount * m) / 100 if amount else None,
+        "maxPerOrder": 1 if l.get("oneBill") else l.get("maxPerBill"), "stacking": l.get("stacking"), "singleUse": l.get("singleUse"),
+        # The whole bill: the cards at the discount plus any part paid on the shop.
+        "youPay": _round((amount - _cover(l, amount) * m / 100) * 100) / 100 if amount else None,
+        "saves": _round(_cover(l, amount) * m) / 100 if amount else None,
         "link": _link(l), "checkedOn": r.get("readAt"), "catches": _catches(l.get("terms")), "notes": _summary(l.get("terms")), "greyed": None,
     }
 
