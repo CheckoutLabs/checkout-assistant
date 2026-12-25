@@ -93,7 +93,9 @@ def test_amount_gives_you_pay_and_filters_vouchers_that_do_not_fit():
     r = S("zomato", amount=1000)
     rows = r["options"][0]["platforms"]
     assert rows[0]["platform"] == "Woohoo" and rows[0]["youPay"] == 950
-    assert S("zomato", amount=750)["found"] and S("zomato", amount=750)["options"] == []
+    # ₹750 with ₹500 cards: one card pays ₹500 at 5% off, ₹250 is paid on the shop.
+    assert S("zomato", amount=750)["options"][0]["platforms"][0]["youPay"] == 725
+    assert S("zomato", amount=300)["found"] and S("zomato", amount=300)["options"] == []  # smaller than every card
 
 
 def test_extra_words_are_reported_so_the_site_can_treat_it_as_a_product():
@@ -108,7 +110,7 @@ def test_each_card_says_where_to_buy():
     assert rows["Gyftr"] is None  # fixture has no reference; real data links to gyftr.com/<slug>
 
 
-def test_one_voucher_per_order_only_fits_its_exact_value():
+def test_one_voucher_per_order_pays_only_one_card_of_the_bill():
     raw = _raw()
     one = _listing(21, 40, "WOOHOO", "Zomato 1000 one per order", 9.0, fixed=[1000], terms="Only one gift card can be used in a single order.")
     raw["ls"].append(one["l"]); raw["rates"] += one["rates"]
@@ -117,7 +119,9 @@ def test_one_voucher_per_order_only_fits_its_exact_value():
         opts = S("zomato", amount=amt)["options"]
         return [p["voucher"] for p in opts[0]["platforms"]] if opts else []
     assert "Zomato 1000 one per order" in names(1000)
-    assert "Zomato 1000 one per order" not in names(5000)  # five of them cannot pay one bill
+    # Five of them cannot pay one bill: one ₹1,000 card pays part, ₹4,000 is paid on the shop. Saving is on ₹1,000 only.
+    row = next(p for p in S("zomato", amount=5000)["options"][0]["platforms"] if p["voucher"] == "Zomato 1000 one per order")
+    assert row["saves"] == 90 and row["youPay"] == 4910 and row["maxPerOrder"] == 1
 
 
 def test_terms_that_cap_cards_per_bill_stop_big_amounts():
@@ -133,25 +137,56 @@ def test_terms_that_cap_cards_per_bill_stop_big_amounts():
         opts = S("zomato", amount=amt)["options"]
         return [p["voucher"] for p in opts[0]["platforms"]] if opts else []
     assert "Zomato 1000 three per bill" in names(3000)
-    assert "Zomato 1000 three per bill" not in names(10000)   # ten of them cannot pay one bill
+    # Ten of them cannot pay one bill: three do (₹3,000 at 24% off), the other ₹7,000 is paid on the shop.
+    row = next(p for p in S("zomato", amount=10000)["options"][0]["platforms"] if p["voucher"] == "Zomato 1000 three per bill")
+    assert row["saves"] == 720 and row["youPay"] == 9280
 
 
 def test_range_card_can_be_bought_several_times_when_clubbing_is_allowed():
     raw = _raw()
     rng = _listing(23, 40, "MAXIMIZE", "Zomato range", 5.25, min=500, max=50000, maxq=3)
     rng["l"]["stacking"] = True
-    club_no = _listing(24, 40, "GYFTR", "Zomato range no club", 6.0, min=500, max=50000, maxq=3)
+    # A different voucher (its own option) whose shop refuses a second card on one bill.
+    club_no = _listing(24, 41, "MAXIMIZE", "Zomato range no club", 6.0, min=500, max=50000, maxq=3)
     club_no["l"]["stacking"] = False
+    raw["options"].append({**next(o for o in raw["options"] if o["id"] == 40), "id": 41, "key": "no-club", "label": "No club", "sortOrder": 9})
     for x in (rng, club_no):
         raw["ls"].append(x["l"]); raw["rates"] += x["rates"]
     R.load_from_raw(raw)
-    def names(amt):
-        opts = S("zomato", amount=amt)["options"]
+    def names(amt, opt=40):
+        opts = S("zomato", amount=amt, option_id=opt)["options"]
         return [p["voucher"] for p in opts[0]["platforms"]] if opts else []
     assert "Zomato range" in names(150000)                 # 3 x 50,000
     assert "Zomato range" not in names(160000)             # more than 3 cards
-    assert "Zomato range no club" not in names(100000)     # cannot club cards: one card, max 50,000
-    assert "Zomato range no club" in names(40000)
+    assert "Zomato range no club" not in names(100000, 41)  # cannot club cards: one card, max 50,000
+    assert "Zomato range no club" in names(40000, 41)
+
+
+def test_one_voucher_per_bill_is_the_shops_rule_on_every_seller():
+    """One seller quotes 'only 1 Gift Card per order': the shop refuses a second card, so no seller's plan may use two."""
+    raw = _raw()
+    says_one = _listing(25, 40, "WOOHOO", "Zomato one", 4.0, min=500, max=10000, maxq=10)
+    says_one["l"]["terms"] = "- You can redeem only 1 Gift Card per order."
+    silent = _listing(26, 40, "DEALO", "Zomato silent", 5.0, min=500, max=10000, maxq=10)
+    for x in (says_one, silent):
+        raw["ls"].append(x["l"]); raw["rates"] += x["rates"]
+    R.load_from_raw(raw)
+    opts = S("zomato", amount=25000, option_id=40)["options"]
+    names = [p["voucher"] for p in opts[0]["platforms"]] if opts else []
+    assert "Zomato silent" not in names                    # would need 3 cards on one bill
+    p = next(p for p in S("zomato", amount=5000, option_id=40)["options"][0]["platforms"] if p["voucher"] == "Zomato silent")
+    assert p["maxPerOrder"] == 1
+
+
+def test_gyftr_sells_ten_fixed_cards_but_one_custom_card():
+    raw = _raw()
+    fixed = _listing(27, 40, "GYFTR", "Zomato fixed", 5.0, fixed=[500, 1000, 2000])
+    fixed["l"]["stacking"] = None
+    for x in (fixed,):
+        raw["ls"].append(x["l"]); raw["rates"] += x["rates"]
+    R.load_from_raw(raw)
+    p = next(p for p in S("zomato", amount=3149, option_id=40)["options"][0]["platforms"] if p["voucher"] == "Zomato fixed")
+    assert p["maxPerOrder"] == 10
 
 
 def test_shared_word_asks_which_shop():

@@ -217,8 +217,10 @@ function Compare({ data, mode, amountText, onAmount, onMode, onProducts, refresh
   const card = dealoBrand?.card || null;
   // What the whole bill costs through each seller. Fixed cards (Decathlon: ₹500, ₹1,000, ₹2,000…) can't match a bill
   // like ₹3,149: the cards cover ₹3,000 at a discount and the last ₹149 is paid on the shop as usual.
-  // Dealo's own checkout knows its per-bill card limit (Decathlon: 3); use it over the price list's.
-  const priceOf = (p) => priced(p.platform === 'Dealo' && dealoBrand?.max_cards ? { ...p, maxPerOrder: dealoBrand.max_cards } : p, typed > 0 ? typed : face);
+  // Dealo's own checkout knows its per-bill card limit (Decathlon: 3). It can only lower the price list's limit,
+  // which already carries the shop's own rule (some shops take one voucher per bill, whoever sold it).
+  const dealoMax = (p) => Math.min(...[p.maxPerOrder, dealoBrand?.max_cards].filter(Boolean));
+  const priceOf = (p) => priced(p.platform === 'Dealo' && dealoBrand?.max_cards ? { ...p, maxPerOrder: dealoMax(p) } : p, typed > 0 ? typed : face);
   const payFor = (p) => priceOf(p).total;
   // "Cheapest" goes to the highest real rate whose price was checked in the last 30 days, Dealo or not.
   const fresh = rows.filter((r) => !r.greyed && daysOld(r.checkedOn) <= 30);
