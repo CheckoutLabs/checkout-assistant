@@ -212,15 +212,21 @@ function Compare({ data, mode, amountText, onAmount, onMode, onProducts, refresh
 
   // Rupees first: the shopper's own amount, or ₹1,000 as an example until they type one.
   const face = typed > 0 ? typed : 1000;
-  const payFor = (p) => (typed > 0 && p.youPay != null ? p.youPay : Math.round(face * (100 - p.rateForMode)) / 100);
-  // "Cheapest" goes to the highest real rate whose price was checked in the last 30 days, Dealo or not.
-  const bestRow = rows.find((r) => !r.greyed && daysOld(r.checkedOn) <= 30);
-  const dealo = rows.find((r) => r.platform === 'Dealo');
-  const others = rows.filter((r) => r.platform !== 'Dealo');
-  const latest = rows.map((r) => r.checkedOn).filter(Boolean).sort().pop();
   // Dealo's own card facts (the same ones the buy page shows: where it works, how many per order, offers, validity, what it can't buy).
-  const dealoBrand = useDealoBrand(dealo?.link);
+  const dealoBrand = useDealoBrand(rows.find((r) => r.platform === 'Dealo')?.link);
   const card = dealoBrand?.card || null;
+  // What the whole bill costs through each seller. Fixed cards (Decathlon: ₹500, ₹1,000, ₹2,000…) can't match a bill
+  // like ₹3,149: the cards cover ₹3,000 at a discount and the last ₹149 is paid on the shop as usual.
+  // Dealo's own checkout knows its per-bill card limit (Decathlon: 3); use it over the price list's.
+  const priceOf = (p) => priced(p.platform === 'Dealo' && dealoBrand?.max_cards ? { ...p, maxPerOrder: dealoBrand.max_cards } : p, typed > 0 ? typed : face);
+  const payFor = (p) => priceOf(p).total;
+  // "Cheapest" goes to the highest real rate whose price was checked in the last 30 days, Dealo or not.
+  const fresh = rows.filter((r) => !r.greyed && daysOld(r.checkedOn) <= 30);
+  const bestRow = fresh.length ? fresh.reduce((a, b) => (payFor(b) < payFor(a) ? b : a)) : undefined;
+  const dealo = rows.find((r) => r.platform === 'Dealo');
+  // Cheapest first; sellers that can't sell for this payment stay at the bottom.
+  const others = rows.filter((r) => r.platform !== 'Dealo').sort((a, b) => (a.greyed ? 1 : 0) - (b.greyed ? 1 : 0) || payFor(a) - payFor(b));
+  const latest = rows.map((r) => r.checkedOn).filter(Boolean).sort().pop();
   const title = `${data.brand}${option?.option && !['Standard', data.brand].includes(option.option) ? ` · ${option.option}` : ''}`;
   const shown = amountText ? Number(amountText).toLocaleString('en-IN') : '';
 
@@ -267,7 +273,7 @@ function Compare({ data, mode, amountText, onAmount, onMode, onProducts, refresh
       <Box opacity={refreshing ? 0.45 : 1} pointerEvents={refreshing ? 'none' : 'auto'} aria-busy={refreshing} transition="opacity .15s">
       {/* Dealo's own voucher always sits on top, in its own colour; every other seller is a row underneath. */}
       {dealo && (
-        <DealoCard p={dealo} card={card} brand={dealoBrand} best={dealo === bestRow} pay={payFor(dealo)} typed={typed} face={face} shop={data.brand}
+        <DealoCard p={dealo} card={card} brand={dealoBrand} best={dealo === bestRow} pay={payFor(dealo)} split={priceOf(dealo)} typed={typed} face={face} shop={data.brand}
           mode={mode} onUpi={() => onMode('UPI')} onSheet={setSheet} />
       )}
 
@@ -276,7 +282,7 @@ function Compare({ data, mode, amountText, onAmount, onMode, onProducts, refresh
           <Text as="h2" fontSize="14px" fontWeight={700} color="text2" mt={dealo ? '18px' : 0} mb="8px">{dealo ? 'Other sites' : 'Where to buy'}</Text>
           <Card p="0" overflow="hidden">
             {others.map((p, i) => (
-              <OtherRow key={`${p.platform}-${p.voucher}-${(p.amounts.fixed || []).join(',')}`} p={p} best={p === bestRow} pay={payFor(p)}
+              <OtherRow key={`${p.platform}-${p.voucher}-${(p.amounts.fixed || []).join(',')}`} p={p} best={p === bestRow} pay={payFor(p)} split={priceOf(p)}
                 shop={data.brand} last={i === others.length - 1} />
             ))}
           </Card>
@@ -290,6 +296,34 @@ function Compare({ data, mode, amountText, onAmount, onMode, onProducts, refresh
       {dealo && <RulesSheet open={sheet === 'rules'} onClose={() => setSheet(null)} p={dealo} card={card} shop={data.brand} />}
     </>
   );
+}
+
+// Fixed-amount cards for a bill: biggest cards first, never above what's left, up to the cards one order takes
+// (the same split Dealo's own checkout makes: ₹3,149 -> ₹2,000 + ₹1,000, ₹149 paid on the shop).
+function splitCards(amount, fixed, maxCards) {
+  const d = [...fixed].sort((a, b) => b - a);
+  const parts = [];
+  let left = amount;
+  const most = Math.min(maxCards || 10, 10);
+  for (const c of d) {
+    while (c <= left && parts.length < most) {
+      parts.push(c);
+      left -= c;
+    }
+  }
+  return parts;
+}
+
+// { total, cards: [..] | null, covered, rest, toSeller, save } for one seller and one bill.
+function priced(p, bill) {
+  const r = p.rateForMode || 0;
+  const round = (x) => Math.round(x * 100) / 100;
+  const fixed = p.amounts?.fixed;
+  if (!fixed?.length) return { total: round(bill * (1 - r / 100)), cards: null, covered: bill, rest: 0, toSeller: round(bill * (1 - r / 100)), save: round((bill * r) / 100) };
+  const cards = splitCards(bill, fixed, p.maxPerOrder);
+  const covered = cards.reduce((a, b) => a + b, 0);
+  const toSeller = round(covered * (1 - r / 100));
+  return { total: round(toSeller + bill - covered), cards, covered, rest: bill - covered, toSeller, save: round((covered * r) / 100) };
 }
 
 const GOLD = '#F2C14E'; // Dealo's buy button on the navy card, as in the approved mockups (ink text: 10:1).
@@ -399,8 +433,8 @@ function SheetButtons({ onSheet, card, shop }) {
   );
 }
 
-function DealoCard({ p, card, brand, best, pay, typed, face, shop, mode, onUpi, onSheet }) {
-  const save = Math.round((face - pay) * 100) / 100;
+function DealoCard({ p, card, brand, best, pay, split, typed, face, shop, mode, onUpi, onSheet }) {
+  const save = split.save;
   const to = p.link && typed > 0 ? withAmount(p.link, typed) : p.link;
   const age = daysOld(p.checkedOn);
   const navigate = useNavigate();
@@ -451,6 +485,8 @@ function DealoCard({ p, card, brand, best, pay, typed, face, shop, mode, onUpi, 
         </Flex>
       )}
 
+      {!soon && typed > 0 && split.cards && (split.cards.length > 1 || split.rest > 0) && <SplitBar split={split} bill={typed} shop={shop} />}
+
       <FactIcons card={card} p={p} />
 
       {!soon && age > 7 && (
@@ -469,7 +505,7 @@ function DealoCard({ p, card, brand, best, pay, typed, face, shop, mode, onUpi, 
       ) : p.link && (
         <Button as={RouterLink} to={to} onClick={onBuy} isLoading={starting} loadingText="Opening…" h="56px" borderRadius="14px" bg={GOLD} color="text" fontWeight={800} fontSize="17px"
           _hover={{ bg: '#E8B53C' }} _active={{ bg: '#DDA92F', transform: 'scale(0.98)' }}>
-          {typed > 0 ? `Buy for ${rupees(pay)}` : 'Buy now'}
+          {typed > 0 ? `Buy for ${rupees(split.toSeller)}` : 'Buy now'}
         </Button>
       )}
       {offer && brand && (
@@ -479,7 +515,29 @@ function DealoCard({ p, card, brand, best, pay, typed, face, shop, mode, onUpi, 
   );
 }
 
-function OtherRow({ p, best, pay, shop, last }) {
+// The bill as one bar: the part the cards pay (gold, one block per card) and the part paid on the shop (grey).
+function SplitBar({ split, bill, shop }) {
+  const pct = (x) => `${(x / bill) * 100}%`;
+  return (
+    <Box>
+      <Flex h="34px" borderRadius="10px" overflow="hidden" gap="2px" role="img"
+        aria-label={`${split.cards.map((c) => rupees(c)).join(' + ')} in cards${split.rest > 0 ? `, ${rupees(split.rest)} paid on ${shop}` : ''}`}>
+        {split.cards.map((c, i) => (
+          <Flex key={`${c}-${i}`} w={pct(c)} minW="28px" bg={GOLD} color="text" align="center" justify="center" fontFamily="mono" fontSize="12.5px" fontWeight={700}>
+            {c / bill >= 0.18 ? rupees(c) : ''}
+          </Flex>
+        ))}
+        {split.rest > 0 && <Box flex="1" minW="10px" bg="rgba(247,245,239,0.22)" />}
+      </Flex>
+      <Flex justify="space-between" mt="6px" fontSize="13px" color={SOFT}>
+        <Text>{split.cards.length} {split.cards.length === 1 ? 'card' : 'cards'} · {rupees(split.toSeller)}</Text>
+        {split.rest > 0 && <Text>{rupees(split.rest)} on {shop}</Text>}
+      </Flex>
+    </Box>
+  );
+}
+
+function OtherRow({ p, best, pay, split, shop, last }) {
   const grey = Boolean(p.greyed);
   const age = daysOld(p.checkedOn);
   const href = p.link ? outboundLink(p.link, 'voucher', `shop-${p.platform.toLowerCase()}`) : null;
@@ -497,6 +555,9 @@ function OtherRow({ p, best, pay, shop, last }) {
           {!grey && age > 7 && <Pill bg="amberSoft" color="text">Price from {checkedOn(p.checkedOn)}</Pill>}
           {grey && <Text color="text2" fontSize="13px">{p.greyed === 'UPI only' ? 'UPI only' : 'No discount with this payment'}</Text>}
         </Flex>
+        {!grey && split?.cards && split.rest > 0 && (
+          <Text color="text2" fontSize="12.5px" fontFamily="mono">{split.cards.map((c) => rupees(c)).join(' + ')} cards · {rupees(split.rest)} on {shop}</Text>
+        )}
       </Flex>
       {!grey && <Text fontFamily="mono" fontWeight={600} fontSize="16px" flex="none">{rupees(pay)}</Text>}
       {linked && <I.external size={16} color="text2" aria-label="Opens their site" />}
