@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState } from 'react';
-import { Box, Button, Checkbox, Flex, Input, InputGroup, InputLeftAddon, Portal, Text } from '@chakra-ui/react';
+import { Box, Button, Checkbox, Flex, Input, InputGroup, InputLeftAddon, Link, Portal, Text } from '@chakra-ui/react';
 
 import { I } from '@/components/common/icons';
 import { hubbleApi } from '@/api/hubble.api';
@@ -29,6 +29,36 @@ const openHubbleLink = (link) => {
  *   inside Dealo → voucher ready.
  * A shopper already logged in on this browser skips straight to payment.
  */
+// Dealo's support line on WhatsApp (a person, not the bot).
+const SUPPORT_WHATSAPP_NUMBER = '919674400021';
+const supportLink = (text) => `https://wa.me/${SUPPORT_WHATSAPP_NUMBER}?text=${encodeURIComponent(text)}`;
+
+// Over Hubble's page while the shopper pays in their UPI app, then while the voucher is made.
+function Waiting({ state, pay, brand, onNotOpened, onHelp }) {
+  const paidAlready = state === 'paid';
+  return (
+    <Flex position="absolute" inset={0} bg="surface" direction="column" align="center" justify="center" gap="14px" px="24px" textAlign="center" role="status" aria-live="polite">
+      <Box w="100%" maxW="320px"><StepBar at={paidAlready ? 2 : 1} pay={pay} /></Box>
+      <Box className="dealo-spin" w="44px" h="44px" mt="18px" borderRadius="50%" border="4px solid" borderColor="brandSoft" borderTopColor="brand" aria-hidden="true" />
+      <Text fontSize="22px" fontWeight={800}>{paidAlready ? 'Payment received' : 'Pay in your UPI app'}</Text>
+      <Text fontFamily="mono" fontSize="26px" fontWeight={700}>{pay}</Text>
+      {paidAlready ? (
+        <Text fontSize="15px" color="text2">Making your {brand} voucher…</Text>
+      ) : (
+        <Button onClick={onNotOpened} variant="outline" h="48px" borderRadius="14px" borderWidth="1.5px" fontSize="15px" fontWeight={700} mt="6px">
+          UPI app didn&apos;t open
+        </Button>
+      )}
+      <Link href={supportLink('Hi! I paid for a voucher on Dealo but did not get it.')} isExternal onClick={onHelp} color="brand" fontSize="14px" fontWeight={700} textDecoration="underline" minH="44px" display="flex" alignItems="center">
+        Paid but no voucher?
+      </Link>
+      <Text fontSize="12.5px" color="text3" maxW="300px">
+        If money is taken and no voucher comes, Hubble refunds it to the same account in 5–7 working days.
+      </Text>
+    </Flex>
+  );
+}
+
 // Where the shopper is in the purchase: number -> pay -> voucher, as three icons joined by a line.
 const STEPS = [
   { key: 'phone', label: 'Your number', icon: (p) => <I.user {...p} /> },
@@ -80,6 +110,10 @@ export default function BuyFlow({ offer, merchant, storeLink, price, shopLink, p
   const [storeUrl, setStoreUrl] = useState('');
   const [order, setOrder] = useState(null);
   const [slow, setSlow] = useState(false);
+  // 'upi' once Hubble has opened the UPI app, 'paid' once the payment arrived: a Dealo screen covers
+  // Hubble's page meanwhile, so coming back from the UPI app never lands on a confusing half-loaded page.
+  const [waiting, setWaiting] = useState(null);
+  const [payFailed, setPayFailed] = useState(false);
   const paid = useRef(false);
   // Which payment screen this is (from /session): the code fetched after
   // paying must be this purchase's, never an earlier one's.
@@ -134,10 +168,10 @@ export default function BuyFlow({ offer, merchant, storeLink, price, shopLink, p
       session.current = sid || null;
       setAskHeardFrom(Boolean(ask));
       setSignedIn(true);
-      track('Hubble Store Opened', ev);
-      storeOpenedAt.current = Date.now();
       setStoreUrl(url);
-      setStep('store');
+      // "Next, 3 quick steps" first, so the Hubble page and the UPI app don't come as a surprise.
+      track('Pay Steps Shown', ev);
+      setStep('handoff');
     } catch {
       track('Store Open Failed', { ...ev, reason: 'session' });
       setError('Something went wrong. Please try again.');
@@ -178,13 +212,27 @@ export default function BuyFlow({ offer, merchant, storeLink, price, shopLink, p
       const kind = msg?.event || msg?.action || msg?.type;
       // Inside a frame Hubble can't open apps itself: it asks us to open the
       // UPI app (upi://, phonepe://…) or the brand's app/site for it.
-      if (kind === 'launch_link') openHubbleLink(msg.properties?.link);
+      if (kind === 'launch_link') {
+        const link = msg.properties?.link;
+        openHubbleLink(link);
+        // An app link (upi://, phonepe://…) means the shopper is off to pay in their UPI app.
+        if (typeof link === 'string' && !/^https?:/i.test(link) && !paid.current) {
+          setPayFailed(false);
+          setWaiting('upi');
+          track('UPI App Opened', ev);
+        }
+      }
       if (kind === 'payment_success') {
         paid.current = true;
         markPending({ ...keepWith, session: session.current });
         track('Hubble Payment Success', ev);
+        setWaiting('paid');
       }
-      if (kind === 'payment_fail') track('Hubble Payment Failed', ev);
+      if (kind === 'payment_fail') {
+        track('Hubble Payment Failed', ev);
+        setWaiting(null);
+        setPayFailed(true);
+      }
       // Paid, but Hubble couldn't make the card: Hubble refunds the payment
       // itself (5–7 working days per Yash, 27 Oct 2026). Say so plainly
       // rather than leaving the shopper on a blank "generating" screen.
@@ -220,6 +268,13 @@ export default function BuyFlow({ offer, merchant, storeLink, price, shopLink, p
     if (step === 'store' && apple) track('Private Relay Tip Shown', ev);
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [step === 'store']);
+
+  // "Pay ₹X" on the 3-steps screen: Hubble's payment page opens.
+  const goPay = () => {
+    track('Hubble Store Opened', ev);
+    storeOpenedAt.current = Date.now();
+    setStep('store');
+  };
 
   // Dealo's own close button on the payment screen, before paying.
   const closeStore = () => {
@@ -302,7 +357,23 @@ export default function BuyFlow({ offer, merchant, storeLink, price, shopLink, p
               </Button>
             </Flex>
             {apple && !paid.current && <RelayTip onShow={() => showRelayHelp('tip')} />}
-            <Box as="iframe" title="Hubble payment" src={storeUrl} allow="payment; clipboard-write" flex="1" w="100%" border={0} />
+            {payFailed && (
+              <Flex role="alert" align="center" gap="8px" bg="dangerSoft" color="danger" px="14px" py="10px" fontSize="14px" fontWeight={700}>
+                <I.alert size={16} aria-hidden="true" />
+                Payment didn&apos;t go through. No money taken? Try again below.
+              </Flex>
+            )}
+            <Box position="relative" flex="1" display="flex">
+              <Box as="iframe" title="Hubble payment" src={storeUrl} allow="payment; clipboard-write" flex="1" w="100%" border={0} />
+              {waiting && (
+                <Waiting state={waiting} pay={fmt(Math.round(offer.you_pay))} brand={offer.brand_name}
+                  onNotOpened={() => {
+                    track('UPI App Not Opened Tapped', ev);
+                    setWaiting(null);
+                  }}
+                  onHelp={() => track('Paid No Voucher Tapped', ev)} />
+              )}
+            </Box>
           </Flex>
         </Box>
         {relayHelp && (
@@ -373,6 +444,44 @@ export default function BuyFlow({ offer, merchant, storeLink, price, shopLink, p
                   }}
                 />
               )}
+            </Flex>
+          )}
+
+          {step === 'handoff' && (
+            <Flex direction="column" gap="18px">
+              <StepBar at={1} pay={fmt(Math.round(offer.you_pay))} />
+              <Text fontSize="24px" fontWeight={800} letterSpacing="-.01em">
+                Next, 3 quick steps
+              </Text>
+              <Box as="ol" listStyleType="none" display="grid" gridTemplateColumns="repeat(3, minmax(0, 1fr))" gap="8px" textAlign="center">
+                {[
+                  { icon: <I.lock size={24} aria-hidden="true" />, label: 'Hubble’s page', sub: 'secure payment' },
+                  { icon: <Text as="span" fontFamily="mono" fontWeight={700} fontSize="22px" aria-hidden="true">₹</Text>, label: 'Your UPI app', sub: 'approve' },
+                  { icon: <I.ticket size={24} aria-hidden="true" />, label: 'Voucher here', sub: 'in seconds' },
+                ].map((it, i) => (
+                  <Flex as="li" key={it.label} direction="column" align="center" gap="8px">
+                    <Flex position="relative" w="60px" h="60px" borderRadius="18px" bg="greenSoft" color="green" align="center" justify="center">
+                      {it.icon}
+                      <Flex position="absolute" top="-6px" left="-6px" w="22px" h="22px" borderRadius="50%" bg="brand" color="onBrand" fontSize="12px" fontWeight={800} align="center" justify="center">
+                        {i + 1}
+                      </Flex>
+                    </Flex>
+                    <Text fontSize="14.5px" fontWeight={700} lineHeight={1.2}>
+                      {it.label}
+                      <Text as="span" display="block" fontSize="12.5px" fontWeight={500} color="text2" mt="2px">{it.sub}</Text>
+                    </Text>
+                  </Flex>
+                ))}
+              </Box>
+              <Button onClick={goPay} h="56px" borderRadius="14px" bg="#F2C14E" color="text" fontSize="17px" fontWeight={800}
+                _hover={{ bg: '#E8B53C' }} _active={{ bg: '#DDA92F', transform: 'scale(0.98)' }}>
+                Pay {fmt(Math.round(offer.you_pay))}
+              </Button>
+              <Flex justify="center" gap="6px" fontSize="13px" color="text2">
+                <Text>Hubble is {offer.brand_name}&apos;s voucher partner ·</Text>
+                <Link href={supportLink('Hi! I need help paying for a voucher on Dealo.')} isExternal color="brand" fontWeight={700}
+                  onClick={() => track('Pay Steps Help Tapped', ev)}>Help</Link>
+              </Flex>
             </Flex>
           )}
 
