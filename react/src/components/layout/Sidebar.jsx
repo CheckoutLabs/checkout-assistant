@@ -156,18 +156,33 @@ function SidebarFooter({ onNavigate, collapsed, onOpenOnboarding, onOpenVouchers
         onClick={() => track('Clicked WhatsApp Button', { source: 'sidebar' })}
         collapsed={collapsed}
       />
-      {/* Laptop only: phones can't install Chrome extensions, and below
-          `lg` this sidebar is the phone menu. */}
-      <Box display={{ base: 'none', lg: 'block' }}>
-        <SidebarFooterItem
-          icon={ExtensionIcon}
-          label="Add to Chrome"
-          href={CHROME_EXTENSION_URL}
-          isExternal
-          onClick={() => track('Clicked Get Extension', { source: 'sidebar' })}
-          collapsed={collapsed}
-        />
-      </Box>
+      {/* On phones too, so people learn it exists. Phones can't install Chrome
+          extensions, so below `lg` (the phone menu) it carries a "laptop" tag. */}
+      <SidebarFooterItem
+        icon={ExtensionIcon}
+        label={
+          <>
+            Add to Chrome{' '}
+            <Box
+              as="span"
+              display={{ base: 'inline-block', lg: 'none' }}
+              ml="8px"
+              px="7px"
+              py="1px"
+              borderRadius="999px"
+              bg="surface3"
+              color="text2"
+              fontSize="11px"
+            >
+              laptop
+            </Box>
+          </>
+        }
+        href={CHROME_EXTENSION_URL}
+        isExternal
+        onClick={() => track('Clicked Get Extension', { source: 'sidebar' })}
+        collapsed={collapsed}
+      />
       {/* Opens the tutorial video, not the How it works page (that one is in
           the menu above) — so it’s labelled as the video, never as a second
           "How it works" that goes somewhere different. */}
