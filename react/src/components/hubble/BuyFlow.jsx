@@ -8,7 +8,6 @@ import { markPending, readBuyerName as readName, saveOrder, setSignedIn, setVouc
 import { getDealoId, soldEventProps, track, visitId, visitSource } from '@/utils/analytics';
 import { fmt } from '@/utils/format';
 
-import CodeRow from './CodeRow';
 import HeardFrom from './HeardFrom';
 import PhoneLogin from './PhoneLogin';
 import HowToRedeem from './HowToRedeem';
@@ -49,12 +48,82 @@ function Waiting({ state, pay, brand, onNotOpened, onHelp }) {
           UPI app didn&apos;t open
         </Button>
       )}
-      <Link href={supportLink('Hi! I paid for a voucher on Dealo but did not get it.')} isExternal onClick={onHelp} color="brand" fontSize="14px" fontWeight={700} textDecoration="underline" minH="44px" display="flex" alignItems="center">
+      <Button variant="link" onClick={onHelp} color="brand" fontSize="14px" fontWeight={700} textDecoration="underline" minH="44px">
         Paid but no voucher?
+      </Button>
+    </Flex>
+  );
+}
+
+// "Money cut from bank?" Two big answers. No: back to Hubble's page to pay. Yes: don't pay again, message us
+// (support WhatsApp, the order already written in). Refund time per Hubble (Yash, 27 Oct 2026).
+function MoneyCut({ pay, brand, at, order, onNo, onYes }) {
+  const time = (at || new Date()).toLocaleTimeString('en-IN', { hour: '2-digit', minute: '2-digit' });
+  const ref = order ? String(order).slice(-8).toUpperCase() : null;
+  const msg = `Hi! Money was cut from my bank for a ${brand} voucher on Dealo but I didn't get it. ${pay} at ${time}${ref ? `, order ${ref}` : ''}.`;
+  const tile = { w: '100%', minH: '76px', px: '16px', borderRadius: '16px', border: '1.5px solid', borderColor: 'border', bg: 'surface', textAlign: 'left',
+    display: 'flex', alignItems: 'center', gap: '14px', _hover: { borderColor: 'borderStrong', textDecoration: 'none' }, _active: { transform: 'scale(0.98)' } };
+  return (
+    <Flex position="absolute" inset={0} bg="bg" direction="column" gap="12px" px="18px" pt="20px" pb="24px" role="dialog" aria-labelledby="money-cut-title">
+      <Text id="money-cut-title" fontSize="24px" fontWeight={800}>Money cut from bank?</Text>
+      <Box as="button" type="button" onClick={onNo} {...tile}>
+        <Flex w="44px" h="44px" borderRadius="12px" bg="surface3" align="center" justify="center" flex="none"><I.x size={20} aria-hidden="true" /></Flex>
+        <Box flex="1"><Text fontSize="17px" fontWeight={800}>No</Text><Text fontSize="13.5px" color="text2">Try again</Text></Box>
+        <I.chevRight size={18} aria-hidden="true" />
+      </Box>
+      <Link href={supportLink(msg)} isExternal onClick={onYes} {...tile}>
+        <Flex w="44px" h="44px" borderRadius="12px" bg="greenSoft" color="green" align="center" justify="center" flex="none"><I.check size={20} aria-hidden="true" /></Flex>
+        <Box flex="1"><Text fontSize="17px" fontWeight={800}>Yes</Text><Text fontSize="13.5px" color="text2">Don&apos;t pay again · message us</Text></Box>
+        <I.chevRight size={18} aria-hidden="true" />
       </Link>
-      <Text fontSize="12.5px" color="text3" maxW="300px">
-        If money is taken and no voucher comes, Hubble refunds it to the same account in 5–7 working days.
+      <Flex align="flex-start" gap="10px" bg="greenSoft" color="green" borderRadius="12px" px="14px" py="12px" fontSize="14px" fontWeight={700}>
+        <I.lock size={16} aria-hidden="true" />
+        <Text>Money safe: you get the voucher, or Hubble refunds it in 5–7 working days</Text>
+      </Flex>
+      <Text mt="auto" textAlign="center" fontFamily="mono" fontSize="12.5px" color="text2">
+        {ref ? `Order ${ref} · ` : ''}{pay} · {time}
       </Text>
+    </Flex>
+  );
+}
+
+// How to use the code, as three icons. Online: checkout -> Gift Card -> paste. Wallet shops: wallet -> add card
+// -> pay. In a shop: show it at the counter. The shop's own words stay one tap away (How to redeem).
+function UseSteps({ inStore, wallet }) {
+  const steps = inStore
+    ? [{ i: <I.store size={20} />, t: 'At the counter' }, { i: <I.ticket size={20} />, t: 'Show code + PIN' }, { i: <I.check size={20} />, t: 'Paid' }]
+    : wallet
+      ? [{ i: <I.pay size={20} />, t: 'Wallet' }, { i: <I.ticket size={20} />, t: 'Add card' }, { i: <I.cart size={20} />, t: 'Pay with it' }]
+      : [{ i: <I.cart size={20} />, t: 'Bag' }, { i: <I.ticket size={20} />, t: 'Gift Card' }, { i: <I.paste size={20} />, t: 'Paste' }];
+  return (
+    <Flex as="ol" listStyleType="none" align="flex-start" justify="space-between" px="6px" aria-label="How to use it">
+      {steps.map((st, k) => (
+        <Flex as="li" key={st.t} align="flex-start" flex={k < steps.length - 1 ? '1' : 'none'}>
+          <Flex direction="column" align="center" gap="6px" w="76px" textAlign="center">
+            <Flex w="44px" h="44px" borderRadius="12px" bg="greenSoft" color="green" align="center" justify="center" aria-hidden="true">{st.i}</Flex>
+            <Text fontSize="13px" fontWeight={700} lineHeight={1.2}>{st.t}</Text>
+          </Flex>
+          {k < steps.length - 1 && <Box flex="1" mt="22px" borderTop="2px dashed" borderColor="border" aria-hidden="true" />}
+        </Flex>
+      ))}
+    </Flex>
+  );
+}
+
+// Copy with a word on it, the way bank apps show it: "Copy" -> "✓ Copied" for two seconds.
+function CopyRow({ label, value, copied, onCopy }) {
+  return (
+    <Flex align="center" gap="10px" py="10px" borderTop="1px solid" borderColor="border" _first={{ borderTop: 'none' }}>
+      <Text fontSize="12.5px" color="text2" w="36px" flex="none">{label}</Text>
+      {/* Long card numbers in fours, easier to check by eye; Copy still copies it without spaces. */}
+      <Text flex="1" minW={0} fontFamily="mono" fontWeight={600} fontSize="17px" wordBreak="break-word">
+        {/^\d{12,}$/.test(value) ? value.replace(/(\d{4})(?=\d)/g, '$1 ') : value}
+      </Text>
+      <Button onClick={onCopy} h="40px" minW="84px" px="12px" borderRadius="10px" border="1.5px solid" flex="none"
+        borderColor={copied ? 'green' : 'brand'} bg={copied ? 'greenSoft' : 'surface'} color={copied ? 'green' : 'brand'} fontSize="14px" fontWeight={800}
+        aria-label={copied ? `${label} copied` : `Copy ${label}`}>
+        {copied ? '✓ Copied' : 'Copy'}
+      </Button>
     </Flex>
   );
 }
@@ -114,6 +183,14 @@ export default function BuyFlow({ offer, merchant, storeLink, price, shopLink, p
   // Hubble's page meanwhile, so coming back from the UPI app never lands on a confusing half-loaded page.
   const [waiting, setWaiting] = useState(null);
   const [payFailed, setPayFailed] = useState(false);
+  // "Money cut from bank?": after the UPI app opened, leaving without a voucher asks this first, so nobody
+  // pays twice. Drawn over Hubble's page (which stays loaded), so a late payment still lands.
+  const [problem, setProblem] = useState(false);
+  const openedAt = useRef(null);
+  const askProblem = (from) => {
+    track('Money Cut Asked', { ...ev, from });
+    setProblem(true);
+  };
   const paid = useRef(false);
   // Which payment screen this is (from /session): the code fetched after
   // paying must be this purchase's, never an earlier one's.
@@ -219,6 +296,7 @@ export default function BuyFlow({ offer, merchant, storeLink, price, shopLink, p
         if (typeof link === 'string' && !/^https?:/i.test(link) && !paid.current) {
           setPayFailed(false);
           setWaiting('upi');
+          openedAt.current = openedAt.current || new Date();
           track('UPI App Opened', ev);
         }
       }
@@ -256,6 +334,7 @@ export default function BuyFlow({ offer, merchant, storeLink, price, shopLink, p
       if (kind === 'close') {
         if (!paid.current) track('Store Closed Without Payment', { ...ev, closed_by: 'hubble_screen' });
         if (paid.current) setStep('done');
+        else if (openedAt.current) askProblem('hubble_close');
         else if (!relayHelpInstead()) onClose();
       }
     };
@@ -283,6 +362,11 @@ export default function BuyFlow({ offer, merchant, storeLink, price, shopLink, p
       return;
     }
     track('Store Closed Without Payment', { ...ev, closed_by: 'dealo_button' });
+    // The UPI app was opened: ask "money cut?" before letting go (closing that screen closes for real).
+    if (openedAt.current && !problem) {
+      askProblem('close_button');
+      return;
+    }
     if (!relayHelpInstead()) onClose();
   };
 
@@ -333,7 +417,7 @@ export default function BuyFlow({ offer, merchant, storeLink, price, shopLink, p
     copy(text);
     setCopied(field);
     clearTimeout(copiedTimer.current);
-    copiedTimer.current = setTimeout(() => setCopied(null), 600);
+    copiedTimer.current = setTimeout(() => setCopied(null), 2000);
   };
   useEffect(() => () => clearTimeout(copiedTimer.current), []);
 
@@ -371,7 +455,19 @@ export default function BuyFlow({ offer, merchant, storeLink, price, shopLink, p
                     track('UPI App Not Opened Tapped', ev);
                     setWaiting(null);
                   }}
-                  onHelp={() => track('Paid No Voucher Tapped', ev)} />
+                  onHelp={() => {
+                    track('Paid No Voucher Tapped', ev);
+                    askProblem('waiting_link');
+                  }} />
+              )}
+              {problem && (
+                <MoneyCut pay={fmt(Math.round(offer.you_pay))} brand={offer.brand_name} at={openedAt.current} order={session.current}
+                  onNo={() => {
+                    track('Money Cut No', ev);
+                    setProblem(false);
+                    setWaiting(null);
+                  }}
+                  onYes={() => track('Money Cut Yes', ev)} />
               )}
             </Box>
           </Flex>
@@ -512,36 +608,34 @@ export default function BuyFlow({ offer, merchant, storeLink, price, shopLink, p
           )}
 
           {step === 'done' && (
-            <Flex direction="column" gap="14px">
-              <Flex direction="column" align="center" gap="6px">
-                <Flex w="48px" h="48px" borderRadius="50%" bg="brass" color="white" align="center" justify="center">
-                  <I.check size={22} />
+            <Flex direction="column" gap="16px">
+              <Flex direction="column" align="center" gap="8px">
+                <Flex w="56px" h="56px" borderRadius="50%" bg="brassSoft" color="brass" align="center" justify="center">
+                  <I.check size={28} sw={2.4} aria-hidden="true" />
                 </Flex>
-                <Text fontSize="22px" fontWeight={800}>
-                  Voucher ready
-                </Text>
-                <Text fontFamily="mono" fontWeight={700} color="green">
-                  {fmt(Math.round(offer.you_save))} saved
-                </Text>
+                <Text fontSize="24px" fontWeight={800}>Voucher ready</Text>
+                {offer.you_save > 0 && (
+                  <Box bg="green" color="white" fontWeight={800} fontSize="14px" borderRadius="8px" px="10px" py="3px">
+                    Saved {fmt(Math.round(offer.you_save))}
+                  </Box>
+                )}
               </Flex>
+              <Box aria-live="polite" position="absolute" w="1px" h="1px" overflow="hidden">{copied ? 'Copied' : ''}</Box>
               {voucher ? (
                 cards.map((v, i) => (
-                  <Box key={v.code} borderRadius="18px" bg="text" color="onBrand" p="16px">
-                    {cards.length > 1 && v.amount && (
-                      <Text fontSize="12px" opacity={0.6} mb="6px">
-                        Card {i + 1} of {cards.length} · {fmt(v.amount)}
+                  <Box key={v.code} borderRadius="18px" border="2px solid" borderColor="brass" bg="surface" px="16px" pt="12px" pb="6px">
+                    <Flex justify="space-between" align="baseline" mb="2px">
+                      <Text fontWeight={800} fontSize="15px">
+                        {offer.brand_name}
+                        {cards.length > 1 && <Text as="span" fontWeight={500} color="text2"> · card {i + 1} of {cards.length}</Text>}
                       </Text>
-                    )}
-                    <CodeRow label="CODE" value={v.code} copied={copied === `code${i}`} onCopy={() => copyField(`code${i}`, v.code)} />
-                    {v.pin && (
-                      <Box mt="8px">
-                        <CodeRow label="PIN" value={v.pin} copied={copied === `pin${i}`} onCopy={() => copyField(`pin${i}`, v.pin)} />
-                      </Box>
-                    )}
+                      {(v.amount || (cards.length === 1 && price)) && <Text fontFamily="mono" fontWeight={700} fontSize="18px">{fmt(v.amount || price)}</Text>}
+                    </Flex>
+                    <CopyRow label="No." value={v.code} copied={copied === `code${i}`} onCopy={() => copyField(`code${i}`, v.code)} />
+                    {v.pin && <CopyRow label="PIN" value={v.pin} copied={copied === `pin${i}`} onCopy={() => copyField(`pin${i}`, v.pin)} />}
                   </Box>
                 ))
-              ) : (
-                <Flex direction="column" align="center" gap="8px">
+              ) : (                <Flex direction="column" align="center" gap="8px">
                   <Text fontSize="13px" color="text2" textAlign="center">
                     {slow ? 'Your code is on its way. It will show under “Your vouchers” in the menu.' : 'Fetching your code…'}
                   </Text>
@@ -571,6 +665,7 @@ export default function BuyFlow({ offer, merchant, storeLink, price, shopLink, p
                   )}
                 </Flex>
               )}
+              {voucher && <UseSteps inStore={offer.in_store} wallet={Boolean(offer.add_voucher_url)} />}
               {offer.in_store || !(offer.add_voucher_url || shopLink || offer.shop_url) ? (
                 <Text fontSize="14px" fontWeight={700} textAlign="center">
                   {offer.in_store
@@ -585,13 +680,14 @@ export default function BuyFlow({ offer, merchant, storeLink, price, shopLink, p
                   rel="noopener"
                   onClick={() => voucher && copy(voucher.code)}
                   h="56px"
-                  borderRadius="pill"
-                  bg="text"
-                  color="white"
+                  borderRadius="14px"
+                  bg="brand"
+                  color="onBrand"
                   fontSize="17px"
                   fontWeight={800}
                   rightIcon={<I.external size={16} />}
-                  _hover={{ bg: 'text' }}
+                  _hover={{ bg: 'brand', filter: 'brightness(1.1)' }}
+                  _active={{ transform: 'scale(0.98)' }}
                 >
                   {offer.add_voucher_url ? `Add to ${offer.brand_name} wallet` : `Open ${offer.brand_name}`}
                 </Button>
@@ -600,7 +696,7 @@ export default function BuyFlow({ offer, merchant, storeLink, price, shopLink, p
               {voucher && askHeardFrom && <HeardFrom ev={ev} />}
               {voucher && (
                 <Text fontSize="12px" color="text2" textAlign="center">
-                  Saved on this phone · find it again in{' '}
+                  Saved in{' '}
                   <Box
                     as="button"
                     type="button"
@@ -610,7 +706,7 @@ export default function BuyFlow({ offer, merchant, storeLink, price, shopLink, p
                       setVouchersOpen(true);
                     }}
                   >
-                    Your vouchers
+                    Your account
                   </Box>
                 </Text>
               )}
