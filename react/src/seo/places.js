@@ -487,7 +487,7 @@ export function placeAreas(place, shopPages) {
         .map((s) => {
           const page = bySlug.get(s.slug);
           const pct = inStorePct(page);
-          return page && pct != null && pct >= MIN_PCT ? { ...s, name: page.name, pct } : null;
+          return page && pct != null && pct >= MIN_PCT ? { ...s, name: page.name, pct, buyName: page.hubble?.brand_name || page.name } : null;
         })
         .filter(Boolean)
         .sort((x, y) => y.pct - x.pct || x.km - y.km),
@@ -496,6 +496,11 @@ export function placeAreas(place, shopPages) {
 }
 
 /** "5 min walk" near by, else "1.8 km". */
+// Dealo's own voucher page for a shop: /buy/<slug>, slug as buySlug() in BrandPage.jsx
+// and buy_slug() in src/services/hubble_service.py. src tells BuyPage the visit came from a board.
+export const placeBuyPath = (shop) =>
+  `/buy/${shop.buyName.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '')}?amount=2000&store=1&src=billboard`;
+
 export const walkLabel = (km) => (km < 1.6 ? `${Math.max(1, Math.round(km * 13))} min walk` : `${km.toFixed(1)} km`);
 
 export function placeMeta(place, areas) {

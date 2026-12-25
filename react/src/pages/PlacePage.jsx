@@ -15,7 +15,7 @@ import { I } from "@/components/common/icons";
 import SHOP_PAGES from "@/data/shopPages.json";
 import { usePageTitle } from "@/hooks/usePageTitle";
 import { ROUTES } from "@/routes/paths";
-import { placeAreas, placeBySlug, placeMeta, walkLabel } from "@/seo/places";
+import { placeAreas, placeBuyPath, placeBySlug, placeMeta, walkLabel } from "@/seo/places";
 import { shortDate } from "@/seo/pageMeta";
 import { track } from "@/utils/analytics";
 
@@ -24,7 +24,150 @@ import { track } from "@/utils/analytics";
 const BOARD_BLUE = "#0A1B4D";
 const BOARD_YELLOW = "#FFD60A";
 
-const STEPS = ["Pick the shop", "Buy its gift card here", "Show it at billing"];
+// The rupee example on the top tiles: a round bill a shopper can picture.
+const EXAMPLE_BILL = 2000;
+const inr = (n) => `₹${Math.round(n).toLocaleString("en-IN")}`;
+
+// The best discounts within walking distance of the board, one per shop.
+function topShops(areas, n = 6) {
+  const seen = new Set();
+  return areas
+    .flatMap((a) => a.shops.map((s) => ({ ...s, area: a })))
+    .filter((s) => s.km < 1.6)
+    .sort((x, y) => y.pct - x.pct || x.km - y.km)
+    .filter((s) => !seen.has(s.slug) && seen.add(s.slug))
+    .slice(0, n);
+}
+
+function TopTile({ shop, place }) {
+  const [logoOk, setLogoOk] = useState(Boolean(shop.logo));
+  return (
+    <Flex
+      as={RouterLink}
+      to={placeBuyPath(shop)}
+      onClick={() =>
+        track("Place Shop Tapped", {
+          place: place.slug,
+          area: shop.area.key,
+          shop: shop.slug,
+          pct: shop.pct,
+          from: "top",
+        })
+      }
+      className="dealo-press"
+      direction="column"
+      gap="6px"
+      bg="surface"
+      border="1px solid"
+      borderColor="border"
+      borderRadius="16px"
+      p="12px"
+      minW={0}
+      _hover={{ textDecoration: "none", borderColor: "borderStrong" }}
+    >
+      <Flex align="center" gap="8px" minW={0}>
+        {logoOk ? (
+          <Image
+            src={shop.logo}
+            alt=""
+            w="36px"
+            h="36px"
+            borderRadius="9px"
+            objectFit="cover"
+            flex="none"
+            onError={() => setLogoOk(false)}
+          />
+        ) : (
+          <Flex
+            w="36px"
+            h="36px"
+            borderRadius="9px"
+            bg="surface2"
+            flex="none"
+            align="center"
+            justify="center"
+            fontWeight={800}
+            color="text3"
+          >
+            {shop.name[0]}
+          </Flex>
+        )}
+        <Text fontWeight={700} fontSize="15px" lineHeight="1.15" noOfLines={2}>
+          {shop.name}
+        </Text>
+      </Flex>
+      <Text fontSize="30px" fontWeight={800} color="green" lineHeight="1">
+        {shop.pct}% off
+      </Text>
+      <Text fontSize="13px" fontWeight={600} color="text" lineHeight="1.3">
+        {inr(EXAMPLE_BILL)} bill → save {inr((EXAMPLE_BILL * shop.pct) / 100)}
+      </Text>
+      <Text fontSize="12px" color="text3">
+        {shop.area.oneBuilding ? `${shop.area.name} · ` : ""}
+        {walkLabel(shop.km)}
+      </Text>
+    </Flex>
+  );
+}
+
+const Arrow = () => (
+  <Box as="svg" w="22px" h="16px" viewBox="0 0 22 16" flex="none" aria-hidden="true">
+    <path d="M1 8h18M13 2l6 6-6 6" fill="none" stroke="#8A9089" strokeWidth="2" />
+  </Box>
+);
+
+function HowStep({ children, label, green }) {
+  return (
+    <Flex direction="column" align="center" gap="4px" flex="1" minW={0}>
+      <Box as="svg" w="40px" h="40px" viewBox="0 0 24 24" aria-hidden="true">
+        {children}
+      </Box>
+      <Text
+        fontSize="12px"
+        fontWeight={700}
+        textAlign="center"
+        lineHeight="1.25"
+        color={green ? "green" : "text"}
+        whiteSpace="pre-line"
+      >
+        {label}
+      </Text>
+    </Flex>
+  );
+}
+
+// Three pictures: buy the card for less, show it at billing, bill paid.
+function HowItWorks({ shop }) {
+  const pay = shop ? inr(EXAMPLE_BILL * (1 - shop.pct / 100)) : null;
+  const ink = { fill: "none", stroke: "#1F3A5F", strokeWidth: 1.6, strokeLinecap: "round", strokeLinejoin: "round" };
+  return (
+    <Flex
+      mt="14px"
+      bg="surface"
+      border="1px solid"
+      borderColor="border"
+      borderRadius="16px"
+      p="14px"
+      align="center"
+      gap="4px"
+    >
+      <HowStep label={pay ? `Buy ${inr(EXAMPLE_BILL)} card\nfor ${pay}` : "Buy the\ngift card"}>
+        <rect x="6" y="2" width="12" height="20" rx="2.5" {...ink} />
+        <rect x="8.5" y="7" width="7" height="5" rx="1" fill={BOARD_YELLOW} stroke="#1F3A5F" strokeWidth="1.6" />
+      </HowStep>
+      <Arrow />
+      <HowStep label={"Show it\nat billing"}>
+        <path d="M3 10h18v10H3zM6 10V6h12v4M9 15h6" {...ink} />
+      </HowStep>
+      <Arrow />
+      <HowStep label={`${inr(EXAMPLE_BILL)} bill\npaid`} green>
+        <path d="M5 3h14v18l-2.5-1.5L14 21l-2-1.5L10 21l-2.5-1.5L5 21zM8.5 12l2.5 2.5 4.5-5" {...ink} stroke="#1F7A52" />
+      </HowStep>
+    </Flex>
+  );
+}
+
+const TRUST = ["The shop’s own gift card", "Pay by UPI", "Sent to your phone"];
 
 function areaNote(a) {
   if (a.oneBuilding) return "in one mall";
@@ -40,7 +183,7 @@ function ShopRow({ shop, place, area }) {
   return (
     <Flex
       as={RouterLink}
-      to={`${ROUTES.brandFor(shop.slug)}/`}
+      to={placeBuyPath(shop)}
       onClick={() =>
         track("Place Shop Tapped", {
           place: place.slug,
@@ -133,6 +276,8 @@ export default function PlacePage() {
     .filter(Boolean)
     .sort()
     .pop();
+  const top = topShops(areas);
+  const total = areas.reduce((t, a) => t + a.shops.length, 0);
   const shown = picked ? areas.filter((a) => a.key === picked) : areas;
   // The banner reads like the board for the place picked ("Pay less on Park
   // Street."), else like the board that was scanned.
@@ -212,37 +357,45 @@ export default function PlacePage() {
             {headName}.
           </Text>
         </Text>
-        <Text mt="12px" fontSize="16px" lineHeight="1.35" color="#C9D3F2">
-          {pickedArea
-            ? `${pickedArea.shops.length} shops here where a Dealo gift card saves you money. Pick your shop.`
-            : meta.intro}
-        </Text>
-        <Grid mt="18px" templateColumns="repeat(3, minmax(0, 1fr))" gap="8px">
-          {STEPS.map((s, i) => (
-            <Box
-              key={s}
-              bg="#13296B"
-              borderRadius="12px"
-              p="10px"
-              fontSize="13px"
-              fontWeight={600}
-              lineHeight="1.25"
-            >
-              <Text
-                fontFamily="mono"
-                fontSize="12px"
-                color={BOARD_YELLOW}
-                mb="4px"
-              >
-                {i + 1}
-              </Text>
-              {s}
-            </Box>
-          ))}
-        </Grid>
       </Box>
 
-      <InputGroup mt="16px">
+      {!picked && top.length > 0 && (
+        <Box mt="16px">
+          <Text fontSize="15px" fontWeight={700} color="text2" mb="10px">
+            You save at these shops nearby
+          </Text>
+          <Grid templateColumns="repeat(2, minmax(0, 1fr))" gap="10px">
+            {top.map((s) => (
+              <TopTile key={s.slug} shop={s} place={place} />
+            ))}
+          </Grid>
+          <Text
+            as="a"
+            href="#all-shops"
+            display="block"
+            textAlign="center"
+            py="12px"
+            fontSize="15px"
+            fontWeight={700}
+            color="brand"
+          >
+            See all {total} shops ↓
+          </Text>
+          <HowItWorks shop={top[0]} />
+          <Flex mt="12px" direction="column" gap="6px">
+            {TRUST.map((t) => (
+              <Flex key={t} align="center" gap="8px" fontSize="14px" fontWeight={600}>
+                <Box as="svg" w="18px" h="18px" viewBox="0 0 24 24" flex="none" aria-hidden="true">
+                  <path d="M5 12l5 5 9-10" fill="none" stroke="#1F7A52" strokeWidth="2.4" />
+                </Box>
+                {t}
+              </Flex>
+            ))}
+          </Flex>
+        </Box>
+      )}
+
+      <InputGroup mt="16px" id="all-shops" scrollMarginTop="16px">
         <InputLeftElement pointerEvents="none" h="48px">
           <Box color="text3">
             <I.search size={18} />
