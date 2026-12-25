@@ -1,6 +1,6 @@
-import { useEffect, useState } from 'react';
+import { useEffect, useRef, useState } from 'react';
 import {
-  Box, Button, Drawer, DrawerBody, DrawerCloseButton, DrawerContent, DrawerHeader, DrawerOverlay, Flex, Input, Link, Text, VisuallyHidden,
+  Box, Button, Drawer, DrawerBody, DrawerCloseButton, DrawerContent, DrawerHeader, DrawerOverlay, Flex, Input, Link, Skeleton, Text, VisuallyHidden,
 } from '@chakra-ui/react';
 import { Link as RouterLink, useNavigate, useSearchParams } from 'react-router-dom';
 
@@ -10,6 +10,7 @@ import BackButton from '@/components/common/BackButton';
 import Card from '@/components/common/Card';
 import Chip from '@/components/common/Chip';
 import { I } from '@/components/common/icons';
+import HowToRedeem from '@/components/hubble/HowToRedeem';
 import { Glyph } from '@/components/hubble/VoucherFacts';
 import { usePageHeader } from '@/hooks/usePageHeader';
 import { usePageTitle } from '@/hooks/usePageTitle';
@@ -66,11 +67,18 @@ export default function ShopPage() {
     return () => { tag.content = before; };
   }, []);
 
+  // A new shop blanks the page; a new payment tab or amount keeps it on screen (dimmed) until the new prices arrive.
+  const [refreshing, setRefreshing] = useState(false);
+  const shownFor = useRef('');
   useEffect(() => {
     const ctl = new AbortController();
-    setData(null);
+    const key = `${q}|${brandId}|${optionId}`;
+    if (key !== shownFor.current) setData(null);
+    else setRefreshing(true);
     shopSearchApi.search({ q, brandId, optionId, mode, amount, signal: ctl.signal }).then((r) => {
       if (ctl.signal.aborted) return;
+      shownFor.current = key;
+      setRefreshing(false);
       setData(r);
       if (r.found) track('Shop Search Viewed', { shop: r.brand || q, step: r.step, mode });
     });
@@ -109,7 +117,18 @@ export default function ShopPage() {
     </Flex>
   );
 
-  if (!data) return <Box w="100%" maxW="560px" mx="auto" py="40px">{backRow}<Text color="text2" fontSize="14px">Checking the sellers…</Text></Box>;
+  // First load: the page's shape in grey, no words (prices come from our own saved list, there is nothing to "check").
+  if (!data) {
+    return (
+      <Box w="100%" maxW="560px" mx="auto" aria-busy="true" aria-label="Loading prices">
+        {backRow}
+        <Flex justify="space-between" mb="12px"><Skeleton h="30px" w="40%" borderRadius="8px" /><Skeleton h="48px" w="140px" borderRadius="12px" /></Flex>
+        <Skeleton h="46px" borderRadius="12px" mb="12px" />
+        <Skeleton h="330px" borderRadius="20px" mb="18px" />
+        <Skeleton h="190px" borderRadius="16px" />
+      </Box>
+    );
+  }
 
   if (!data.found) {
     return (
@@ -155,6 +174,7 @@ export default function ShopPage() {
           onAmount={setAmountText}
           onMode={(m) => update({ mode: m === 'UPI' ? null : m })}
           onProducts={searchProducts}
+          refreshing={refreshing}
         />
       )}
     </Box>
@@ -173,12 +193,12 @@ function Option({ title, sub, onClick }) {
   );
 }
 
-function Compare({ data, mode, amountText, onAmount, onMode, onProducts }) {
+function Compare({ data, mode, amountText, onAmount, onMode, onProducts, refreshing }) {
   // Nothing fits an amount like ₹1,00,000 (cards limit how many vouchers one bill can use): `options` is then
   // empty, and the page still shows the tabs and the amount box so the shopper can change it.
   const option = data.options[0] || null;
   const [variant, setVariant] = useState(null);
-  const [sheet, setSheet] = useState(null); // 'rules' | 'how' | null
+  const [sheet, setSheet] = useState(null); // 'rules' | null
   const typed = Number(amountText) || 0;
   const showVariants = Boolean(option?.variants) && !typed;
   const rows = !option
@@ -241,6 +261,8 @@ function Compare({ data, mode, amountText, onAmount, onMode, onProducts }) {
         </Text>
       )}
 
+      {/* While new prices load, the old ones stay, dimmed and not tappable (no buying at a stale price). */}
+      <Box opacity={refreshing ? 0.45 : 1} pointerEvents={refreshing ? 'none' : 'auto'} aria-busy={refreshing} transition="opacity .15s">
       {/* Dealo's own voucher always sits on top, in its own colour; every other seller is a row underneath. */}
       {dealo && (
         <DealoCard p={dealo} card={card} best={dealo === bestRow} pay={payFor(dealo)} typed={typed} face={face} shop={data.brand}
@@ -259,11 +281,11 @@ function Compare({ data, mode, amountText, onAmount, onMode, onProducts }) {
         </>
       )}
 
+      </Box>
       {latest && <Text color="text2" fontSize="13px" mt="8px">Prices checked {checkedOn(latest)}</Text>}
       <Button variant="ghost" mt="10px" fontSize="13px" onClick={onProducts}>Looking for a specific product instead?</Button>
 
       {dealo && <RulesSheet open={sheet === 'rules'} onClose={() => setSheet(null)} p={dealo} card={card} shop={data.brand} />}
-      {dealo && <HowSheet open={sheet === 'how'} onClose={() => setSheet(null)} shop={data.brand} />}
     </>
   );
 }
@@ -363,14 +385,14 @@ function FactIcons({ card, p }) {
   );
 }
 
-function SheetButtons({ onSheet }) {
+function SheetButtons({ onSheet, card, shop }) {
   return (
     <Flex gap="8px">
-      {[['rules', 'Rules', I.info], ['how', 'How it works', I.arrowRight]].map(([k, label, Icon]) => (
-        <Button key={k} flex="1" h="44px" borderRadius="12px" variant="outline" borderColor="rgba(247,245,239,0.35)" borderWidth="1.5px" color="onBrand"
-          bg="transparent" _hover={{ bg: 'rgba(247,245,239,0.08)' }} _active={{ bg: 'rgba(247,245,239,0.14)' }} fontSize="15px" fontWeight={700}
-          leftIcon={<Icon size={16} aria-hidden="true" />} onClick={() => onSheet(k)}>{label}</Button>
-      ))}
+      <Button flex="1" h="44px" borderRadius="12px" variant="outline" borderColor="rgba(247,245,239,0.35)" borderWidth="1.5px" color="onBrand"
+        bg="transparent" _hover={{ bg: 'rgba(247,245,239,0.08)' }} _active={{ bg: 'rgba(247,245,239,0.14)' }} fontSize="15px" fontWeight={700}
+        leftIcon={<I.info size={16} aria-hidden="true" />} onClick={() => onSheet('rules')}>Rules</Button>
+      {/* The shop's own redeem steps, word for word (the same panel as on the buy page). */}
+      <HowToRedeem card={card} brandName={shop} placement="shop_compare" look="onCard" />
     </Flex>
   );
 }
@@ -414,7 +436,7 @@ function DealoCard({ p, card, best, pay, typed, face, shop, mode, onUpi, onSheet
         </Box>
       )}
 
-      <SheetButtons onSheet={onSheet} />
+      <SheetButtons onSheet={onSheet} card={card} shop={shop} />
 
       {soon ? (
         <Button onClick={onUpi} h="56px" borderRadius="14px" bg={GOLD} color="text" fontWeight={800} fontSize="17px"
@@ -510,34 +532,6 @@ function RulesSheet({ open, onClose, p, card, shop }) {
               )}
             </>
           )}
-        </DrawerBody>
-      </DrawerContent>
-    </Drawer>
-  );
-}
-
-function HowSheet({ open, onClose, shop }) {
-  const steps = [
-    { icon: I.user, label: 'Your number' },
-    { icon: I.pay, label: 'Pay in UPI app' },
-    { icon: I.ticket, label: 'Voucher here' },
-  ];
-  return (
-    <Drawer isOpen={open} placement="bottom" onClose={onClose}>
-      <DrawerOverlay />
-      <DrawerContent borderTopRadius="20px" bg="bg" maxW="560px" mx="auto" sx={{ overscrollBehavior: 'contain' }}>
-        <DrawerCloseButton size="lg" top="12px" />
-        <DrawerHeader fontSize="24px" fontWeight={800} pb="6px">About 1 minute</DrawerHeader>
-        <DrawerBody pb="28px">
-          <Box as="ol" listStyleType="none" display="grid" gridTemplateColumns="repeat(3, minmax(0, 1fr))" gap="8px" textAlign="center">
-            {steps.map(({ icon: Icon, label }) => (
-              <Flex as="li" key={label} direction="column" align="center" gap="8px" fontSize="15px" fontWeight={700}>
-                <Flex w="56px" h="56px" borderRadius="16px" bg="greenSoft" color="green" align="center" justify="center"><Icon size={26} aria-hidden="true" /></Flex>
-                {label}
-              </Flex>
-            ))}
-          </Box>
-          <Text color="text2" fontSize="15px" textAlign="center" mt="16px">Issued by Hubble, {shop}&apos;s voucher partner</Text>
         </DrawerBody>
       </DrawerContent>
     </Drawer>

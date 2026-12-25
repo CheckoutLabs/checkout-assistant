@@ -205,6 +205,8 @@ export default function HowToRedeem({ card, brandName, inStore = false, placemen
     pill: { w: '100%', h: '48px', justify: 'center', gap: '8px', borderRadius: 'pill', border: '1.5px solid', borderColor: 'border', bg: 'surface', color: 'text', fontSize: '15px' },
     onDark: { w: '100%', h: '40px', mt: '10px', justify: 'center', gap: '6px', borderRadius: 'pill', border: '1px solid', borderColor: 'whiteAlpha.400', bg: 'transparent', color: 'onBrand', fontSize: '13.5px' },
     link: { color: 'brand', fontSize: '12px', textDecoration: 'underline', gap: '4px' },
+    // Outline button on Dealo's navy card on the compare page, beside "Rules".
+    onCard: { flex: '1', h: '44px', justify: 'center', gap: '8px', borderRadius: '12px', border: '1.5px solid', borderColor: 'rgba(247,245,239,0.35)', bg: 'transparent', color: 'onBrand', fontSize: '15px', _hover: { bg: 'rgba(247,245,239,0.08)' }, _active: { bg: 'rgba(247,245,239,0.14)' } },
   };
 
   return (
@@ -219,7 +221,7 @@ export default function HowToRedeem({ card, brandName, inStore = false, placemen
         _focusVisible={{ outline: '2px solid', outlineColor: 'brass', outlineOffset: '2px' }}
         {...looks[look]}
       >
-        {look === 'pill' && <I.ticket size={16} />}
+        {(look === 'pill' || look === 'onCard') && <I.ticket size={16} aria-hidden="true" />}
         {label}
         {look === 'row' && <I.chevRight size={16} />}
       </Flex>
