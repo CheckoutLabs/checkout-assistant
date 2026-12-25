@@ -4,11 +4,13 @@ import {
 } from '@chakra-ui/react';
 import { Link as RouterLink, useNavigate, useSearchParams } from 'react-router-dom';
 
+import { hubbleApi } from '@/api/hubble.api';
 import { shopSearchApi } from '@/api/shopSearch.api';
 import BackButton from '@/components/common/BackButton';
 import Card from '@/components/common/Card';
 import Chip from '@/components/common/Chip';
 import { I } from '@/components/common/icons';
+import { Glyph } from '@/components/hubble/VoucherFacts';
 import { usePageHeader } from '@/hooks/usePageHeader';
 import { usePageTitle } from '@/hooks/usePageTitle';
 import { ROUTES } from '@/routes/paths';
@@ -195,6 +197,8 @@ function Compare({ data, mode, amountText, onAmount, onMode, onProducts }) {
   const dealo = rows.find((r) => r.platform === 'Dealo');
   const others = rows.filter((r) => r.platform !== 'Dealo');
   const latest = rows.map((r) => r.checkedOn).filter(Boolean).sort().pop();
+  // Dealo's own card facts (the same ones the buy page shows: where it works, how many per order, offers, validity, what it can't buy).
+  const card = useDealoCard(dealo?.link);
   const title = `${data.brand}${option?.option && !['Standard', data.brand].includes(option.option) ? ` · ${option.option}` : ''}`;
   const shown = amountText ? Number(amountText).toLocaleString('en-IN') : '';
 
@@ -239,8 +243,8 @@ function Compare({ data, mode, amountText, onAmount, onMode, onProducts }) {
 
       {/* Dealo's own voucher always sits on top, in its own colour; every other seller is a row underneath. */}
       {dealo && (
-        <DealoCard p={dealo} best={dealo === bestRow} cheapestPay={bestRow ? payFor(bestRow) : null} pay={payFor(dealo)}
-          typed={typed} face={face} shop={data.brand} onSheet={setSheet} />
+        <DealoCard p={dealo} card={card} best={dealo === bestRow} pay={payFor(dealo)} typed={typed} face={face} shop={data.brand}
+          mode={mode} onUpi={() => onMode('UPI')} onSheet={setSheet} />
       )}
 
       {others.length > 0 && (
@@ -258,7 +262,7 @@ function Compare({ data, mode, amountText, onAmount, onMode, onProducts }) {
       {latest && <Text color="text2" fontSize="13px" mt="8px">Prices checked {checkedOn(latest)}</Text>}
       <Button variant="ghost" mt="10px" fontSize="13px" onClick={onProducts}>Looking for a specific product instead?</Button>
 
-      {dealo && <RulesSheet open={sheet === 'rules'} onClose={() => setSheet(null)} p={dealo} worksFor={option?.worksFor} />}
+      {dealo && <RulesSheet open={sheet === 'rules'} onClose={() => setSheet(null)} p={dealo} card={card} shop={data.brand} />}
       {dealo && <HowSheet open={sheet === 'how'} onClose={() => setSheet(null)} shop={data.brand} />}
     </>
   );
@@ -301,72 +305,123 @@ function Pill({ children, ...rest }) {
   );
 }
 
-function DealoCard({ p, best, cheapestPay, pay, typed, face, shop, onSheet }) {
-  const grey = Boolean(p.greyed);
+// /buy/myntra -> myntra: the buy page's own voucher, so the compare page shows the same facts.
+function useDealoCard(link) {
+  const [card, setCard] = useState(null);
+  const slug = link && link.startsWith('/buy/') ? link.slice(5).split(/[?#]/)[0] : null;
+  useEffect(() => {
+    let live = true;
+    setCard(null);
+    if (!slug) return undefined;
+    hubbleApi
+      .brand(null, null, { slug })
+      .then((res) => live && res?.available && setCard(res.brand?.card || null))
+      .catch(() => {});
+    return () => {
+      live = false;
+    };
+  }, [slug]);
+  return card;
+}
+
+const SOFT = 'rgba(247,245,239,0.8)';
+
+// The voucher's facts as icons: from Dealo's card when it has loaded, else from the price list's own facts.
+function FactIcons({ card, p }) {
+  const facts = card?.facts?.length
+    ? card.facts.slice(0, 5).map((f) => ({ key: f.title + f.sub, glyph: f.icon, title: f.title, sub: f.sub }))
+    : (p.catches || []).map((c) => fact(c.label)).slice(0, 4).map((f) => ({ key: f.short, icon: f.icon, title: f.short }));
+  const cant = card?.cant || [];
+  if (!facts.length) return null;
+  return (
+    <Box>
+      <Box as="ul" listStyleType="none" display="grid" gridTemplateColumns={`repeat(${facts.length}, minmax(0, 1fr))`} gap="4px">
+        {facts.map((f) => {
+          const Icon = f.icon ? I[f.icon] || I.info : null;
+          return (
+            <Flex as="li" key={f.key} direction="column" align="center" gap="6px" textAlign="center" fontSize="12.5px" fontWeight={700} lineHeight={1.2}>
+              <Flex w="40px" h="40px" borderRadius="12px" bg="rgba(247,245,239,0.12)" align="center" justify="center">
+                {Icon ? <Icon size={20} aria-hidden="true" /> : <Glyph name={f.glyph} size={20} />}
+              </Flex>
+              <Text overflowWrap="anywhere">
+                {f.title}
+                {f.sub && <Text as="span" display="block" fontWeight={500} fontSize="11.5px" color={SOFT}>{f.sub}</Text>}
+              </Text>
+            </Flex>
+          );
+        })}
+      </Box>
+      {cant.length > 0 && (
+        <Flex gap="6px" wrap="wrap" mt="12px" align="center">
+          <Text fontSize="13px" color={SOFT}>Not for</Text>
+          {cant.map((c) => (
+            <Pill key={c.label} bg="rgba(247,245,239,0.12)" fontSize="12.5px"><I.x size={12} aria-hidden="true" />{c.label}</Pill>
+          ))}
+        </Flex>
+      )}
+    </Box>
+  );
+}
+
+function SheetButtons({ onSheet }) {
+  return (
+    <Flex gap="8px">
+      {[['rules', 'Rules', I.info], ['how', 'How it works', I.arrowRight]].map(([k, label, Icon]) => (
+        <Button key={k} flex="1" h="44px" borderRadius="12px" variant="outline" borderColor="rgba(247,245,239,0.35)" borderWidth="1.5px" color="onBrand"
+          bg="transparent" _hover={{ bg: 'rgba(247,245,239,0.08)' }} _active={{ bg: 'rgba(247,245,239,0.14)' }} fontSize="15px" fontWeight={700}
+          leftIcon={<Icon size={16} aria-hidden="true" />} onClick={() => onSheet(k)}>{label}</Button>
+      ))}
+    </Flex>
+  );
+}
+
+function DealoCard({ p, card, best, pay, typed, face, shop, mode, onUpi, onSheet }) {
   const save = Math.round((face - pay) * 100) / 100;
-  const extra = !best && cheapestPay != null ? Math.round((pay - cheapestPay) * 100) / 100 : 0;
   const to = p.link && typed > 0 ? withAmount(p.link, typed) : p.link;
   const age = daysOld(p.checkedOn);
-  const soft = 'rgba(247,245,239,0.8)';
-  const facts = (p.catches || []).map((c) => fact(c.label)).slice(0, 4);
   const onBuy = () => track('Shop Voucher Clicked', { shop, platform: p.platform, voucher: p.voucher, rate: p.rateForMode });
+  // Dealo only sells for UPI today: on the card tabs the same box says the card is coming, and offers UPI instead.
+  const soon = Boolean(p.greyed) && mode !== 'UPI';
 
-  if (grey) {
-    return (
-      <Card p="16px" opacity={0.6}>
-        <Text fontWeight={800} fontSize="17px">Dealo</Text>
-        <Text color="text2" fontSize="14px" mt="6px">{p.greyed === 'UPI only' ? 'Only sold for UPI payments.' : 'No discount with this payment.'}</Text>
-      </Card>
-    );
-  }
   return (
     <Box as="section" aria-label="Dealo" bg="brand" color="onBrand" borderRadius="20px" p="18px" display="flex" flexDirection="column" gap="16px">
       <Flex align="center" gap="8px" wrap="wrap">
         <Text fontWeight={800} fontSize="17px">Dealo</Text>
-        <Pill bg={GOLD} color="text"><I.zap size={12} />1 tap</Pill>
-        {best ? <Pill bg="greenSoft" color="green">Cheapest</Pill> : <Pill bg="rgba(247,245,239,0.14)">No sign-up</Pill>}
+        <Pill bg={GOLD} color="text"><I.zap size={12} aria-hidden="true" />1 tap</Pill>
+        {!soon && (best ? <Pill bg="greenSoft" color="green">Cheapest</Pill> : <Pill bg="rgba(247,245,239,0.14)">No sign-up</Pill>)}
       </Flex>
 
-      <Flex align="flex-end" justify="space-between" gap="10px">
-        <Box minW={0}>
-          <Flex align="baseline" gap="8px">
+      {soon ? (
+        <Flex align="center" gap="12px">
+          <Flex w="48px" h="48px" flex="none" borderRadius="14px" bg="rgba(247,245,239,0.12)" align="center" justify="center"><Glyph name="card" size={24} /></Flex>
+          <Text fontSize="22px" fontWeight={800} lineHeight={1.2}>{mode === 'CREDIT' ? 'Credit cards' : 'Debit cards'} coming soon</Text>
+        </Flex>
+      ) : (
+        <Flex align="flex-end" justify="space-between" gap="10px">
+          <Box minW={0}>
             <Text fontFamily="mono" fontWeight={600} fontSize="40px" lineHeight={1}>{rupees(pay)}</Text>
-            {extra > 0 && <Text fontFamily="mono" fontSize="14px" color={soft}>+{rupees(extra)}</Text>}
-          </Flex>
-          {!(typed > 0) && <Text fontSize="13px" color={soft} mt="6px">for a {rupees(face)} card</Text>}
-        </Box>
-        {save > 0 && <Box flex="none" bg="green" color="white" fontWeight={800} fontSize="16px" borderRadius="10px" px="10px" py="6px">Save {rupees(save)}</Box>}
-      </Flex>
-
-      {facts.length > 0 && (
-        <Box as="ul" listStyleType="none" display="grid" gridTemplateColumns="repeat(4, minmax(0, 1fr))" gap="6px">
-          {facts.map((f) => {
-            const Icon = I[f.icon] || I.info;
-            return (
-              <Flex as="li" key={f.short} direction="column" align="center" gap="6px" textAlign="center" fontSize="12.5px" fontWeight={600} lineHeight={1.25}>
-                <Flex w="40px" h="40px" borderRadius="12px" bg="rgba(247,245,239,0.12)" align="center" justify="center"><Icon size={20} aria-hidden="true" /></Flex>
-                {f.short}
-              </Flex>
-            );
-          })}
-        </Box>
+            {!(typed > 0) && <Text fontSize="13px" color={SOFT} mt="6px">for a {rupees(face)} card</Text>}
+          </Box>
+          {save > 0 && <Box flex="none" bg="green" color="white" fontWeight={800} fontSize="16px" borderRadius="10px" px="10px" py="6px">Save {rupees(save)}</Box>}
+        </Flex>
       )}
 
-      {age > 7 && (
+      <FactIcons card={card} p={p} />
+
+      {!soon && age > 7 && (
         <Box bg="rgba(247,245,239,0.12)" borderRadius="10px" px="12px" py="8px" fontSize="13px">
           <b>Price from {checkedOn(p.checkedOn)}.</b> It may have changed.
         </Box>
       )}
 
-      <Flex gap="8px">
-        {[['rules', 'Rules', I.info], ['how', 'How it works', I.arrowRight]].map(([k, label, Icon]) => (
-          <Button key={k} flex="1" h="44px" borderRadius="12px" variant="outline" borderColor="rgba(247,245,239,0.35)" borderWidth="1.5px" color="onBrand"
-            bg="transparent" _hover={{ bg: 'rgba(247,245,239,0.08)' }} _active={{ bg: 'rgba(247,245,239,0.14)' }} fontSize="15px" fontWeight={700}
-            leftIcon={<Icon size={16} aria-hidden="true" />} onClick={() => onSheet(k)}>{label}</Button>
-        ))}
-      </Flex>
+      <SheetButtons onSheet={onSheet} />
 
-      {p.link && (
+      {soon ? (
+        <Button onClick={onUpi} h="56px" borderRadius="14px" bg={GOLD} color="text" fontWeight={800} fontSize="17px"
+          _hover={{ bg: '#E8B53C' }} _active={{ bg: '#DDA92F', transform: 'scale(0.98)' }}>
+          Pay by UPI instead
+        </Button>
+      ) : p.link && (
         <Button as={RouterLink} to={to} onClick={onBuy} h="56px" borderRadius="14px" bg={GOLD} color="text" fontWeight={800} fontSize="17px"
           _hover={{ bg: '#E8B53C' }} _active={{ bg: '#DDA92F', transform: 'scale(0.98)' }}>
           {typed > 0 ? `Buy for ${rupees(pay)}` : 'Buy now'}
@@ -401,37 +456,60 @@ function OtherRow({ p, best, pay, shop, last }) {
   );
 }
 
-function RulesSheet({ open, onClose, p, worksFor }) {
+function RulesSheet({ open, onClose, p, card, shop }) {
   const [full, setFull] = useState(false);
-  const items = (p.catches || []).map((c) => ({ ...fact(c.label), label: c.label, evidence: c.evidence }));
+  const TONES = { yes: 'green', no: 'danger', info: 'brand' };
+  // Dealo's card facts when loaded; otherwise the price list's own facts.
+  const facts = card?.facts?.length
+    ? card.facts.map((f) => ({ key: f.title + f.sub, glyph: f.icon, text: `${f.title} ${f.sub}`.trim(), color: TONES[f.tone] || 'brand', quote: f.quote }))
+    : (p.catches || []).map((c) => {
+        const f = fact(c.label);
+        return { key: c.label, icon: f.icon, text: f.short, color: f.kind === 'no' ? 'danger' : f.kind === 'ok' ? 'green' : 'brand', quote: c.evidence };
+      });
+  const cant = card?.cant || [];
+  const terms = card?.terms?.length ? card.terms : facts.map((f) => f.quote).filter(Boolean);
   return (
     <Drawer isOpen={open} placement="bottom" onClose={onClose}>
       <DrawerOverlay />
-      <DrawerContent borderTopRadius="20px" bg="bg" maxW="560px" mx="auto" sx={{ overscrollBehavior: 'contain' }}>
+      <DrawerContent borderTopRadius="20px" bg="bg" maxW="560px" mx="auto" maxH="85vh" sx={{ overscrollBehavior: 'contain' }}>
         <DrawerCloseButton size="lg" top="12px" />
-        <DrawerHeader fontSize="24px" fontWeight={800} pb="6px">Rules</DrawerHeader>
+        <DrawerHeader fontSize="24px" fontWeight={800} pb="6px">{shop} voucher rules</DrawerHeader>
         <DrawerBody pb="24px">
-          {worksFor && <Text color="text2" fontSize="15px" mb="10px">{worksFor}</Text>}
           <Box as="ul" listStyleType="none">
-            {items.map((f) => {
-              const Icon = f.kind === 'no' ? I.x : f.kind === 'ok' ? I.check : (I[f.icon] || I.info);
-              const color = f.kind === 'no' ? 'danger' : f.kind === 'ok' ? 'green' : 'brand';
+            {facts.map((f) => {
+              const Icon = f.icon ? I[f.icon] || I.info : null;
               return (
-                <Flex as="li" key={f.label} align="flex-start" gap="12px" py="8px">
-                  <Icon size={22} color={color} sw={2.4} aria-hidden="true" />
-                  <Box>
-                    <Text fontSize="17px">
-                      <VisuallyHidden>{f.kind === 'no' ? 'Not allowed: ' : f.kind === 'ok' ? 'Allowed: ' : ''}</VisuallyHidden>{f.short}
-                    </Text>
-                    {full && <Text color="text2" fontSize="13px" mt="2px">“{f.evidence}”</Text>}
-                  </Box>
+                <Flex as="li" key={f.key} align="center" gap="12px" py="7px">
+                  <Flex w="36px" h="36px" flex="none" borderRadius="10px" bg="surface2" color={f.color} align="center" justify="center">
+                    {Icon ? <Icon size={19} aria-hidden="true" /> : <Glyph name={f.glyph} size={19} />}
+                  </Flex>
+                  <Text fontSize="17px" fontWeight={600}>{f.text}</Text>
                 </Flex>
               );
             })}
           </Box>
-          <Button variant="link" color="brandText" fontSize="15px" fontWeight={700} mt="8px" minH="44px" aria-expanded={full} onClick={() => setFull(!full)}>
-            {full ? 'Hide the full terms' : 'Full terms, word for word'}
-          </Button>
+          {cant.length > 0 && (
+            <>
+              <Text fontSize="15px" fontWeight={800} color="danger" mt="14px" mb="8px">Can&apos;t buy</Text>
+              <Flex gap="8px" wrap="wrap">
+                {cant.map((c) => (
+                  <Pill key={c.label} bg="dangerSoft" color="danger" fontSize="14px" py="6px"><Glyph name={c.icon} size={15} /><VisuallyHidden>Not allowed: </VisuallyHidden>{c.label}</Pill>
+                ))}
+              </Flex>
+            </>
+          )}
+          {terms.length > 0 && (
+            <>
+              <Button variant="link" color="brandText" fontSize="15px" fontWeight={700} mt="14px" minH="44px" aria-expanded={full} onClick={() => setFull(!full)}>
+                {full ? 'Hide the full terms' : 'Full terms, word for word'}
+              </Button>
+              {full && (
+                <Box as="ol" pl="18px" fontSize="13.5px" lineHeight={1.5} color="text2">
+                  {terms.map((t) => <Box as="li" key={t} mt="6px">{t.replace(/<[^>]+>/g, '')}</Box>)}
+                </Box>
+              )}
+            </>
+          )}
         </DrawerBody>
       </DrawerContent>
     </Drawer>

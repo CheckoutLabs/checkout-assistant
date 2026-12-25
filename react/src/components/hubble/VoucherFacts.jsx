@@ -44,7 +44,7 @@ const PATHS = {
   key: <><circle cx="8" cy="15" r="4" /><path d="M11 12l9-9M17 6l3 3" /></>,
 };
 
-function Glyph({ name, size = 18, stroke = 2.1 }) {
+export function Glyph({ name, size = 18, stroke = 2.1 }) {
   return (
     <svg width={size} height={size} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth={stroke} strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
       {PATHS[name] || PATHS.check}
