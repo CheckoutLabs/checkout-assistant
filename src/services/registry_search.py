@@ -18,13 +18,14 @@ import json
 import math
 import os
 import re
-
-from . import card_rules
 import time
+from functools import lru_cache
 from pathlib import Path
 from typing import Any
 
 import httpx
+
+from . import card_rules
 
 # Public by design: the URL and the read-only "publishable" key only let anyone
 # read the snapshot table (row-level security blocks every other table).
@@ -102,7 +103,7 @@ class _Data:
             cap = _redeem_cap(l.get("terms"))
             l["maxPerBill"] = min(x for x in (l.get("maxQuantity"), cap) if x) if (l.get("maxQuantity") or cap) else None
             l["redeemCap"] = cap
-            l["onePerOrder"] = any(c["label"] == "One voucher per order" for c in _catches(l.get("terms")))
+            l["onePerOrder"] = _one_per_order(l.get("terms"))
             self.list_by.setdefault(l["optionId"], []).append(l)
         for ls in self.list_by.values():
             _merge_bill_rules(ls)
@@ -120,21 +121,41 @@ class _Data:
 
 _data: _Data | None = None
 _loaded_at = 0.0
+_snapshot_id: int | None = None  # the saved price list now in memory (None = the bundled copy)
 
 
-async def _fetch() -> _Data:
+async def _read_terms(raw: dict[str, Any]) -> None:
+    """Read every card's terms ahead of building the list, letting waiting shoppers in between cards.
+    Done in one go this froze the whole server for many seconds, and searches made then failed (25 Dec 2026)."""
+    for i, l in enumerate(raw["ls"]):
+        _redeem_cap(l.get("terms"))
+        _one_per_order(l.get("terms"))
+        if i % 10 == 9:
+            await asyncio.sleep(0)
+
+
+async def _fetch() -> _Data | None:
+    """The newest saved price list, or None when the one in memory is already the newest."""
+    global _snapshot_id
     # Async on purpose: the same code has to run under uvicorn (Render) and as a Cloudflare Python worker.
+    url, headers = f"{SUPABASE_URL}/rest/v1/registry_snapshot", {"apikey": SUPABASE_KEY}
     async with httpx.AsyncClient(timeout=90) as client:
-        resp = await client.get(
-            f"{SUPABASE_URL}/rest/v1/registry_snapshot",
-            params={"select": "data", "order": "id.desc", "limit": "1"},
-            headers={"apikey": SUPABASE_KEY},
-        )
-    resp.raise_for_status()
-    rows = resp.json()
-    if not rows:
-        raise RuntimeError("no price list saved yet")
-    return _Data(rows[0]["data"])
+        # Every publish adds a row, so an unchanged id means an unchanged list: skip the 5 MB download.
+        resp = await client.get(url, params={"select": "id", "order": "id.desc", "limit": "1"}, headers=headers)
+        resp.raise_for_status()
+        rows = resp.json()
+        if not rows:
+            raise RuntimeError("no price list saved yet")
+        newest = rows[0]["id"]
+        if _data is not None and newest == _snapshot_id:
+            return None
+        resp = await client.get(url, params={"select": "data", "id": f"eq.{newest}"}, headers=headers)
+        resp.raise_for_status()
+        raw = resp.json()[0]["data"]
+    await _read_terms(raw)
+    fresh = _Data(raw)
+    _snapshot_id = newest
+    return fresh
 
 
 def load_from_raw(raw: dict[str, Any]) -> None:
@@ -154,7 +175,10 @@ _refreshing = False
 async def _refresh() -> None:
     global _data, _loaded_at, _refreshing
     try:
-        _data, _loaded_at = await _fetch(), time.time()
+        fresh = await _fetch()
+        if fresh is not None:
+            _data = fresh
+        _loaded_at = time.time()
     except Exception:
         if _data is not None:
             _loaded_at = time.time() - REFRESH_SECONDS + 120  # keep serving the last good copy; retry in 2 minutes
@@ -162,9 +186,11 @@ async def _refresh() -> None:
         _refreshing = False
 
 
-def _load_bundled() -> _Data | None:
+async def _load_bundled() -> _Data | None:
     try:
-        return _Data(json.loads(BUNDLED.read_text(encoding="utf-8")))
+        raw = json.loads(BUNDLED.read_text(encoding="utf-8"))
+        await _read_terms(raw)
+        return _Data(raw)
     except Exception:
         return None
 
@@ -175,8 +201,10 @@ async def _get() -> _Data | None:
     one downloads (the download is occasionally slow)."""
     global _data, _loaded_at, _refreshing
     if _data is None:
-        bundled = _load_bundled()
-        if bundled is not None:
+        bundled = await _load_bundled()
+        if _data is not None:
+            pass  # another request finished loading it meanwhile
+        elif bundled is not None:
             _data, _loaded_at = bundled, 0.0  # counts as stale: the refresh below starts straight away
         else:
             await _refresh()
@@ -249,10 +277,21 @@ _VALID_B = _re(r"(\d+)[- ](day|month|year)s? validity")
 _SPLIT = re.compile(r"\n|(?<=[.;])\s+")
 
 
+def _term_sentences(t: str) -> list[str]:
+    sents = [re.sub(r"^[-\d.\s]+", "", x).strip() for x in _SPLIT.split(t) if x]
+    return [x for x in sents if 8 < len(x) < 260]
+
+
+@lru_cache(maxsize=4096)
+def _one_per_order(terms: str | None) -> bool:
+    """Same answer as "One voucher per order" being in _catches(), without reading every other rule."""
+    rx = _CATCH_RULES[0][1]
+    return any(rx.search(x) for x in _term_sentences((terms or "").replace("\r", "")))
+
+
 def _catches(terms: str | None) -> list[dict]:
     t = (terms or "").replace("\r", "")
-    sents = [re.sub(r"^[-\d.\s]+", "", x).strip() for x in _SPLIT.split(t) if x]
-    sents = [x for x in sents if 8 < len(x) < 260]
+    sents = _term_sentences(t)
     out: list[dict] = []
     for label, rx in _CATCH_RULES:
         e = next((x for x in sents if rx.search(x)
@@ -307,6 +346,7 @@ _CAP_RULES = [
 ]
 
 
+@lru_cache(maxsize=4096)
 def _redeem_cap(terms: str | None) -> int | None:
     """How many of these vouchers one bill can use, when the terms say so ("Multiple Gift Cards (up to 3) can be
     combined and used in single transaction"). Can be lower than how many the platform lets you buy."""

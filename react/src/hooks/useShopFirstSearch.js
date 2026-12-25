@@ -3,6 +3,7 @@ import { useNavigate } from 'react-router-dom';
 
 import { isShopAnswer, shopSearchApi } from '@/api/shopSearch.api';
 import { ROUTES } from '@/routes/paths';
+import { track } from '@/utils/analytics';
 
 /**
  * Every search box on the site asks the shop comparison first. A shop's name on its own
@@ -18,6 +19,7 @@ export function useShopFirstSearch(fallback) {
     setChecking(true);
     try {
       const shop = await shopSearchApi.search({ q });
+      if (shop.unavailable) track('Shop Search Failed', { query: q });
       if (isShopAnswer(q, shop)) {
         navigate(`${ROUTES.shop}?q=${encodeURIComponent(q)}${shop.step === 'pick-shop' ? '' : `&brand=${shop.brandId}`}${shop.step === 'compare' ? `&option=${shop.options[0].optionId}` : ''}`);
         return;

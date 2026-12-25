@@ -55,6 +55,7 @@ export default function ShopPage() {
   const amount = Number(params.get('amount')) || null;
 
   const [data, setData] = useState(null);
+  const [attempt, setAttempt] = useState(0);
   const [amountText, setAmountText] = useState(amount ? String(amount) : '');
   usePageTitle(data?.brand ? `${data.brand} gift card: compare prices` : 'Compare prices', 'See which seller has the cheapest voucher for this shop.');
   usePageHeader({ left: <BackButton fallback={ROUTES.home} iconOnly /> });
@@ -82,9 +83,10 @@ export default function ShopPage() {
       setRefreshing(false);
       setData(r);
       if (r.found) track('Shop Search Viewed', { shop: r.brand || q, step: r.step, mode });
+      else if (r.unavailable) track('Shop Search Failed', { query: q });
     });
     return () => ctl.abort();
-  }, [q, brandId, optionId, mode, amount]);
+  }, [q, brandId, optionId, mode, amount, attempt]);
 
   // Typing an amount changes the address once the shopper pauses.
   useEffect(() => {
@@ -131,13 +133,24 @@ export default function ShopPage() {
     );
   }
 
+  if (data.unavailable) {
+    return (
+      <Box w="100%" maxW="560px" mx="auto" py="24px">
+        {backRow}
+        <Text as="h1" fontSize="22px" fontWeight={800} mb="8px">Slow connection</Text>
+        <Text color="text2" fontSize="14px" mb="16px">Prices did not load. Try once more.</Text>
+        <Button variant="primary" onClick={() => setAttempt((n) => n + 1)}>Try again</Button>
+      </Box>
+    );
+  }
+
   if (!data.found) {
     return (
       <Box w="100%" maxW="560px" mx="auto" py="24px">
         {backRow}
         <Text as="h1" fontSize="22px" fontWeight={800} mb="8px">No vouchers found for “{q}”</Text>
         <Text color="text2" fontSize="14px" mb="16px">
-          {data.unavailable ? 'We could not reach the price list just now.' : 'None of Dealo, Gyftr, Maximize or Woohoo sells a voucher for this shop.'}
+          None of Dealo, Gyftr, Maximize or Woohoo sells a voucher for this shop.
         </Text>
         <Button variant="primary" onClick={searchProducts}>Search it as a product</Button>
       </Box>
