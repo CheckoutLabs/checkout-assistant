@@ -178,6 +178,19 @@ def test_one_voucher_per_bill_is_the_shops_rule_on_every_seller():
     assert p["maxPerOrder"] == 1
 
 
+def test_cards_added_to_the_shops_wallet_add_up_despite_one_per_order():
+    """Nykaa: 'only 1 Gift Card per order', but several cards added to the Nykaa Wallet are spent together."""
+    raw = _raw()
+    says_one = _listing(28, 40, "MAXIMIZE", "Zomato one", 4.0, min=500, max=10000, maxq=10,
+                        terms="- You can redeem only 1 Gift Card per order. To redeem Multiple gift cards, please add the gift cards to the Zomato Wallet.")
+    for x in (says_one,):
+        raw["ls"].append(x["l"]); raw["rates"] += x["rates"]
+    R.load_from_raw(raw)
+    p = next(p for p in S("zomato", amount=25000, option_id=40)["options"][0]["platforms"] if p["voucher"] == "Zomato one")
+    assert p["maxPerOrder"] == 10
+    assert not R._WALLET_COMBINE.search("The e-Pay balance can be used for multiple purchases.")
+
+
 def test_gyftr_sells_ten_fixed_cards_but_one_custom_card():
     raw = _raw()
     fixed = _listing(27, 40, "GYFTR", "Zomato fixed", 5.0, fixed=[500, 1000, 2000])
