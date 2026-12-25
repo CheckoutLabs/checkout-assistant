@@ -18,6 +18,12 @@ const MODES = [
   { key: 'CREDIT', label: 'Credit card' },
 ];
 
+// Adds (or replaces) ?amount= on a same-site link like /buy/myntra or /buy/myntra?src=x.
+const withAmount = (link, amount) => {
+  const u = new URL(link, 'https://x.invalid');
+  u.searchParams.set('amount', String(Math.round(amount)));
+  return `${u.pathname}${u.search}${u.hash}`;
+};
 const rupees = (n) => { const v = Number(n); const paise = Math.round(v * 100) % 100 !== 0; return `₹${v.toLocaleString('en-IN', { minimumFractionDigits: paise ? 2 : 0, maximumFractionDigits: 2 })}`; };
 const checkedOn = (iso) => {
   const d = iso ? new Date(iso) : null;
@@ -258,7 +264,9 @@ function SellerCard({ p, best, amount, shop }) {
   const ctaLabel = isDealo
     ? (amount > 0 ? `Pay ${rupees(pay)} with UPI` : 'Pay with UPI')
     : (amount > 0 ? `Buy on ${p.platform} for ${rupees(pay)} ↗` : `Buy on ${p.platform} ↗`);
-  const cta = isDealo ? { as: RouterLink, to: p.link } : { as: Link, href, isExternal: true };
+  // Dealo's own buy page takes ?amount=, so the shopper's typed bill carries over instead of resetting to ₹1,000.
+  const dealoTo = isDealo && p.link && amount > 0 ? withAmount(p.link, amount) : p.link;
+  const cta = isDealo ? { as: RouterLink, to: dealoTo } : { as: Link, href, isExternal: true };
   const age = daysOld(p.checkedOn);
 
   const dark = isDealo && !grey; // Dealo's own card: navy, light text
