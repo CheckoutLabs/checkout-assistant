@@ -20,19 +20,24 @@ import SHOP_EXTRAS from '../data/shopExtras.json' with { type: 'json' };
 export const SITE_URL = 'https://getdealo.in';
 export const SITE_NAME = 'Dealo';
 
-export const HOME_TITLE = 'Dealo — Pay less at Myntra, Nykaa, AJIO and 800+ shops';
+// The one shop count used everywhere (28 Dec 2026: pages said 600+, 700+ and
+// 800+). Distinct shops across the Gyftr, Maximize and Hubble catalogues were
+// about 740 that day; round down, never up.
+export const SHOP_COUNT = '700+';
+
+export const HOME_TITLE = `Dealo — Pay less at Myntra, Nykaa, AJIO and ${SHOP_COUNT} shops`;
 export const DEFAULT_DESCRIPTION =
   // Under 160 characters so Google shows it whole. Says what Dealo IS, in the
   // words people ask AI assistants ("an app that tells me the cheapest way to
   // pay at an Indian shop"): AI check, 7 Dec 2026, Dealo was missing there.
-  "Dealo shows the cheapest way to pay at Indian shops: the shop's own gift card for less, plus bank card offers. Free, no login. 800+ shops, incl. Myntra, Nykaa.";
+  `Dealo shows the cheapest way to pay at Indian shops: the shop's own gift card for less, plus bank card offers. Free, no login. ${SHOP_COUNT} shops, incl. Myntra, Nykaa.`;
 
 /** `title` is what usePageTitle gets (it appends " — Dealo"); `heading`/`intro` mirror the page's visible top. */
 export const PAGE_META = {
   home: {
     title: null,
     description: DEFAULT_DESCRIPTION,
-    heading: 'Pay less at Myntra, Nykaa, AJIO and 800+ shops.',
+    heading: `Pay less at Myntra, Nykaa, AJIO and ${SHOP_COUNT} shops.`,
     // No subtitle on the live homepage — prerender shows the three-step strip instead.
     intro: null,
   },
@@ -46,7 +51,7 @@ export const PAGE_META = {
   about: {
     title: 'About Dealo: what it is, who runs it, how it stays free',
     description:
-      'Dealo shows the cheapest way to pay at 800+ Indian shops: the shop’s own gift card, bought for less. Who runs it, how it makes money and what it never asks for.',
+      `Dealo shows the cheapest way to pay at ${SHOP_COUNT} Indian shops: the shop’s own gift card, bought for less. Who runs it, how it makes money and what it never asks for.`,
     heading: 'About Dealo',
     intro: 'The smartest way to buy — same product, less money out.',
   },
@@ -86,15 +91,12 @@ export const PAGE_META = {
   },
 };
 
-export function brandsIndexMeta(exactCount) {
-  // "850+" rather than "897+": a round floor reads as a claim, an exact
-  // number with a plus on it reads as a counter.
-  const storeCount = Math.floor(exactCount / 50) * 50;
+export function brandsIndexMeta() {
   return {
     title: 'Gift Voucher deals by store',
-    description: `Compare Gift Voucher discount rates across ${storeCount}+ Indian stores — search any brand and go straight to whichever voucher partner has the best rate.`,
+    description: `Compare Gift Voucher discount rates across ${SHOP_COUNT} Indian stores — search any brand and go straight to whichever voucher partner has the best rate.`,
     heading: 'Gift Voucher deals by store',
-    intro: `Every store below sells Gift Vouchers at a discount through an official partner — buy one, spend it like store credit, save the difference. ${storeCount}+ stores tracked across our voucher partners.`,
+    intro: `Every store below sells Gift Vouchers at a discount through an official partner — buy one, spend it like store credit, save the difference. ${SHOP_COUNT} stores tracked across our voucher partners.`,
   };
 }
 
@@ -234,6 +236,10 @@ export function planLine(shop, rate) {
   return top ? `${rupees(top.face)} plan for ${rupees(top.pay)}` : '';
 }
 
+// Shop titles carry the year from 2027 (owner). It comes from the day the rate
+// was checked, so no title says 2027 before a 2027 check.
+const titleYear = (shop) => (shop.checked >= '2027' ? ` ${shop.checked.slice(0, 4)}` : '');
+
 function subscriptionMeta(shop) {
   const noun = shop.noun;
   const rate = shownPct(shop);
@@ -244,7 +250,7 @@ function subscriptionMeta(shop) {
     // Half off or more reads as too good to be true as a bare percentage
     // (Swiggy One, 26 Nov 2026: 130 showings, 1 click), so those lead with
     // the price instead.
-    title: rate >= 50 && plan ? `${shop.name} ${noun} offer: ${plan} today` : rate ? `${shop.name} ${noun} offer: ${pct(rate)} off today` : `${shop.name} ${noun} offer today`,
+    title: rate >= 50 && plan ? `${shop.name} ${noun} offer${titleYear(shop)}: ${plan} today` : rate ? `${shop.name} ${noun} offer${titleYear(shop)}: ${pct(rate)} off today` : `${shop.name} ${noun} offer${titleYear(shop)} today`,
     description: CODE_WORD[shop.slug] && plan
       ? `${shop.name} ${CODE_WORD[shop.slug]}? There is none: the voucher is the discount, ${plan}. Sold by Dealo. Checked ${shortDate(shop.checked)}.`
       : `${shop.name} ${noun}: ${bestLine(shop)}${plan ? `, ${plan}` : ''}. ${shop.hubble ? 'Sold by Dealo: pay from your bank app, code in seconds.' : 'Today’s rate from official sellers.'} Checked ${shortDate(shop.checked)}.`,
@@ -340,7 +346,7 @@ export function shopPageMeta(shop) {
     // and the pages with a plain number in the result got the clicks. So the
     // title uses their words and today's rate (the same one the page shows).
     title: shownPct(shop)
-      ? `${shop.name} gift card${VOUCHER_TITLE.has(shop.slug) ? ' & voucher' : ''} discount: ${pct(shownPct(shop))} off today`
+      ? `${shop.name} gift card${VOUCHER_TITLE.has(shop.slug) ? ' & voucher' : ''} discount${titleYear(shop)}: ${pct(shownPct(shop))} off today`
       : `${shop.name} gift card discount today`,
     // Kept short so Google shows the "Checked" date instead of cutting it off.
     // The rupee figure goes in only when the whole line still fits.

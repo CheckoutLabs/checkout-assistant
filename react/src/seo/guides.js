@@ -15,7 +15,7 @@ import { CATEGORIES, categoryShops, inr, payOn } from './categories.js';
 import { MIN_MOVE, rateChanges } from './rateChanges.js';
 
 const topShops = (shopPages, n) =>
-  [...shopPages].filter((s) => shownPct(s)).sort((a, b) => shownPct(b) - shownPct(a)).slice(0, n);
+  [...shopPages].filter((s) => shownPct(s) && !isSubscription(s)).sort((a, b) => shownPct(b) - shownPct(a)).slice(0, n);
 
 const bySlug = (shopPages, slug) => shopPages.find((s) => s.slug === slug);
 

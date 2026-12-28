@@ -37,6 +37,7 @@ import {
   SITE_NAME,
   SITE_URL,
   brandsIndexMeta,
+  SHOP_COUNT,
   cardFacts,
   isSubscription,
   pct,
@@ -258,11 +259,16 @@ function homeBody() {
   const tiles = HOME_SHOPS.map((slug) => bySlug.get(slug))
     .filter((s) => s && shownPct(s))
     .map((s) => link(`/brands/${s.slug}/`, `${s.name}: every ${inr(BILL)} you spend costs ${inr(payOn(shownPct(s)))}`));
-  const top = [...SHOP_PAGES]
-    .filter((s) => shownPct(s))
-    .sort((a, b) => shownPct(b) - shownPct(a))
-    .slice(0, 12)
-    .map((s) => link(`/brands/${s.slug}/`, rateLabel(s)));
+  // A membership is not a gift card (28 Dec 2026: Swiggy One at 77.9% sat
+  // first under "gift card discounts"), so memberships get their own list.
+  const best = (wanted, n) =>
+    [...SHOP_PAGES]
+      .filter((s) => shownPct(s) && isSubscription(s) === wanted)
+      .sort((a, b) => shownPct(b) - shownPct(a))
+      .slice(0, n)
+      .map((s) => link(`/brands/${s.slug}/`, rateLabel(s)));
+  const top = best(false, 12);
+  const plans = best(true, 4);
   return [
     head(PAGE_META.home),
     p('✓ Free · ✓ No login · ✓ Works on sale prices'),
@@ -281,6 +287,8 @@ function homeBody() {
     p('Paying by credit card? Your results also show when a card saves you more.'),
     '<h2>Biggest gift card discounts today</h2>',
     list(top),
+    '<h2>Memberships and subscriptions</h2>',
+    list(plans),
     '<h2>Gift card discounts by kind of shop</h2>',
     categoryLinks(),
     '<h2>Guides</h2>',
@@ -296,24 +304,12 @@ function homeBody() {
 const shopLine = (s) =>
   `- [${s.name} ${shopNoun(s)} discount](${SITE_URL}/brands/${s.slug}/): ${pct(shownPct(s))} off${s.hubble ? ', sold by Dealo' : ''} (checked ${shortDate(s.checked)})`;
 
-// Distinct shops across every gift card Dealo tracks (one shop can have several
-// cards and several sellers), rounded down to the hundred so it never overclaims.
-const shopCountLabel = () => {
-  const tidy = (name) =>
-    name
-      .toLowerCase()
-      .replace(/\b(e-?gift|gift|card|cards|voucher|vouchers|luxe|digital|physical|online|offline|membership|subscription|india|e)\b/g, '')
-      .replace(/[^a-z0-9]/g, '');
-  const n = new Set(ALL_BRAND_DEALS.map((d) => tidy(d.name))).size;
-  return `${Math.floor(n / 100) * 100}+`;
-};
-
 function llmsTxt() {
   const rated = [...SHOP_PAGES].filter((s) => shownPct(s));
   const top = [...rated].sort((a, b) => shownPct(b) - shownPct(a) || a.name.localeCompare(b.name)).slice(0, 15);
   return `# Dealo
 
-> Dealo (getdealo.in) is a free tool that shows Indian shoppers the cheapest way to pay at online shops. Many shops' own gift cards (gift vouchers) sell below face value, so buying one and paying with it at checkout is a direct discount, with no coupon or bank card needed. It covers ${shopCountLabel()} shops, including Myntra, Nykaa, AJIO, Tata CLiQ, Lifestyle, MakeMyTrip and PVR. Rates last checked ${shortDate(LAST_CHECKED)}.
+> Dealo (getdealo.in) is a free tool that shows Indian shoppers the cheapest way to pay at online shops. Many shops' own gift cards (gift vouchers) sell below face value, so buying one and paying with it at checkout is a direct discount, with no coupon or bank card needed. It covers ${SHOP_COUNT} shops, including Myntra, Nykaa, AJIO, Tata CLiQ, Lifestyle, MakeMyTrip and PVR. Rates last checked ${shortDate(LAST_CHECKED)}.
 
 Key facts:
 - Free, no login. India only. Online shopping only.
@@ -448,9 +444,9 @@ const ROUTES = [
     path: '/brands/',
     changefreq: 'weekly',
     priority: '0.8',
-    meta: brandsIndexMeta(ALL_BRAND_DEALS.length),
+    meta: brandsIndexMeta(),
     body: () =>
-      head(brandsIndexMeta(ALL_BRAND_DEALS.length)) +
+      head(brandsIndexMeta()) +
       CATEGORIES.map((c) => `<h2>${link(`/gift-cards/${c.slug}/`, c.name)}</h2>${list(categoryShops(c, SHOP_PAGES).map(shopItem))}`).join(''),
   },
   ...CATEGORIES.map((c) => {
