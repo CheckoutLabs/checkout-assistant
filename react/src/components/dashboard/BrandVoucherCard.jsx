@@ -9,6 +9,7 @@ import HowToRedeem from '@/components/hubble/HowToRedeem';
 import CardLimitNotice from '@/components/hubble/CardLimitNotice';
 import BrandLogo from '@/components/hubble/BrandLogo';
 import { hubbleApi } from '@/api/hubble.api';
+import { estimate } from '@/lib/buySeed';
 import { fmt } from '@/utils/format';
 import { outboundLink, soldEventProps, track } from '@/utils/analytics';
 
@@ -93,6 +94,9 @@ export function HubbleBrandCard({ brand, merchant, query, initialAmount = null, 
     setTyped(digits);
     if (digits) setAmount(Number(digits));
   };
+  // Until the live price answers, what this amount costs at the card's rate.
+  // Shown only: Buy stays off until the offer is here.
+  const price = offer || (problem ? null : estimate(brand, amount));
   // The cards this amount becomes, when it isn't one card of its own.
   const parts = (offer?.denominations || []).flatMap((d) => Array(d.count).fill(d.amount));
   const split = parts.length > 1;
@@ -148,6 +152,8 @@ export function HubbleBrandCard({ brand, merchant, query, initialAmount = null, 
         {quick.map((a) => (
           <WrapItem key={a}>
             <Button
+              data-fp="chip"
+              aria-pressed={amount === a && !typed}
               size="sm"
               h="36px"
               px="12px"
@@ -206,13 +212,13 @@ export function HubbleBrandCard({ brand, merchant, query, initialAmount = null, 
         </Box>
       )}
 
-      <Flex bg="greenSoft" border="1.5px solid" borderColor="green" borderRadius="14px" px="12px" py="10px" align="center" gap="10px" mt="14px" opacity={offer ? 1 : 0.55}>
+      <Flex bg="greenSoft" border="1.5px solid" borderColor="green" borderRadius="14px" px="12px" py="10px" align="center" gap="10px" mt="14px" opacity={price ? 1 : 0.55}>
         <Box>
           <Text fontSize="11px" fontWeight={700} letterSpacing=".06em" color="text2">
             YOU PAY
           </Text>
-          <Text fontFamily="mono" fontWeight={700} fontSize="20px" lineHeight={1}>
-            {offer ? fmt(Math.round(offer.you_pay)) : '…'}
+          <Text data-fp="pay" fontFamily="mono" fontWeight={700} fontSize="20px" lineHeight={1}>
+            {price ? fmt(Math.round(price.you_pay)) : '…'}
           </Text>
         </Box>
         <Text flex="1" textAlign="center" color="green" fontSize="12px" fontWeight={700}>
@@ -222,8 +228,8 @@ export function HubbleBrandCard({ brand, merchant, query, initialAmount = null, 
           <Text fontSize="11px" fontWeight={700} letterSpacing=".06em" color="green">
             YOU SAVE
           </Text>
-          <Text fontFamily="mono" fontWeight={700} fontSize="22px" lineHeight={1} color="green">
-            {offer ? fmt(Math.round(offer.you_save)) : '…'}
+          <Text data-fp="save" fontFamily="mono" fontWeight={700} fontSize="22px" lineHeight={1} color="green">
+            {price ? fmt(Math.round(price.you_save)) : '…'}
           </Text>
         </Box>
       </Flex>
@@ -247,7 +253,7 @@ export function HubbleBrandCard({ brand, merchant, query, initialAmount = null, 
         rightIcon={<I.arrowRight size={16} />}
         _hover={{ bg: 'amber', filter: 'brightness(0.95)' }}
       >
-        {offer ? `Buy ${split ? `${parts.length} ` : ''}for ${fmt(Math.round(offer.you_pay))}` : 'Buy voucher'}
+        <span data-fp="buy">{price ? `Buy ${split ? `${parts.length} ` : ''}for ${fmt(Math.round(price.you_pay))}` : 'Buy voucher'}</span>
       </Button>
 
       {problem && !offer && (
