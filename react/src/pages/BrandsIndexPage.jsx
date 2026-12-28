@@ -20,6 +20,7 @@ import { outboundLink, track } from '@/utils/analytics';
 const SOURCE_LABEL = {
   gyftr: 'Gyftr',
   maximize: 'Maximize',
+  woohoo: 'Woohoo',
   buyhatke: 'BuyHatke',
   dealo: 'Dealo',
 };

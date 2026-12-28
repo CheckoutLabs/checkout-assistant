@@ -197,9 +197,9 @@ export const FAQ_JSON_LD = {
 // ---------------------------------------------------------------------------
 
 /** The sellers, named once with what they are, as the copy rules require. */
-export const SELLER_NAME = { dealo: 'Dealo', gyftr: 'Gyftr', maximize: 'Maximize', buyhatke: 'BuyHatke' };
+export const SELLER_NAME = { dealo: 'Dealo', gyftr: 'Gyftr', maximize: 'Maximize', woohoo: 'Woohoo', buyhatke: 'BuyHatke' };
 export const SELLERS_EXPLAINED =
-  'Gyftr and Maximize are official gift voucher sellers; the shop honours their vouchers like store credit. Dealo’s own voucher is issued through Hubble, paid from your bank app, code in seconds.';
+  'Gyftr, Maximize and Woohoo are official gift voucher sellers; the shop honours their vouchers like store credit. Dealo’s own voucher is issued through Hubble, paid from your bank app, code in seconds.';
 
 export function pct(n) {
   return `${Number(n).toFixed(2).replace(/\.?0+$/, '')}%`;
@@ -358,23 +358,16 @@ export function shopPageMeta(shop) {
   };
 }
 
-/** How far another seller may be ahead of Dealo, in points, for a page to
- * still list the other sellers under Dealo's row. */
-export const COMPARE_WITHIN = 0.5;
-
 /**
  * Does this page list the other sellers under Dealo's own row?
  *
- * Owner's call, 24 Nov 2026 (replaces "Dealo alone" of 3 Nov for these
- * pages): AI answers and Google quote pages that compare sellers, so a page
- * shows Gyftr, Maximize and BuyHatke too, but only where Dealo's rate is the
- * best or within COMPARE_WITHIN of it. Where another seller is clearly
- * ahead the page stays Dealo alone. Rates only for the others: no link, no
- * "cheapest" tag. `dealoPct` is the live rate when the page has re-read it.
+ * Owner's call, 28 Dec 2026 (replaces "only where Dealo is best or close" of
+ * 24 Nov): every shop page compares every seller Dealo checks, including where
+ * another is cheaper. Rates only for the others: no link, no "cheapest" tag.
+ * `dealoPct` is the live rate when the page has re-read it.
  */
 export function showsComparison(shop, dealoPct = shop.hubble?.pct) {
-  if (!dealoPct || isSubscription(shop) || !shop.sellers.length) return false;
-  return Math.max(...shop.sellers.map((r) => r.pct)) - dealoPct <= COMPARE_WITHIN;
+  return Boolean(dealoPct) && shop.sellers.length > 0;
 }
 
 /** The rows of the rate table. `dealo` is Dealo's own voucher (live on the
@@ -425,7 +418,7 @@ export function cardTerms(shop, hubble = shop.hubble) {
 }
 
 export const OTHERS_EXPLAINED =
-  'Gyftr and Maximize are official gift voucher sellers. Dealo re-reads its own rate every day and theirs at each voucher refresh, so each row shows its own date.';
+  'Gyftr, Maximize and Woohoo are official gift voucher sellers. Dealo re-reads its own rate every day and theirs at each voucher refresh, so each row shows its own date.';
 
 /** What a few round amounts cost on Dealo at this rate, within what the
  * card allows (Flipkart: up to ₹10,000 a card). */
