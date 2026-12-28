@@ -11,7 +11,7 @@ import SocialLinks from '@/components/common/SocialLinks';
 import { HOW_IT_WORKS } from '@/components/onboarding/tourSteps';
 import { gradients } from '@/theme/foundations/colors';
 import { usePageTitle } from '@/hooks/usePageTitle';
-import { PAGE_META } from '@/seo/pageMeta';
+import { PAGE_META, SHOP_COUNT } from '@/seo/pageMeta';
 import { ROUTES } from '@/routes/paths';
 import { useShopFirstSearch } from '@/hooks/useShopFirstSearch';
 import { useSearchStore } from '@/store/searchStore';
@@ -130,11 +130,9 @@ export default function SearchPage() {
           m={0}
         >
           Pay less at Myntra, Nykaa, AJIO{' '}
-          {/* nowrap: keeps "and 800+ shops." together on a phone. 800+ is
-              the count of shops with a live gift card deal (933 listings on
-              10 Nov 2026, minus the same shop sold online and in-store). */}
+          {/* nowrap: keeps the shop count together on a phone. */}
           <Box as="span" color="brand" whiteSpace="nowrap">
-            and 800+ shops.
+            and {SHOP_COUNT} shops.
           </Box>
         </Text>
 

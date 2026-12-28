@@ -44,26 +44,25 @@
       {
         "source": "maximize",
         "label": "Maximize",
-        "pct": 3.5,
-        "upi_pct": 3.5,
-        "card_pct": 1.6,
-        "url": "https://www.maximize.money/gift-cards/Myntra/1316",
+        "pct": 3.25,
+        "upi_pct": 3.25,
+        "card_pct": 1.2,
+        "url": "https://www.maximize.money/gift-cards/Myntra/429",
         "online": true,
         "offline": false,
         "denominations": [
+          100,
           500,
-          1500,
+          1000,
           2000,
-          2500,
-          5000,
-          10000
+          2500
         ],
-        "typed": false,
-        "typed_min": null,
-        "typed_max": null,
+        "typed": true,
+        "typed_min": 100,
+        "typed_max": 10000,
         "stack_limit": null,
         "value_cap": null,
-        "checked": "2026-11-05",
+        "checked": "2026-12-28",
         "labels": []
       },
       {
@@ -88,7 +87,7 @@
         "typed_max": null,
         "stack_limit": null,
         "value_cap": null,
-        "checked": "2026-11-09",
+        "checked": "2026-12-28",
         "labels": []
       }
     ],
@@ -119,7 +118,8 @@
         "2026-11-03": 4.0
       },
       "maximize": {
-        "2026-10-19": 3.5
+        "2026-10-19": 2.0,
+        "2026-12-28": 3.25
       },
       "gyftr": {
         "2026-07-02": 2.5,
@@ -165,36 +165,6 @@
     },
     "sellers": [
       {
-        "source": "maximize",
-        "label": "Maximize",
-        "pct": 7.0,
-        "upi_pct": 7.0,
-        "card_pct": 5.1,
-        "url": "https://www.maximize.money/gift-cards/Ajio/416",
-        "online": true,
-        "offline": false,
-        "denominations": [
-          100,
-          500,
-          1000,
-          2000,
-          3000,
-          5000
-        ],
-        "typed": true,
-        "typed_min": 100,
-        "typed_max": 10000,
-        "stack_limit": null,
-        "value_cap": null,
-        "checked": "2026-11-05",
-        "labels": [
-          {
-            "label": "Online only",
-            "quote": "The Ajio E-Gift Card is powered by Pine Labs and is redeemable only on the AJIO desktop website, mobile site, or app."
-          }
-        ]
-      },
-      {
         "source": "gyftr",
         "label": "Gyftr",
         "pct": 5.0,
@@ -214,11 +184,41 @@
         "typed_max": null,
         "stack_limit": null,
         "value_cap": null,
-        "checked": "2026-11-09",
+        "checked": "2026-12-28",
         "labels": [
           {
             "label": "Use it all in one go",
             "quote": "This is a one-time use GV/GC."
+          }
+        ]
+      },
+      {
+        "source": "maximize",
+        "label": "Maximize",
+        "pct": 3.0,
+        "upi_pct": 3,
+        "card_pct": 0.95,
+        "url": "https://www.maximize.money/gift-cards/Ajio/416",
+        "online": true,
+        "offline": false,
+        "denominations": [
+          100,
+          500,
+          1000,
+          2000,
+          3000,
+          5000
+        ],
+        "typed": true,
+        "typed_min": 100,
+        "typed_max": 10000,
+        "stack_limit": null,
+        "value_cap": null,
+        "checked": "2026-12-28",
+        "labels": [
+          {
+            "label": "Online only",
+            "quote": "The Ajio E-Gift Card is powered by Pine Labs and is redeemable only on the AJIO desktop website, mobile site, or app."
           }
         ]
       }
@@ -247,11 +247,12 @@
         "2026-12-09": 7.25,
         "2026-12-10": 7.0
       },
-      "maximize": {
-        "2026-07-26": 7.0
-      },
       "gyftr": {
         "2026-07-02": 5.0
+      },
+      "maximize": {
+        "2026-07-26": 7.0,
+        "2026-12-28": 3.0
       }
     }
   },
@@ -308,7 +309,7 @@
         "typed_max": null,
         "stack_limit": 1,
         "value_cap": null,
-        "checked": "2026-11-09",
+        "checked": "2026-12-28",
         "labels": [
           {
             "label": "Works with offers",
@@ -321,7 +322,7 @@
         "label": "Maximize",
         "pct": 6.25,
         "upi_pct": 6.25,
-        "card_pct": 4.35,
+        "card_pct": 4.2,
         "url": "https://www.maximize.money/gift-cards/Nykaa/657",
         "online": true,
         "offline": true,
@@ -338,7 +339,7 @@
         "typed_max": null,
         "stack_limit": null,
         "value_cap": null,
-        "checked": "2026-11-05",
+        "checked": "2026-12-28",
         "labels": []
       }
     ],
@@ -412,8 +413,8 @@
         "source": "maximize",
         "label": "Maximize",
         "pct": 6.0,
-        "upi_pct": 6.0,
-        "card_pct": 4.1,
+        "upi_pct": 6,
+        "card_pct": 3.95,
         "url": "https://www.maximize.money/gift-cards/Nykaa%20Fashion/340",
         "online": true,
         "offline": true,
@@ -432,7 +433,7 @@
         "typed_max": 10000,
         "stack_limit": 1,
         "value_cap": null,
-        "checked": "2026-11-05",
+        "checked": "2026-12-28",
         "labels": [
           {
             "label": "Works with offers",
@@ -460,7 +461,7 @@
         "typed_max": null,
         "stack_limit": 1,
         "value_cap": null,
-        "checked": "2026-11-09",
+        "checked": "2026-12-28",
         "labels": [
           {
             "label": "Works with offers",
@@ -560,7 +561,7 @@
         "typed_max": null,
         "stack_limit": null,
         "value_cap": null,
-        "checked": "2026-11-09",
+        "checked": "2026-12-28",
         "labels": [
           {
             "label": "Works with offers",
@@ -573,7 +574,7 @@
         "label": "Maximize",
         "pct": 3.5,
         "upi_pct": 3.5,
-        "card_pct": 1.6,
+        "card_pct": 1.45,
         "url": "https://www.maximize.money/gift-cards/Zomato/1313",
         "online": true,
         "offline": false,
@@ -587,7 +588,7 @@
         "typed_max": 10000,
         "stack_limit": null,
         "value_cap": null,
-        "checked": "2026-11-05",
+        "checked": "2026-12-28",
         "labels": [
           {
             "label": "Online only",
@@ -749,7 +750,7 @@
         "typed_max": 10000,
         "stack_limit": null,
         "value_cap": 50000.0,
-        "checked": "2026-11-09",
+        "checked": "2026-12-28",
         "labels": []
       },
       {
@@ -757,7 +758,7 @@
         "label": "Maximize",
         "pct": 1.25,
         "upi_pct": 1.25,
-        "card_pct": 0.0,
+        "card_pct": null,
         "url": "https://www.maximize.money/gift-cards/Amazon/1084",
         "online": true,
         "offline": false,
@@ -775,7 +776,7 @@
         "typed_max": 10000,
         "stack_limit": 1,
         "value_cap": null,
-        "checked": "2026-11-05",
+        "checked": "2026-12-28",
         "labels": []
       }
     ],
@@ -868,7 +869,7 @@
         "label": "Maximize",
         "pct": 0.75,
         "upi_pct": 0.75,
-        "card_pct": 0.0,
+        "card_pct": 0,
         "url": "https://www.maximize.money/gift-cards/RelianceJioMart/212",
         "online": true,
         "offline": false,
@@ -883,7 +884,7 @@
         "typed_max": null,
         "stack_limit": 1,
         "value_cap": null,
-        "checked": "2026-11-05",
+        "checked": "2026-12-28",
         "labels": []
       },
       {
@@ -906,7 +907,7 @@
         "typed_max": null,
         "stack_limit": 1,
         "value_cap": null,
-        "checked": "2026-11-09",
+        "checked": "2026-12-28",
         "labels": [
           {
             "label": "Use it all in one go",
@@ -959,7 +960,7 @@
         "label": "Maximize",
         "pct": 3.25,
         "upi_pct": 3.25,
-        "card_pct": 1.35,
+        "card_pct": 1.2,
         "url": "https://www.maximize.money/gift-cards/GooglePlay/1311",
         "online": true,
         "offline": false,
@@ -977,7 +978,7 @@
         "typed_max": null,
         "stack_limit": null,
         "value_cap": null,
-        "checked": "2026-11-05",
+        "checked": "2026-12-28",
         "labels": []
       }
     ],
@@ -1042,9 +1043,9 @@
       {
         "source": "maximize",
         "label": "Maximize",
-        "pct": 1.75,
-        "upi_pct": 1.75,
-        "card_pct": 0.0,
+        "pct": 2.05,
+        "upi_pct": 2.05,
+        "card_pct": 0,
         "url": "https://www.maximize.money/gift-cards/Flipkart%20-%20%28Custom%29/410",
         "online": true,
         "offline": false,
@@ -1061,7 +1062,7 @@
         "typed_max": 10000,
         "stack_limit": 15,
         "value_cap": null,
-        "checked": "2026-11-05",
+        "checked": "2026-12-28",
         "labels": []
       },
       {
@@ -1085,13 +1086,13 @@
         "typed_max": 10000,
         "stack_limit": 15,
         "value_cap": null,
-        "checked": "2026-11-09",
+        "checked": "2026-12-28",
         "labels": []
       }
     ],
     "best": {
-      "source": "dealo",
-      "pct": 2.0
+      "source": "maximize",
+      "pct": 2.05
     },
     "online": true,
     "offline": false,
@@ -1116,7 +1117,8 @@
       },
       "maximize": {
         "2026-07-26": 1.25,
-        "2026-09-28": 1.75
+        "2026-09-28": 1.75,
+        "2026-12-28": 2.05
       },
       "gyftr": {
         "2026-07-02": 1.5,
@@ -1188,7 +1190,7 @@
         "typed_max": 10000,
         "stack_limit": 5,
         "value_cap": null,
-        "checked": "2026-11-09",
+        "checked": "2026-12-28",
         "labels": [
           {
             "label": "Use it all in one go",
@@ -1203,23 +1205,25 @@
       {
         "source": "maximize",
         "label": "Maximize",
-        "pct": 3.0,
-        "upi_pct": 3.0,
-        "card_pct": 1.15,
-        "url": "https://www.maximize.money/gift-cards/Croma/873",
+        "pct": 2.5,
+        "upi_pct": 2.5,
+        "card_pct": 0.45,
+        "url": "https://www.maximize.money/gift-cards/Croma%20%28Custom%29/220",
         "online": true,
         "offline": true,
         "denominations": [
-          1000,
+          500,
           2000,
-          5000
+          2500,
+          5000,
+          10000
         ],
-        "typed": false,
-        "typed_min": null,
-        "typed_max": null,
+        "typed": true,
+        "typed_min": 500,
+        "typed_max": 10000,
         "stack_limit": 5,
         "value_cap": null,
-        "checked": "2026-11-05",
+        "checked": "2026-12-28",
         "labels": [
           {
             "label": "In stores only",
@@ -1260,8 +1264,7 @@
         "2026-08-26": 3.0
       },
       "maximize": {
-        "2026-07-26": 2.55,
-        "2026-08-27": 3.0
+        "2026-07-26": 2.5
       }
     }
   },
@@ -1296,7 +1299,7 @@
         "typed_max": 10000,
         "stack_limit": null,
         "value_cap": null,
-        "checked": "2026-11-09",
+        "checked": "2026-12-28",
         "labels": [
           {
             "label": "In stores only",
@@ -1373,7 +1376,7 @@
         "label": "Maximize",
         "pct": 5.5,
         "upi_pct": 5.5,
-        "card_pct": 3.6,
+        "card_pct": 3.51,
         "url": "https://www.maximize.money/gift-cards/MakeMyTrip/1314",
         "online": true,
         "offline": false,
@@ -1392,7 +1395,7 @@
         "typed_max": 100000,
         "stack_limit": 3,
         "value_cap": null,
-        "checked": "2026-11-05",
+        "checked": "2026-12-28",
         "labels": []
       }
     ],
@@ -1472,7 +1475,7 @@
         "label": "Maximize",
         "pct": 5.25,
         "upi_pct": 5.25,
-        "card_pct": 3.35,
+        "card_pct": 3.2,
         "url": "https://www.maximize.money/gift-cards/Yatra/470",
         "online": true,
         "offline": false,
@@ -1489,7 +1492,7 @@
         "typed_max": 50000,
         "stack_limit": 1,
         "value_cap": null,
-        "checked": "2026-11-05",
+        "checked": "2026-12-28",
         "labels": [
           {
             "label": "Use it all in one go",
@@ -1584,7 +1587,7 @@
         "typed_max": null,
         "stack_limit": 15,
         "value_cap": null,
-        "checked": "2026-11-09",
+        "checked": "2026-12-28",
         "labels": [
           {
             "label": "No other offers",
@@ -1596,8 +1599,8 @@
         "source": "maximize",
         "label": "Maximize",
         "pct": 7.0,
-        "upi_pct": 7.0,
-        "card_pct": 5.1,
+        "upi_pct": 7,
+        "card_pct": 4.95,
         "url": "https://www.maximize.money/gift-cards/Cleartrip/377",
         "online": true,
         "offline": false,
@@ -1616,7 +1619,7 @@
         "typed_max": 10000,
         "stack_limit": 15,
         "value_cap": null,
-        "checked": "2026-11-05",
+        "checked": "2026-12-28",
         "labels": [
           {
             "label": "No other offers",
@@ -1693,11 +1696,35 @@
     },
     "sellers": [
       {
+        "source": "maximize",
+        "label": "Maximize",
+        "pct": 21.5,
+        "upi_pct": 21.5,
+        "card_pct": 19.45,
+        "url": "https://www.maximize.money/gift-cards/PVR/553",
+        "online": true,
+        "offline": false,
+        "denominations": [
+          200,
+          500,
+          1000,
+          2000,
+          5000
+        ],
+        "typed": true,
+        "typed_min": 100,
+        "typed_max": 5000,
+        "stack_limit": null,
+        "value_cap": null,
+        "checked": "2026-12-28",
+        "labels": []
+      },
+      {
         "source": "gyftr",
         "label": "Gyftr",
-        "pct": 16.0,
-        "upi_pct": 16.0,
-        "card_pct": 14.0,
+        "pct": 19.0,
+        "upi_pct": 19.0,
+        "card_pct": 17.0,
         "url": "https://www.gyftr.com/pvr",
         "online": true,
         "offline": false,
@@ -1714,7 +1741,7 @@
         "typed_max": null,
         "stack_limit": null,
         "value_cap": null,
-        "checked": "2026-11-09",
+        "checked": "2026-12-28",
         "labels": [
           {
             "label": "Online only",
@@ -1729,35 +1756,11 @@
             "quote": "Gift Vouchers CANNOT be clubbed with the 'APP100' coupon code."
           }
         ]
-      },
-      {
-        "source": "maximize",
-        "label": "Maximize",
-        "pct": 10.0,
-        "upi_pct": 10.0,
-        "card_pct": 8.1,
-        "url": "https://www.maximize.money/gift-cards/PVR/553",
-        "online": true,
-        "offline": false,
-        "denominations": [
-          200,
-          500,
-          1000,
-          2000,
-          5000
-        ],
-        "typed": true,
-        "typed_min": 100,
-        "typed_max": 5000,
-        "stack_limit": null,
-        "value_cap": null,
-        "checked": "2026-11-05",
-        "labels": []
       }
     ],
     "best": {
-      "source": "dealo",
-      "pct": 19.0
+      "source": "maximize",
+      "pct": 21.5
     },
     "online": true,
     "offline": true,
@@ -1781,15 +1784,17 @@
         "2026-11-09": 10.0,
         "2026-11-26": 19.0
       },
-      "gyftr": {
-        "2026-07-02": 18.0,
-        "2026-08-26": 16.0
-      },
       "maximize": {
         "2026-07-26": 24.0,
         "2026-08-27": 20.5,
         "2026-09-28": 6.0,
-        "2026-11-05": 10.0
+        "2026-11-05": 10.0,
+        "2026-12-28": 21.5
+      },
+      "gyftr": {
+        "2026-07-02": 18.0,
+        "2026-08-26": 16.0,
+        "2026-12-28": 19.0
       }
     }
   },
@@ -1836,8 +1841,8 @@
         "source": "maximize",
         "label": "Maximize",
         "pct": 4.0,
-        "upi_pct": 4.0,
-        "card_pct": 2.1,
+        "upi_pct": 4,
+        "card_pct": 1.95,
         "url": "https://www.maximize.money/gift-cards/BookMyShow/375",
         "online": true,
         "offline": false,
@@ -1854,7 +1859,7 @@
         "typed_max": 10000,
         "stack_limit": null,
         "value_cap": null,
-        "checked": "2026-11-05",
+        "checked": "2026-12-28",
         "labels": [
           {
             "label": "Online only",
@@ -1934,8 +1939,8 @@
         "source": "maximize",
         "label": "Maximize",
         "pct": 4.0,
-        "upi_pct": 4.0,
-        "card_pct": 2.1,
+        "upi_pct": 4,
+        "card_pct": 1.95,
         "url": "https://www.maximize.money/gift-cards/Uber/433",
         "online": true,
         "offline": false,
@@ -1952,7 +1957,7 @@
         "typed_max": 10000,
         "stack_limit": null,
         "value_cap": null,
-        "checked": "2026-11-05",
+        "checked": "2026-12-28",
         "labels": []
       },
       {
@@ -1972,7 +1977,7 @@
         "typed_max": null,
         "stack_limit": null,
         "value_cap": null,
-        "checked": "2026-11-09",
+        "checked": "2026-12-28",
         "labels": [
           {
             "label": "No other offers",
@@ -2070,7 +2075,7 @@
         "typed_max": null,
         "stack_limit": null,
         "value_cap": null,
-        "checked": "2026-11-09",
+        "checked": "2026-12-28",
         "labels": [
           {
             "label": "Online only",
@@ -2090,8 +2095,8 @@
         "source": "maximize",
         "label": "Maximize",
         "pct": 3.0,
-        "upi_pct": 3.0,
-        "card_pct": 1.1,
+        "upi_pct": 3,
+        "card_pct": 0.95,
         "url": "https://www.maximize.money/gift-cards/Bigbasket/499",
         "online": true,
         "offline": false,
@@ -2106,7 +2111,7 @@
         "typed_max": null,
         "stack_limit": null,
         "value_cap": null,
-        "checked": "2026-11-05",
+        "checked": "2026-12-28",
         "labels": []
       }
     ],
@@ -2187,40 +2192,6 @@
     },
     "sellers": [
       {
-        "source": "maximize",
-        "label": "Maximize",
-        "pct": 2.75,
-        "upi_pct": 2.75,
-        "card_pct": 0.85,
-        "url": "https://www.maximize.money/gift-cards/Blinkit/903",
-        "online": true,
-        "offline": false,
-        "denominations": [
-          250,
-          500,
-          1000,
-          2000,
-          3000,
-          5000
-        ],
-        "typed": false,
-        "typed_min": null,
-        "typed_max": null,
-        "stack_limit": 1,
-        "value_cap": null,
-        "checked": "2026-11-05",
-        "labels": [
-          {
-            "label": "Online only",
-            "quote": "Redeemable only on the Blinkit Mobile App (Android/iOS)."
-          },
-          {
-            "label": "No other offers",
-            "quote": "Cannot be clubbed with other discounts, promo codes, or bank offers."
-          }
-        ]
-      },
-      {
         "source": "gyftr",
         "label": "Gyftr",
         "pct": 2.5,
@@ -2241,7 +2212,7 @@
         "typed_max": null,
         "stack_limit": null,
         "value_cap": null,
-        "checked": "2026-11-09",
+        "checked": "2026-12-28",
         "labels": [
           {
             "label": "Online only",
@@ -2252,11 +2223,45 @@
             "quote": "The GV/GC can be clubbed with the existing offers."
           }
         ]
+      },
+      {
+        "source": "maximize",
+        "label": "Maximize",
+        "pct": 2.5,
+        "upi_pct": 2.5,
+        "card_pct": 0.45,
+        "url": "https://www.maximize.money/gift-cards/Blinkit/903",
+        "online": true,
+        "offline": false,
+        "denominations": [
+          250,
+          500,
+          1000,
+          2000,
+          3000,
+          5000
+        ],
+        "typed": false,
+        "typed_min": null,
+        "typed_max": null,
+        "stack_limit": 1,
+        "value_cap": null,
+        "checked": "2026-12-28",
+        "labels": [
+          {
+            "label": "Online only",
+            "quote": "Redeemable only on the Blinkit Mobile App (Android/iOS)."
+          },
+          {
+            "label": "No other offers",
+            "quote": "Cannot be clubbed with other discounts, promo codes, or bank offers."
+          }
+        ]
       }
     ],
     "best": {
-      "source": "maximize",
-      "pct": 2.75
+      "source": "gyftr",
+      "pct": 2.5
     },
     "online": true,
     "offline": false,
@@ -2275,11 +2280,12 @@
         "2026-12-09": 2.15,
         "2026-12-10": 2.0
       },
-      "maximize": {
-        "2026-07-26": 2.75
-      },
       "gyftr": {
         "2026-08-05": 2.5
+      },
+      "maximize": {
+        "2026-07-26": 2.75,
+        "2026-12-28": 2.5
       }
     }
   },
@@ -2314,33 +2320,11 @@
     },
     "sellers": [
       {
-        "source": "gyftr",
-        "label": "Gyftr",
-        "pct": 2.0,
-        "upi_pct": 2.0,
-        "card_pct": 0.0,
-        "url": "https://www.gyftr.com/zepto",
-        "online": true,
-        "offline": false,
-        "denominations": [
-          500,
-          1000,
-          2000
-        ],
-        "typed": false,
-        "typed_min": null,
-        "typed_max": null,
-        "stack_limit": null,
-        "value_cap": null,
-        "checked": "2026-11-09",
-        "labels": []
-      },
-      {
         "source": "maximize",
         "label": "Maximize",
         "pct": 0.75,
         "upi_pct": 0.75,
-        "card_pct": 0.0,
+        "card_pct": 0,
         "url": "https://www.maximize.money/gift-cards/Zepto/205",
         "online": true,
         "offline": false,
@@ -2356,13 +2340,13 @@
         "typed_max": 10000,
         "stack_limit": 1,
         "value_cap": null,
-        "checked": "2026-11-05",
+        "checked": "2026-12-28",
         "labels": []
       }
     ],
     "best": {
-      "source": "gyftr",
-      "pct": 2.0
+      "source": "dealo",
+      "pct": 1.0
     },
     "online": true,
     "offline": false,
@@ -2378,9 +2362,6 @@
     "history": {
       "dealo": {
         "2026-12-13": 1.0
-      },
-      "gyftr": {
-        "2026-10-19": 2.0
       },
       "maximize": {
         "2026-07-26": 1.25,
@@ -2456,7 +2437,7 @@
         "typed_max": null,
         "stack_limit": null,
         "value_cap": null,
-        "checked": "2026-11-09",
+        "checked": "2026-12-28",
         "labels": [
           {
             "label": "Works with offers",
@@ -2468,8 +2449,8 @@
         "source": "maximize",
         "label": "Maximize",
         "pct": 10.0,
-        "upi_pct": 10.0,
-        "card_pct": 8.1,
+        "upi_pct": 10,
+        "card_pct": 7.95,
         "url": "https://www.maximize.money/gift-cards/TataCliq/430",
         "online": true,
         "offline": false,
@@ -2487,7 +2468,7 @@
         "typed_max": null,
         "stack_limit": null,
         "value_cap": null,
-        "checked": "2026-11-05",
+        "checked": "2026-12-28",
         "labels": []
       }
     ],
@@ -2558,7 +2539,7 @@
         "label": "Maximize",
         "pct": 6.75,
         "upi_pct": 6.75,
-        "card_pct": 4.85,
+        "card_pct": 4.7,
         "url": "https://www.maximize.money/gift-cards/Pepperfry/443",
         "online": true,
         "offline": false,
@@ -2575,7 +2556,7 @@
         "typed_max": 10000,
         "stack_limit": 5,
         "value_cap": null,
-        "checked": "2026-11-05",
+        "checked": "2026-12-28",
         "labels": []
       }
     ],
@@ -2648,8 +2629,8 @@
         "source": "maximize",
         "label": "Maximize",
         "pct": 5.0,
-        "upi_pct": 5.0,
-        "card_pct": 3.1,
+        "upi_pct": 5,
+        "card_pct": 2.95,
         "url": "https://www.maximize.money/gift-cards/IKEA/716",
         "online": true,
         "offline": true,
@@ -2665,7 +2646,7 @@
         "typed_max": null,
         "stack_limit": null,
         "value_cap": null,
-        "checked": "2026-11-05",
+        "checked": "2026-12-28",
         "labels": []
       }
     ],
@@ -2730,8 +2711,8 @@
         "source": "maximize",
         "label": "Maximize",
         "pct": 6.0,
-        "upi_pct": 6.0,
-        "card_pct": 4.1,
+        "upi_pct": 6,
+        "card_pct": 3.95,
         "url": "https://www.maximize.money/gift-cards/Urban%20Ladder/721",
         "online": true,
         "offline": false,
@@ -2750,7 +2731,7 @@
         "typed_max": null,
         "stack_limit": 5,
         "value_cap": null,
-        "checked": "2026-11-05",
+        "checked": "2026-12-28",
         "labels": []
       }
     ],
@@ -2822,11 +2803,40 @@
     },
     "sellers": [
       {
+        "source": "maximize",
+        "label": "Maximize",
+        "pct": 18.0,
+        "upi_pct": 18,
+        "card_pct": 15.95,
+        "url": "https://www.maximize.money/gift-cards/Dominos/1017",
+        "online": true,
+        "offline": false,
+        "denominations": [
+          250,
+          500,
+          750,
+          1000,
+          1500
+        ],
+        "typed": true,
+        "typed_min": 100,
+        "typed_max": 10000,
+        "stack_limit": 1,
+        "value_cap": null,
+        "checked": "2026-12-28",
+        "labels": [
+          {
+            "label": "No other offers",
+            "quote": "GV/e-Pay cannot be combined with existing offers and with Domino’s wallet balance. GV/e-Pay cannot be redeemed on specific block-out dates as may be intimated/updated by Jubilant FoodWorks Ltd./Domino’s on its website from time to time."
+          }
+        ]
+      },
+      {
         "source": "gyftr",
         "label": "Gyftr",
-        "pct": 12.0,
-        "upi_pct": 12.0,
-        "card_pct": 12.0,
+        "pct": 14.0,
+        "upi_pct": 14.0,
+        "card_pct": 14.0,
         "url": "https://www.gyftr.com/dominos",
         "online": true,
         "offline": false,
@@ -2845,47 +2855,18 @@
         "typed_max": 10000,
         "stack_limit": 1,
         "value_cap": null,
-        "checked": "2026-11-09",
+        "checked": "2026-12-28",
         "labels": [
           {
             "label": "Works with offers",
             "quote": "The GV/e-Pay can be clubbed with the existing offers. GV/e-Pay cannot be redeemed on specific block-out dates as may be intimated /updated by Jubilant FoodWorks Ltd./ Domino’s on its website from time to time."
           }
         ]
-      },
-      {
-        "source": "maximize",
-        "label": "Maximize",
-        "pct": 12.0,
-        "upi_pct": 12.0,
-        "card_pct": 10.1,
-        "url": "https://www.maximize.money/gift-cards/Dominos/1017",
-        "online": true,
-        "offline": false,
-        "denominations": [
-          250,
-          500,
-          750,
-          1000,
-          1500
-        ],
-        "typed": true,
-        "typed_min": 100,
-        "typed_max": 10000,
-        "stack_limit": 1,
-        "value_cap": null,
-        "checked": "2026-11-05",
-        "labels": [
-          {
-            "label": "No other offers",
-            "quote": "GV/e-Pay cannot be combined with existing offers and with Domino’s wallet balance. GV/e-Pay cannot be redeemed on specific block-out dates as may be intimated/updated by Jubilant FoodWorks Ltd./Domino’s on its website from time to time."
-          }
-        ]
       }
     ],
     "best": {
-      "source": "dealo",
-      "pct": 15.0
+      "source": "maximize",
+      "pct": 18.0
     },
     "online": true,
     "offline": false,
@@ -2908,14 +2889,16 @@
         "2026-11-03": 16.0,
         "2026-12-11": 15.0
       },
+      "maximize": {
+        "2026-07-26": 18.0,
+        "2026-10-19": 12.0,
+        "2026-12-28": 18.0
+      },
       "gyftr": {
         "2026-07-02": 17.0,
         "2026-09-28": 15.0,
-        "2026-10-19": 12.0
-      },
-      "maximize": {
-        "2026-07-26": 18.0,
-        "2026-10-19": 12.0
+        "2026-10-19": 12.0,
+        "2026-12-28": 14.0
       }
     }
   },
@@ -2962,8 +2945,8 @@
         "source": "maximize",
         "label": "Maximize",
         "pct": 11.0,
-        "upi_pct": 11.0,
-        "card_pct": 9.1,
+        "upi_pct": 11,
+        "card_pct": 8.95,
         "url": "https://www.maximize.money/gift-cards/PizzaHut/665",
         "online": true,
         "offline": true,
@@ -2979,7 +2962,7 @@
         "typed_max": null,
         "stack_limit": 1,
         "value_cap": null,
-        "checked": "2026-11-05",
+        "checked": "2026-12-28",
         "labels": [
           {
             "label": "Use it all in one go",
@@ -3008,7 +2991,7 @@
         "typed_max": null,
         "stack_limit": 1,
         "value_cap": null,
-        "checked": "2026-11-09",
+        "checked": "2026-12-28",
         "labels": [
           {
             "label": "Use it all in one go",
@@ -3099,7 +3082,7 @@
         "label": "Maximize",
         "pct": 6.25,
         "upi_pct": 6.25,
-        "card_pct": 4.35,
+        "card_pct": 4.2,
         "url": "https://www.maximize.money/gift-cards/KFC/811",
         "online": true,
         "offline": true,
@@ -3116,7 +3099,7 @@
         "typed_max": null,
         "stack_limit": 1,
         "value_cap": null,
-        "checked": "2026-11-05",
+        "checked": "2026-12-28",
         "labels": [
           {
             "label": "In stores only",
@@ -3148,7 +3131,7 @@
         "typed_max": null,
         "stack_limit": 1,
         "value_cap": null,
-        "checked": "2026-11-09",
+        "checked": "2026-12-28",
         "labels": [
           {
             "label": "Use it all in one go",
@@ -3224,8 +3207,8 @@
         "source": "maximize",
         "label": "Maximize",
         "pct": 11.0,
-        "upi_pct": 11.0,
-        "card_pct": 9.1,
+        "upi_pct": 11,
+        "card_pct": 8.95,
         "url": "https://www.maximize.money/gift-cards/Subway/896",
         "online": false,
         "offline": true,
@@ -3241,7 +3224,7 @@
         "typed_max": null,
         "stack_limit": null,
         "value_cap": null,
-        "checked": "2026-11-05",
+        "checked": "2026-12-28",
         "labels": []
       },
       {
@@ -3265,7 +3248,7 @@
         "typed_max": null,
         "stack_limit": null,
         "value_cap": null,
-        "checked": "2026-11-09",
+        "checked": "2026-12-28",
         "labels": [
           {
             "label": "In stores only",
@@ -3351,7 +3334,7 @@
         "label": "Maximize",
         "pct": 8.75,
         "upi_pct": 8.75,
-        "card_pct": 6.85,
+        "card_pct": 6.7,
         "url": "https://www.maximize.money/gift-cards/Starbucks/321",
         "online": false,
         "offline": true,
@@ -3364,7 +3347,7 @@
         "typed_max": null,
         "stack_limit": 1,
         "value_cap": null,
-        "checked": "2026-11-05",
+        "checked": "2026-12-28",
         "labels": []
       },
       {
@@ -3385,7 +3368,7 @@
         "typed_max": null,
         "stack_limit": 1,
         "value_cap": null,
-        "checked": "2026-11-09",
+        "checked": "2026-12-28",
         "labels": []
       }
     ],
@@ -3463,7 +3446,7 @@
         "label": "Maximize",
         "pct": 9.25,
         "upi_pct": 9.25,
-        "card_pct": 7.35,
+        "card_pct": 7.2,
         "url": "https://www.maximize.money/gift-cards/Lifestyle%20Online/572",
         "online": true,
         "offline": false,
@@ -3476,7 +3459,7 @@
         "typed_max": null,
         "stack_limit": null,
         "value_cap": null,
-        "checked": "2026-11-05",
+        "checked": "2026-12-28",
         "labels": [
           {
             "label": "Online only",
@@ -3502,7 +3485,7 @@
         "typed_max": null,
         "stack_limit": 10,
         "value_cap": null,
-        "checked": "2026-11-09",
+        "checked": "2026-12-28",
         "labels": []
       }
     ],
@@ -3645,9 +3628,9 @@
       {
         "source": "maximize",
         "label": "Maximize",
-        "pct": 4.25,
-        "upi_pct": 4.25,
-        "card_pct": 3.1,
+        "pct": 5.0,
+        "upi_pct": 5,
+        "card_pct": 2.95,
         "url": "https://www.maximize.money/gift-cards/Decathlon/387",
         "online": true,
         "offline": true,
@@ -3663,7 +3646,7 @@
         "typed_max": 10000,
         "stack_limit": null,
         "value_cap": null,
-        "checked": "2026-11-05",
+        "checked": "2026-12-28",
         "labels": []
       },
       {
@@ -3686,7 +3669,7 @@
         "typed_max": null,
         "stack_limit": 10,
         "value_cap": 10000,
-        "checked": "2026-11-09",
+        "checked": "2026-12-28",
         "labels": [
           {
             "label": "Works with offers",
@@ -3697,7 +3680,7 @@
     ],
     "best": {
       "source": "maximize",
-      "pct": 4.25
+      "pct": 5.0
     },
     "online": true,
     "offline": true,
@@ -3722,7 +3705,8 @@
       },
       "maximize": {
         "2026-07-26": 4.0,
-        "2026-10-19": 4.25
+        "2026-10-19": 4.25,
+        "2026-12-28": 5.0
       },
       "gyftr": {
         "2026-07-02": 4.0
@@ -3801,7 +3785,7 @@
         "typed_max": null,
         "stack_limit": 1,
         "value_cap": null,
-        "checked": "2026-11-09",
+        "checked": "2026-12-28",
         "labels": [
           {
             "label": "In stores only",
@@ -3822,7 +3806,7 @@
         "label": "Maximize",
         "pct": 10.75,
         "upi_pct": 10.75,
-        "card_pct": 8.85,
+        "card_pct": 8.7,
         "url": "https://www.maximize.money/gift-cards/Puma/669",
         "online": false,
         "offline": true,
@@ -3839,7 +3823,7 @@
         "typed_max": null,
         "stack_limit": 1,
         "value_cap": null,
-        "checked": "2026-11-05",
+        "checked": "2026-12-28",
         "labels": [
           {
             "label": "In stores only",
@@ -3916,7 +3900,7 @@
         "label": "Maximize",
         "pct": 11.75,
         "upi_pct": 11.75,
-        "card_pct": 9.85,
+        "card_pct": 9.7,
         "url": "https://www.maximize.money/gift-cards/Skechers/288",
         "online": true,
         "offline": true,
@@ -3935,7 +3919,7 @@
         "typed_max": 10000,
         "stack_limit": null,
         "value_cap": null,
-        "checked": "2026-11-05",
+        "checked": "2026-12-28",
         "labels": [
           {
             "label": "Use it all in one go",
@@ -3952,7 +3936,7 @@
         "label": "Gyftr",
         "pct": 10.0,
         "upi_pct": 10.0,
-        "card_pct": 10.0,
+        "card_pct": 8.0,
         "url": "https://www.gyftr.com/skechers",
         "online": true,
         "offline": true,
@@ -3967,7 +3951,7 @@
         "typed_max": 10000,
         "stack_limit": null,
         "value_cap": null,
-        "checked": "2026-11-09",
+        "checked": "2026-12-28",
         "labels": [
           {
             "label": "In stores only",
@@ -4050,7 +4034,7 @@
         "label": "Maximize",
         "pct": 10.25,
         "upi_pct": 10.25,
-        "card_pct": 8.35,
+        "card_pct": 8.2,
         "url": "https://www.maximize.money/gift-cards/Bata/1213",
         "online": false,
         "offline": true,
@@ -4065,7 +4049,7 @@
         "typed_max": null,
         "stack_limit": 7,
         "value_cap": null,
-        "checked": "2026-11-05",
+        "checked": "2026-12-28",
         "labels": []
       },
       {
@@ -4073,7 +4057,7 @@
         "label": "Gyftr",
         "pct": 7.0,
         "upi_pct": 7.0,
-        "card_pct": 5.0,
+        "card_pct": 7.0,
         "url": "https://www.gyftr.com/bata",
         "online": false,
         "offline": true,
@@ -4089,7 +4073,7 @@
         "typed_max": 10000,
         "stack_limit": null,
         "value_cap": 20000,
-        "checked": "2026-11-09",
+        "checked": "2026-12-28",
         "labels": [
           {
             "label": "In stores only",
@@ -4184,8 +4168,8 @@
         "source": "maximize",
         "label": "Maximize",
         "pct": 13.0,
-        "upi_pct": 13.0,
-        "card_pct": 11.1,
+        "upi_pct": 13,
+        "card_pct": 10.95,
         "url": "https://www.maximize.money/gift-cards/Lenskartcom/1209",
         "online": true,
         "offline": true,
@@ -4203,7 +4187,7 @@
         "typed_max": null,
         "stack_limit": null,
         "value_cap": null,
-        "checked": "2026-11-05",
+        "checked": "2026-12-28",
         "labels": []
       },
       {
@@ -4229,7 +4213,7 @@
         "typed_max": null,
         "stack_limit": null,
         "value_cap": 100000,
-        "checked": "2026-11-09",
+        "checked": "2026-12-28",
         "labels": [
           {
             "label": "Works with offers",
@@ -4309,8 +4293,8 @@
         "source": "maximize",
         "label": "Maximize",
         "pct": 7.0,
-        "upi_pct": 7.0,
-        "card_pct": 5.1,
+        "upi_pct": 7,
+        "card_pct": 4.95,
         "url": "https://www.maximize.money/gift-cards/Boat/554",
         "online": true,
         "offline": false,
@@ -4324,7 +4308,7 @@
         "typed_max": 5000,
         "stack_limit": null,
         "value_cap": null,
-        "checked": "2026-11-05",
+        "checked": "2026-12-28",
         "labels": [
           {
             "label": "Works with offers",
@@ -4388,7 +4372,7 @@
         "typed_max": 10000,
         "stack_limit": 5,
         "value_cap": null,
-        "checked": "2026-11-09",
+        "checked": "2026-12-28",
         "labels": [
           {
             "label": "In stores only",
@@ -4408,8 +4392,8 @@
         "source": "maximize",
         "label": "Maximize",
         "pct": 8.0,
-        "upi_pct": 8.0,
-        "card_pct": 6.1,
+        "upi_pct": 8,
+        "card_pct": 5.95,
         "url": "https://www.maximize.money/gift-cards/Titan/253",
         "online": false,
         "offline": true,
@@ -4428,7 +4412,7 @@
         "typed_max": 10000,
         "stack_limit": 5,
         "value_cap": null,
-        "checked": "2026-11-05",
+        "checked": "2026-12-28",
         "labels": [
           {
             "label": "Full-price items only",
@@ -4519,7 +4503,7 @@
         "label": "Maximize",
         "pct": 6.75,
         "upi_pct": 6.75,
-        "card_pct": 4.85,
+        "card_pct": 4.7,
         "url": "https://www.maximize.money/gift-cards/FirstCry/350",
         "online": true,
         "offline": false,
@@ -4538,7 +4522,7 @@
         "typed_max": null,
         "stack_limit": 1,
         "value_cap": null,
-        "checked": "2026-11-05",
+        "checked": "2026-12-28",
         "labels": []
       },
       {
@@ -4564,7 +4548,7 @@
         "typed_max": null,
         "stack_limit": 1,
         "value_cap": null,
-        "checked": "2026-11-09",
+        "checked": "2026-12-28",
         "labels": [
           {
             "label": "Works with offers",
@@ -4648,8 +4632,8 @@
         "source": "maximize",
         "label": "Maximize",
         "pct": 16.0,
-        "upi_pct": 16.0,
-        "card_pct": 14.1,
+        "upi_pct": 16,
+        "card_pct": 13.95,
         "url": "https://www.maximize.money/gift-cards/Netmeds/280",
         "online": true,
         "offline": false,
@@ -4663,7 +4647,7 @@
         "typed_max": null,
         "stack_limit": null,
         "value_cap": null,
-        "checked": "2026-11-05",
+        "checked": "2026-12-28",
         "labels": [
           {
             "label": "No other offers",
@@ -4692,7 +4676,7 @@
         "typed_max": null,
         "stack_limit": null,
         "value_cap": null,
-        "checked": "2026-11-09",
+        "checked": "2026-12-28",
         "labels": [
           {
             "label": "No other offers",
@@ -4777,7 +4761,7 @@
         "label": "Maximize",
         "pct": 16.25,
         "upi_pct": 16.25,
-        "card_pct": 14.35,
+        "card_pct": 14.2,
         "url": "https://www.maximize.money/gift-cards/Frido/518",
         "online": true,
         "offline": false,
@@ -4793,7 +4777,7 @@
         "typed_max": null,
         "stack_limit": null,
         "value_cap": null,
-        "checked": "2026-11-05",
+        "checked": "2026-12-28",
         "labels": []
       },
       {
@@ -4816,7 +4800,7 @@
         "typed_max": null,
         "stack_limit": null,
         "value_cap": null,
-        "checked": "2026-11-09",
+        "checked": "2026-12-28",
         "labels": [
           {
             "label": "No other offers",
@@ -4892,7 +4876,7 @@
         "label": "Maximize",
         "pct": 16.75,
         "upi_pct": 16.75,
-        "card_pct": 14.85,
+        "card_pct": 14.7,
         "url": "https://www.maximize.money/gift-cards/Daily%20Objects/816",
         "online": true,
         "offline": false,
@@ -4907,7 +4891,7 @@
         "typed_max": null,
         "stack_limit": 1,
         "value_cap": null,
-        "checked": "2026-11-05",
+        "checked": "2026-12-28",
         "labels": [
           {
             "label": "Use it all in one go",
@@ -4939,7 +4923,7 @@
         "typed_max": null,
         "stack_limit": 1,
         "value_cap": null,
-        "checked": "2026-11-09",
+        "checked": "2026-12-28",
         "labels": [
           {
             "label": "Use it all in one go",
@@ -5045,7 +5029,7 @@
         "typed_max": 10000,
         "stack_limit": null,
         "value_cap": null,
-        "checked": "2026-11-09",
+        "checked": "2026-12-28",
         "labels": [
           {
             "label": "Online only",
@@ -5061,8 +5045,8 @@
         "source": "maximize",
         "label": "Maximize",
         "pct": 23.0,
-        "upi_pct": 23.0,
-        "card_pct": 21.1,
+        "upi_pct": 23,
+        "card_pct": 20.95,
         "url": "https://www.maximize.money/gift-cards/Beyoung/498",
         "online": true,
         "offline": false,
@@ -5077,7 +5061,7 @@
         "typed_max": 10000,
         "stack_limit": null,
         "value_cap": null,
-        "checked": "2026-11-05",
+        "checked": "2026-12-28",
         "labels": []
       }
     ],
@@ -5158,43 +5142,11 @@
     },
     "sellers": [
       {
-        "source": "gyftr",
-        "label": "Gyftr",
-        "pct": 8.5,
-        "upi_pct": 8.5,
-        "card_pct": 7.0,
-        "url": "https://www.gyftr.com/ixigo",
-        "online": true,
-        "offline": false,
-        "denominations": [
-          500,
-          1000,
-          1500,
-          2000
-        ],
-        "typed": false,
-        "typed_min": null,
-        "typed_max": null,
-        "stack_limit": 1,
-        "value_cap": null,
-        "checked": "2026-11-09",
-        "labels": [
-          {
-            "label": "Use it all in one go",
-            "quote": "This is a one-time use GV/GC. The remaining balance in the GV/GC will be forfeited once the card is redeemed."
-          },
-          {
-            "label": "No other offers",
-            "quote": "GV/GC cannot be clubbed with existing offers on the ixigo website/app."
-          }
-        ]
-      },
-      {
         "source": "maximize",
         "label": "Maximize",
         "pct": 8.5,
         "upi_pct": 8.5,
-        "card_pct": 6.6,
+        "card_pct": 6.45,
         "url": "https://www.maximize.money/gift-cards/Ixigo/533",
         "online": true,
         "offline": false,
@@ -5211,7 +5163,7 @@
         "typed_max": null,
         "stack_limit": 1,
         "value_cap": null,
-        "checked": "2026-11-05",
+        "checked": "2026-12-28",
         "labels": [
           {
             "label": "Online only",
@@ -5229,7 +5181,7 @@
       }
     ],
     "best": {
-      "source": "gyftr",
+      "source": "maximize",
       "pct": 8.5
     },
     "online": true,
@@ -5250,9 +5202,6 @@
     "history": {
       "dealo": {
         "2026-11-10": 5.0
-      },
-      "gyftr": {
-        "2026-07-02": 8.5
       },
       "maximize": {
         "2026-10-19": 8.5
@@ -5289,7 +5238,7 @@
         "label": "Maximize",
         "pct": 10.25,
         "upi_pct": 10.25,
-        "card_pct": 8.35,
+        "card_pct": 8.2,
         "url": "https://www.maximize.money/gift-cards/ThirdWaveCoffee/1244",
         "online": true,
         "offline": true,
@@ -5304,7 +5253,7 @@
         "typed_max": 5000,
         "stack_limit": 1,
         "value_cap": null,
-        "checked": "2026-11-05",
+        "checked": "2026-12-28",
         "labels": [
           {
             "label": "Works with offers",
@@ -5400,7 +5349,7 @@
         "typed_max": null,
         "stack_limit": null,
         "value_cap": null,
-        "checked": "2026-11-09",
+        "checked": "2026-12-28",
         "labels": [
           {
             "label": "Full-price items only",
@@ -5413,7 +5362,7 @@
         "label": "Maximize",
         "pct": 9.75,
         "upi_pct": 9.75,
-        "card_pct": 7.85,
+        "card_pct": 7.7,
         "url": "https://www.maximize.money/gift-cards/Philips/921",
         "online": true,
         "offline": false,
@@ -5428,7 +5377,7 @@
         "typed_max": null,
         "stack_limit": null,
         "value_cap": null,
-        "checked": "2026-11-05",
+        "checked": "2026-12-28",
         "labels": []
       }
     ],
@@ -5456,67 +5405,6 @@
       },
       "maximize": {
         "2026-10-19": 9.75
-      }
-    }
-  },
-  {
-    "slug": "birkenstock",
-    "name": "Birkenstock",
-    "website": "https://www.birkenstock.com/in/",
-    "checked": "2026-12-28",
-    "hubble": null,
-    "sellers": [
-      {
-        "source": "maximize",
-        "label": "Maximize",
-        "pct": 10.0,
-        "upi_pct": 10.0,
-        "card_pct": 8.1,
-        "url": "https://www.maximize.money/gift-cards/Birkenstock/369",
-        "online": true,
-        "offline": false,
-        "denominations": [
-          2000,
-          5000,
-          10000,
-          20000
-        ],
-        "typed": true,
-        "typed_min": 1000,
-        "typed_max": 20000,
-        "stack_limit": 5,
-        "value_cap": null,
-        "checked": "2026-11-05",
-        "labels": [
-          {
-            "label": "Works with offers",
-            "quote": "Gift cards can be combined with promotional vouchers, but usage discretion lies with the Birkenstock India team"
-          }
-        ]
-      }
-    ],
-    "best": {
-      "source": "maximize",
-      "pct": 10.0
-    },
-    "online": true,
-    "offline": false,
-    "stack": "Yes, up to 5 in one order",
-    "steps": [
-      "Online",
-      "Customer visits the Birkenstock.in",
-      "Completes shopping",
-      "Goes to checkout and selects gift card tender"
-    ],
-    "restrictions": [],
-    "multiUse": true,
-    "canClub": false,
-    "history": {
-      "dealo": {
-        "2026-11-10": 10.0
-      },
-      "maximize": {
-        "2026-07-26": 10.0
       }
     }
   },
@@ -5623,7 +5511,7 @@
         "label": "Maximize",
         "pct": 7.25,
         "upi_pct": 7.25,
-        "card_pct": 5.35,
+        "card_pct": 5.2,
         "url": "https://www.maximize.money/gift-cards/EaseMyTrip/384",
         "online": true,
         "offline": false,
@@ -5640,7 +5528,7 @@
         "typed_max": 50000,
         "stack_limit": 3,
         "value_cap": null,
-        "checked": "2026-11-05",
+        "checked": "2026-12-28",
         "labels": [
           {
             "label": "No other offers",
@@ -5719,7 +5607,7 @@
         "label": "Maximize",
         "pct": 10.75,
         "upi_pct": 10.75,
-        "card_pct": 8.85,
+        "card_pct": 8.7,
         "url": "https://www.maximize.money/gift-cards/Woodland/301",
         "online": true,
         "offline": true,
@@ -5735,7 +5623,7 @@
         "typed_max": 10000,
         "stack_limit": null,
         "value_cap": null,
-        "checked": "2026-11-05",
+        "checked": "2026-12-28",
         "labels": [
           {
             "label": "Works with offers",
@@ -5764,7 +5652,7 @@
         "typed_max": 10000,
         "stack_limit": null,
         "value_cap": null,
-        "checked": "2026-11-09",
+        "checked": "2026-12-28",
         "labels": [
           {
             "label": "Works with offers",
@@ -5893,8 +5781,8 @@
         "source": "maximize",
         "label": "Maximize",
         "pct": 8.0,
-        "upi_pct": 8.0,
-        "card_pct": 6.1,
+        "upi_pct": 8,
+        "card_pct": 5.95,
         "url": "https://www.maximize.money/gift-cards/Mokobara/622",
         "online": true,
         "offline": true,
@@ -5908,7 +5796,7 @@
         "typed_max": 30000,
         "stack_limit": null,
         "value_cap": null,
-        "checked": "2026-11-05",
+        "checked": "2026-12-28",
         "labels": []
       }
     ],
@@ -5978,36 +5866,11 @@
     },
     "sellers": [
       {
-        "source": "maximize",
-        "label": "Maximize",
-        "pct": 7.5,
-        "upi_pct": 7.5,
-        "card_pct": 5.6,
-        "url": "https://www.maximize.money/gift-cards/SNITCH/1065",
-        "online": true,
-        "offline": true,
-        "denominations": [
-          500,
-          1000,
-          1500,
-          2000,
-          3000,
-          5000
-        ],
-        "typed": true,
-        "typed_min": 100,
-        "typed_max": 10000,
-        "stack_limit": null,
-        "value_cap": null,
-        "checked": "2026-11-05",
-        "labels": []
-      },
-      {
         "source": "gyftr",
         "label": "Gyftr",
-        "pct": 7.0,
-        "upi_pct": 7.0,
-        "card_pct": 5.0,
+        "pct": 10.0,
+        "upi_pct": 10.0,
+        "card_pct": 8.0,
         "url": "https://www.gyftr.com/snitch",
         "online": true,
         "offline": true,
@@ -6024,7 +5887,7 @@
         "typed_max": 10000,
         "stack_limit": null,
         "value_cap": null,
-        "checked": "2026-11-09",
+        "checked": "2026-12-28",
         "labels": [
           {
             "label": "Use it all in one go",
@@ -6035,11 +5898,36 @@
             "quote": "GV/GC CAN be clubbed with other offers on the website, app, and stores."
           }
         ]
+      },
+      {
+        "source": "maximize",
+        "label": "Maximize",
+        "pct": 7.5,
+        "upi_pct": 7.5,
+        "card_pct": 5.45,
+        "url": "https://www.maximize.money/gift-cards/SNITCH/1065",
+        "online": true,
+        "offline": true,
+        "denominations": [
+          500,
+          1000,
+          1500,
+          2000,
+          3000,
+          5000
+        ],
+        "typed": true,
+        "typed_min": 100,
+        "typed_max": 10000,
+        "stack_limit": null,
+        "value_cap": null,
+        "checked": "2026-12-28",
+        "labels": []
       }
     ],
     "best": {
-      "source": "maximize",
-      "pct": 7.5
+      "source": "gyftr",
+      "pct": 10.0
     },
     "online": true,
     "offline": true,
@@ -6057,11 +5945,12 @@
       "dealo": {
         "2026-11-10": 6.5
       },
+      "gyftr": {
+        "2026-08-05": 7.0,
+        "2026-12-28": 10.0
+      },
       "maximize": {
         "2026-10-19": 7.5
-      },
-      "gyftr": {
-        "2026-08-05": 7.0
       }
     }
   },
@@ -6118,7 +6007,7 @@
         "typed_max": null,
         "stack_limit": 10,
         "value_cap": null,
-        "checked": "2026-11-09",
+        "checked": "2026-12-28",
         "labels": [
           {
             "label": "Works with offers",
@@ -6207,7 +6096,7 @@
         "typed_max": 10000,
         "stack_limit": null,
         "value_cap": null,
-        "checked": "2026-11-09",
+        "checked": "2026-12-28",
         "labels": [
           {
             "label": "Works with offers",
@@ -6362,7 +6251,7 @@
         "typed_max": null,
         "stack_limit": null,
         "value_cap": null,
-        "checked": "2026-11-09",
+        "checked": "2026-12-28",
         "labels": [
           {
             "label": "Works with offers",
@@ -6374,8 +6263,8 @@
         "source": "maximize",
         "label": "Maximize",
         "pct": 10.0,
-        "upi_pct": 10.0,
-        "card_pct": 8.1,
+        "upi_pct": 10,
+        "card_pct": 7.95,
         "url": "https://www.maximize.money/gift-cards/TataCliq/849",
         "online": true,
         "offline": false,
@@ -6393,7 +6282,7 @@
         "typed_max": null,
         "stack_limit": null,
         "value_cap": null,
-        "checked": "2026-11-05",
+        "checked": "2026-12-28",
         "labels": []
       }
     ],
@@ -6473,36 +6362,6 @@
     },
     "sellers": [
       {
-        "source": "maximize",
-        "label": "Maximize",
-        "pct": 25.0,
-        "upi_pct": 25.0,
-        "card_pct": 23.1,
-        "url": "https://www.maximize.money/gift-cards/Cinepolis/1312",
-        "online": true,
-        "offline": false,
-        "denominations": [
-          200,
-          500,
-          1000,
-          2000,
-          5000,
-          10000
-        ],
-        "typed": true,
-        "typed_min": 100,
-        "typed_max": 10000,
-        "stack_limit": 1,
-        "value_cap": null,
-        "checked": "2026-11-05",
-        "labels": [
-          {
-            "label": "Online only",
-            "quote": "Redeemable only on the Cinepolis website and Cinepolis Mobile App."
-          }
-        ]
-      },
-      {
         "source": "gyftr",
         "label": "Gyftr",
         "pct": 14.0,
@@ -6521,7 +6380,7 @@
         "typed_max": null,
         "stack_limit": null,
         "value_cap": null,
-        "checked": "2026-11-09",
+        "checked": "2026-12-28",
         "labels": [
           {
             "label": "Works with offers",
@@ -6531,12 +6390,12 @@
       }
     ],
     "best": {
-      "source": "maximize",
-      "pct": 25.0
+      "source": "dealo",
+      "pct": 20.0
     },
     "online": true,
     "offline": false,
-    "stack": "One voucher per order",
+    "stack": null,
     "steps": [
       "Visit cinepolisindia.com and select your city, cinema, movie, date, and show time. Then, choose your preferred seats.",
       "Review the booking details and click Proceed to Pay.",
@@ -6550,9 +6409,6 @@
         "2026-11-18": 25.0,
         "2026-12-09": 25.5,
         "2026-12-10": 20.0
-      },
-      "maximize": {
-        "2026-10-19": 25.0
       },
       "gyftr": {
         "2026-08-05": 14.0
@@ -6616,7 +6472,7 @@
         "typed_max": null,
         "stack_limit": null,
         "value_cap": null,
-        "checked": "2026-11-09",
+        "checked": "2026-12-28",
         "labels": []
       },
       {
@@ -6624,7 +6480,7 @@
         "label": "Maximize",
         "pct": 10.25,
         "upi_pct": 10.25,
-        "card_pct": 8.35,
+        "card_pct": 8.2,
         "url": "https://www.maximize.money/gift-cards/DUROFLEX/731",
         "online": true,
         "offline": false,
@@ -6639,7 +6495,7 @@
         "typed_max": null,
         "stack_limit": null,
         "value_cap": null,
-        "checked": "2026-11-05",
+        "checked": "2026-12-28",
         "labels": []
       }
     ],
@@ -6844,24 +6700,22 @@
       {
         "source": "maximize",
         "label": "Maximize",
-        "pct": 7.0,
-        "upi_pct": 7.0,
-        "card_pct": 5.1,
-        "url": "https://www.maximize.money/gift-cards/AJIO%20Luxe/700",
+        "pct": 3.75,
+        "upi_pct": 3.75,
+        "card_pct": 1.7,
+        "url": "https://www.maximize.money/gift-cards/AJIO%20Luxe/733",
         "online": true,
         "offline": false,
         "denominations": [
           5000,
-          10000,
-          20000,
-          50000
+          10000
         ],
-        "typed": true,
-        "typed_min": 2000,
-        "typed_max": 50000,
-        "stack_limit": null,
+        "typed": false,
+        "typed_min": null,
+        "typed_max": null,
+        "stack_limit": 1,
         "value_cap": null,
-        "checked": "2026-11-05",
+        "checked": "2026-12-28",
         "labels": [
           {
             "label": "Use it all in one go",
@@ -6887,7 +6741,7 @@
         "typed_max": null,
         "stack_limit": null,
         "value_cap": null,
-        "checked": "2026-11-09",
+        "checked": "2026-12-28",
         "labels": [
           {
             "label": "Use it all in one go",
@@ -6901,12 +6755,12 @@
       }
     ],
     "best": {
-      "source": "maximize",
-      "pct": 7.0
+      "source": "dealo",
+      "pct": 6.0
     },
     "online": true,
     "offline": false,
-    "stack": null,
+    "stack": "One voucher per order",
     "steps": [
       "Visit https://luxe.ajio.com/ or open the AJIO App and log in using your mobile number. Go to ‘My Account’ and click on ‘AJIO Wallet’.",
       "Go to the ‘Have a Gift Card?’ option and click on ‘Add’.",
@@ -6927,7 +6781,7 @@
         "2026-12-10": 6.0
       },
       "maximize": {
-        "2026-07-26": 7.0
+        "2026-07-26": 3.75
       },
       "gyftr": {
         "2026-07-02": 3.0
@@ -6959,7 +6813,7 @@
         "typed_max": null,
         "stack_limit": 1,
         "value_cap": null,
-        "checked": "2026-11-09",
+        "checked": "2026-12-28",
         "labels": [
           {
             "label": "Use it all in one go",
@@ -7056,7 +6910,7 @@
         "typed_max": null,
         "stack_limit": 1,
         "value_cap": null,
-        "checked": "2026-11-09",
+        "checked": "2026-12-28",
         "labels": [
           {
             "label": "Online only",
@@ -7211,7 +7065,7 @@
         "typed_max": 10000,
         "stack_limit": null,
         "value_cap": null,
-        "checked": "2026-11-09",
+        "checked": "2026-12-28",
         "labels": [
           {
             "label": "In stores only",
@@ -7227,8 +7081,8 @@
         "source": "maximize",
         "label": "Maximize",
         "pct": 12.0,
-        "upi_pct": 12.0,
-        "card_pct": 10.1,
+        "upi_pct": 12,
+        "card_pct": 9.95,
         "url": "https://www.maximize.money/gift-cards/Baskin%20Robbins/494",
         "online": false,
         "offline": true,
@@ -7246,7 +7100,7 @@
         "typed_max": 10000,
         "stack_limit": null,
         "value_cap": null,
-        "checked": "2026-11-05",
+        "checked": "2026-12-28",
         "labels": [
           {
             "label": "Full-price items only",
@@ -7322,7 +7176,7 @@
         "label": "Maximize",
         "pct": 11.75,
         "upi_pct": 11.75,
-        "card_pct": 9.85,
+        "card_pct": 9.7,
         "url": "https://www.maximize.money/gift-cards/CafeCoffeeDay/331",
         "online": true,
         "offline": true,
@@ -7339,7 +7193,7 @@
         "typed_max": 5000,
         "stack_limit": 1,
         "value_cap": null,
-        "checked": "2026-11-05",
+        "checked": "2026-12-28",
         "labels": []
       }
     ],
@@ -7407,7 +7261,7 @@
         "label": "Maximize",
         "pct": 10.25,
         "upi_pct": 10.25,
-        "card_pct": 8.35,
+        "card_pct": 8.2,
         "url": "https://www.maximize.money/gift-cards/Makemytrip%20Hotel/225",
         "online": true,
         "offline": false,
@@ -7426,7 +7280,7 @@
         "typed_max": 50000,
         "stack_limit": 3,
         "value_cap": null,
-        "checked": "2026-11-05",
+        "checked": "2026-12-28",
         "labels": [
           {
             "label": "Online only",
@@ -7513,7 +7367,7 @@
         "label": "Maximize",
         "pct": 10.25,
         "upi_pct": 10.25,
-        "card_pct": 8.35,
+        "card_pct": 8.2,
         "url": "https://www.maximize.money/gift-cards/GoIbibo%20Hotel/479",
         "online": true,
         "offline": false,
@@ -7532,7 +7386,7 @@
         "typed_max": 100000,
         "stack_limit": 3,
         "value_cap": null,
-        "checked": "2026-11-05",
+        "checked": "2026-12-28",
         "labels": [
           {
             "label": "No other offers",
@@ -7630,7 +7484,7 @@
         "typed_max": null,
         "stack_limit": null,
         "value_cap": null,
-        "checked": "2026-11-09",
+        "checked": "2026-12-28",
         "labels": [
           {
             "label": "Use it all in one go",
@@ -7647,7 +7501,7 @@
         "label": "Maximize",
         "pct": 14.75,
         "upi_pct": 14.75,
-        "card_pct": 12.85,
+        "card_pct": 12.7,
         "url": "https://www.maximize.money/gift-cards/IGP/240",
         "online": true,
         "offline": false,
@@ -7661,7 +7515,7 @@
         "typed_max": null,
         "stack_limit": null,
         "value_cap": null,
-        "checked": "2026-11-05",
+        "checked": "2026-12-28",
         "labels": [
           {
             "label": "Online only",
@@ -7744,8 +7598,8 @@
         "source": "maximize",
         "label": "Maximize",
         "pct": 15.0,
-        "upi_pct": 15.0,
-        "card_pct": 13.1,
+        "upi_pct": 15,
+        "card_pct": 12.95,
         "url": "https://www.maximize.money/gift-cards/Ferns%20N%20Petals/274",
         "online": true,
         "offline": false,
@@ -7759,7 +7613,7 @@
         "typed_max": null,
         "stack_limit": 1,
         "value_cap": null,
-        "checked": "2026-11-05",
+        "checked": "2026-12-28",
         "labels": [
           {
             "label": "Online only",
@@ -7786,7 +7640,7 @@
         "typed_max": null,
         "stack_limit": 1,
         "value_cap": null,
-        "checked": "2026-11-09",
+        "checked": "2026-12-28",
         "labels": [
           {
             "label": "Full-price items only",
@@ -7876,11 +7730,41 @@
     },
     "sellers": [
       {
+        "source": "maximize",
+        "label": "Maximize",
+        "pct": 11.0,
+        "upi_pct": 11,
+        "card_pct": 8.95,
+        "url": "https://www.maximize.money/gift-cards/RareRabbit/1288",
+        "online": true,
+        "offline": true,
+        "denominations": [
+          200,
+          500,
+          1000,
+          2000,
+          5000,
+          10000
+        ],
+        "typed": true,
+        "typed_min": 100,
+        "typed_max": 10000,
+        "stack_limit": null,
+        "value_cap": null,
+        "checked": "2026-12-28",
+        "labels": [
+          {
+            "label": "Works with offers",
+            "quote": "The GV/e-Pay can be clubbed with existing offers."
+          }
+        ]
+      },
+      {
         "source": "gyftr",
         "label": "Gyftr",
-        "pct": 12.0,
-        "upi_pct": 12.0,
-        "card_pct": 10.0,
+        "pct": 10.0,
+        "upi_pct": 10.0,
+        "card_pct": 9.0,
         "url": "https://www.gyftr.com/rare-rabbit",
         "online": true,
         "offline": true,
@@ -7899,37 +7783,7 @@
         "typed_max": 10000,
         "stack_limit": null,
         "value_cap": null,
-        "checked": "2026-11-09",
-        "labels": [
-          {
-            "label": "Works with offers",
-            "quote": "The GV/e-Pay can be clubbed with existing offers."
-          }
-        ]
-      },
-      {
-        "source": "maximize",
-        "label": "Maximize",
-        "pct": 11.0,
-        "upi_pct": 11.0,
-        "card_pct": 9.1,
-        "url": "https://www.maximize.money/gift-cards/RareRabbit/1288",
-        "online": true,
-        "offline": true,
-        "denominations": [
-          200,
-          500,
-          1000,
-          2000,
-          5000,
-          10000
-        ],
-        "typed": true,
-        "typed_min": 100,
-        "typed_max": 10000,
-        "stack_limit": null,
-        "value_cap": null,
-        "checked": "2026-11-05",
+        "checked": "2026-12-28",
         "labels": [
           {
             "label": "Works with offers",
@@ -7939,8 +7793,8 @@
       }
     ],
     "best": {
-      "source": "gyftr",
-      "pct": 12.0
+      "source": "maximize",
+      "pct": 11.0
     },
     "online": true,
     "offline": true,
@@ -7961,13 +7815,14 @@
       "dealo": {
         "2026-11-23": 8.0
       },
-      "gyftr": {
-        "2026-09-28": 9.0,
-        "2026-11-09": 12.0
-      },
       "maximize": {
         "2026-10-19": 9.0,
         "2026-11-05": 11.0
+      },
+      "gyftr": {
+        "2026-09-28": 9.0,
+        "2026-11-09": 12.0,
+        "2026-12-28": 10.0
       }
     }
   },
@@ -8030,7 +7885,7 @@
         "typed_max": 10000,
         "stack_limit": null,
         "value_cap": null,
-        "checked": "2026-11-09",
+        "checked": "2026-12-28",
         "labels": [
           {
             "label": "Works with offers",
@@ -8115,8 +7970,8 @@
         "source": "maximize",
         "label": "Maximize",
         "pct": 18.0,
-        "upi_pct": 18.0,
-        "card_pct": 16.1,
+        "upi_pct": 18,
+        "card_pct": 15.95,
         "url": "https://www.maximize.money/gift-cards/Blissclub/712",
         "online": true,
         "offline": false,
@@ -8130,7 +7985,7 @@
         "typed_max": 10000,
         "stack_limit": null,
         "value_cap": null,
-        "checked": "2026-11-05",
+        "checked": "2026-12-28",
         "labels": [
           {
             "label": "Online only",
@@ -8163,7 +8018,7 @@
         "typed_max": 10000,
         "stack_limit": null,
         "value_cap": null,
-        "checked": "2026-11-09",
+        "checked": "2026-12-28",
         "labels": [
           {
             "label": "Works with offers",
@@ -8251,8 +8106,8 @@
         "source": "maximize",
         "label": "Maximize",
         "pct": 21.0,
-        "upi_pct": 21.0,
-        "card_pct": 19.1,
+        "upi_pct": 21,
+        "card_pct": 18.95,
         "url": "https://www.maximize.money/gift-cards/Freecultr/517",
         "online": true,
         "offline": false,
@@ -8264,7 +8119,7 @@
         "typed_max": null,
         "stack_limit": 1,
         "value_cap": null,
-        "checked": "2026-11-05",
+        "checked": "2026-12-28",
         "labels": [
           {
             "label": "Online only",
@@ -8298,7 +8153,7 @@
         "typed_max": null,
         "stack_limit": 1,
         "value_cap": null,
-        "checked": "2026-11-09",
+        "checked": "2026-12-28",
         "labels": [
           {
             "label": "Full-price items only",
@@ -8406,7 +8261,7 @@
         "typed_max": null,
         "stack_limit": null,
         "value_cap": null,
-        "checked": "2026-11-09",
+        "checked": "2026-12-28",
         "labels": [
           {
             "label": "Full-price items only",
@@ -8419,7 +8274,7 @@
         "label": "Maximize",
         "pct": 17.75,
         "upi_pct": 17.75,
-        "card_pct": 15.85,
+        "card_pct": 15.7,
         "url": "https://www.maximize.money/gift-cards/Foxtale/255",
         "online": true,
         "offline": false,
@@ -8438,7 +8293,7 @@
         "typed_max": null,
         "stack_limit": null,
         "value_cap": null,
-        "checked": "2026-11-05",
+        "checked": "2026-12-28",
         "labels": []
       }
     ],
@@ -8570,7 +8425,7 @@
         "label": "Maximize",
         "pct": 8.5,
         "upi_pct": 8.5,
-        "card_pct": 6.6,
+        "card_pct": 6.45,
         "url": "https://www.maximize.money/gift-cards/Ray-Ban/361",
         "online": true,
         "offline": false,
@@ -8585,7 +8440,7 @@
         "typed_max": 10000,
         "stack_limit": 5,
         "value_cap": null,
-        "checked": "2026-11-05",
+        "checked": "2026-12-28",
         "labels": []
       }
     ],
@@ -8659,7 +8514,7 @@
         "label": "Maximize",
         "pct": 13.25,
         "upi_pct": 13.25,
-        "card_pct": 11.35,
+        "card_pct": 11.2,
         "url": "https://www.maximize.money/gift-cards/Wonderchef/471",
         "online": true,
         "offline": false,
@@ -8675,7 +8530,7 @@
         "typed_max": 20000,
         "stack_limit": null,
         "value_cap": null,
-        "checked": "2026-11-05",
+        "checked": "2026-12-28",
         "labels": [
           {
             "label": "Works with offers",
@@ -8706,7 +8561,7 @@
         "typed_max": 10000,
         "stack_limit": null,
         "value_cap": null,
-        "checked": "2026-11-09",
+        "checked": "2026-12-28",
         "labels": [
           {
             "label": "In stores only",
@@ -8796,7 +8651,7 @@
         "label": "Maximize",
         "pct": 18.75,
         "upi_pct": 18.75,
-        "card_pct": 16.85,
+        "card_pct": 16.7,
         "url": "https://www.maximize.money/gift-cards/Healthians/813",
         "online": true,
         "offline": false,
@@ -8811,7 +8666,7 @@
         "typed_max": null,
         "stack_limit": 1,
         "value_cap": null,
-        "checked": "2026-11-05",
+        "checked": "2026-12-28",
         "labels": [
           {
             "label": "Online only",
@@ -8842,7 +8697,7 @@
         "typed_max": 10000,
         "stack_limit": null,
         "value_cap": null,
-        "checked": "2026-11-09",
+        "checked": "2026-12-28",
         "labels": [
           {
             "label": "Works with offers",
@@ -8949,7 +8804,7 @@
         "typed_max": null,
         "stack_limit": 1,
         "value_cap": null,
-        "checked": "2026-11-09",
+        "checked": "2026-12-28",
         "labels": [
           {
             "label": "Use it all in one go",
@@ -8965,8 +8820,8 @@
         "source": "maximize",
         "label": "Maximize",
         "pct": 20.0,
-        "upi_pct": 20.0,
-        "card_pct": 18.1,
+        "upi_pct": 20,
+        "card_pct": 17.95,
         "url": "https://www.maximize.money/gift-cards/SonyLIV/686",
         "online": true,
         "offline": false,
@@ -8982,7 +8837,7 @@
         "typed_max": null,
         "stack_limit": 1,
         "value_cap": null,
-        "checked": "2026-11-05",
+        "checked": "2026-12-28",
         "labels": [
           {
             "label": "Online only",
@@ -9085,7 +8940,7 @@
         "typed_max": null,
         "stack_limit": 1,
         "value_cap": null,
-        "checked": "2026-11-09",
+        "checked": "2026-12-28",
         "labels": [
           {
             "label": "Use it all in one go",
@@ -9102,7 +8957,7 @@
         "label": "Maximize",
         "pct": 22.5,
         "upi_pct": 22.5,
-        "card_pct": 20.6,
+        "card_pct": 20.45,
         "url": "https://www.maximize.money/gift-cards/Zee5/709",
         "online": true,
         "offline": false,
@@ -9117,7 +8972,7 @@
         "typed_max": null,
         "stack_limit": 1,
         "value_cap": null,
-        "checked": "2026-11-05",
+        "checked": "2026-12-28",
         "labels": [
           {
             "label": "Online only",
@@ -9307,7 +9162,7 @@
         "label": "Maximize",
         "pct": 17.25,
         "upi_pct": 17.25,
-        "card_pct": 15.35,
+        "card_pct": 15.2,
         "url": "https://www.maximize.money/gift-cards/Hoichoi/527",
         "online": true,
         "offline": false,
@@ -9319,7 +9174,7 @@
         "typed_max": null,
         "stack_limit": 1,
         "value_cap": null,
-        "checked": "2026-11-05",
+        "checked": "2026-12-28",
         "labels": [
           {
             "label": "Use it all in one go",
@@ -9410,7 +9265,7 @@
         "typed_max": null,
         "stack_limit": 1,
         "value_cap": null,
-        "checked": "2026-11-09",
+        "checked": "2026-12-28",
         "labels": [
           {
             "label": "No other offers",
@@ -9509,7 +9364,7 @@
         "typed_max": null,
         "stack_limit": 1,
         "value_cap": null,
-        "checked": "2026-11-09",
+        "checked": "2026-12-28",
         "labels": [
           {
             "label": "Use it all in one go",
@@ -9525,8 +9380,8 @@
         "source": "maximize",
         "label": "Maximize",
         "pct": 21.0,
-        "upi_pct": 21.0,
-        "card_pct": 19.1,
+        "upi_pct": 21,
+        "card_pct": 18.95,
         "url": "https://www.maximize.money/gift-cards/LIONSGATE%20PLAY/881",
         "online": true,
         "offline": false,
@@ -9538,7 +9393,7 @@
         "typed_max": null,
         "stack_limit": 1,
         "value_cap": null,
-        "checked": "2026-11-05",
+        "checked": "2026-12-28",
         "labels": [
           {
             "label": "Use it all in one go",
@@ -9694,7 +9549,7 @@
         "label": "Maximize",
         "pct": 20.5,
         "upi_pct": 20.5,
-        "card_pct": 18.6,
+        "card_pct": 18.45,
         "url": "https://www.maximize.money/gift-cards/FITPASS/275",
         "online": true,
         "offline": false,
@@ -9708,7 +9563,7 @@
         "typed_max": 10000,
         "stack_limit": null,
         "value_cap": null,
-        "checked": "2026-11-05",
+        "checked": "2026-12-28",
         "labels": [
           {
             "label": "Use it all in one go",
@@ -9739,7 +9594,7 @@
         "typed_max": 10000,
         "stack_limit": null,
         "value_cap": null,
-        "checked": "2026-11-09",
+        "checked": "2026-12-28",
         "labels": [
           {
             "label": "Use it all in one go",
@@ -9826,7 +9681,7 @@
         "label": "Maximize",
         "pct": 26.75,
         "upi_pct": 26.75,
-        "card_pct": 24.85,
+        "card_pct": 24.7,
         "url": "https://www.maximize.money/gift-cards/Nua%20Women/806",
         "online": true,
         "offline": false,
@@ -9843,7 +9698,7 @@
         "typed_max": 10000,
         "stack_limit": null,
         "value_cap": null,
-        "checked": "2026-11-05",
+        "checked": "2026-12-28",
         "labels": [
           {
             "label": "Online only",
@@ -9930,7 +9785,7 @@
         "label": "Maximize",
         "pct": 36.75,
         "upi_pct": 36.75,
-        "card_pct": 34.85,
+        "card_pct": 34.7,
         "url": "https://www.maximize.money/gift-cards/Auric/492",
         "online": true,
         "offline": false,
@@ -9943,7 +9798,7 @@
         "typed_max": null,
         "stack_limit": 1,
         "value_cap": null,
-        "checked": "2026-11-05",
+        "checked": "2026-12-28",
         "labels": [
           {
             "label": "Use it all in one go",
@@ -10019,8 +9874,8 @@
         "source": "maximize",
         "label": "Maximize",
         "pct": 22.0,
-        "upi_pct": 22.0,
-        "card_pct": 20.1,
+        "upi_pct": 22,
+        "card_pct": 19.95,
         "url": "https://www.maximize.money/gift-cards/Just%20Lil%20Things/1094",
         "online": true,
         "offline": false,
@@ -10035,7 +9890,7 @@
         "typed_max": null,
         "stack_limit": 1,
         "value_cap": null,
-        "checked": "2026-11-05",
+        "checked": "2026-12-28",
         "labels": [
           {
             "label": "Online only",
@@ -10123,7 +9978,7 @@
         "typed_max": null,
         "stack_limit": 3,
         "value_cap": null,
-        "checked": "2026-11-09",
+        "checked": "2026-12-28",
         "labels": [
           {
             "label": "Online only",
@@ -10223,7 +10078,7 @@
         "typed_max": null,
         "stack_limit": 1,
         "value_cap": null,
-        "checked": "2026-11-09",
+        "checked": "2026-12-28",
         "labels": [
           {
             "label": "Online only",
@@ -10239,8 +10094,8 @@
         "source": "maximize",
         "label": "Maximize",
         "pct": 24.0,
-        "upi_pct": 24.0,
-        "card_pct": 22.1,
+        "upi_pct": 24,
+        "card_pct": 21.95,
         "url": "https://www.maximize.money/gift-cards/Hammer/522",
         "online": true,
         "offline": false,
@@ -10255,7 +10110,7 @@
         "typed_max": null,
         "stack_limit": 1,
         "value_cap": null,
-        "checked": "2026-11-05",
+        "checked": "2026-12-28",
         "labels": [
           {
             "label": "Online only",
@@ -10361,7 +10216,7 @@
         "typed_max": 10000,
         "stack_limit": null,
         "value_cap": null,
-        "checked": "2026-11-09",
+        "checked": "2026-12-28",
         "labels": [
           {
             "label": "Works with offers",
@@ -10374,7 +10229,7 @@
         "label": "Maximize",
         "pct": 14.75,
         "upi_pct": 14.75,
-        "card_pct": 12.85,
+        "card_pct": 12.7,
         "url": "https://www.maximize.money/gift-cards/Kimirica/846",
         "online": true,
         "offline": false,
@@ -10391,7 +10246,7 @@
         "typed_max": 10000,
         "stack_limit": null,
         "value_cap": null,
-        "checked": "2026-11-05",
+        "checked": "2026-12-28",
         "labels": [
           {
             "label": "Works with offers",
@@ -10536,7 +10391,7 @@
         "label": "Maximize",
         "pct": 16.75,
         "upi_pct": 16.75,
-        "card_pct": 14.85,
+        "card_pct": 14.7,
         "url": "https://www.maximize.money/gift-cards/Tattva%20Spa/327",
         "online": true,
         "offline": false,
@@ -10552,7 +10407,7 @@
         "typed_max": 10000,
         "stack_limit": null,
         "value_cap": null,
-        "checked": "2026-11-05",
+        "checked": "2026-12-28",
         "labels": [
           {
             "label": "No other offers",
@@ -10580,7 +10435,7 @@
         "typed_max": 10000,
         "stack_limit": null,
         "value_cap": null,
-        "checked": "2026-11-09",
+        "checked": "2026-12-28",
         "labels": [
           {
             "label": "No other offers",
@@ -10678,7 +10533,7 @@
         "typed_max": 10000,
         "stack_limit": null,
         "value_cap": null,
-        "checked": "2026-11-09",
+        "checked": "2026-12-28",
         "labels": [
           {
             "label": "Works with offers",
@@ -10691,7 +10546,7 @@
         "label": "Maximize",
         "pct": 15.75,
         "upi_pct": 15.75,
-        "card_pct": 13.85,
+        "card_pct": 13.7,
         "url": "https://www.maximize.money/gift-cards/Soulflower/1003",
         "online": true,
         "offline": false,
@@ -10708,7 +10563,7 @@
         "typed_max": 10000,
         "stack_limit": null,
         "value_cap": null,
-        "checked": "2026-11-05",
+        "checked": "2026-12-28",
         "labels": []
       }
     ],
@@ -10800,7 +10655,7 @@
         "typed_max": null,
         "stack_limit": 1,
         "value_cap": null,
-        "checked": "2026-11-09",
+        "checked": "2026-12-28",
         "labels": [
           {
             "label": "Online only",
@@ -10906,7 +10761,7 @@
         "typed_max": null,
         "stack_limit": null,
         "value_cap": null,
-        "checked": "2026-11-09",
+        "checked": "2026-12-28",
         "labels": [
           {
             "label": "Works with offers",
@@ -10983,7 +10838,7 @@
         "label": "Maximize",
         "pct": 12.25,
         "upi_pct": 12.25,
-        "card_pct": 10.35,
+        "card_pct": 10.2,
         "url": "https://www.maximize.money/gift-cards/Apollo%20Diagnostics/1092",
         "online": true,
         "offline": false,
@@ -11000,7 +10855,7 @@
         "typed_max": null,
         "stack_limit": 1,
         "value_cap": null,
-        "checked": "2026-11-05",
+        "checked": "2026-12-28",
         "labels": [
           {
             "label": "Online only",
@@ -11097,7 +10952,7 @@
         "typed_max": 10000,
         "stack_limit": null,
         "value_cap": null,
-        "checked": "2026-11-09",
+        "checked": "2026-12-28",
         "labels": [
           {
             "label": "Works with offers",
@@ -11172,39 +11027,6 @@
     },
     "sellers": [
       {
-        "source": "maximize",
-        "label": "Maximize",
-        "pct": 11.25,
-        "upi_pct": 11.25,
-        "card_pct": 9.35,
-        "url": "https://www.maximize.money/gift-cards/Soch/1249",
-        "online": false,
-        "offline": true,
-        "denominations": [
-          500,
-          1000,
-          2000,
-          2500,
-          5000
-        ],
-        "typed": true,
-        "typed_min": 500,
-        "typed_max": 10000,
-        "stack_limit": null,
-        "value_cap": null,
-        "checked": "2026-11-05",
-        "labels": [
-          {
-            "label": "In stores only",
-            "quote": "This is a Soch GV (Gift Voucher) / e-Pay, accepted only in Soch stores listed at https://www.soch.com/in/store-locator?page=1."
-          },
-          {
-            "label": "Works with offers",
-            "quote": "GV/e-Pay can be clubbed with ongoing offers and schemes. Multiple vouchers can be combined and added to the e-Pay balance."
-          }
-        ]
-      },
-      {
         "source": "gyftr",
         "label": "Gyftr",
         "pct": 8.0,
@@ -11226,18 +11048,51 @@
         "typed_max": 10000,
         "stack_limit": null,
         "value_cap": null,
-        "checked": "2026-11-09",
+        "checked": "2026-12-28",
         "labels": [
           {
             "label": "Works with offers",
             "quote": "The GV/e-Pay can be clubbed with the existing offers and schemes."
           }
         ]
+      },
+      {
+        "source": "maximize",
+        "label": "Maximize",
+        "pct": 5.25,
+        "upi_pct": 5.25,
+        "card_pct": 5.25,
+        "url": "https://www.maximize.money/gift-cards/Soch/1249",
+        "online": false,
+        "offline": true,
+        "denominations": [
+          500,
+          1000,
+          2000,
+          2500,
+          5000
+        ],
+        "typed": true,
+        "typed_min": 500,
+        "typed_max": 10000,
+        "stack_limit": null,
+        "value_cap": null,
+        "checked": "2026-12-28",
+        "labels": [
+          {
+            "label": "In stores only",
+            "quote": "This is a Soch GV (Gift Voucher) / e-Pay, accepted only in Soch stores listed at https://www.soch.com/in/store-locator?page=1."
+          },
+          {
+            "label": "Works with offers",
+            "quote": "GV/e-Pay can be clubbed with ongoing offers and schemes. Multiple vouchers can be combined and added to the e-Pay balance."
+          }
+        ]
       }
     ],
     "best": {
-      "source": "maximize",
-      "pct": 11.25
+      "source": "gyftr",
+      "pct": 8.0
     },
     "online": false,
     "offline": true,
@@ -11260,13 +11115,14 @@
         "2026-11-23": 12.5,
         "2026-12-15": 5.0
       },
-      "maximize": {
-        "2026-10-19": 11.25
-      },
       "gyftr": {
         "2026-07-02": 5.0,
         "2026-08-26": 12.0,
         "2026-09-04": 8.0
+      },
+      "maximize": {
+        "2026-10-19": 11.25,
+        "2026-12-28": 5.25
       }
     }
   },
@@ -11332,7 +11188,7 @@
         "typed_max": null,
         "stack_limit": 1,
         "value_cap": null,
-        "checked": "2026-11-09",
+        "checked": "2026-12-28",
         "labels": [
           {
             "label": "Full-price items only",
@@ -11348,8 +11204,8 @@
         "source": "maximize",
         "label": "Maximize",
         "pct": 14.0,
-        "upi_pct": 14.0,
-        "card_pct": 12.1,
+        "upi_pct": 14,
+        "card_pct": 11.95,
         "url": "https://www.maximize.money/gift-cards/Flower%20Aura/516",
         "online": true,
         "offline": false,
@@ -11363,7 +11219,7 @@
         "typed_max": null,
         "stack_limit": 1,
         "value_cap": null,
-        "checked": "2026-11-05",
+        "checked": "2026-12-28",
         "labels": [
           {
             "label": "Online only",
@@ -11449,7 +11305,7 @@
         "label": "Maximize",
         "pct": 13.25,
         "upi_pct": 13.25,
-        "card_pct": 11.35,
+        "card_pct": 11.2,
         "url": "https://www.maximize.money/gift-cards/Miraggio/1098",
         "online": true,
         "offline": false,
@@ -11467,7 +11323,7 @@
         "typed_max": 10000,
         "stack_limit": 1,
         "value_cap": null,
-        "checked": "2026-11-05",
+        "checked": "2026-12-28",
         "labels": [
           {
             "label": "Online only",
@@ -11541,7 +11397,7 @@
         "label": "Maximize",
         "pct": 13.25,
         "upi_pct": 13.25,
-        "card_pct": 11.35,
+        "card_pct": 11.2,
         "url": "https://www.maximize.money/gift-cards/Speedo/926",
         "online": true,
         "offline": false,
@@ -11557,7 +11413,7 @@
         "typed_max": 50000,
         "stack_limit": 3,
         "value_cap": null,
-        "checked": "2026-11-05",
+        "checked": "2026-12-28",
         "labels": [
           {
             "label": "Use it all in one go",
@@ -11586,7 +11442,7 @@
         "typed_max": 10000,
         "stack_limit": 3,
         "value_cap": null,
-        "checked": "2026-11-09",
+        "checked": "2026-12-28",
         "labels": [
           {
             "label": "Use it all in one go",
@@ -11681,7 +11537,7 @@
         "typed_max": 10000,
         "stack_limit": null,
         "value_cap": null,
-        "checked": "2026-11-09",
+        "checked": "2026-12-28",
         "labels": [
           {
             "label": "Works with offers",
@@ -11692,9 +11548,9 @@
       {
         "source": "maximize",
         "label": "Maximize",
-        "pct": 13.25,
-        "upi_pct": 13.25,
-        "card_pct": 11.35,
+        "pct": 13.0,
+        "upi_pct": 13,
+        "card_pct": 10.95,
         "url": "https://www.maximize.money/gift-cards/Wellbeing%20Nutrition/965",
         "online": true,
         "offline": false,
@@ -11711,7 +11567,7 @@
         "typed_max": 10000,
         "stack_limit": null,
         "value_cap": null,
-        "checked": "2026-11-05",
+        "checked": "2026-12-28",
         "labels": [
           {
             "label": "Online only",
@@ -11743,7 +11599,8 @@
         "2026-07-02": 14.0
       },
       "maximize": {
-        "2026-07-26": 13.25
+        "2026-07-26": 13.25,
+        "2026-12-28": 13.0
       }
     }
   },
@@ -11784,7 +11641,7 @@
         "label": "Maximize",
         "pct": 12.75,
         "upi_pct": 12.75,
-        "card_pct": 10.85,
+        "card_pct": 10.7,
         "url": "https://www.maximize.money/gift-cards/CGH%20Earth/894",
         "online": true,
         "offline": false,
@@ -11798,7 +11655,7 @@
         "typed_max": 100000,
         "stack_limit": 1,
         "value_cap": null,
-        "checked": "2026-11-05",
+        "checked": "2026-12-28",
         "labels": []
       }
     ],
@@ -11857,7 +11714,7 @@
         "label": "Maximize",
         "pct": 12.75,
         "upi_pct": 12.75,
-        "card_pct": 10.85,
+        "card_pct": 10.7,
         "url": "https://www.maximize.money/gift-cards/Chicco/943",
         "online": true,
         "offline": true,
@@ -11872,7 +11729,7 @@
         "typed_max": 15000,
         "stack_limit": 1,
         "value_cap": null,
-        "checked": "2026-11-05",
+        "checked": "2026-12-28",
         "labels": []
       }
     ],
@@ -11942,65 +11799,10 @@
         }
       ]
     },
-    "sellers": [
-      {
-        "source": "gyftr",
-        "label": "Gyftr",
-        "pct": 13.0,
-        "upi_pct": 13.0,
-        "card_pct": 11.0,
-        "url": "https://www.gyftr.com/kalki",
-        "online": true,
-        "offline": true,
-        "denominations": [
-          500,
-          1000,
-          2000,
-          2500,
-          5000
-        ],
-        "typed": false,
-        "typed_min": 100,
-        "typed_max": 10000,
-        "stack_limit": null,
-        "value_cap": null,
-        "checked": "2026-11-09",
-        "labels": [
-          {
-            "label": "No other offers",
-            "quote": "Gift Vouchers/e-Pay CANNOT be clubbed with other promo codes."
-          }
-        ]
-      },
-      {
-        "source": "maximize",
-        "label": "Maximize",
-        "pct": 13.0,
-        "upi_pct": 13.0,
-        "card_pct": 11.1,
-        "url": "https://www.maximize.money/gift-cards/Kalki/1072",
-        "online": true,
-        "offline": true,
-        "denominations": [
-          200,
-          500,
-          1000,
-          2000,
-          5000,
-          10000
-        ],
-        "typed": true,
-        "typed_min": 100,
-        "typed_max": 10000,
-        "stack_limit": null,
-        "value_cap": null,
-        "checked": "2026-11-05",
-        "labels": []
-      }
-    ],
+    "sellers": [],
     "best": {
-      "source": "gyftr",
-      "pct": 13.0
+      "source": "dealo",
+      "pct": 11.0
     },
     "online": true,
     "offline": true,
@@ -12020,12 +11822,6 @@
     "history": {
       "dealo": {
         "2026-11-23": 11.0
-      },
-      "gyftr": {
-        "2026-07-02": 13.0
-      },
-      "maximize": {
-        "2026-10-19": 13.0
       }
     }
   },
@@ -12067,7 +11863,7 @@
         "label": "Maximize",
         "pct": 15.75,
         "upi_pct": 15.75,
-        "card_pct": 13.85,
+        "card_pct": 13.7,
         "url": "https://www.maximize.money/gift-cards/TEGO/840",
         "online": true,
         "offline": false,
@@ -12080,7 +11876,7 @@
         "typed_max": null,
         "stack_limit": null,
         "value_cap": null,
-        "checked": "2026-11-05",
+        "checked": "2026-12-28",
         "labels": [
           {
             "label": "Works with offers",
@@ -12150,7 +11946,7 @@
         "label": "Maximize",
         "pct": 12.75,
         "upi_pct": 12.75,
-        "card_pct": 10.85,
+        "card_pct": 10.7,
         "url": "https://www.maximize.money/gift-cards/Boditive/831",
         "online": true,
         "offline": false,
@@ -12163,7 +11959,7 @@
         "typed_max": 200,
         "stack_limit": 1,
         "value_cap": null,
-        "checked": "2026-11-05",
+        "checked": "2026-12-28",
         "labels": [
           {
             "label": "No other offers",
@@ -12300,8 +12096,8 @@
         "source": "maximize",
         "label": "Maximize",
         "pct": 20.0,
-        "upi_pct": 20.0,
-        "card_pct": 18.1,
+        "upi_pct": 20,
+        "card_pct": 17.95,
         "url": "https://www.maximize.money/gift-cards/Estele/514",
         "online": true,
         "offline": false,
@@ -12316,7 +12112,7 @@
         "typed_max": null,
         "stack_limit": 5,
         "value_cap": null,
-        "checked": "2026-11-05",
+        "checked": "2026-12-28",
         "labels": []
       }
     ],
@@ -12399,7 +12195,7 @@
         "typed_max": 10000,
         "stack_limit": null,
         "value_cap": null,
-        "checked": "2026-11-09",
+        "checked": "2026-12-28",
         "labels": [
           {
             "label": "Online only",
@@ -12412,7 +12208,7 @@
         "label": "Maximize",
         "pct": 13.75,
         "upi_pct": 13.75,
-        "card_pct": 11.85,
+        "card_pct": 11.7,
         "url": "https://www.maximize.money/gift-cards/Femmella/718",
         "online": true,
         "offline": false,
@@ -12426,7 +12222,7 @@
         "typed_max": null,
         "stack_limit": null,
         "value_cap": null,
-        "checked": "2026-11-05",
+        "checked": "2026-12-28",
         "labels": []
       }
     ],
@@ -12625,7 +12421,7 @@
         "typed_max": 10000,
         "stack_limit": 1,
         "value_cap": null,
-        "checked": "2026-11-09",
+        "checked": "2026-12-28",
         "labels": [
           {
             "label": "Online only",
@@ -12722,7 +12518,7 @@
         "typed_max": 10000,
         "stack_limit": 1,
         "value_cap": null,
-        "checked": "2026-11-09",
+        "checked": "2026-12-28",
         "labels": [
           {
             "label": "Use it all in one go",
@@ -12796,7 +12592,7 @@
         "label": "Maximize",
         "pct": 17.5,
         "upi_pct": 17.5,
-        "card_pct": 15.6,
+        "card_pct": 15.45,
         "url": "https://www.maximize.money/gift-cards/Skullcandy/289",
         "online": true,
         "offline": false,
@@ -12812,7 +12608,7 @@
         "typed_max": 10000,
         "stack_limit": null,
         "value_cap": null,
-        "checked": "2026-11-05",
+        "checked": "2026-12-28",
         "labels": []
       },
       {
@@ -12835,7 +12631,7 @@
         "typed_max": 10000,
         "stack_limit": null,
         "value_cap": null,
-        "checked": "2026-11-09",
+        "checked": "2026-12-28",
         "labels": [
           {
             "label": "Full-price items only",
@@ -12911,8 +12707,8 @@
         "source": "maximize",
         "label": "Maximize",
         "pct": 14.0,
-        "upi_pct": 14.0,
-        "card_pct": 12.1,
+        "upi_pct": 14,
+        "card_pct": 11.95,
         "url": "https://www.maximize.money/gift-cards/Cello/257",
         "online": true,
         "offline": false,
@@ -12928,7 +12724,7 @@
         "typed_max": 10000,
         "stack_limit": null,
         "value_cap": null,
-        "checked": "2026-11-05",
+        "checked": "2026-12-28",
         "labels": [
           {
             "label": "Use it all in one go",
@@ -12956,7 +12752,7 @@
         "typed_max": 10000,
         "stack_limit": null,
         "value_cap": null,
-        "checked": "2026-11-09",
+        "checked": "2026-12-28",
         "labels": [
           {
             "label": "Works with offers",
@@ -13057,7 +12853,7 @@
         "typed_max": 10000,
         "stack_limit": null,
         "value_cap": null,
-        "checked": "2026-11-09",
+        "checked": "2026-12-28",
         "labels": [
           {
             "label": "Works with offers",
@@ -13069,8 +12865,8 @@
         "source": "maximize",
         "label": "Maximize",
         "pct": 13.0,
-        "upi_pct": 13.0,
-        "card_pct": 11.1,
+        "upi_pct": 13,
+        "card_pct": 10.95,
         "url": "https://www.maximize.money/gift-cards/Cordelia%20Cruises/1055",
         "online": true,
         "offline": false,
@@ -13087,7 +12883,7 @@
         "typed_max": 10000,
         "stack_limit": null,
         "value_cap": null,
-        "checked": "2026-11-05",
+        "checked": "2026-12-28",
         "labels": [
           {
             "label": "Online only",
@@ -13187,7 +12983,7 @@
         "typed_max": 10000,
         "stack_limit": null,
         "value_cap": null,
-        "checked": "2026-11-09",
+        "checked": "2026-12-28",
         "labels": [
           {
             "label": "Works with offers",
@@ -13200,7 +12996,7 @@
         "label": "Maximize",
         "pct": 10.75,
         "upi_pct": 10.75,
-        "card_pct": 8.85,
+        "card_pct": 8.7,
         "url": "https://www.maximize.money/gift-cards/Lohono%20Stays/1008",
         "online": true,
         "offline": false,
@@ -13217,7 +13013,7 @@
         "typed_max": 10000,
         "stack_limit": null,
         "value_cap": null,
-        "checked": "2026-11-05",
+        "checked": "2026-12-28",
         "labels": [
           {
             "label": "Works with offers",
@@ -13310,7 +13106,7 @@
         "typed_max": 10000,
         "stack_limit": null,
         "value_cap": null,
-        "checked": "2026-11-09",
+        "checked": "2026-12-28",
         "labels": []
       },
       {
@@ -13318,7 +13114,7 @@
         "label": "Maximize",
         "pct": 9.75,
         "upi_pct": 9.75,
-        "card_pct": 7.85,
+        "card_pct": 7.7,
         "url": "https://www.maximize.money/gift-cards/Me%20N%20Moms/753",
         "online": true,
         "offline": false,
@@ -13333,7 +13129,7 @@
         "typed_max": 10000,
         "stack_limit": null,
         "value_cap": null,
-        "checked": "2026-11-05",
+        "checked": "2026-12-28",
         "labels": []
       }
     ],
@@ -13591,7 +13387,7 @@
         "typed_max": 10000,
         "stack_limit": 1,
         "value_cap": null,
-        "checked": "2026-11-09",
+        "checked": "2026-12-28",
         "labels": [
           {
             "label": "Use it all in one go",
@@ -13685,7 +13481,7 @@
         "typed_max": 10000,
         "stack_limit": null,
         "value_cap": null,
-        "checked": "2026-11-09",
+        "checked": "2026-12-28",
         "labels": [
           {
             "label": "Full-price items only",
@@ -13981,8 +13777,8 @@
         "source": "maximize",
         "label": "Maximize",
         "pct": 10.0,
-        "upi_pct": 10.0,
-        "card_pct": 8.1,
+        "upi_pct": 10,
+        "card_pct": 7.95,
         "url": "https://www.maximize.money/gift-cards/EaseMyTrip%20Hotel/484",
         "online": true,
         "offline": false,
@@ -13999,7 +13795,7 @@
         "typed_max": 50000,
         "stack_limit": 3,
         "value_cap": null,
-        "checked": "2026-11-05",
+        "checked": "2026-12-28",
         "labels": [
           {
             "label": "No other offers",
@@ -14155,7 +13951,7 @@
         "typed_max": 10000,
         "stack_limit": null,
         "value_cap": 25000,
-        "checked": "2026-11-09",
+        "checked": "2026-12-28",
         "labels": [
           {
             "label": "In stores only",
@@ -14246,7 +14042,7 @@
         "label": "Maximize",
         "pct": 11.75,
         "upi_pct": 11.75,
-        "card_pct": 9.85,
+        "card_pct": 9.7,
         "url": "https://www.maximize.money/gift-cards/Victoria%27s%20Secret/316",
         "online": false,
         "offline": true,
@@ -14265,7 +14061,7 @@
         "typed_max": 10000,
         "stack_limit": null,
         "value_cap": null,
-        "checked": "2026-11-05",
+        "checked": "2026-12-28",
         "labels": []
       },
       {
@@ -14291,7 +14087,7 @@
         "typed_max": 10000,
         "stack_limit": null,
         "value_cap": 25000,
-        "checked": "2026-11-09",
+        "checked": "2026-12-28",
         "labels": [
           {
             "label": "In stores only",
@@ -14385,7 +14181,7 @@
         "label": "Maximize",
         "pct": 11.75,
         "upi_pct": 11.75,
-        "card_pct": 9.85,
+        "card_pct": 9.7,
         "url": "https://www.maximize.money/gift-cards/ALDO/308",
         "online": false,
         "offline": true,
@@ -14404,7 +14200,7 @@
         "typed_max": 10000,
         "stack_limit": null,
         "value_cap": null,
-        "checked": "2026-11-05",
+        "checked": "2026-12-28",
         "labels": []
       },
       {
@@ -14431,7 +14227,7 @@
         "typed_max": 10000,
         "stack_limit": null,
         "value_cap": 25000,
-        "checked": "2026-11-09",
+        "checked": "2026-12-28",
         "labels": [
           {
             "label": "In stores only",
@@ -14544,7 +14340,7 @@
         "typed_max": 10000,
         "stack_limit": null,
         "value_cap": 25000,
-        "checked": "2026-11-09",
+        "checked": "2026-12-28",
         "labels": [
           {
             "label": "In stores only",
@@ -14645,7 +14441,7 @@
         "typed_max": null,
         "stack_limit": null,
         "value_cap": null,
-        "checked": "2026-11-09",
+        "checked": "2026-12-28",
         "labels": [
           {
             "label": "Full-price items only",
@@ -14750,7 +14546,7 @@
         "typed_max": null,
         "stack_limit": null,
         "value_cap": null,
-        "checked": "2026-11-09",
+        "checked": "2026-12-28",
         "labels": [
           {
             "label": "Full-price items only",
@@ -14854,7 +14650,7 @@
         "typed_max": null,
         "stack_limit": null,
         "value_cap": null,
-        "checked": "2026-11-09",
+        "checked": "2026-12-28",
         "labels": [
           {
             "label": "Full-price items only",
@@ -15028,7 +14824,7 @@
         "typed_max": null,
         "stack_limit": null,
         "value_cap": null,
-        "checked": "2026-11-09",
+        "checked": "2026-12-28",
         "labels": [
           {
             "label": "In stores only",
@@ -15122,8 +14918,8 @@
         "source": "maximize",
         "label": "Maximize",
         "pct": 10.0,
-        "upi_pct": 10.0,
-        "card_pct": 10.0,
+        "upi_pct": 10,
+        "card_pct": 10,
         "url": "https://www.maximize.money/gift-cards/Coach/557",
         "online": true,
         "offline": true,
@@ -15137,7 +14933,7 @@
         "typed_max": 10000,
         "stack_limit": null,
         "value_cap": null,
-        "checked": "2026-11-05",
+        "checked": "2026-12-28",
         "labels": [
           {
             "label": "Full-price items only",
@@ -15241,7 +15037,7 @@
         "typed_max": null,
         "stack_limit": null,
         "value_cap": null,
-        "checked": "2026-11-09",
+        "checked": "2026-12-28",
         "labels": [
           {
             "label": "In stores only",
@@ -15349,7 +15145,7 @@
         "typed_max": null,
         "stack_limit": null,
         "value_cap": null,
-        "checked": "2026-11-09",
+        "checked": "2026-12-28",
         "labels": [
           {
             "label": "In stores only",
@@ -15523,7 +15319,7 @@
         "typed_max": null,
         "stack_limit": null,
         "value_cap": null,
-        "checked": "2026-11-09",
+        "checked": "2026-12-28",
         "labels": [
           {
             "label": "Full-price items only",
@@ -15627,7 +15423,7 @@
         "typed_max": null,
         "stack_limit": null,
         "value_cap": null,
-        "checked": "2026-11-09",
+        "checked": "2026-12-28",
         "labels": [
           {
             "label": "Full-price items only",
@@ -15730,7 +15526,7 @@
         "typed_max": null,
         "stack_limit": null,
         "value_cap": null,
-        "checked": "2026-11-09",
+        "checked": "2026-12-28",
         "labels": [
           {
             "label": "Full-price items only",
@@ -15834,7 +15630,7 @@
         "typed_max": null,
         "stack_limit": null,
         "value_cap": null,
-        "checked": "2026-11-09",
+        "checked": "2026-12-28",
         "labels": [
           {
             "label": "Full-price items only",
@@ -15937,7 +15733,7 @@
         "typed_max": null,
         "stack_limit": null,
         "value_cap": null,
-        "checked": "2026-11-09",
+        "checked": "2026-12-28",
         "labels": [
           {
             "label": "Full-price items only",
@@ -16041,7 +15837,7 @@
         "typed_max": null,
         "stack_limit": null,
         "value_cap": null,
-        "checked": "2026-11-09",
+        "checked": "2026-12-28",
         "labels": [
           {
             "label": "In stores only",
@@ -16149,7 +15945,7 @@
         "typed_max": null,
         "stack_limit": null,
         "value_cap": null,
-        "checked": "2026-11-09",
+        "checked": "2026-12-28",
         "labels": [
           {
             "label": "Full-price items only",
@@ -16309,7 +16105,7 @@
         "typed_max": 10000,
         "stack_limit": null,
         "value_cap": null,
-        "checked": "2026-11-09",
+        "checked": "2026-12-28",
         "labels": [
           {
             "label": "In stores only",
@@ -16395,7 +16191,7 @@
         "label": "Maximize",
         "pct": 13.25,
         "upi_pct": 13.25,
-        "card_pct": 11.35,
+        "card_pct": 11.2,
         "url": "https://www.maximize.money/gift-cards/Indian%20Terrain/787",
         "online": false,
         "offline": true,
@@ -16413,7 +16209,7 @@
         "typed_max": 50000,
         "stack_limit": 1,
         "value_cap": null,
-        "checked": "2026-11-05",
+        "checked": "2026-12-28",
         "labels": [
           {
             "label": "Use it all in one go",
@@ -16496,7 +16292,7 @@
         "label": "Maximize",
         "pct": 10.25,
         "upi_pct": 10.25,
-        "card_pct": 8.35,
+        "card_pct": 8.2,
         "url": "https://www.maximize.money/gift-cards/Linen%20Club/455",
         "online": false,
         "offline": true,
@@ -16515,7 +16311,7 @@
         "typed_max": 100000,
         "stack_limit": 1,
         "value_cap": null,
-        "checked": "2026-11-05",
+        "checked": "2026-12-28",
         "labels": [
           {
             "label": "No other offers",
@@ -16590,7 +16386,7 @@
         "label": "Maximize",
         "pct": 10.25,
         "upi_pct": 10.25,
-        "card_pct": 8.35,
+        "card_pct": 8.2,
         "url": "https://www.maximize.money/gift-cards/The%20Raymond%20Shop/889",
         "online": false,
         "offline": true,
@@ -16607,7 +16403,7 @@
         "typed_max": 10000,
         "stack_limit": null,
         "value_cap": null,
-        "checked": "2026-11-05",
+        "checked": "2026-12-28",
         "labels": [
           {
             "label": "In stores only",
@@ -16639,7 +16435,7 @@
         "typed_max": 10000,
         "stack_limit": null,
         "value_cap": null,
-        "checked": "2026-11-09",
+        "checked": "2026-12-28",
         "labels": [
           {
             "label": "In stores only",
@@ -16730,7 +16526,7 @@
         "typed_max": null,
         "stack_limit": null,
         "value_cap": null,
-        "checked": "2026-11-09",
+        "checked": "2026-12-28",
         "labels": [
           {
             "label": "In stores only",
@@ -16746,8 +16542,8 @@
         "source": "maximize",
         "label": "Maximize",
         "pct": 13.0,
-        "upi_pct": 13.0,
-        "card_pct": 11.1,
+        "upi_pct": 13,
+        "card_pct": 10.95,
         "url": "https://www.maximize.money/gift-cards/Chumbak/239",
         "online": false,
         "offline": true,
@@ -16763,7 +16559,7 @@
         "typed_max": null,
         "stack_limit": null,
         "value_cap": null,
-        "checked": "2026-11-05",
+        "checked": "2026-12-28",
         "labels": [
           {
             "label": "Use it all in one go",
@@ -16907,9 +16703,9 @@
       {
         "source": "maximize",
         "label": "Maximize",
-        "pct": 13.25,
-        "upi_pct": 13.25,
-        "card_pct": 11.35,
+        "pct": 13.0,
+        "upi_pct": 13,
+        "card_pct": 10.95,
         "url": "https://www.maximize.money/gift-cards/Timezone/252",
         "online": false,
         "offline": true,
@@ -16922,7 +16718,7 @@
         "typed_max": null,
         "stack_limit": 1,
         "value_cap": null,
-        "checked": "2026-11-05",
+        "checked": "2026-12-28",
         "labels": [
           {
             "label": "No other offers",
@@ -16933,7 +16729,7 @@
     ],
     "best": {
       "source": "maximize",
-      "pct": 13.25
+      "pct": 13.0
     },
     "online": false,
     "offline": true,
@@ -16955,7 +16751,8 @@
         "2026-11-23": 8.0
       },
       "maximize": {
-        "2026-07-26": 13.25
+        "2026-07-26": 13.25,
+        "2026-12-28": 13.0
       }
     }
   },
@@ -17001,7 +16798,7 @@
         "label": "Maximize",
         "pct": 8.5,
         "upi_pct": 8.5,
-        "card_pct": 6.6,
+        "card_pct": 6.45,
         "url": "https://www.maximize.money/gift-cards/Punjab%20Grill/951",
         "online": false,
         "offline": true,
@@ -17018,7 +16815,7 @@
         "typed_max": 50000,
         "stack_limit": 1,
         "value_cap": null,
-        "checked": "2026-11-05",
+        "checked": "2026-12-28",
         "labels": [
           {
             "label": "No other offers",
@@ -17099,8 +16896,8 @@
         "source": "maximize",
         "label": "Maximize",
         "pct": 13.0,
-        "upi_pct": 13.0,
-        "card_pct": 11.1,
+        "upi_pct": 13,
+        "card_pct": 10.95,
         "url": "https://www.maximize.money/gift-cards/Bikanervala/368",
         "online": false,
         "offline": true,
@@ -17117,7 +16914,7 @@
         "typed_max": null,
         "stack_limit": 1,
         "value_cap": null,
-        "checked": "2026-11-05",
+        "checked": "2026-12-28",
         "labels": []
       }
     ],
@@ -17189,8 +16986,8 @@
         "source": "maximize",
         "label": "Maximize",
         "pct": 8.0,
-        "upi_pct": 8.0,
-        "card_pct": 6.1,
+        "upi_pct": 8,
+        "card_pct": 5.95,
         "url": "https://www.maximize.money/gift-cards/Helios/461",
         "online": false,
         "offline": true,
@@ -17209,7 +17006,7 @@
         "typed_max": 50000,
         "stack_limit": 5,
         "value_cap": null,
-        "checked": "2026-11-05",
+        "checked": "2026-12-28",
         "labels": [
           {
             "label": "Full-price items only",
@@ -17241,7 +17038,7 @@
         "typed_max": null,
         "stack_limit": 5,
         "value_cap": null,
-        "checked": "2026-11-09",
+        "checked": "2026-12-28",
         "labels": [
           {
             "label": "In stores only",
@@ -17335,8 +17132,8 @@
         "source": "maximize",
         "label": "Maximize",
         "pct": 13.0,
-        "upi_pct": 13.0,
-        "card_pct": 11.1,
+        "upi_pct": 13,
+        "card_pct": 10.95,
         "url": "https://www.maximize.money/gift-cards/MainlandChina/542",
         "online": false,
         "offline": true,
@@ -17355,7 +17152,7 @@
         "typed_max": null,
         "stack_limit": null,
         "value_cap": null,
-        "checked": "2026-11-05",
+        "checked": "2026-12-28",
         "labels": [
           {
             "label": "Use it all in one go",
@@ -17388,7 +17185,7 @@
         "typed_max": null,
         "stack_limit": null,
         "value_cap": null,
-        "checked": "2026-11-09",
+        "checked": "2026-12-28",
         "labels": [
           {
             "label": "In stores only",
@@ -17485,7 +17282,7 @@
         "label": "Maximize",
         "pct": 13.25,
         "upi_pct": 13.25,
-        "card_pct": 11.35,
+        "card_pct": 11.2,
         "url": "https://www.maximize.money/gift-cards/Oh%21%20Calcutta/544",
         "online": false,
         "offline": true,
@@ -17504,7 +17301,7 @@
         "typed_max": null,
         "stack_limit": null,
         "value_cap": null,
-        "checked": "2026-11-05",
+        "checked": "2026-12-28",
         "labels": [
           {
             "label": "In stores only",
@@ -17541,7 +17338,7 @@
         "typed_max": null,
         "stack_limit": null,
         "value_cap": null,
-        "checked": "2026-11-09",
+        "checked": "2026-12-28",
         "labels": [
           {
             "label": "In stores only",
@@ -17691,7 +17488,7 @@
         "typed_max": 10000,
         "stack_limit": null,
         "value_cap": null,
-        "checked": "2026-11-09",
+        "checked": "2026-12-28",
         "labels": [
           {
             "label": "No other offers",
@@ -17703,8 +17500,8 @@
         "source": "maximize",
         "label": "Maximize",
         "pct": 10.0,
-        "upi_pct": 10.0,
-        "card_pct": 8.1,
+        "upi_pct": 10,
+        "card_pct": 7.95,
         "url": "https://www.maximize.money/gift-cards/CafeDelhiHeights/262",
         "online": false,
         "offline": true,
@@ -17719,7 +17516,7 @@
         "typed_max": 10000,
         "stack_limit": null,
         "value_cap": null,
-        "checked": "2026-11-05",
+        "checked": "2026-12-28",
         "labels": [
           {
             "label": "Use it all in one go",
@@ -17813,7 +17610,7 @@
         "typed_max": 10000,
         "stack_limit": null,
         "value_cap": null,
-        "checked": "2026-11-09",
+        "checked": "2026-12-28",
         "labels": [
           {
             "label": "No other offers",
@@ -17825,8 +17622,8 @@
         "source": "maximize",
         "label": "Maximize",
         "pct": 10.0,
-        "upi_pct": 10.0,
-        "card_pct": 8.1,
+        "upi_pct": 10,
+        "card_pct": 7.95,
         "url": "https://www.maximize.money/gift-cards/EatSure/616",
         "online": true,
         "offline": false,
@@ -17843,7 +17640,7 @@
         "typed_max": null,
         "stack_limit": 1,
         "value_cap": null,
-        "checked": "2026-11-05",
+        "checked": "2026-12-28",
         "labels": []
       }
     ],
@@ -17914,7 +17711,7 @@
         "label": "Maximize",
         "pct": 10.25,
         "upi_pct": 10.25,
-        "card_pct": 8.35,
+        "card_pct": 8.2,
         "url": "https://www.maximize.money/gift-cards/Behrouz%20Biryani/497",
         "online": true,
         "offline": false,
@@ -17930,7 +17727,7 @@
         "typed_max": 10000,
         "stack_limit": null,
         "value_cap": null,
-        "checked": "2026-11-05",
+        "checked": "2026-12-28",
         "labels": [
           {
             "label": "Online only",
@@ -17963,7 +17760,7 @@
         "typed_max": 10000,
         "stack_limit": null,
         "value_cap": null,
-        "checked": "2026-11-09",
+        "checked": "2026-12-28",
         "labels": [
           {
             "label": "No other offers",
@@ -18055,7 +17852,7 @@
         "typed_max": 10000,
         "stack_limit": null,
         "value_cap": null,
-        "checked": "2026-11-09",
+        "checked": "2026-12-28",
         "labels": [
           {
             "label": "No other offers",
@@ -18067,8 +17864,8 @@
         "source": "maximize",
         "label": "Maximize",
         "pct": 10.0,
-        "upi_pct": 10.0,
-        "card_pct": 8.1,
+        "upi_pct": 10,
+        "card_pct": 7.95,
         "url": "https://www.maximize.money/gift-cards/Faasos/537",
         "online": true,
         "offline": false,
@@ -18084,7 +17881,7 @@
         "typed_max": 10000,
         "stack_limit": null,
         "value_cap": null,
-        "checked": "2026-11-05",
+        "checked": "2026-12-28",
         "labels": [
           {
             "label": "Online only",
@@ -18180,7 +17977,7 @@
         "typed_max": 10000,
         "stack_limit": null,
         "value_cap": null,
-        "checked": "2026-11-09",
+        "checked": "2026-12-28",
         "labels": [
           {
             "label": "No other offers",
@@ -18193,7 +17990,7 @@
         "label": "Maximize",
         "pct": 9.75,
         "upi_pct": 9.75,
-        "card_pct": 7.85,
+        "card_pct": 7.7,
         "url": "https://www.maximize.money/gift-cards/Ovenstory/659",
         "online": true,
         "offline": false,
@@ -18209,7 +18006,7 @@
         "typed_max": null,
         "stack_limit": 1,
         "value_cap": null,
-        "checked": "2026-11-05",
+        "checked": "2026-12-28",
         "labels": [
           {
             "label": "Online only",
@@ -18285,7 +18082,7 @@
         "label": "Maximize",
         "pct": 10.75,
         "upi_pct": 10.75,
-        "card_pct": 8.85,
+        "card_pct": 8.7,
         "url": "https://www.maximize.money/gift-cards/Sweet%20Truth/692",
         "online": true,
         "offline": false,
@@ -18301,7 +18098,7 @@
         "typed_max": 10000,
         "stack_limit": null,
         "value_cap": null,
-        "checked": "2026-11-05",
+        "checked": "2026-12-28",
         "labels": [
           {
             "label": "Online only",
@@ -18333,7 +18130,7 @@
         "typed_max": 10000,
         "stack_limit": null,
         "value_cap": null,
-        "checked": "2026-11-09",
+        "checked": "2026-12-28",
         "labels": [
           {
             "label": "No other offers",
@@ -18421,8 +18218,8 @@
         "source": "maximize",
         "label": "Maximize",
         "pct": 8.0,
-        "upi_pct": 8.0,
-        "card_pct": 6.1,
+        "upi_pct": 8,
+        "card_pct": 5.95,
         "url": "https://www.maximize.money/gift-cards/CostaCoffee/1187",
         "online": false,
         "offline": true,
@@ -18438,7 +18235,7 @@
         "typed_max": null,
         "stack_limit": null,
         "value_cap": null,
-        "checked": "2026-11-05",
+        "checked": "2026-12-28",
         "labels": [
           {
             "label": "Use it all in one go",
@@ -18466,7 +18263,7 @@
         "typed_max": null,
         "stack_limit": null,
         "value_cap": null,
-        "checked": "2026-11-09",
+        "checked": "2026-12-28",
         "labels": [
           {
             "label": "In stores only",
@@ -18560,7 +18357,7 @@
         "typed_max": 10000,
         "stack_limit": null,
         "value_cap": null,
-        "checked": "2026-11-09",
+        "checked": "2026-12-28",
         "labels": [
           {
             "label": "Online only",
@@ -18576,8 +18373,8 @@
         "source": "maximize",
         "label": "Maximize",
         "pct": 10.0,
-        "upi_pct": 10.0,
-        "card_pct": 8.1,
+        "upi_pct": 10,
+        "card_pct": 7.95,
         "url": "https://www.maximize.money/gift-cards/Wendy%27s/704",
         "online": true,
         "offline": false,
@@ -18593,7 +18390,7 @@
         "typed_max": 10000,
         "stack_limit": null,
         "value_cap": null,
-        "checked": "2026-11-05",
+        "checked": "2026-12-28",
         "labels": []
       }
     ],
@@ -18666,8 +18463,8 @@
         "source": "maximize",
         "label": "Maximize",
         "pct": 10.0,
-        "upi_pct": 10.0,
-        "card_pct": 8.1,
+        "upi_pct": 10,
+        "card_pct": 7.95,
         "url": "https://www.maximize.money/gift-cards/Absolute%20Barbecues/791",
         "online": false,
         "offline": true,
@@ -18682,7 +18479,7 @@
         "typed_max": null,
         "stack_limit": null,
         "value_cap": null,
-        "checked": "2026-11-05",
+        "checked": "2026-12-28",
         "labels": [
           {
             "label": "Works with offers",
@@ -18757,7 +18554,7 @@
         "label": "Maximize",
         "pct": 8.25,
         "upi_pct": 8.25,
-        "card_pct": 6.35,
+        "card_pct": 6.2,
         "url": "https://www.maximize.money/gift-cards/Barbeque%20Nation/459",
         "online": false,
         "offline": true,
@@ -18772,7 +18569,7 @@
         "typed_max": 10000,
         "stack_limit": 5,
         "value_cap": null,
-        "checked": "2026-11-05",
+        "checked": "2026-12-28",
         "labels": []
       },
       {
@@ -18795,7 +18592,7 @@
         "typed_max": 10000,
         "stack_limit": null,
         "value_cap": null,
-        "checked": "2026-11-09",
+        "checked": "2026-12-28",
         "labels": [
           {
             "label": "Works with offers",
@@ -18881,7 +18678,7 @@
         "label": "Maximize",
         "pct": 7.75,
         "upi_pct": 7.75,
-        "card_pct": 5.85,
+        "card_pct": 5.7,
         "url": "https://www.maximize.money/gift-cards/BeerCafe/496",
         "online": false,
         "offline": true,
@@ -18899,7 +18696,7 @@
         "typed_max": null,
         "stack_limit": null,
         "value_cap": null,
-        "checked": "2026-11-05",
+        "checked": "2026-12-28",
         "labels": [
           {
             "label": "In stores only",
@@ -18932,7 +18729,7 @@
         "typed_max": 10000,
         "stack_limit": null,
         "value_cap": null,
-        "checked": "2026-11-09",
+        "checked": "2026-12-28",
         "labels": [
           {
             "label": "In stores only",
@@ -19029,7 +18826,7 @@
         "typed_max": null,
         "stack_limit": null,
         "value_cap": null,
-        "checked": "2026-11-09",
+        "checked": "2026-12-28",
         "labels": [
           {
             "label": "In stores only",
@@ -19046,7 +18843,7 @@
         "label": "Maximize",
         "pct": 7.5,
         "upi_pct": 7.5,
-        "card_pct": 5.6,
+        "card_pct": 5.45,
         "url": "https://www.maximize.money/gift-cards/Tim%20Hortons/797",
         "online": false,
         "offline": true,
@@ -19059,7 +18856,7 @@
         "typed_max": null,
         "stack_limit": null,
         "value_cap": null,
-        "checked": "2026-11-05",
+        "checked": "2026-12-28",
         "labels": [
           {
             "label": "Works with offers",
@@ -19158,7 +18955,7 @@
         "typed_max": 10000,
         "stack_limit": null,
         "value_cap": null,
-        "checked": "2026-11-09",
+        "checked": "2026-12-28",
         "labels": [
           {
             "label": "In stores only",
@@ -19245,32 +19042,6 @@
     },
     "sellers": [
       {
-        "source": "maximize",
-        "label": "Maximize",
-        "pct": 10.0,
-        "upi_pct": 10.0,
-        "card_pct": 8.1,
-        "url": "https://www.maximize.money/gift-cards/Wow%2521China/319",
-        "online": false,
-        "offline": true,
-        "denominations": [
-          100,
-          250,
-          500,
-          750,
-          1000,
-          2000,
-          3000
-        ],
-        "typed": true,
-        "typed_min": 100,
-        "typed_max": 10000,
-        "stack_limit": null,
-        "value_cap": null,
-        "checked": "2026-11-05",
-        "labels": []
-      },
-      {
         "source": "gyftr",
         "label": "Gyftr",
         "pct": 9.0,
@@ -19289,7 +19060,7 @@
         "typed_max": 10000,
         "stack_limit": null,
         "value_cap": null,
-        "checked": "2026-11-09",
+        "checked": "2026-12-28",
         "labels": [
           {
             "label": "In stores only",
@@ -19303,8 +19074,8 @@
       }
     ],
     "best": {
-      "source": "maximize",
-      "pct": 10.0
+      "source": "gyftr",
+      "pct": 9.0
     },
     "online": false,
     "offline": true,
@@ -19325,9 +19096,6 @@
     "history": {
       "dealo": {
         "2026-11-24": 6.0
-      },
-      "maximize": {
-        "2026-11-05": 10.0
       },
       "gyftr": {
         "2026-07-02": 9.0
@@ -19396,7 +19164,7 @@
         "typed_max": null,
         "stack_limit": null,
         "value_cap": null,
-        "checked": "2026-11-09",
+        "checked": "2026-12-28",
         "labels": [
           {
             "label": "In stores only",
@@ -19482,7 +19250,7 @@
         "label": "Maximize",
         "pct": 8.75,
         "upi_pct": 8.75,
-        "card_pct": 6.85,
+        "card_pct": 6.7,
         "url": "https://www.maximize.money/gift-cards/Vaango/824",
         "online": false,
         "offline": true,
@@ -19501,7 +19269,7 @@
         "typed_max": null,
         "stack_limit": 1,
         "value_cap": null,
-        "checked": "2026-11-05",
+        "checked": "2026-12-28",
         "labels": [
           {
             "label": "No other offers",
@@ -19571,7 +19339,7 @@
         "label": "Maximize",
         "pct": 3.75,
         "upi_pct": 3.75,
-        "card_pct": 1.85,
+        "card_pct": 1.7,
         "url": "https://www.maximize.money/gift-cards/FreshMenu/398",
         "online": true,
         "offline": false,
@@ -19590,7 +19358,7 @@
         "typed_max": 10000,
         "stack_limit": null,
         "value_cap": null,
-        "checked": "2026-11-05",
+        "checked": "2026-12-28",
         "labels": []
       }
     ],
@@ -19658,7 +19426,7 @@
         "label": "Maximize",
         "pct": 10.25,
         "upi_pct": 10.25,
-        "card_pct": 8.35,
+        "card_pct": 8.2,
         "url": "https://www.maximize.money/gift-cards/Organic%20India/546",
         "online": false,
         "offline": true,
@@ -19673,7 +19441,7 @@
         "typed_max": 10000,
         "stack_limit": null,
         "value_cap": null,
-        "checked": "2026-11-05",
+        "checked": "2026-12-28",
         "labels": [
           {
             "label": "In stores only",
@@ -19705,7 +19473,7 @@
         "typed_max": 10000,
         "stack_limit": null,
         "value_cap": null,
-        "checked": "2026-11-09",
+        "checked": "2026-12-28",
         "labels": [
           {
             "label": "In stores only",
@@ -19848,10 +19616,35 @@
     },
     "sellers": [
       {
+        "source": "maximize",
+        "label": "Maximize",
+        "pct": 3.5,
+        "upi_pct": 3.5,
+        "card_pct": 1.45,
+        "url": "https://www.maximize.money/gift-cards/RelianceSmartBazaar/1085",
+        "online": false,
+        "offline": true,
+        "denominations": [
+          500,
+          1000,
+          2000,
+          3000,
+          5000,
+          7500
+        ],
+        "typed": false,
+        "typed_min": null,
+        "typed_max": null,
+        "stack_limit": null,
+        "value_cap": null,
+        "checked": "2026-12-28",
+        "labels": []
+      },
+      {
         "source": "gyftr",
         "label": "Gyftr",
-        "pct": 4.0,
-        "upi_pct": 4.0,
+        "pct": 3.0,
+        "upi_pct": 3.0,
         "card_pct": 3.0,
         "url": "https://www.gyftr.com/reliance-smart-bazaar",
         "online": false,
@@ -19871,7 +19664,7 @@
         "typed_max": null,
         "stack_limit": null,
         "value_cap": null,
-        "checked": "2026-11-09",
+        "checked": "2026-12-28",
         "labels": [
           {
             "label": "In stores only",
@@ -19886,36 +19679,11 @@
             "quote": "The GV/GC can be clubbed with the existing offers."
           }
         ]
-      },
-      {
-        "source": "maximize",
-        "label": "Maximize",
-        "pct": 3.5,
-        "upi_pct": 3.5,
-        "card_pct": 1.6,
-        "url": "https://www.maximize.money/gift-cards/RelianceSmartBazaar/1085",
-        "online": false,
-        "offline": true,
-        "denominations": [
-          500,
-          1000,
-          2000,
-          3000,
-          5000,
-          7500
-        ],
-        "typed": false,
-        "typed_min": null,
-        "typed_max": null,
-        "stack_limit": null,
-        "value_cap": null,
-        "checked": "2026-11-05",
-        "labels": []
       }
     ],
     "best": {
-      "source": "gyftr",
-      "pct": 4.0
+      "source": "maximize",
+      "pct": 3.5
     },
     "online": false,
     "offline": true,
@@ -19932,13 +19700,14 @@
       "dealo": {
         "2026-11-24": 3.0
       },
+      "maximize": {
+        "2026-10-19": 3.5
+      },
       "gyftr": {
         "2026-07-02": 1.25,
         "2026-08-26": 1.0,
-        "2026-11-09": 4.0
-      },
-      "maximize": {
-        "2026-10-19": 3.5
+        "2026-11-09": 4.0,
+        "2026-12-28": 3.0
       }
     }
   },
@@ -20048,7 +19817,7 @@
         "label": "Maximize",
         "pct": 11.75,
         "upi_pct": 11.75,
-        "card_pct": 9.85,
+        "card_pct": 9.7,
         "url": "https://www.maximize.money/gift-cards/CALL%20IT%20SPRING/310",
         "online": false,
         "offline": true,
@@ -20067,7 +19836,7 @@
         "typed_max": 10000,
         "stack_limit": null,
         "value_cap": null,
-        "checked": "2026-11-05",
+        "checked": "2026-12-28",
         "labels": []
       },
       {
@@ -20094,7 +19863,7 @@
         "typed_max": 10000,
         "stack_limit": null,
         "value_cap": 25000,
-        "checked": "2026-11-09",
+        "checked": "2026-12-28",
         "labels": [
           {
             "label": "In stores only",
@@ -20178,7 +19947,7 @@
         "label": "Maximize",
         "pct": 8.75,
         "upi_pct": 8.75,
-        "card_pct": 6.85,
+        "card_pct": 6.7,
         "url": "https://www.maximize.money/gift-cards/Forever%20New/351",
         "online": true,
         "offline": true,
@@ -20195,7 +19964,7 @@
         "typed_max": 10000,
         "stack_limit": null,
         "value_cap": null,
-        "checked": "2026-11-05",
+        "checked": "2026-12-28",
         "labels": []
       }
     ],
@@ -20274,8 +20043,8 @@
         "source": "maximize",
         "label": "Maximize",
         "pct": 10.0,
-        "upi_pct": 10.0,
-        "card_pct": 8.1,
+        "upi_pct": 10,
+        "card_pct": 7.95,
         "url": "https://www.maximize.money/gift-cards/Hush%20Puppies/529",
         "online": false,
         "offline": true,
@@ -20292,7 +20061,7 @@
         "typed_max": 10000,
         "stack_limit": 7,
         "value_cap": null,
-        "checked": "2026-11-05",
+        "checked": "2026-12-28",
         "labels": [
           {
             "label": "In stores only",
@@ -20330,7 +20099,7 @@
         "typed_max": 10000,
         "stack_limit": 7,
         "value_cap": 20000,
-        "checked": "2026-11-09",
+        "checked": "2026-12-28",
         "labels": [
           {
             "label": "In stores only",
@@ -20469,7 +20238,7 @@
         "label": "Maximize",
         "pct": 7.75,
         "upi_pct": 7.75,
-        "card_pct": 5.85,
+        "card_pct": 5.7,
         "url": "https://www.maximize.money/gift-cards/Pantaloons/660",
         "online": false,
         "offline": true,
@@ -20488,7 +20257,7 @@
         "typed_max": 10000,
         "stack_limit": null,
         "value_cap": null,
-        "checked": "2026-11-05",
+        "checked": "2026-12-28",
         "labels": [
           {
             "label": "Use it all in one go",
@@ -20521,7 +20290,7 @@
         "typed_max": 10000,
         "stack_limit": null,
         "value_cap": null,
-        "checked": "2026-11-09",
+        "checked": "2026-12-28",
         "labels": [
           {
             "label": "In stores only",
@@ -20604,8 +20373,8 @@
         "source": "maximize",
         "label": "Maximize",
         "pct": 11.0,
-        "upi_pct": 11.0,
-        "card_pct": 9.1,
+        "upi_pct": 11,
+        "card_pct": 8.95,
         "url": "https://www.maximize.money/gift-cards/Aurelia/950",
         "online": false,
         "offline": true,
@@ -20620,7 +20389,7 @@
         "typed_max": 5000,
         "stack_limit": null,
         "value_cap": null,
-        "checked": "2026-11-05",
+        "checked": "2026-12-28",
         "labels": [
           {
             "label": "In stores only",
@@ -20653,7 +20422,7 @@
         "typed_max": 10000,
         "stack_limit": null,
         "value_cap": null,
-        "checked": "2026-11-09",
+        "checked": "2026-12-28",
         "labels": [
           {
             "label": "In stores only",
@@ -20748,31 +20517,7 @@
         "typed_max": 10000,
         "stack_limit": null,
         "value_cap": null,
-        "checked": "2026-11-09",
-        "labels": []
-      },
-      {
-        "source": "maximize",
-        "label": "Maximize",
-        "pct": 12.75,
-        "upi_pct": 12.75,
-        "card_pct": 10.85,
-        "url": "https://www.maximize.money/gift-cards/Campus/263",
-        "online": true,
-        "offline": true,
-        "denominations": [
-          100,
-          250,
-          500,
-          1000,
-          2000
-        ],
-        "typed": true,
-        "typed_min": 100,
-        "typed_max": 10000,
-        "stack_limit": null,
-        "value_cap": null,
-        "checked": "2026-11-05",
+        "checked": "2026-12-28",
         "labels": []
       }
     ],
@@ -20799,9 +20544,6 @@
       "gyftr": {
         "2026-07-02": 10.0,
         "2026-08-26": 14.0
-      },
-      "maximize": {
-        "2026-07-26": 12.75
       }
     }
   },
@@ -20861,7 +20603,7 @@
         "typed_max": null,
         "stack_limit": 5,
         "value_cap": null,
-        "checked": "2026-11-09",
+        "checked": "2026-12-28",
         "labels": [
           {
             "label": "In stores only",
@@ -20881,8 +20623,8 @@
         "source": "maximize",
         "label": "Maximize",
         "pct": 8.0,
-        "upi_pct": 8.0,
-        "card_pct": 6.1,
+        "upi_pct": 8,
+        "card_pct": 5.95,
         "url": "https://www.maximize.money/gift-cards/Fastrack/396",
         "online": true,
         "offline": true,
@@ -20901,7 +20643,7 @@
         "typed_max": 50000,
         "stack_limit": 5,
         "value_cap": null,
-        "checked": "2026-11-05",
+        "checked": "2026-12-28",
         "labels": [
           {
             "label": "Full-price items only",
@@ -20998,15 +20740,15 @@
         "typed_max": 10000,
         "stack_limit": null,
         "value_cap": null,
-        "checked": "2026-11-09",
+        "checked": "2026-12-28",
         "labels": []
       },
       {
         "source": "maximize",
         "label": "Maximize",
         "pct": 10.0,
-        "upi_pct": 10.0,
-        "card_pct": 8.1,
+        "upi_pct": 10,
+        "card_pct": 7.95,
         "url": "https://www.maximize.money/gift-cards/Neeman%27s/790",
         "online": true,
         "offline": false,
@@ -21023,7 +20765,7 @@
         "typed_max": 10000,
         "stack_limit": null,
         "value_cap": null,
-        "checked": "2026-11-05",
+        "checked": "2026-12-28",
         "labels": [
           {
             "label": "Online only",
@@ -21122,7 +20864,7 @@
         "typed_max": null,
         "stack_limit": null,
         "value_cap": null,
-        "checked": "2026-11-09",
+        "checked": "2026-12-28",
         "labels": [
           {
             "label": "Online only",
@@ -21135,7 +20877,7 @@
         "label": "Maximize",
         "pct": 7.5,
         "upi_pct": 7.5,
-        "card_pct": 5.6,
+        "card_pct": 5.45,
         "url": "https://www.maximize.money/gift-cards/Rangriti/326",
         "online": true,
         "offline": false,
@@ -21152,7 +20894,7 @@
         "typed_max": null,
         "stack_limit": null,
         "value_cap": null,
-        "checked": "2026-11-05",
+        "checked": "2026-12-28",
         "labels": [
           {
             "label": "Online only",
@@ -21245,7 +20987,7 @@
         "typed_max": null,
         "stack_limit": null,
         "value_cap": null,
-        "checked": "2026-11-09",
+        "checked": "2026-12-28",
         "labels": [
           {
             "label": "In stores only",
@@ -21261,8 +21003,8 @@
         "source": "maximize",
         "label": "Maximize",
         "pct": 8.0,
-        "upi_pct": 8.0,
-        "card_pct": 6.1,
+        "upi_pct": 8,
+        "card_pct": 5.95,
         "url": "https://www.maximize.money/gift-cards/Relaxo/281",
         "online": false,
         "offline": true,
@@ -21280,7 +21022,7 @@
         "typed_max": null,
         "stack_limit": null,
         "value_cap": null,
-        "checked": "2026-11-05",
+        "checked": "2026-12-28",
         "labels": [
           {
             "label": "Use it all in one go",
@@ -21369,7 +21111,7 @@
         "typed_max": null,
         "stack_limit": null,
         "value_cap": null,
-        "checked": "2026-11-09",
+        "checked": "2026-12-28",
         "labels": [
           {
             "label": "In stores only",
@@ -21381,8 +21123,8 @@
         "source": "maximize",
         "label": "Maximize",
         "pct": 8.0,
-        "upi_pct": 8.0,
-        "card_pct": 6.1,
+        "upi_pct": 8,
+        "card_pct": 5.95,
         "url": "https://www.maximize.money/gift-cards/Taneira/354",
         "online": false,
         "offline": true,
@@ -21401,7 +21143,7 @@
         "typed_max": 49999,
         "stack_limit": 1,
         "value_cap": null,
-        "checked": "2026-11-05",
+        "checked": "2026-12-28",
         "labels": []
       }
     ],
@@ -21472,7 +21214,7 @@
         "label": "Maximize",
         "pct": 9.25,
         "upi_pct": 9.25,
-        "card_pct": 7.35,
+        "card_pct": 7.2,
         "url": "https://www.maximize.money/gift-cards/V%20Mart/296",
         "online": false,
         "offline": true,
@@ -21487,7 +21229,7 @@
         "typed_max": null,
         "stack_limit": 1,
         "value_cap": null,
-        "checked": "2026-11-05",
+        "checked": "2026-12-28",
         "labels": []
       }
     ],
@@ -21627,11 +21369,41 @@
     },
     "sellers": [
       {
+        "source": "maximize",
+        "label": "Maximize",
+        "pct": 11.0,
+        "upi_pct": 11,
+        "card_pct": 8.95,
+        "url": "https://www.maximize.money/gift-cards/Rareism/1289",
+        "online": true,
+        "offline": true,
+        "denominations": [
+          200,
+          500,
+          1000,
+          2000,
+          5000,
+          10000
+        ],
+        "typed": true,
+        "typed_min": 100,
+        "typed_max": 10000,
+        "stack_limit": null,
+        "value_cap": null,
+        "checked": "2026-12-28",
+        "labels": [
+          {
+            "label": "Works with offers",
+            "quote": "The GV/e-Pay can be clubbed with existing offers."
+          }
+        ]
+      },
+      {
         "source": "gyftr",
         "label": "Gyftr",
-        "pct": 12.0,
-        "upi_pct": 12.0,
-        "card_pct": 10.0,
+        "pct": 10.0,
+        "upi_pct": 10.0,
+        "card_pct": 9.0,
         "url": "https://www.gyftr.com/rareism",
         "online": true,
         "offline": true,
@@ -21650,37 +21422,7 @@
         "typed_max": 10000,
         "stack_limit": null,
         "value_cap": null,
-        "checked": "2026-11-09",
-        "labels": [
-          {
-            "label": "Works with offers",
-            "quote": "The GV/e-Pay can be clubbed with existing offers."
-          }
-        ]
-      },
-      {
-        "source": "maximize",
-        "label": "Maximize",
-        "pct": 11.0,
-        "upi_pct": 11.0,
-        "card_pct": 9.1,
-        "url": "https://www.maximize.money/gift-cards/Rareism/1289",
-        "online": true,
-        "offline": true,
-        "denominations": [
-          200,
-          500,
-          1000,
-          2000,
-          5000,
-          10000
-        ],
-        "typed": true,
-        "typed_min": 100,
-        "typed_max": 10000,
-        "stack_limit": null,
-        "value_cap": null,
-        "checked": "2026-11-05",
+        "checked": "2026-12-28",
         "labels": [
           {
             "label": "Works with offers",
@@ -21690,8 +21432,8 @@
       }
     ],
     "best": {
-      "source": "gyftr",
-      "pct": 12.0
+      "source": "maximize",
+      "pct": 11.0
     },
     "online": true,
     "offline": true,
@@ -21712,13 +21454,14 @@
       "dealo": {
         "2026-11-24": 5.5
       },
-      "gyftr": {
-        "2026-09-28": 9.0,
-        "2026-11-09": 12.0
-      },
       "maximize": {
         "2026-10-19": 9.0,
         "2026-11-05": 11.0
+      },
+      "gyftr": {
+        "2026-09-28": 9.0,
+        "2026-11-09": 12.0,
+        "2026-12-28": 10.0
       }
     }
   },
@@ -21759,7 +21502,7 @@
         "label": "Maximize",
         "pct": 12.75,
         "upi_pct": 12.75,
-        "card_pct": 10.85,
+        "card_pct": 10.7,
         "url": "https://www.maximize.money/gift-cards/Columbia%20Sportswear/1016",
         "online": false,
         "offline": true,
@@ -21776,7 +21519,7 @@
         "typed_max": 10000,
         "stack_limit": null,
         "value_cap": null,
-        "checked": "2026-11-05",
+        "checked": "2026-12-28",
         "labels": [
           {
             "label": "Works with offers",
@@ -21805,7 +21548,7 @@
         "typed_max": 10000,
         "stack_limit": null,
         "value_cap": null,
-        "checked": "2026-11-09",
+        "checked": "2026-12-28",
         "labels": [
           {
             "label": "In stores only",
@@ -21886,8 +21629,8 @@
         "source": "maximize",
         "label": "Maximize",
         "pct": 13.0,
-        "upi_pct": 13.0,
-        "card_pct": 11.1,
+        "upi_pct": 13,
+        "card_pct": 10.95,
         "url": "https://www.maximize.money/gift-cards/Hidesign/462",
         "online": false,
         "offline": true,
@@ -21904,7 +21647,7 @@
         "typed_max": 15000,
         "stack_limit": 1,
         "value_cap": null,
-        "checked": "2026-11-05",
+        "checked": "2026-12-28",
         "labels": []
       },
       {
@@ -21928,7 +21671,7 @@
         "typed_max": 10000,
         "stack_limit": null,
         "value_cap": null,
-        "checked": "2026-11-09",
+        "checked": "2026-12-28",
         "labels": [
           {
             "label": "Online only",
@@ -22023,7 +21766,7 @@
         "label": "Maximize",
         "pct": 5.5,
         "upi_pct": 5.5,
-        "card_pct": 3.6,
+        "card_pct": 3.45,
         "url": "https://www.maximize.money/gift-cards/Reliance%20Trends/575",
         "online": false,
         "offline": true,
@@ -22040,7 +21783,7 @@
         "typed_max": 10000,
         "stack_limit": null,
         "value_cap": null,
-        "checked": "2026-11-05",
+        "checked": "2026-12-28",
         "labels": []
       },
       {
@@ -22066,7 +21809,7 @@
         "typed_max": null,
         "stack_limit": null,
         "value_cap": null,
-        "checked": "2026-11-09",
+        "checked": "2026-12-28",
         "labels": [
           {
             "label": "In stores only",
@@ -22182,7 +21925,7 @@
         "typed_max": 10000,
         "stack_limit": null,
         "value_cap": null,
-        "checked": "2026-11-09",
+        "checked": "2026-12-28",
         "labels": [
           {
             "label": "In stores only",
@@ -22203,7 +21946,7 @@
         "label": "Maximize",
         "pct": 6.25,
         "upi_pct": 6.25,
-        "card_pct": 4.35,
+        "card_pct": 4.2,
         "url": "https://www.maximize.money/gift-cards/Tasva/1080",
         "online": false,
         "offline": true,
@@ -22220,7 +21963,7 @@
         "typed_max": 10000,
         "stack_limit": null,
         "value_cap": null,
-        "checked": "2026-11-05",
+        "checked": "2026-12-28",
         "labels": [
           {
             "label": "In stores only",
@@ -22318,7 +22061,7 @@
         "typed_max": 10000,
         "stack_limit": null,
         "value_cap": null,
-        "checked": "2026-11-09",
+        "checked": "2026-12-28",
         "labels": [
           {
             "label": "In stores only",
@@ -22403,7 +22146,7 @@
         "label": "Maximize",
         "pct": 8.5,
         "upi_pct": 8.5,
-        "card_pct": 6.6,
+        "card_pct": 6.45,
         "url": "https://www.maximize.money/gift-cards/Wildcraft/449",
         "online": false,
         "offline": true,
@@ -22422,7 +22165,7 @@
         "typed_max": null,
         "stack_limit": 5,
         "value_cap": null,
-        "checked": "2026-11-05",
+        "checked": "2026-12-28",
         "labels": [
           {
             "label": "In stores only",
@@ -22450,7 +22193,7 @@
         "typed_max": null,
         "stack_limit": null,
         "value_cap": null,
-        "checked": "2026-11-09",
+        "checked": "2026-12-28",
         "labels": [
           {
             "label": "In stores only",
@@ -22614,7 +22357,7 @@
         "typed_max": null,
         "stack_limit": null,
         "value_cap": null,
-        "checked": "2026-11-09",
+        "checked": "2026-12-28",
         "labels": [
           {
             "label": "Works with offers",
@@ -22626,8 +22369,8 @@
         "source": "maximize",
         "label": "Maximize",
         "pct": 8.0,
-        "upi_pct": 8.0,
-        "card_pct": 6.1,
+        "upi_pct": 8,
+        "card_pct": 5.95,
         "url": "https://www.maximize.money/gift-cards/Libas/1160",
         "online": true,
         "offline": false,
@@ -22644,7 +22387,7 @@
         "typed_max": 10000,
         "stack_limit": null,
         "value_cap": null,
-        "checked": "2026-11-05",
+        "checked": "2026-12-28",
         "labels": [
           {
             "label": "Online only",
@@ -22791,8 +22534,8 @@
         "source": "maximize",
         "label": "Maximize",
         "pct": 5.0,
-        "upi_pct": 5.0,
-        "card_pct": 3.1,
+        "upi_pct": 5,
+        "card_pct": 2.95,
         "url": "https://www.maximize.money/gift-cards/Nautica/1071",
         "online": false,
         "offline": true,
@@ -22809,7 +22552,7 @@
         "typed_max": 10000,
         "stack_limit": null,
         "value_cap": null,
-        "checked": "2026-11-05",
+        "checked": "2026-12-28",
         "labels": [
           {
             "label": "In stores only",
@@ -22843,7 +22586,7 @@
         "typed_max": 10000,
         "stack_limit": null,
         "value_cap": null,
-        "checked": "2026-11-09",
+        "checked": "2026-12-28",
         "labels": [
           {
             "label": "In stores only",
@@ -22953,7 +22696,7 @@
         "typed_max": 10000,
         "stack_limit": null,
         "value_cap": null,
-        "checked": "2026-11-09",
+        "checked": "2026-12-28",
         "labels": [
           {
             "label": "In stores only",
@@ -22969,8 +22712,8 @@
         "source": "maximize",
         "label": "Maximize",
         "pct": 3.0,
-        "upi_pct": 3.0,
-        "card_pct": 1.1,
+        "upi_pct": 3,
+        "card_pct": 0.95,
         "url": "https://www.maximize.money/gift-cards/MANGO/971",
         "online": false,
         "offline": true,
@@ -22987,7 +22730,7 @@
         "typed_max": 10000,
         "stack_limit": null,
         "value_cap": null,
-        "checked": "2026-11-05",
+        "checked": "2026-12-28",
         "labels": [
           {
             "label": "Works with offers",
@@ -23091,7 +22834,7 @@
         "typed_max": 10000,
         "stack_limit": null,
         "value_cap": null,
-        "checked": "2026-11-09",
+        "checked": "2026-12-28",
         "labels": [
           {
             "label": "In stores only",
@@ -23107,8 +22850,8 @@
         "source": "maximize",
         "label": "Maximize",
         "pct": 3.0,
-        "upi_pct": 3.0,
-        "card_pct": 1.1,
+        "upi_pct": 3,
+        "card_pct": 0.95,
         "url": "https://www.maximize.money/gift-cards/NEXT/972",
         "online": false,
         "offline": true,
@@ -23125,7 +22868,7 @@
         "typed_max": 10000,
         "stack_limit": null,
         "value_cap": null,
-        "checked": "2026-11-05",
+        "checked": "2026-12-28",
         "labels": [
           {
             "label": "Works with offers",
@@ -23205,7 +22948,7 @@
         "label": "Maximize",
         "pct": 8.25,
         "upi_pct": 8.25,
-        "card_pct": 6.35,
+        "card_pct": 6.2,
         "url": "https://www.maximize.money/gift-cards/The%20Bear%20House/875",
         "online": true,
         "offline": false,
@@ -23221,7 +22964,7 @@
         "typed_max": 20000,
         "stack_limit": null,
         "value_cap": null,
-        "checked": "2026-11-05",
+        "checked": "2026-12-28",
         "labels": []
       }
     ],
@@ -23434,7 +23177,7 @@
         "typed_max": null,
         "stack_limit": null,
         "value_cap": null,
-        "checked": "2026-11-09",
+        "checked": "2026-12-28",
         "labels": [
           {
             "label": "In stores only",
@@ -23540,7 +23283,7 @@
         "typed_max": null,
         "stack_limit": null,
         "value_cap": null,
-        "checked": "2026-11-09",
+        "checked": "2026-12-28",
         "labels": [
           {
             "label": "In stores only",
@@ -23648,7 +23391,7 @@
         "typed_max": null,
         "stack_limit": null,
         "value_cap": null,
-        "checked": "2026-11-09",
+        "checked": "2026-12-28",
         "labels": [
           {
             "label": "In stores only",
@@ -23756,7 +23499,7 @@
         "typed_max": null,
         "stack_limit": null,
         "value_cap": null,
-        "checked": "2026-11-09",
+        "checked": "2026-12-28",
         "labels": [
           {
             "label": "In stores only",
@@ -23930,7 +23673,7 @@
         "typed_max": null,
         "stack_limit": null,
         "value_cap": null,
-        "checked": "2026-11-09",
+        "checked": "2026-12-28",
         "labels": [
           {
             "label": "In stores only",
@@ -24038,7 +23781,7 @@
         "typed_max": null,
         "stack_limit": null,
         "value_cap": null,
-        "checked": "2026-11-09",
+        "checked": "2026-12-28",
         "labels": [
           {
             "label": "In stores only",
@@ -24212,7 +23955,7 @@
         "typed_max": null,
         "stack_limit": null,
         "value_cap": null,
-        "checked": "2026-11-09",
+        "checked": "2026-12-28",
         "labels": [
           {
             "label": "In stores only",
@@ -24320,7 +24063,7 @@
         "typed_max": null,
         "stack_limit": null,
         "value_cap": null,
-        "checked": "2026-11-09",
+        "checked": "2026-12-28",
         "labels": [
           {
             "label": "In stores only",
@@ -24428,7 +24171,7 @@
         "typed_max": null,
         "stack_limit": null,
         "value_cap": null,
-        "checked": "2026-11-09",
+        "checked": "2026-12-28",
         "labels": [
           {
             "label": "In stores only",
@@ -24602,7 +24345,7 @@
         "typed_max": null,
         "stack_limit": null,
         "value_cap": null,
-        "checked": "2026-11-09",
+        "checked": "2026-12-28",
         "labels": [
           {
             "label": "In stores only",
@@ -24710,7 +24453,7 @@
         "typed_max": null,
         "stack_limit": null,
         "value_cap": null,
-        "checked": "2026-11-09",
+        "checked": "2026-12-28",
         "labels": [
           {
             "label": "Full-price items only",
@@ -24814,7 +24557,7 @@
         "typed_max": null,
         "stack_limit": null,
         "value_cap": null,
-        "checked": "2026-11-09",
+        "checked": "2026-12-28",
         "labels": [
           {
             "label": "In stores only",
@@ -24922,7 +24665,7 @@
         "typed_max": null,
         "stack_limit": null,
         "value_cap": null,
-        "checked": "2026-11-09",
+        "checked": "2026-12-28",
         "labels": [
           {
             "label": "In stores only",
@@ -25030,7 +24773,7 @@
         "typed_max": null,
         "stack_limit": null,
         "value_cap": null,
-        "checked": "2026-11-09",
+        "checked": "2026-12-28",
         "labels": [
           {
             "label": "In stores only",
@@ -25138,7 +24881,7 @@
         "typed_max": null,
         "stack_limit": null,
         "value_cap": null,
-        "checked": "2026-11-09",
+        "checked": "2026-12-28",
         "labels": [
           {
             "label": "In stores only",
@@ -25444,7 +25187,7 @@
         "typed_max": null,
         "stack_limit": null,
         "value_cap": null,
-        "checked": "2026-11-09",
+        "checked": "2026-12-28",
         "labels": [
           {
             "label": "Full-price items only",
@@ -25512,7 +25255,7 @@
         "typed_max": null,
         "stack_limit": null,
         "value_cap": null,
-        "checked": "2026-11-09",
+        "checked": "2026-12-28",
         "labels": [
           {
             "label": "In stores only",
@@ -25604,7 +25347,7 @@
         "label": "Maximize",
         "pct": 11.75,
         "upi_pct": 11.75,
-        "card_pct": 9.85,
+        "card_pct": 9.7,
         "url": "https://www.maximize.money/gift-cards/INGLOT/313",
         "online": false,
         "offline": true,
@@ -25623,7 +25366,7 @@
         "typed_max": 10000,
         "stack_limit": null,
         "value_cap": null,
-        "checked": "2026-11-05",
+        "checked": "2026-12-28",
         "labels": []
       },
       {
@@ -25650,7 +25393,7 @@
         "typed_max": 10000,
         "stack_limit": null,
         "value_cap": 25000,
-        "checked": "2026-11-09",
+        "checked": "2026-12-28",
         "labels": [
           {
             "label": "In stores only",
@@ -25746,8 +25489,8 @@
         "source": "maximize",
         "label": "Maximize",
         "pct": 5.0,
-        "upi_pct": 5.0,
-        "card_pct": 3.1,
+        "upi_pct": 5,
+        "card_pct": 2.95,
         "url": "https://www.maximize.money/gift-cards/Skinn/1161",
         "online": true,
         "offline": true,
@@ -25766,7 +25509,7 @@
         "typed_max": 50000,
         "stack_limit": null,
         "value_cap": null,
-        "checked": "2026-11-05",
+        "checked": "2026-12-28",
         "labels": [
           {
             "label": "In stores only",
@@ -25853,39 +25596,6 @@
     },
     "sellers": [
       {
-        "source": "maximize",
-        "label": "Maximize",
-        "pct": 16.75,
-        "upi_pct": 16.75,
-        "card_pct": 14.85,
-        "url": "https://www.maximize.money/gift-cards/The%20Man%20Company/293",
-        "online": true,
-        "offline": false,
-        "denominations": [
-          250,
-          500,
-          1000,
-          2000,
-          2500
-        ],
-        "typed": false,
-        "typed_min": null,
-        "typed_max": null,
-        "stack_limit": 1,
-        "value_cap": null,
-        "checked": "2026-11-05",
-        "labels": [
-          {
-            "label": "Use it all in one go",
-            "quote": "This is a ONE time use GV / GC with an expiration date."
-          },
-          {
-            "label": "No other offers",
-            "quote": "The Man Company GV / GC cannot be clubbed with any one of the existing offer on its website."
-          }
-        ]
-      },
-      {
         "source": "gyftr",
         "label": "Gyftr",
         "pct": 16.0,
@@ -25905,7 +25615,7 @@
         "typed_max": null,
         "stack_limit": null,
         "value_cap": null,
-        "checked": "2026-11-09",
+        "checked": "2026-12-28",
         "labels": [
           {
             "label": "Works with offers",
@@ -25915,12 +25625,12 @@
       }
     ],
     "best": {
-      "source": "maximize",
-      "pct": 16.75
+      "source": "gyftr",
+      "pct": 16.0
     },
     "online": true,
     "offline": false,
-    "stack": "One voucher per order",
+    "stack": null,
     "steps": [
       "Visit the website.",
       "Add the products to your cart.",
@@ -25936,9 +25646,6 @@
     "history": {
       "dealo": {
         "2026-11-24": 6.0
-      },
-      "maximize": {
-        "2026-07-26": 16.75
       },
       "gyftr": {
         "2026-07-02": 16.0
@@ -26053,7 +25760,7 @@
         "typed_max": null,
         "stack_limit": 1,
         "value_cap": null,
-        "checked": "2026-11-09",
+        "checked": "2026-12-28",
         "labels": [
           {
             "label": "Works with offers",
@@ -26177,8 +25884,8 @@
         "source": "maximize",
         "label": "Maximize",
         "pct": 4.0,
-        "upi_pct": 4.0,
-        "card_pct": 2.1,
+        "upi_pct": 4,
+        "card_pct": 1.95,
         "url": "https://www.maximize.money/gift-cards/Mia%20By%20Tanishq/345",
         "online": false,
         "offline": true,
@@ -26196,7 +25903,7 @@
         "typed_max": 100000,
         "stack_limit": 1,
         "value_cap": null,
-        "checked": "2026-11-05",
+        "checked": "2026-12-28",
         "labels": []
       },
       {
@@ -26217,7 +25924,7 @@
         "typed_max": null,
         "stack_limit": null,
         "value_cap": null,
-        "checked": "2026-11-09",
+        "checked": "2026-12-28",
         "labels": [
           {
             "label": "In stores only",
@@ -26314,8 +26021,8 @@
         "source": "maximize",
         "label": "Maximize",
         "pct": 5.0,
-        "upi_pct": 5.0,
-        "card_pct": 3.1,
+        "upi_pct": 5,
+        "card_pct": 2.95,
         "url": "https://www.maximize.money/gift-cards/The%20Body%20Shop/292",
         "online": true,
         "offline": true,
@@ -26334,7 +26041,7 @@
         "typed_max": 10000,
         "stack_limit": null,
         "value_cap": null,
-        "checked": "2026-11-05",
+        "checked": "2026-12-28",
         "labels": [
           {
             "label": "Works with offers",
@@ -26357,7 +26064,7 @@
         "typed_max": 10000,
         "stack_limit": null,
         "value_cap": null,
-        "checked": "2026-11-09",
+        "checked": "2026-12-28",
         "labels": [
           {
             "label": "Works with offers",
@@ -26672,7 +26379,7 @@
         "typed_max": 10000,
         "stack_limit": null,
         "value_cap": null,
-        "checked": "2026-11-09",
+        "checked": "2026-12-28",
         "labels": [
           {
             "label": "Works with offers",
@@ -26803,7 +26510,7 @@
         "label": "Maximize",
         "pct": 7.75,
         "upi_pct": 7.75,
-        "card_pct": 5.85,
+        "card_pct": 5.7,
         "url": "https://www.maximize.money/gift-cards/CleartripHotels/612",
         "online": true,
         "offline": false,
@@ -26817,7 +26524,7 @@
         "typed_max": null,
         "stack_limit": 15,
         "value_cap": null,
-        "checked": "2026-11-05",
+        "checked": "2026-12-28",
         "labels": [
           {
             "label": "No other offers",
@@ -26846,7 +26553,7 @@
         "typed_max": null,
         "stack_limit": 15,
         "value_cap": null,
-        "checked": "2026-11-09",
+        "checked": "2026-12-28",
         "labels": [
           {
             "label": "No other offers",
@@ -26954,7 +26661,7 @@
         "typed_max": null,
         "stack_limit": null,
         "value_cap": null,
-        "checked": "2026-11-09",
+        "checked": "2026-12-28",
         "labels": [
           {
             "label": "Use it all in one go",
@@ -26971,7 +26678,7 @@
         "label": "Maximize",
         "pct": 9.75,
         "upi_pct": 9.75,
-        "card_pct": 7.85,
+        "card_pct": 7.7,
         "url": "https://www.maximize.money/gift-cards/Zoomcar/975",
         "online": true,
         "offline": false,
@@ -26986,7 +26693,7 @@
         "typed_max": null,
         "stack_limit": null,
         "value_cap": null,
-        "checked": "2026-11-05",
+        "checked": "2026-12-28",
         "labels": [
           {
             "label": "Use it all in one go",
@@ -27074,9 +26781,9 @@
       {
         "source": "gyftr",
         "label": "Gyftr",
-        "pct": 5.0,
-        "upi_pct": 5.0,
-        "card_pct": 4.0,
+        "pct": 6.0,
+        "upi_pct": 6.0,
+        "card_pct": 5.0,
         "url": "https://www.gyftr.com/air-india",
         "online": true,
         "offline": false,
@@ -27092,7 +26799,7 @@
         "typed_max": null,
         "stack_limit": null,
         "value_cap": null,
-        "checked": "2026-11-09",
+        "checked": "2026-12-28",
         "labels": [
           {
             "label": "Works with offers",
@@ -27104,8 +26811,8 @@
         "source": "maximize",
         "label": "Maximize",
         "pct": 5.0,
-        "upi_pct": 5.0,
-        "card_pct": 3.1,
+        "upi_pct": 5,
+        "card_pct": 2.95,
         "url": "https://www.maximize.money/gift-cards/Air%20India/409",
         "online": true,
         "offline": false,
@@ -27122,7 +26829,7 @@
         "typed_max": 200000,
         "stack_limit": 3,
         "value_cap": null,
-        "checked": "2026-11-05",
+        "checked": "2026-12-28",
         "labels": [
           {
             "label": "Online only",
@@ -27136,8 +26843,8 @@
       }
     ],
     "best": {
-      "source": "dealo",
-      "pct": 5.0
+      "source": "gyftr",
+      "pct": 6.0
     },
     "online": true,
     "offline": false,
@@ -27160,7 +26867,8 @@
         "2026-11-28": 5.0
       },
       "gyftr": {
-        "2026-07-02": 5.0
+        "2026-07-02": 5.0,
+        "2026-12-28": 6.0
       },
       "maximize": {
         "2026-07-26": 5.0
@@ -27215,7 +26923,7 @@
         "label": "Maximize",
         "pct": 8.25,
         "upi_pct": 8.25,
-        "card_pct": 6.35,
+        "card_pct": 6.2,
         "url": "https://www.maximize.money/gift-cards/Klook/776",
         "online": true,
         "offline": false,
@@ -27231,7 +26939,7 @@
         "typed_max": null,
         "stack_limit": 1,
         "value_cap": null,
-        "checked": "2026-11-05",
+        "checked": "2026-12-28",
         "labels": [
           {
             "label": "No other offers",
@@ -27390,7 +27098,7 @@
         "label": "Maximize",
         "pct": 10.75,
         "upi_pct": 10.75,
-        "card_pct": 8.85,
+        "card_pct": 8.7,
         "url": "https://www.maximize.money/gift-cards/Porter/1042",
         "online": true,
         "offline": false,
@@ -27405,7 +27113,7 @@
         "typed_max": null,
         "stack_limit": 1,
         "value_cap": null,
-        "checked": "2026-11-05",
+        "checked": "2026-12-28",
         "labels": [
           {
             "label": "Online only",
@@ -27571,7 +27279,7 @@
         "label": "Maximize",
         "pct": 5.25,
         "upi_pct": 5.25,
-        "card_pct": 3.35,
+        "card_pct": 3.2,
         "url": "https://www.maximize.money/gift-cards/Playo/1073",
         "online": true,
         "offline": false,
@@ -27587,7 +27295,7 @@
         "typed_max": null,
         "stack_limit": 1,
         "value_cap": null,
-        "checked": "2026-11-05",
+        "checked": "2026-12-28",
         "labels": []
       }
     ],
@@ -27661,7 +27369,7 @@
         "label": "Maximize",
         "pct": 7.75,
         "upi_pct": 7.75,
-        "card_pct": 5.85,
+        "card_pct": 5.7,
         "url": "https://www.maximize.money/gift-cards/JioHotstar/303",
         "online": true,
         "offline": false,
@@ -27675,14 +27383,14 @@
         "typed_max": null,
         "stack_limit": 1,
         "value_cap": null,
-        "checked": "2026-11-05",
+        "checked": "2026-12-28",
         "labels": []
       },
       {
         "source": "gyftr",
         "label": "Gyftr",
-        "pct": 7.0,
-        "upi_pct": 7.0,
+        "pct": 7.5,
+        "upi_pct": 7.5,
         "card_pct": 6.0,
         "url": "https://www.gyftr.com/jio-hotstar",
         "online": true,
@@ -27697,7 +27405,7 @@
         "typed_max": null,
         "stack_limit": 1,
         "value_cap": null,
-        "checked": "2026-11-09",
+        "checked": "2026-12-28",
         "labels": [
           {
             "label": "Use it all in one go",
@@ -27738,7 +27446,8 @@
         "2026-07-26": 7.75
       },
       "gyftr": {
-        "2026-07-02": 7.0
+        "2026-07-02": 7.0,
+        "2026-12-28": 7.5
       }
     }
   },
@@ -27837,7 +27546,7 @@
         "label": "Maximize",
         "pct": 8.5,
         "upi_pct": 8.5,
-        "card_pct": 6.6,
+        "card_pct": 6.45,
         "url": "https://www.maximize.money/gift-cards/HomeCentre/469",
         "online": true,
         "offline": false,
@@ -27856,7 +27565,7 @@
         "typed_max": null,
         "stack_limit": null,
         "value_cap": null,
-        "checked": "2026-11-05",
+        "checked": "2026-12-28",
         "labels": []
       },
       {
@@ -27880,7 +27589,7 @@
         "typed_max": null,
         "stack_limit": null,
         "value_cap": null,
-        "checked": "2026-11-09",
+        "checked": "2026-12-28",
         "labels": [
           {
             "label": "Online only",
@@ -27972,7 +27681,7 @@
         "label": "Maximize",
         "pct": 8.25,
         "upi_pct": 8.25,
-        "card_pct": 6.35,
+        "card_pct": 6.2,
         "url": "https://www.maximize.money/gift-cards/LE%20CREUSET/855",
         "online": false,
         "offline": true,
@@ -27985,7 +27694,7 @@
         "typed_max": null,
         "stack_limit": 1,
         "value_cap": null,
-        "checked": "2026-11-05",
+        "checked": "2026-12-28",
         "labels": [
           {
             "label": "In stores only",
@@ -28125,7 +27834,7 @@
         "typed_max": 10000,
         "stack_limit": null,
         "value_cap": null,
-        "checked": "2026-11-09",
+        "checked": "2026-12-28",
         "labels": [
           {
             "label": "In stores only",
@@ -28138,7 +27847,7 @@
         "label": "Maximize",
         "pct": 9.75,
         "upi_pct": 9.75,
-        "card_pct": 7.85,
+        "card_pct": 7.7,
         "url": "https://www.maximize.money/gift-cards/Pigeon/663",
         "online": false,
         "offline": true,
@@ -28155,7 +27864,7 @@
         "typed_max": 10000,
         "stack_limit": null,
         "value_cap": null,
-        "checked": "2026-11-05",
+        "checked": "2026-12-28",
         "labels": []
       }
     ],
@@ -28380,7 +28089,7 @@
         "typed_max": null,
         "stack_limit": 1,
         "value_cap": null,
-        "checked": "2026-11-09",
+        "checked": "2026-12-28",
         "labels": [
           {
             "label": "Online only",
@@ -28400,8 +28109,8 @@
         "source": "maximize",
         "label": "Maximize",
         "pct": 14.0,
-        "upi_pct": 14.0,
-        "card_pct": 12.1,
+        "upi_pct": 14,
+        "card_pct": 11.95,
         "url": "https://www.maximize.money/gift-cards/SuperBottoms/890",
         "online": true,
         "offline": false,
@@ -28413,7 +28122,7 @@
         "typed_max": null,
         "stack_limit": 1,
         "value_cap": null,
-        "checked": "2026-11-05",
+        "checked": "2026-12-28",
         "labels": [
           {
             "label": "Online only",
@@ -28520,7 +28229,7 @@
         "typed_max": null,
         "stack_limit": null,
         "value_cap": null,
-        "checked": "2026-11-09",
+        "checked": "2026-12-28",
         "labels": [
           {
             "label": "In stores only",
@@ -28541,7 +28250,7 @@
         "label": "Maximize",
         "pct": 9.25,
         "upi_pct": 9.25,
-        "card_pct": 7.35,
+        "card_pct": 7.2,
         "url": "https://www.maximize.money/gift-cards/William%20Penn/705",
         "online": false,
         "offline": true,
@@ -28557,7 +28266,7 @@
         "typed_max": null,
         "stack_limit": null,
         "value_cap": null,
-        "checked": "2026-11-05",
+        "checked": "2026-12-28",
         "labels": [
           {
             "label": "Use it all in one go",
@@ -28634,7 +28343,7 @@
         "label": "Maximize",
         "pct": 8.25,
         "upi_pct": 8.25,
-        "card_pct": 6.35,
+        "card_pct": 6.2,
         "url": "https://www.maximize.money/gift-cards/Crossword/770",
         "online": true,
         "offline": true,
@@ -28648,7 +28357,7 @@
         "typed_max": 2000,
         "stack_limit": null,
         "value_cap": null,
-        "checked": "2026-11-05",
+        "checked": "2026-12-28",
         "labels": []
       },
       {
@@ -28671,7 +28380,7 @@
         "typed_max": 10000,
         "stack_limit": null,
         "value_cap": null,
-        "checked": "2026-11-09",
+        "checked": "2026-12-28",
         "labels": []
       }
     ],
@@ -28762,7 +28471,7 @@
         "label": "Maximize",
         "pct": 13.25,
         "upi_pct": 13.25,
-        "card_pct": 11.35,
+        "card_pct": 11.2,
         "url": "https://www.maximize.money/gift-cards/MiniKlub/729",
         "online": true,
         "offline": true,
@@ -28780,7 +28489,7 @@
         "typed_max": null,
         "stack_limit": 1,
         "value_cap": null,
-        "checked": "2026-11-05",
+        "checked": "2026-12-28",
         "labels": []
       }
     ],
@@ -28844,9 +28553,9 @@
       {
         "source": "maximize",
         "label": "Maximize",
-        "pct": 13.0,
-        "upi_pct": 13.0,
-        "card_pct": 11.1,
+        "pct": 5.25,
+        "upi_pct": 5.25,
+        "card_pct": 3.2,
         "url": "https://www.maximize.money/gift-cards/Toscano/1117",
         "online": false,
         "offline": true,
@@ -28861,13 +28570,13 @@
         "typed_max": 30000,
         "stack_limit": 1,
         "value_cap": null,
-        "checked": "2026-11-05",
+        "checked": "2026-12-28",
         "labels": []
       }
     ],
     "best": {
       "source": "maximize",
-      "pct": 13.0
+      "pct": 5.25
     },
     "online": false,
     "offline": true,
@@ -28887,7 +28596,8 @@
         "2026-12-02": 5.0
       },
       "maximize": {
-        "2026-07-26": 13.0
+        "2026-07-26": 13.0,
+        "2026-12-28": 5.25
       }
     }
   },
@@ -28942,7 +28652,7 @@
         "typed_max": null,
         "stack_limit": null,
         "value_cap": null,
-        "checked": "2026-11-09",
+        "checked": "2026-12-28",
         "labels": [
           {
             "label": "Works with offers",
@@ -28954,8 +28664,8 @@
         "source": "maximize",
         "label": "Maximize",
         "pct": 12.0,
-        "upi_pct": 12.0,
-        "card_pct": 10.1,
+        "upi_pct": 12,
+        "card_pct": 9.95,
         "url": "https://www.maximize.money/gift-cards/Taj%20Experiences/211",
         "online": false,
         "offline": true,
@@ -28973,7 +28683,7 @@
         "typed_max": null,
         "stack_limit": null,
         "value_cap": null,
-        "checked": "2026-11-05",
+        "checked": "2026-12-28",
         "labels": [
           {
             "label": "No other offers",
@@ -29064,7 +28774,7 @@
         "typed_max": null,
         "stack_limit": null,
         "value_cap": null,
-        "checked": "2026-11-09",
+        "checked": "2026-12-28",
         "labels": [
           {
             "label": "Use it all in one go",
@@ -29081,7 +28791,7 @@
         "label": "Maximize",
         "pct": 8.25,
         "upi_pct": 8.25,
-        "card_pct": 6.35,
+        "card_pct": 6.2,
         "url": "https://www.maximize.money/gift-cards/ITC/336",
         "online": true,
         "offline": true,
@@ -29097,7 +28807,7 @@
         "typed_max": 10000,
         "stack_limit": 1,
         "value_cap": null,
-        "checked": "2026-11-05",
+        "checked": "2026-12-28",
         "labels": []
       }
     ],
@@ -29167,7 +28877,7 @@
         "label": "Maximize",
         "pct": 7.75,
         "upi_pct": 7.75,
-        "card_pct": 5.85,
+        "card_pct": 5.7,
         "url": "https://www.maximize.money/gift-cards/Marriott%20Hotels%20India/551",
         "online": false,
         "offline": true,
@@ -29181,7 +28891,7 @@
         "typed_max": 10000,
         "stack_limit": 1,
         "value_cap": null,
-        "checked": "2026-11-05",
+        "checked": "2026-12-28",
         "labels": [
           {
             "label": "Use it all in one go",
@@ -29250,8 +28960,8 @@
         "source": "maximize",
         "label": "Maximize",
         "pct": 10.0,
-        "upi_pct": 10.0,
-        "card_pct": 8.1,
+        "upi_pct": 10,
+        "card_pct": 7.95,
         "url": "https://www.maximize.money/gift-cards/The%20Leela/1118",
         "online": false,
         "offline": true,
@@ -29263,7 +28973,7 @@
         "typed_max": 10000,
         "stack_limit": 1,
         "value_cap": null,
-        "checked": "2026-11-05",
+        "checked": "2026-12-28",
         "labels": []
       }
     ],
@@ -29366,7 +29076,7 @@
         "typed_max": null,
         "stack_limit": 1,
         "value_cap": null,
-        "checked": "2026-11-09",
+        "checked": "2026-12-28",
         "labels": [
           {
             "label": "No other offers",
@@ -29378,8 +29088,8 @@
         "source": "maximize",
         "label": "Maximize",
         "pct": 10.0,
-        "upi_pct": 10.0,
-        "card_pct": 8.1,
+        "upi_pct": 10,
+        "card_pct": 7.95,
         "url": "https://www.maximize.money/gift-cards/Apollo/1091",
         "online": true,
         "offline": true,
@@ -29397,7 +29107,7 @@
         "typed_max": null,
         "stack_limit": 1,
         "value_cap": null,
-        "checked": "2026-11-05",
+        "checked": "2026-12-28",
         "labels": [
           {
             "label": "No other offers",

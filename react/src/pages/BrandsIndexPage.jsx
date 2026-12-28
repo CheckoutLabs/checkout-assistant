@@ -89,7 +89,7 @@ export default function BrandsIndexPage() {
   // MASTER.md and CLAUDE.md's no-vertical-scroll homepage).
   useLenis();
 
-  const meta = brandsIndexMeta(ALL_BRAND_DEALS.length);
+  const meta = brandsIndexMeta();
   usePageTitle(meta.title, meta.description);
 
   const trimmedQuery = query.trim();

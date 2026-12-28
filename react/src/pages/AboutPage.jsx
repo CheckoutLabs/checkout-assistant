@@ -4,7 +4,7 @@ import { Link as RouterLink } from 'react-router-dom';
 import InfoPageShell from '@/components/common/InfoPageShell';
 import { I } from '@/components/common/icons';
 import { usePageTitle } from '@/hooks/usePageTitle';
-import { PAGE_META } from '@/seo/pageMeta';
+import { PAGE_META, SHOP_COUNT } from '@/seo/pageMeta';
 import { ROUTES } from '@/routes/paths';
 
 function Section({ title, children }) {
@@ -34,7 +34,7 @@ export default function AboutPage() {
 
       <Section title="Why a gift card costs less">
         Shops sell their gift cards through official issuers at a discount, because it brings them money up front.
-        A ₹1,000 card can cost ₹900 to ₹980 depending on the shop. Dealo reads these prices for 800+ Indian shops
+        A ₹1,000 card can cost ₹900 to ₹980 depending on the shop. Dealo reads these prices for {SHOP_COUNT} Indian shops
         and shows today’s figure with the date it was checked. Cashback is never counted as a saving, because it
         may or may not arrive later.
       </Section>
