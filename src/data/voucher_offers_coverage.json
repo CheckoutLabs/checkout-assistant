@@ -1,26 +1,26 @@
 {
   "gyftr": {
-    "offers": 449,
-    "available": 403,
-    "recommendable": 352,
-    "with_terms": 448,
-    "per_method_rates": 447,
+    "offers": 470,
+    "available": 419,
+    "recommendable": 365,
+    "with_terms": 469,
+    "per_method_rates": 468,
     "rules_stated": {
-      "works_online": 448,
-      "works_in_store": 448,
-      "one_time_use": 340,
+      "works_online": 469,
+      "works_in_store": 469,
+      "one_time_use": 358,
       "can_combine": 197,
-      "combines_with_store_offers": 56,
+      "combines_with_store_offers": 57,
       "max_cards_per_order": 0,
       "ceiling_amount": 0,
       "ceiling_period": 0,
       "min_order_value": 0,
       "max_spend_per_purchase": 0,
-      "works_on_sale_items": 61,
-      "excludes": 54,
+      "works_on_sale_items": 62,
+      "excludes": 55,
       "delivery_wait_days": 0,
-      "validity": 17,
-      "spend_scope": 78
+      "validity": 22,
+      "spend_scope": 80
     }
   },
   "buyhatke": {
@@ -48,27 +48,27 @@
     }
   },
   "maximize": {
-    "offers": 603,
-    "available": 538,
-    "recommendable": 501,
-    "with_terms": 537,
-    "per_method_rates": 538,
+    "offers": 634,
+    "available": 558,
+    "recommendable": 524,
+    "with_terms": 557,
+    "per_method_rates": 558,
     "rules_stated": {
-      "works_online": 510,
-      "works_in_store": 517,
-      "one_time_use": 536,
-      "can_combine": 537,
-      "combines_with_store_offers": 524,
+      "works_online": 555,
+      "works_in_store": 533,
+      "one_time_use": 558,
+      "can_combine": 558,
+      "combines_with_store_offers": 552,
       "max_cards_per_order": 0,
       "ceiling_amount": 0,
       "ceiling_period": 0,
       "min_order_value": 0,
       "max_spend_per_purchase": 0,
-      "works_on_sale_items": 30,
-      "excludes": 83,
+      "works_on_sale_items": 14,
+      "excludes": 90,
       "delivery_wait_days": 0,
-      "validity": 538,
-      "spend_scope": 142
+      "validity": 558,
+      "spend_scope": 437
     }
   }
 }

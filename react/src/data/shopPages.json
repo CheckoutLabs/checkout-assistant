@@ -83,8 +83,8 @@
           10000
         ],
         "typed": false,
-        "typed_min": null,
-        "typed_max": null,
+        "typed_min": 100,
+        "typed_max": 10000,
         "stack_limit": null,
         "value_cap": null,
         "checked": "2026-12-28",
@@ -118,12 +118,12 @@
         "2026-11-03": 4.0
       },
       "maximize": {
-        "2026-10-19": 2.0,
+        "2026-11-05": 2.0,
         "2026-12-28": 3.25
       },
       "gyftr": {
         "2026-07-02": 2.5,
-        "2026-08-26": 3.0
+        "2026-11-09": 3.0
       }
     }
   },
@@ -299,7 +299,6 @@
         "denominations": [
           500,
           1000,
-          1500,
           2000,
           5000,
           10000
@@ -374,7 +373,7 @@
         "2026-11-09": 6.5
       },
       "maximize": {
-        "2026-10-19": 6.25
+        "2026-11-05": 6.25
       }
     }
   },
@@ -624,7 +623,7 @@
         "2026-11-09": 4.0
       },
       "maximize": {
-        "2026-10-19": 3.5
+        "2026-11-05": 3.5
       }
     }
   },
@@ -742,12 +741,16 @@
         "online": true,
         "offline": false,
         "denominations": [
+          250,
+          500,
           1000,
-          2000
+          2000,
+          5000,
+          10000
         ],
         "typed": false,
-        "typed_min": 100,
-        "typed_max": 10000,
+        "typed_min": null,
+        "typed_max": null,
         "stack_limit": null,
         "value_cap": 50000.0,
         "checked": "2026-12-28",
@@ -764,6 +767,7 @@
         "offline": false,
         "denominations": [
           100,
+          200,
           500,
           1000,
           2000,
@@ -804,8 +808,7 @@
       },
       "gyftr": {
         "2026-07-02": 1.0,
-        "2026-08-26": 1.25,
-        "2026-09-18": 1.75
+        "2026-11-09": 1.75
       },
       "maximize": {
         "2026-07-26": 1.25
@@ -980,10 +983,10 @@
         "2026-11-26": 1.0
       },
       "maximize": {
-        "2026-10-19": 0.75
+        "2026-11-05": 0.75
       },
       "gyftr": {
-        "2026-08-26": 0.5
+        "2026-11-09": 0.5
       }
     }
   },
@@ -1039,7 +1042,7 @@
     "canClub": null,
     "history": {
       "maximize": {
-        "2026-10-19": 3.25
+        "2026-11-05": 3.25
       }
     }
   },
@@ -1156,15 +1159,11 @@
       },
       "maximize": {
         "2026-07-26": 1.25,
-        "2026-09-28": 1.75,
+        "2026-11-05": 1.75,
         "2026-12-28": 2.05
       },
       "gyftr": {
-        "2026-07-02": 1.5,
-        "2026-09-18": 1.25,
-        "2026-09-28": 1.5,
-        "2026-10-19": 2.0,
-        "2026-11-09": 1.5
+        "2026-07-02": 1.5
       }
     }
   },
@@ -1300,7 +1299,7 @@
       },
       "gyftr": {
         "2026-07-02": 2.0,
-        "2026-08-26": 3.0
+        "2026-11-09": 3.0
       },
       "maximize": {
         "2026-07-26": 2.5
@@ -1372,7 +1371,7 @@
     "canClub": false,
     "history": {
       "gyftr": {
-        "2026-08-26": 0.5
+        "2026-11-09": 0.5
       }
     }
   },
@@ -1463,7 +1462,7 @@
         "2026-12-10": 6.0
       },
       "maximize": {
-        "2026-10-19": 5.5
+        "2026-11-05": 5.5
       }
     }
   },
@@ -1529,7 +1528,7 @@
         "typed": true,
         "typed_min": 500,
         "typed_max": 50000,
-        "stack_limit": 1,
+        "stack_limit": 3,
         "value_cap": null,
         "checked": "2026-12-28",
         "labels": [
@@ -1550,7 +1549,7 @@
     },
     "online": true,
     "offline": false,
-    "stack": "One voucher per order",
+    "stack": "Yes, up to 3 in one order",
     "steps": [
       "Visit : https://www.yatra.com/ and make your travel plans.",
       "Review your booking, enter your personal details, and click on Proceed to Payment. Then, select Gift Vouchers as your payment method.",
@@ -1693,11 +1692,11 @@
       },
       "gyftr": {
         "2026-07-02": 6.5,
-        "2026-10-19": 8.0
+        "2026-11-09": 8.0
       },
       "maximize": {
         "2026-07-26": 6.75,
-        "2026-10-19": 7.0
+        "2026-11-05": 7.0
       }
     }
   },
@@ -1825,14 +1824,12 @@
       },
       "maximize": {
         "2026-07-26": 24.0,
-        "2026-08-27": 20.5,
-        "2026-09-28": 6.0,
         "2026-11-05": 10.0,
         "2026-12-28": 21.5
       },
       "gyftr": {
         "2026-07-02": 18.0,
-        "2026-08-26": 16.0,
+        "2026-11-09": 16.0,
         "2026-12-28": 19.0
       }
     }
@@ -1934,7 +1931,7 @@
       },
       "maximize": {
         "2026-07-26": 3.75,
-        "2026-08-27": 4.0
+        "2026-11-05": 4.0
       }
     }
   },
@@ -2009,6 +2006,9 @@
         "online": true,
         "offline": false,
         "denominations": [
+          100,
+          250,
+          500,
           1000
         ],
         "typed": false,
@@ -2049,7 +2049,7 @@
         "2026-12-17": 5.0
       },
       "maximize": {
-        "2026-10-19": 4.0
+        "2026-11-05": 4.0
       },
       "gyftr": {
         "2026-07-02": 3.0
@@ -2104,7 +2104,6 @@
         "offline": false,
         "denominations": [
           250,
-          300,
           500,
           1000,
           2000
@@ -2186,7 +2185,7 @@
         "2026-07-02": 3.0
       },
       "maximize": {
-        "2026-10-19": 3.0
+        "2026-11-05": 3.0
       }
     }
   },
@@ -2273,7 +2272,6 @@
         "online": true,
         "offline": false,
         "denominations": [
-          250,
           500,
           1000,
           2000,
@@ -2404,8 +2402,7 @@
       },
       "maximize": {
         "2026-07-26": 1.25,
-        "2026-09-04": 1.1,
-        "2026-10-19": 0.75
+        "2026-11-05": 0.75
       }
     }
   },
@@ -2464,11 +2461,9 @@
         "online": true,
         "offline": false,
         "denominations": [
-          500,
           1000,
           2000,
           5000,
-          7500,
           10000
         ],
         "typed": false,
@@ -2537,10 +2532,10 @@
       },
       "gyftr": {
         "2026-07-02": 9.0,
-        "2026-08-26": 10.0
+        "2026-11-09": 10.0
       },
       "maximize": {
-        "2026-10-19": 10.0
+        "2026-11-05": 10.0
       }
     }
   },
@@ -2665,6 +2660,33 @@
     },
     "sellers": [
       {
+        "source": "gyftr",
+        "label": "Gyftr",
+        "pct": 6.0,
+        "upi_pct": 6.0,
+        "card_pct": 4.5,
+        "url": "https://www.gyftr.com/ikea",
+        "online": true,
+        "offline": true,
+        "denominations": [
+          1000,
+          1500,
+          2000,
+          2500,
+          3000,
+          5000,
+          7500,
+          10000
+        ],
+        "typed": false,
+        "typed_min": null,
+        "typed_max": null,
+        "stack_limit": null,
+        "value_cap": null,
+        "checked": "2026-12-28",
+        "labels": []
+      },
+      {
         "source": "maximize",
         "label": "Maximize",
         "pct": 5.0,
@@ -2708,8 +2730,11 @@
       "dealo": {
         "2026-11-03": 6.0
       },
+      "gyftr": {
+        "2026-07-02": 6.0
+      },
       "maximize": {
-        "2026-10-19": 5.0
+        "2026-11-05": 5.0
       }
     }
   },
@@ -2884,14 +2909,13 @@
           250,
           500,
           1000,
-          1500,
           2000,
           2500,
           5000
         ],
         "typed": false,
-        "typed_min": 100,
-        "typed_max": 10000,
+        "typed_min": null,
+        "typed_max": null,
         "stack_limit": 1,
         "value_cap": null,
         "checked": "2026-12-28",
@@ -2930,13 +2954,12 @@
       },
       "maximize": {
         "2026-07-26": 18.0,
-        "2026-10-19": 12.0,
+        "2026-11-05": 12.0,
         "2026-12-28": 18.0
       },
       "gyftr": {
         "2026-07-02": 17.0,
-        "2026-09-28": 15.0,
-        "2026-10-19": 12.0,
+        "2026-11-09": 12.0,
         "2026-12-28": 14.0
       }
     }
@@ -3023,6 +3046,7 @@
           250,
           500,
           1000,
+          1500,
           2000
         ],
         "typed": false,
@@ -3064,7 +3088,7 @@
         "2026-11-03": 7.0
       },
       "maximize": {
-        "2026-10-19": 11.0
+        "2026-11-05": 11.0
       },
       "gyftr": {
         "2026-07-02": 8.5
@@ -3202,7 +3226,7 @@
         "2026-11-03": 6.0
       },
       "maximize": {
-        "2026-10-19": 6.25
+        "2026-11-05": 6.25
       },
       "gyftr": {
         "2026-07-02": 3.0
@@ -3245,23 +3269,24 @@
       {
         "source": "maximize",
         "label": "Maximize",
-        "pct": 11.0,
-        "upi_pct": 11,
-        "card_pct": 8.95,
-        "url": "https://www.maximize.money/gift-cards/Subway/896",
+        "pct": 13.0,
+        "upi_pct": 13.0,
+        "card_pct": 10.95,
+        "url": "https://www.maximize.money/gift-cards/Subway%20%28Custom%29/330",
         "online": false,
         "offline": true,
         "denominations": [
           100,
-          250,
           500,
-          750,
-          1000
+          1000,
+          1500,
+          2500,
+          5000
         ],
-        "typed": false,
-        "typed_min": null,
-        "typed_max": null,
-        "stack_limit": null,
+        "typed": true,
+        "typed_min": 100,
+        "typed_max": 5000,
+        "stack_limit": 1,
         "value_cap": null,
         "checked": "2026-12-28",
         "labels": []
@@ -3302,11 +3327,11 @@
     ],
     "best": {
       "source": "maximize",
-      "pct": 11.0
+      "pct": 13.0
     },
     "online": false,
     "offline": true,
-    "stack": null,
+    "stack": "One voucher per order",
     "steps": [
       "Share the registered mobile number with the cashier, once products are scanned for invoicing by the cashier. . Cashier to inform the available Gift Voucher and its balance.",
       "Customer to confirm the amount to be used for redemption and proceed further for balance payment, if any.",
@@ -3320,12 +3345,12 @@
         "2026-11-03": 8.0
       },
       "maximize": {
-        "2026-07-26": 10.75,
-        "2026-09-04": 11.0
+        "2026-07-26": 10.0,
+        "2026-12-28": 13.0
       },
       "gyftr": {
         "2026-07-02": 25.0,
-        "2026-09-18": 7.0
+        "2026-11-09": 7.0
       }
     }
   },
@@ -3377,8 +3402,8 @@
         "online": false,
         "offline": true,
         "denominations": [
-          1000,
-          2000
+          500,
+          1000
         ],
         "typed": false,
         "typed_min": null,
@@ -3592,14 +3617,46 @@
         }
       ]
     },
-    "sellers": [],
+    "sellers": [
+      {
+        "source": "maximize",
+        "label": "Maximize",
+        "pct": 10.0,
+        "upi_pct": 10.0,
+        "card_pct": 7.95,
+        "url": "https://www.maximize.money/gift-cards/Westside/233",
+        "online": false,
+        "offline": true,
+        "denominations": [
+          100,
+          500,
+          1000,
+          2500,
+          5000,
+          10000,
+          25000
+        ],
+        "typed": true,
+        "typed_min": 100,
+        "typed_max": 25000,
+        "stack_limit": 1,
+        "value_cap": null,
+        "checked": "2026-12-28",
+        "labels": [
+          {
+            "label": "In stores only",
+            "quote": "This card cannot be used on the Westside website."
+          }
+        ]
+      }
+    ],
     "best": {
       "source": "dealo",
       "pct": 10.0
     },
     "online": false,
     "offline": true,
-    "stack": null,
+    "stack": "One voucher per order",
     "steps": [
       "Visit https://brandpts.com/login or download the GyFTR ePay app. Search for Westside. View your ePay balance and available gift vouchers. Tap (+) to add a voucher to your wallet or enter the voucher code manually.",
       "Tap Redeem/Pay to use your ePay balance.",
@@ -3618,6 +3675,9 @@
     "history": {
       "dealo": {
         "2026-12-24": 10.0
+      },
+      "maximize": {
+        "2026-12-28": 10.0
       }
     }
   },
@@ -3700,7 +3760,8 @@
           500,
           1000,
           2000,
-          5000
+          5000,
+          10000
         ],
         "typed": false,
         "typed_min": null,
@@ -3743,7 +3804,7 @@
       },
       "maximize": {
         "2026-07-26": 4.0,
-        "2026-10-19": 4.25,
+        "2026-11-05": 4.25,
         "2026-12-28": 5.0
       },
       "gyftr": {
@@ -4100,6 +4161,7 @@
         "online": false,
         "offline": true,
         "denominations": [
+          50,
           1000,
           2000,
           3000,
@@ -4148,7 +4210,7 @@
         "2026-12-23": 5.0
       },
       "maximize": {
-        "2026-10-19": 10.25
+        "2026-11-05": 10.25
       },
       "gyftr": {
         "2026-07-02": 7.0
@@ -4284,7 +4346,7 @@
         "2026-11-03": 10.0
       },
       "maximize": {
-        "2026-10-19": 13.0
+        "2026-11-05": 13.0
       },
       "gyftr": {
         "2026-07-02": 10.0
@@ -4539,21 +4601,19 @@
       {
         "source": "maximize",
         "label": "Maximize",
-        "pct": 6.75,
-        "upi_pct": 6.75,
-        "card_pct": 4.7,
-        "url": "https://www.maximize.money/gift-cards/FirstCry/350",
+        "pct": 7.0,
+        "upi_pct": 7.0,
+        "card_pct": 4.95,
+        "url": "https://www.maximize.money/gift-cards/FirstCry/1355",
         "online": true,
-        "offline": false,
+        "offline": true,
         "denominations": [
           100,
           250,
           500,
-          750,
-          1000,
-          2000,
           2500,
-          3000
+          3000,
+          5000
         ],
         "typed": false,
         "typed_min": null,
@@ -4573,7 +4633,6 @@
         "online": true,
         "offline": true,
         "denominations": [
-          250,
           500,
           1000,
           2000,
@@ -4597,7 +4656,7 @@
     ],
     "best": {
       "source": "maximize",
-      "pct": 6.75
+      "pct": 7.0
     },
     "online": true,
     "offline": true,
@@ -4621,11 +4680,11 @@
         "2026-12-10": 6.0
       },
       "maximize": {
-        "2026-07-26": 6.75
+        "2026-12-28": 7.0
       },
       "gyftr": {
         "2026-08-05": 5.0,
-        "2026-08-26": 6.5
+        "2026-11-09": 6.5
       }
     }
   },
@@ -4871,7 +4930,7 @@
       },
       "maximize": {
         "2026-07-26": 15.25,
-        "2026-08-27": 16.25
+        "2026-11-05": 16.25
       },
       "gyftr": {
         "2026-07-02": 14.0
@@ -4954,7 +5013,8 @@
           250,
           500,
           1000,
-          2000
+          2000,
+          5000
         ],
         "typed": false,
         "typed_min": null,
@@ -4998,8 +5058,7 @@
       },
       "gyftr": {
         "2026-07-02": 14.0,
-        "2026-08-26": 15.0,
-        "2026-10-19": 13.0
+        "2026-11-09": 13.0
       }
     }
   },
@@ -5242,7 +5301,7 @@
         "2026-11-10": 5.0
       },
       "maximize": {
-        "2026-10-19": 8.5
+        "2026-11-05": 8.5
       }
     }
   },
@@ -5324,7 +5383,7 @@
         "2026-11-10": 8.0
       },
       "maximize": {
-        "2026-10-19": 10.25
+        "2026-11-05": 10.25
       }
     }
   },
@@ -5442,7 +5501,7 @@
         "2026-07-02": 10.0
       },
       "maximize": {
-        "2026-10-19": 9.75
+        "2026-11-05": 9.75
       }
     }
   },
@@ -5482,17 +5541,55 @@
         }
       ]
     },
-    "sellers": [],
+    "sellers": [
+      {
+        "source": "maximize",
+        "label": "Maximize",
+        "pct": 6.25,
+        "upi_pct": 6.25,
+        "card_pct": 4.2,
+        "url": "https://www.maximize.money/gift-cards/GoIbibo/959",
+        "online": true,
+        "offline": true,
+        "denominations": [
+          500,
+          1000,
+          2000,
+          5000,
+          10000,
+          20000,
+          50000,
+          100000
+        ],
+        "typed": true,
+        "typed_min": 250,
+        "typed_max": 100000,
+        "stack_limit": 3,
+        "value_cap": null,
+        "checked": "2026-12-28",
+        "labels": [
+          {
+            "label": "No other offers",
+            "quote": "The Gift Card cannot be combined with any other ongoing offers, discounts, cashback or promotional schemes available on the Goibibo website or app."
+          }
+        ]
+      }
+    ],
     "best": {
-      "source": "dealo",
-      "pct": 5.0
+      "source": "maximize",
+      "pct": 6.25
     },
     "online": true,
     "offline": false,
-    "stack": null,
-    "steps": [],
+    "stack": "Yes, up to 3 in one order",
+    "steps": [
+      "This Gift Card can be redeemed online at www.goibibo.com or on the Goibibo Android & iOS app.",
+      "To check your voucher balance & validity, please log on to https://www.goibibo.com/user/gift-cards/",
+      "Adding a Gift Card",
+      "On my profile page, click on 'Add New Gift Card'."
+    ],
     "restrictions": [],
-    "multiUse": null,
+    "multiUse": true,
     "canClub": false,
     "ruleEvidence": {
       "clubOffers": "This Gift Card/voucher cannot be clubbed with any other ongoing offer, discount, cashback, or promotion run by goibibo on the app or website"
@@ -5500,6 +5597,9 @@
     "history": {
       "dealo": {
         "2026-11-10": 5.0
+      },
+      "maximize": {
+        "2026-12-28": 6.25
       }
     }
   },
@@ -5720,7 +5820,7 @@
         "2026-11-10": 9.0
       },
       "maximize": {
-        "2026-10-19": 10.75
+        "2026-11-05": 10.75
       },
       "gyftr": {
         "2026-07-02": 10.0
@@ -5988,7 +6088,7 @@
         "2026-12-28": 10.0
       },
       "maximize": {
-        "2026-10-19": 7.5
+        "2026-11-05": 7.5
       }
     }
   },
@@ -6030,26 +6130,33 @@
       {
         "source": "gyftr",
         "label": "Gyftr",
-        "pct": 9.0,
-        "upi_pct": 9.0,
-        "card_pct": 8.0,
-        "url": "https://www.gyftr.com/max-fashion-online",
-        "online": true,
-        "offline": false,
+        "pct": 8.0,
+        "upi_pct": 8.0,
+        "card_pct": 6.0,
+        "url": "https://www.gyftr.com/max",
+        "online": false,
+        "offline": true,
         "denominations": [
-          500,
-          2000
+          500
         ],
         "typed": false,
         "typed_min": null,
         "typed_max": null,
-        "stack_limit": 10,
+        "stack_limit": null,
         "value_cap": null,
         "checked": "2026-12-28",
         "labels": [
           {
+            "label": "In stores only",
+            "quote": "Gift Vouchers CANNOT be used Online."
+          },
+          {
+            "label": "Use it all in one go",
+            "quote": "This is a one-time use GV/GC. The remaining balance in the GV/GC will be forfeited once the card is redeemed."
+          },
+          {
             "label": "Works with offers",
-            "quote": "Max Online e-Gift Cards can also be used during sales & promotions."
+            "quote": "The GV/GC can be clubbed with the existing offers."
           }
         ]
       }
@@ -6060,7 +6167,7 @@
     },
     "online": true,
     "offline": false,
-    "stack": "Yes, up to 10 in one order",
+    "stack": null,
     "steps": [
       "Use the outlet locator to locate the nearest outlet that accepts this Gift Voucher.",
       "Select your choice of merchandise",
@@ -6074,7 +6181,7 @@
         "2026-11-10": 9.0
       },
       "gyftr": {
-        "2026-07-02": 9.0
+        "2026-07-02": 8.0
       }
     }
   },
@@ -6281,7 +6388,6 @@
           1000,
           2000,
           5000,
-          7500,
           10000
         ],
         "typed": false,
@@ -6350,10 +6456,10 @@
       },
       "gyftr": {
         "2026-07-02": 9.5,
-        "2026-09-28": 10.0
+        "2026-11-09": 10.0
       },
       "maximize": {
-        "2026-10-19": 10.0
+        "2026-11-05": 10.0
       }
     }
   },
@@ -6400,6 +6506,35 @@
     },
     "sellers": [
       {
+        "source": "maximize",
+        "label": "Maximize",
+        "pct": 27.25,
+        "upi_pct": 27.25,
+        "card_pct": 25.2,
+        "url": "https://www.maximize.money/gift-cards/Cinepolis/570",
+        "online": true,
+        "offline": false,
+        "denominations": [
+          200,
+          500,
+          1000,
+          2000,
+          5000
+        ],
+        "typed": true,
+        "typed_min": 100,
+        "typed_max": 5000,
+        "stack_limit": 1,
+        "value_cap": null,
+        "checked": "2026-12-28",
+        "labels": [
+          {
+            "label": "Online only",
+            "quote": "Redeemable only on the Cinepolis website and Cinepolis Mobile App."
+          }
+        ]
+      },
+      {
         "source": "gyftr",
         "label": "Gyftr",
         "pct": 14.0,
@@ -6428,12 +6563,12 @@
       }
     ],
     "best": {
-      "source": "dealo",
-      "pct": 20.0
+      "source": "maximize",
+      "pct": 27.25
     },
     "online": true,
     "offline": false,
-    "stack": null,
+    "stack": "One voucher per order",
     "steps": [
       "Visit cinepolisindia.com and select your city, cinema, movie, date, and show time. Then, choose your preferred seats.",
       "Review the booking details and click Proceed to Pay.",
@@ -6447,6 +6582,10 @@
         "2026-11-18": 25.0,
         "2026-12-09": 25.5,
         "2026-12-10": 20.0
+      },
+      "maximize": {
+        "2026-07-26": 25.0,
+        "2026-12-28": 27.25
       },
       "gyftr": {
         "2026-08-05": 14.0
@@ -6772,7 +6911,8 @@
         "offline": false,
         "denominations": [
           2000,
-          5000
+          5000,
+          10000
         ],
         "typed": false,
         "typed_min": null,
@@ -6843,8 +6983,7 @@
         "online": true,
         "offline": false,
         "denominations": [
-          695,
-          2495
+          695
         ],
         "typed": false,
         "typed_min": null,
@@ -6882,7 +7021,7 @@
       },
       "gyftr": {
         "2026-07-02": 19.0,
-        "2026-09-28": 15.0
+        "2026-11-09": 15.0
       }
     }
   },
@@ -7254,7 +7393,7 @@
         "2026-11-23": 10.0
       },
       "maximize": {
-        "2026-10-19": 11.75
+        "2026-11-05": 11.75
       }
     }
   },
@@ -7594,7 +7733,7 @@
         "2026-07-02": 18.0
       },
       "maximize": {
-        "2026-10-19": 14.75
+        "2026-11-05": 14.75
       }
     }
   },
@@ -7716,7 +7855,7 @@
       },
       "gyftr": {
         "2026-07-02": 18.0,
-        "2026-10-19": 13.0
+        "2026-11-09": 13.0
       }
     }
   },
@@ -7854,11 +7993,9 @@
         "2026-11-23": 8.0
       },
       "maximize": {
-        "2026-10-19": 9.0,
         "2026-11-05": 11.0
       },
       "gyftr": {
-        "2026-09-28": 9.0,
         "2026-11-09": 12.0,
         "2026-12-28": 10.0
       }
@@ -8091,11 +8228,11 @@
       },
       "maximize": {
         "2026-07-26": 14.25,
-        "2026-08-27": 18.0
+        "2026-11-05": 18.0
       },
       "gyftr": {
         "2026-07-02": 19.0,
-        "2026-09-04": 17.0
+        "2026-11-09": 17.0
       }
     }
   },
@@ -8503,7 +8640,7 @@
         "2026-11-23": 8.0
       },
       "maximize": {
-        "2026-10-19": 8.5
+        "2026-11-05": 8.5
       }
     }
   },
@@ -8769,7 +8906,7 @@
         "2026-11-23": 15.0
       },
       "maximize": {
-        "2026-10-19": 18.75
+        "2026-11-05": 18.75
       },
       "gyftr": {
         "2026-07-02": 15.0
@@ -8921,7 +9058,7 @@
         "2026-07-02": 20.0
       },
       "maximize": {
-        "2026-10-19": 20.0
+        "2026-11-05": 20.0
       }
     }
   },
@@ -9048,7 +9185,7 @@
         "2026-07-02": 23.0
       },
       "maximize": {
-        "2026-10-19": 22.5
+        "2026-11-05": 22.5
       }
     }
   },
@@ -9245,7 +9382,7 @@
         "2026-12-10": 17.0
       },
       "maximize": {
-        "2026-10-19": 17.25
+        "2026-11-05": 17.25
       }
     }
   },
@@ -9424,7 +9561,7 @@
         "online": true,
         "offline": false,
         "denominations": [
-          799
+          999
         ],
         "typed": false,
         "typed_min": null,
@@ -10008,8 +10145,7 @@
         "online": true,
         "offline": false,
         "denominations": [
-          500,
-          1000
+          500
         ],
         "typed": false,
         "typed_min": null,
@@ -11065,6 +11201,39 @@
     },
     "sellers": [
       {
+        "source": "maximize",
+        "label": "Maximize",
+        "pct": 10.25,
+        "upi_pct": 10.25,
+        "card_pct": 8.2,
+        "url": "https://www.maximize.money/gift-cards/Soch/685",
+        "online": false,
+        "offline": true,
+        "denominations": [
+          500,
+          1000,
+          2000,
+          2500,
+          5000
+        ],
+        "typed": true,
+        "typed_min": 100,
+        "typed_max": 10000,
+        "stack_limit": null,
+        "value_cap": null,
+        "checked": "2026-12-28",
+        "labels": [
+          {
+            "label": "In stores only",
+            "quote": "This is a Soch GV (Gift Voucher) / e-Pay, accepted only in Soch stores listed at https://www.soch.com/in/store-locator?page=1."
+          },
+          {
+            "label": "Works with offers",
+            "quote": "GV/e-Pay can be clubbed with ongoing offers and schemes. Multiple vouchers can be combined and added to the e-Pay balance."
+          }
+        ]
+      },
+      {
         "source": "gyftr",
         "label": "Gyftr",
         "pct": 8.0,
@@ -11093,44 +11262,11 @@
             "quote": "The GV/e-Pay can be clubbed with the existing offers and schemes."
           }
         ]
-      },
-      {
-        "source": "maximize",
-        "label": "Maximize",
-        "pct": 5.25,
-        "upi_pct": 5.25,
-        "card_pct": 5.25,
-        "url": "https://www.maximize.money/gift-cards/Soch/1249",
-        "online": false,
-        "offline": true,
-        "denominations": [
-          500,
-          1000,
-          2000,
-          2500,
-          5000
-        ],
-        "typed": true,
-        "typed_min": 500,
-        "typed_max": 10000,
-        "stack_limit": null,
-        "value_cap": null,
-        "checked": "2026-12-28",
-        "labels": [
-          {
-            "label": "In stores only",
-            "quote": "This is a Soch GV (Gift Voucher) / e-Pay, accepted only in Soch stores listed at https://www.soch.com/in/store-locator?page=1."
-          },
-          {
-            "label": "Works with offers",
-            "quote": "GV/e-Pay can be clubbed with ongoing offers and schemes. Multiple vouchers can be combined and added to the e-Pay balance."
-          }
-        ]
       }
     ],
     "best": {
-      "source": "gyftr",
-      "pct": 8.0
+      "source": "maximize",
+      "pct": 10.25
     },
     "online": false,
     "offline": true,
@@ -11153,14 +11289,13 @@
         "2026-11-23": 12.5,
         "2026-12-15": 5.0
       },
+      "maximize": {
+        "2026-07-26": 5.0,
+        "2026-12-28": 10.25
+      },
       "gyftr": {
         "2026-07-02": 5.0,
-        "2026-08-26": 12.0,
-        "2026-09-04": 8.0
-      },
-      "maximize": {
-        "2026-10-19": 11.25,
-        "2026-12-28": 5.25
+        "2026-11-09": 8.0
       }
     }
   },
@@ -11792,7 +11927,7 @@
         "2026-11-23": 11.0
       },
       "maximize": {
-        "2026-10-19": 12.75
+        "2026-11-05": 12.75
       }
     }
   },
@@ -12755,7 +12890,7 @@
         "2026-11-23": 8.0
       },
       "maximize": {
-        "2026-10-19": 14.0
+        "2026-11-05": 14.0
       },
       "gyftr": {
         "2026-07-02": 13.0
@@ -12887,7 +13022,7 @@
       },
       "maximize": {
         "2026-07-26": 12.0,
-        "2026-08-27": 13.0
+        "2026-11-05": 13.0
       }
     }
   },
@@ -13584,14 +13719,48 @@
         }
       ]
     },
-    "sellers": [],
+    "sellers": [
+      {
+        "source": "gyftr",
+        "label": "Gyftr",
+        "pct": 13.0,
+        "upi_pct": 13.0,
+        "card_pct": 12.0,
+        "url": "https://www.gyftr.com/ixigo-hotels",
+        "online": true,
+        "offline": false,
+        "denominations": [
+          500,
+          1000,
+          2000,
+          5000,
+          10000
+        ],
+        "typed": false,
+        "typed_min": null,
+        "typed_max": null,
+        "stack_limit": 3,
+        "value_cap": null,
+        "checked": "2026-12-28",
+        "labels": [
+          {
+            "label": "Online only",
+            "quote": "This is an ixigo Hotels GV (Gift Voucher)/e-Pay and will be accepted only on the ixigo website at https://www.ixigo.com."
+          },
+          {
+            "label": "No other offers",
+            "quote": "The GV/e-Pay cannot be clubbed with any other ongoing offer, discount, cashback, or promotional offer on the ixigo website."
+          }
+        ]
+      }
+    ],
     "best": {
-      "source": "dealo",
-      "pct": 11.0
+      "source": "gyftr",
+      "pct": 13.0
     },
     "online": true,
     "offline": false,
-    "stack": null,
+    "stack": "Yes, up to 3 in one order",
     "steps": [],
     "restrictions": [],
     "multiUse": false,
@@ -13602,6 +13771,9 @@
     "history": {
       "dealo": {
         "2026-11-23": 11.0
+      },
+      "gyftr": {
+        "2026-12-28": 13.0
       }
     }
   },
@@ -13908,14 +14080,14 @@
         "online": false,
         "offline": true,
         "denominations": [
-          10,
           100,
           500,
           1000,
           1500,
           2000,
           2500,
-          3000
+          3000,
+          5000
         ],
         "typed": false,
         "typed_min": 100,
@@ -14050,8 +14222,9 @@
           1500,
           2000,
           2500,
-          7500,
-          10000
+          3000,
+          5000,
+          7500
         ],
         "typed": false,
         "typed_min": 100,
@@ -14404,8 +14577,7 @@
         "online": true,
         "offline": true,
         "denominations": [
-          1000,
-          10000
+          5000
         ],
         "typed": false,
         "typed_min": null,
@@ -14452,7 +14624,7 @@
       },
       "gyftr": {
         "2026-07-02": 13.0,
-        "2026-09-28": 10.0
+        "2026-11-09": 10.0
       }
     }
   },
@@ -14509,8 +14681,7 @@
         "online": true,
         "offline": true,
         "denominations": [
-          1000,
-          10000
+          5000
         ],
         "typed": false,
         "typed_min": null,
@@ -14556,7 +14727,7 @@
         "2026-11-23": 10.0
       },
       "gyftr": {
-        "2026-08-26": 10.0
+        "2026-11-09": 10.0
       }
     }
   },
@@ -14613,8 +14784,7 @@
         "online": true,
         "offline": true,
         "denominations": [
-          1000,
-          10000
+          5000
         ],
         "typed": false,
         "typed_min": null,
@@ -14787,8 +14957,7 @@
         "online": false,
         "offline": true,
         "denominations": [
-          1000,
-          10000
+          5000
         ],
         "typed": false,
         "typed_min": null,
@@ -14838,7 +15007,7 @@
         "2026-11-23": 10.0
       },
       "gyftr": {
-        "2026-09-04": 10.0
+        "2026-11-09": 10.0
       }
     }
   },
@@ -14943,7 +15112,7 @@
         "2026-11-23": 10.0
       },
       "maximize": {
-        "2026-10-19": 10.0
+        "2026-11-05": 10.0
       }
     }
   },
@@ -15000,8 +15169,7 @@
         "online": false,
         "offline": true,
         "denominations": [
-          1000,
-          10000
+          5000
         ],
         "typed": false,
         "typed_min": null,
@@ -15051,7 +15219,7 @@
         "2026-11-23": 10.0
       },
       "gyftr": {
-        "2026-08-26": 10.0
+        "2026-11-09": 10.0
       }
     }
   },
@@ -15108,8 +15276,7 @@
         "online": false,
         "offline": true,
         "denominations": [
-          1000,
-          10000
+          5000
         ],
         "typed": false,
         "typed_min": null,
@@ -15159,7 +15326,7 @@
         "2026-11-23": 10.0
       },
       "gyftr": {
-        "2026-08-26": 10.0
+        "2026-11-09": 10.0
       }
     }
   },
@@ -15282,8 +15449,7 @@
         "online": true,
         "offline": true,
         "denominations": [
-          1000,
-          10000
+          5000
         ],
         "typed": false,
         "typed_min": null,
@@ -15329,7 +15495,7 @@
         "2026-11-23": 10.0
       },
       "gyftr": {
-        "2026-10-19": 10.0
+        "2026-11-09": 10.0
       }
     }
   },
@@ -15386,8 +15552,7 @@
         "online": true,
         "offline": true,
         "denominations": [
-          1000,
-          10000
+          5000
         ],
         "typed": false,
         "typed_min": null,
@@ -15433,7 +15598,7 @@
         "2026-11-23": 10.0
       },
       "gyftr": {
-        "2026-08-26": 10.0
+        "2026-11-09": 10.0
       }
     }
   },
@@ -15490,7 +15655,7 @@
         "online": true,
         "offline": true,
         "denominations": [
-          1000
+          5000
         ],
         "typed": false,
         "typed_min": null,
@@ -15536,7 +15701,7 @@
         "2026-11-23": 10.0
       },
       "gyftr": {
-        "2026-10-19": 10.0
+        "2026-11-09": 10.0
       }
     }
   },
@@ -15593,8 +15758,7 @@
         "online": true,
         "offline": true,
         "denominations": [
-          1000,
-          10000
+          5000
         ],
         "typed": false,
         "typed_min": null,
@@ -15640,7 +15804,7 @@
         "2026-11-23": 10.0
       },
       "gyftr": {
-        "2026-10-19": 10.0
+        "2026-11-09": 10.0
       }
     }
   },
@@ -15697,7 +15861,7 @@
         "online": true,
         "offline": true,
         "denominations": [
-          1000
+          5000
         ],
         "typed": false,
         "typed_min": null,
@@ -15743,7 +15907,7 @@
         "2026-11-23": 10.0
       },
       "gyftr": {
-        "2026-08-26": 10.0
+        "2026-11-09": 10.0
       }
     }
   },
@@ -15800,8 +15964,7 @@
         "online": true,
         "offline": true,
         "denominations": [
-          1000,
-          10000
+          5000
         ],
         "typed": false,
         "typed_min": null,
@@ -15851,7 +16014,7 @@
         "2026-11-23": 10.0
       },
       "gyftr": {
-        "2026-08-26": 10.0
+        "2026-11-09": 10.0
       }
     }
   },
@@ -15908,8 +16071,7 @@
         "online": true,
         "offline": true,
         "denominations": [
-          1000,
-          10000
+          5000
         ],
         "typed": false,
         "typed_min": null,
@@ -15955,7 +16117,7 @@
         "2026-11-23": 10.0
       },
       "gyftr": {
-        "2026-08-26": 10.0
+        "2026-11-09": 10.0
       }
     }
   },
@@ -16681,8 +16843,7 @@
         "online": false,
         "offline": true,
         "denominations": [
-          800,
-          1250
+          2000
         ],
         "typed": false,
         "typed_min": null,
@@ -17049,7 +17210,7 @@
         "2026-11-23": 8.0
       },
       "maximize": {
-        "2026-10-19": 8.0
+        "2026-11-05": 8.0
       },
       "gyftr": {
         "2026-07-02": 5.0
@@ -17197,7 +17358,7 @@
         "2026-11-24": 8.0
       },
       "maximize": {
-        "2026-10-19": 13.0
+        "2026-11-05": 13.0
       },
       "gyftr": {
         "2026-07-02": 10.0
@@ -17524,10 +17685,10 @@
       },
       "gyftr": {
         "2026-07-02": 8.0,
-        "2026-09-18": 12.0
+        "2026-11-09": 12.0
       },
       "maximize": {
-        "2026-10-19": 10.0
+        "2026-11-05": 10.0
       }
     }
   },
@@ -17573,7 +17734,6 @@
           250,
           500,
           1000,
-          1500,
           2000
         ],
         "typed": false,
@@ -17640,7 +17800,7 @@
       },
       "gyftr": {
         "2026-07-02": 12.0,
-        "2026-10-19": 10.0
+        "2026-11-09": 10.0
       },
       "maximize": {
         "2026-07-26": 10.0
@@ -17768,7 +17928,7 @@
       },
       "gyftr": {
         "2026-07-02": 12.0,
-        "2026-10-19": 10.0
+        "2026-11-09": 10.0
       }
     }
   },
@@ -18011,10 +18171,10 @@
       },
       "gyftr": {
         "2026-07-02": 12.0,
-        "2026-10-19": 10.0
+        "2026-11-09": 10.0
       },
       "maximize": {
-        "2026-09-04": 9.75
+        "2026-11-05": 9.75
       }
     }
   },
@@ -18138,7 +18298,7 @@
       },
       "gyftr": {
         "2026-07-02": 12.0,
-        "2026-10-19": 10.0
+        "2026-11-09": 10.0
       }
     }
   },
@@ -18271,7 +18431,7 @@
         "2026-11-24": 7.0
       },
       "maximize": {
-        "2026-10-19": 8.0
+        "2026-11-05": 8.0
       },
       "gyftr": {
         "2026-07-02": 3.0
@@ -18390,7 +18550,7 @@
       },
       "gyftr": {
         "2026-07-02": 12.0,
-        "2026-10-19": 10.0
+        "2026-11-09": 10.0
       },
       "maximize": {
         "2026-07-26": 10.0
@@ -18736,7 +18896,7 @@
         "2026-11-24": 6.0
       },
       "maximize": {
-        "2026-10-19": 7.75
+        "2026-11-05": 7.75
       },
       "gyftr": {
         "2026-07-02": 5.0
@@ -19627,7 +19787,6 @@
           2000,
           2500,
           3000,
-          7500,
           9999
         ],
         "typed": false,
@@ -19672,11 +19831,10 @@
         "2026-11-24": 3.0
       },
       "maximize": {
-        "2026-10-19": 3.5
+        "2026-11-05": 3.5
       },
       "gyftr": {
         "2026-07-02": 1.25,
-        "2026-08-26": 1.0,
         "2026-11-09": 4.0,
         "2026-12-28": 3.0
       }
@@ -20108,7 +20266,7 @@
       },
       "maximize": {
         "2026-07-26": 7.0,
-        "2026-08-27": 10.0
+        "2026-11-05": 10.0
       },
       "gyftr": {
         "2026-07-02": 7.0
@@ -20514,7 +20672,7 @@
       },
       "gyftr": {
         "2026-07-02": 10.0,
-        "2026-08-26": 14.0
+        "2026-11-09": 14.0
       }
     }
   },
@@ -21426,11 +21584,9 @@
         "2026-11-24": 5.5
       },
       "maximize": {
-        "2026-10-19": 9.0,
         "2026-11-05": 11.0
       },
       "gyftr": {
-        "2026-09-28": 9.0,
         "2026-11-09": 12.0,
         "2026-12-28": 10.0
       }
@@ -21556,7 +21712,7 @@
       },
       "gyftr": {
         "2026-07-02": 13.0,
-        "2026-09-18": 11.0
+        "2026-11-09": 11.0
       }
     }
   },
@@ -22394,10 +22550,10 @@
         "2026-11-24": 4.0
       },
       "gyftr": {
-        "2026-08-26": 8.0
+        "2026-11-09": 8.0
       },
       "maximize": {
-        "2026-10-19": 8.0
+        "2026-11-05": 8.0
       }
     }
   },
@@ -22597,7 +22753,7 @@
       },
       "gyftr": {
         "2026-07-02": 3.5,
-        "2026-08-26": 3.0
+        "2026-11-09": 3.0
       }
     }
   },
@@ -22734,10 +22890,10 @@
       },
       "gyftr": {
         "2026-07-02": 6.0,
-        "2026-08-26": 3.0
+        "2026-11-09": 3.0
       },
       "maximize": {
-        "2026-08-27": 3.0
+        "2026-11-05": 3.0
       }
     }
   },
@@ -22872,10 +23028,10 @@
       },
       "gyftr": {
         "2026-07-02": 6.0,
-        "2026-08-26": 3.0
+        "2026-11-09": 3.0
       },
       "maximize": {
-        "2026-08-27": 3.0
+        "2026-11-05": 3.0
       }
     }
   },
@@ -23141,7 +23297,7 @@
         "online": false,
         "offline": true,
         "denominations": [
-          1000
+          5000
         ],
         "typed": false,
         "typed_min": null,
@@ -23189,7 +23345,7 @@
         "2026-11-24": 10.0
       },
       "gyftr": {
-        "2026-08-26": 10.0
+        "2026-11-09": 10.0
       }
     }
   },
@@ -23246,8 +23402,7 @@
         "online": false,
         "offline": true,
         "denominations": [
-          1000,
-          10000
+          5000
         ],
         "typed": false,
         "typed_min": null,
@@ -23354,8 +23509,7 @@
         "online": false,
         "offline": true,
         "denominations": [
-          1000,
-          10000
+          5000
         ],
         "typed": false,
         "typed_min": null,
@@ -23405,7 +23559,7 @@
         "2026-11-24": 10.0
       },
       "gyftr": {
-        "2026-08-26": 10.0
+        "2026-11-09": 10.0
       }
     }
   },
@@ -23462,8 +23616,7 @@
         "online": false,
         "offline": true,
         "denominations": [
-          1000,
-          10000
+          5000
         ],
         "typed": false,
         "typed_min": null,
@@ -23513,7 +23666,7 @@
         "2026-11-24": 10.0
       },
       "gyftr": {
-        "2026-08-26": 10.0
+        "2026-11-09": 10.0
       }
     }
   },
@@ -23636,8 +23789,7 @@
         "online": false,
         "offline": true,
         "denominations": [
-          1000,
-          10000
+          5000
         ],
         "typed": false,
         "typed_min": null,
@@ -23687,7 +23839,7 @@
         "2026-11-24": 10.0
       },
       "gyftr": {
-        "2026-08-26": 10.0
+        "2026-11-09": 10.0
       }
     }
   },
@@ -23744,8 +23896,7 @@
         "online": false,
         "offline": true,
         "denominations": [
-          1000,
-          10000
+          5000
         ],
         "typed": false,
         "typed_min": null,
@@ -23795,7 +23946,7 @@
         "2026-11-24": 10.0
       },
       "gyftr": {
-        "2026-08-26": 10.0
+        "2026-11-09": 10.0
       }
     }
   },
@@ -23918,8 +24069,7 @@
         "online": false,
         "offline": true,
         "denominations": [
-          1000,
-          10000
+          5000
         ],
         "typed": false,
         "typed_min": null,
@@ -23969,7 +24119,7 @@
         "2026-11-24": 10.0
       },
       "gyftr": {
-        "2026-08-26": 10.0
+        "2026-11-09": 10.0
       }
     }
   },
@@ -24026,8 +24176,7 @@
         "online": false,
         "offline": true,
         "denominations": [
-          1000,
-          10000
+          5000
         ],
         "typed": false,
         "typed_min": null,
@@ -24077,7 +24226,7 @@
         "2026-11-24": 10.0
       },
       "gyftr": {
-        "2026-10-19": 10.0
+        "2026-11-09": 10.0
       }
     }
   },
@@ -24134,8 +24283,7 @@
         "online": false,
         "offline": true,
         "denominations": [
-          1000,
-          10000
+          5000
         ],
         "typed": false,
         "typed_min": null,
@@ -24185,7 +24333,7 @@
         "2026-11-24": 10.0
       },
       "gyftr": {
-        "2026-08-26": 10.0
+        "2026-11-09": 10.0
       }
     }
   },
@@ -24308,8 +24456,7 @@
         "online": false,
         "offline": true,
         "denominations": [
-          1000,
-          10000
+          5000
         ],
         "typed": false,
         "typed_min": null,
@@ -24359,7 +24506,7 @@
         "2026-11-24": 10.0
       },
       "gyftr": {
-        "2026-08-26": 10.0
+        "2026-11-09": 10.0
       }
     }
   },
@@ -24416,8 +24563,7 @@
         "online": false,
         "offline": true,
         "denominations": [
-          1000,
-          10000
+          5000
         ],
         "typed": false,
         "typed_min": null,
@@ -24463,7 +24609,7 @@
         "2026-11-24": 10.0
       },
       "gyftr": {
-        "2026-10-19": 10.0
+        "2026-11-09": 10.0
       }
     }
   },
@@ -24520,8 +24666,7 @@
         "online": false,
         "offline": true,
         "denominations": [
-          1000,
-          10000
+          5000
         ],
         "typed": false,
         "typed_min": null,
@@ -24571,7 +24716,7 @@
         "2026-11-24": 10.0
       },
       "gyftr": {
-        "2026-08-26": 10.0
+        "2026-11-09": 10.0
       }
     }
   },
@@ -24628,8 +24773,7 @@
         "online": false,
         "offline": true,
         "denominations": [
-          1000,
-          10000
+          5000
         ],
         "typed": false,
         "typed_min": null,
@@ -24679,7 +24823,7 @@
         "2026-11-24": 10.0
       },
       "gyftr": {
-        "2026-08-26": 10.0
+        "2026-11-09": 10.0
       }
     }
   },
@@ -24736,8 +24880,7 @@
         "online": false,
         "offline": true,
         "denominations": [
-          1000,
-          10000
+          5000
         ],
         "typed": false,
         "typed_min": null,
@@ -24787,7 +24930,7 @@
         "2026-11-24": 10.0
       },
       "gyftr": {
-        "2026-08-26": 10.0
+        "2026-11-09": 10.0
       }
     }
   },
@@ -24844,8 +24987,7 @@
         "online": false,
         "offline": true,
         "denominations": [
-          1000,
-          10000
+          5000
         ],
         "typed": false,
         "typed_min": null,
@@ -24895,7 +25037,7 @@
         "2026-11-24": 10.0
       },
       "gyftr": {
-        "2026-10-19": 10.0
+        "2026-11-09": 10.0
       }
     }
   },
@@ -25150,8 +25292,7 @@
         "online": true,
         "offline": true,
         "denominations": [
-          1000,
-          10000
+          5000
         ],
         "typed": false,
         "typed_min": null,
@@ -25197,7 +25338,7 @@
         "2026-11-24": 10.0
       },
       "gyftr": {
-        "2026-10-19": 10.0
+        "2026-11-09": 10.0
       }
     }
   },
@@ -25218,8 +25359,7 @@
         "online": false,
         "offline": true,
         "denominations": [
-          1000,
-          10000
+          5000
         ],
         "typed": false,
         "typed_min": null,
@@ -25518,7 +25658,7 @@
         "2026-11-24": 6.0
       },
       "maximize": {
-        "2026-10-19": 5.0
+        "2026-11-05": 5.0
       }
     }
   },
@@ -25938,7 +26078,7 @@
         "2026-07-26": 4.0
       },
       "gyftr": {
-        "2026-08-26": 3.5
+        "2026-11-09": 3.5
       }
     }
   },
@@ -26029,7 +26169,10 @@
         "url": "https://www.gyftr.com/the-body-shop",
         "online": true,
         "offline": true,
-        "denominations": [],
+        "denominations": [
+          500,
+          1000
+        ],
         "typed": false,
         "typed_min": 100,
         "typed_max": 10000,
@@ -26429,7 +26572,11 @@
     "online": true,
     "offline": false,
     "stack": null,
-    "steps": [],
+    "steps": [
+      "This GV/GC can not be redeemed at any partner outlets or shopping portals",
+      "This GV/GC can be redeemed only once and in full value. Any unused amount will lapse.",
+      "GV (Gift Voucher)/ GC (Gift Card) and would be acceptable at www.appliancesblackanddecker.in/."
+    ],
     "restrictions": [],
     "multiUse": false,
     "canClub": null,
@@ -26486,7 +26633,9 @@
         "online": true,
         "offline": false,
         "denominations": [
+          1000,
           2000,
+          5000,
           7500,
           10000
         ],
@@ -26559,11 +26708,11 @@
         "2026-11-24": 7.5
       },
       "maximize": {
-        "2026-10-19": 7.75
+        "2026-11-05": 7.75
       },
       "gyftr": {
         "2026-07-02": 17.0,
-        "2026-08-26": 7.0
+        "2026-11-09": 7.0
       }
     }
   },
@@ -26917,6 +27066,39 @@
             "quote": "GV/GC cannot be combined with other offers or promo codes."
           }
         ]
+      },
+      {
+        "source": "gyftr",
+        "label": "Gyftr",
+        "pct": 8.0,
+        "upi_pct": 8.0,
+        "card_pct": 6.5,
+        "url": "https://www.gyftr.com/klook",
+        "online": true,
+        "offline": false,
+        "denominations": [
+          1000,
+          2000,
+          5000,
+          7500,
+          10000
+        ],
+        "typed": false,
+        "typed_min": null,
+        "typed_max": null,
+        "stack_limit": 1,
+        "value_cap": null,
+        "checked": "2026-12-28",
+        "labels": [
+          {
+            "label": "Use it all in one go",
+            "quote": "This is a one-time use GV/GC."
+          },
+          {
+            "label": "No other offers",
+            "quote": "GV/GC cannot be combined with existing offers on its website or any other promo codes."
+          }
+        ]
       }
     ],
     "best": {
@@ -26943,7 +27125,10 @@
         "2026-11-24": 5.0
       },
       "maximize": {
-        "2026-10-19": 8.25
+        "2026-11-05": 8.25
+      },
+      "gyftr": {
+        "2026-07-02": 8.0
       }
     }
   },
@@ -27075,9 +27260,7 @@
         "offline": false,
         "denominations": [
           1000,
-          2500,
-          5000,
-          10000
+          5000
         ],
         "typed": false,
         "typed_min": null,
@@ -27127,7 +27310,7 @@
       },
       "maximize": {
         "2026-07-26": 7.75,
-        "2026-08-27": 10.75
+        "2026-11-05": 10.75
       }
     }
   },
@@ -27291,7 +27474,7 @@
         "2026-11-24": 4.5
       },
       "maximize": {
-        "2026-10-19": 5.25
+        "2026-11-05": 5.25
       }
     }
   },
@@ -27529,7 +27712,7 @@
           2500,
           3000,
           5000,
-          7500
+          10000
         ],
         "typed": false,
         "typed_min": null,
@@ -27552,7 +27735,6 @@
           1000,
           2000,
           5000,
-          7500,
           10000
         ],
         "typed": false,
@@ -27596,7 +27778,7 @@
         "2026-11-24": 7.0
       },
       "maximize": {
-        "2026-10-19": 8.5
+        "2026-11-05": 8.5
       },
       "gyftr": {
         "2026-08-05": 8.0
@@ -27862,7 +28044,7 @@
         "2026-07-02": 10.0
       },
       "maximize": {
-        "2026-10-19": 9.75
+        "2026-11-05": 9.75
       }
     }
   },
@@ -28086,6 +28268,7 @@
         "online": true,
         "offline": false,
         "denominations": [
+          500,
           1000
         ],
         "typed": false,
@@ -28270,11 +28453,11 @@
       },
       "gyftr": {
         "2026-07-02": 6.0,
-        "2026-09-18": 10.0
+        "2026-11-09": 10.0
       },
       "maximize": {
         "2026-07-26": 6.75,
-        "2026-08-27": 9.25
+        "2026-11-05": 9.25
       }
     }
   },
@@ -28694,11 +28877,11 @@
       },
       "gyftr": {
         "2026-07-02": 13.0,
-        "2026-09-28": 14.0
+        "2026-11-09": 14.0
       },
       "maximize": {
         "2026-07-26": 11.75,
-        "2026-08-27": 12.0
+        "2026-11-05": 12.0
       }
     }
   },
@@ -28812,7 +28995,7 @@
         "2026-07-02": 9.0
       },
       "maximize": {
-        "2026-10-19": 8.25
+        "2026-11-05": 8.25
       }
     }
   },
@@ -29122,7 +29305,7 @@
         "2026-07-02": 11.0
       },
       "maximize": {
-        "2026-10-19": 10.0
+        "2026-11-05": 10.0
       }
     }
   },

@@ -1,0 +1,924 @@
+{
+ "maximize:victoria-s-secret": {
+  "max_vouchers_per_bill": "unlimited",
+  "one_time_use": "no",
+  "partial_redemption": "yes",
+  "validity": "up to 6 months",
+  "works_in_store": "yes",
+  "works_online": "no",
+  "quotes": {
+   "max_vouchers_per_bill": "Can the cards be clubbed? Use several gift cards in one purchase",
+   "one_time_use": "Multi-Use or Single Use? Can be used multiple times",
+   "partial_redemption": "Multi-Use or Single Use? Can be used multiple times",
+   "validity": "Validity Valid for upto 6 months",
+   "works_in_store": "This Gift Voucher (GV)/e-Pay and would be accepted at Aldo, Charles & Keith, Call it Spring, Beverly Hills Polo Club, Inglot, Victoria's Secret, Victoria's Secret beauty , Bath & Body works & R&B stores only.",
+   "works_online": "This Gift Voucher (GV)/e-Pay and would be accepted at Aldo, Charles & Keith, Call it Spring, Beverly Hills Polo Club, Inglot, Victoria's Secret, Victoria's Secret beauty , Bath & Body works & R&B stores only."
+  }
+ },
+ "maximize:victoria-s-secret-beauty": {
+  "can_combine_with_store_offers": "no",
+  "max_vouchers_per_bill": "unlimited",
+  "one_time_use": "no",
+  "partial_redemption": "yes",
+  "validity": "up to 6 months",
+  "works_in_store": "yes",
+  "works_online": "no",
+  "quotes": {
+   "can_combine_with_store_offers": "Can be clubbed with other offers? No, can't club with other offers / coupons",
+   "max_vouchers_per_bill": "Can the cards be clubbed? Use several gift cards in one purchase",
+   "one_time_use": "Multiple GVs can be clubbed and added to a e-Pay balance.",
+   "partial_redemption": "Multiple GVs can be clubbed and added to a e-Pay balance.",
+   "validity": "Validity Valid for upto 6 months",
+   "works_in_store": "This Gift Voucher (GV)/e-Pay and would be accepted at Aldo, Charles & Keith, Call it Spring, Beverly Hills Polo Club, Inglot, Victoria's Secret, Victoria's Secret beauty , Bath & Body works & R&B stores only.",
+   "works_online": "This Gift Voucher (GV)/e-Pay and would be accepted at Aldo, Charles & Keith, Call it Spring, Beverly Hills Polo Club, Inglot, Victoria's Secret, Victoria's Secret beauty , Bath & Body works & R&B stores only."
+  }
+ },
+ "maximize:vijay-sales": {
+  "can_combine_with_store_offers": "no",
+  "excludes": [
+   "date: specific block out dates"
+  ],
+  "max_vouchers_per_bill": 5,
+  "one_time_use": "no",
+  "partial_redemption": "yes",
+  "validity": "6 - 12 months",
+  "works_in_store": "yes",
+  "quotes": {
+   "can_combine_with_store_offers": "Can be clubbed with other offers? No, can''t club with other offers / coupons",
+   "excludes": "This Instant Gift Voucher cannot be redeemed on specific block out dates.",
+   "max_vouchers_per_bill": "Only 5 vouchers can be combined for INR 500 and INR 1000 denominations.",
+   "one_time_use": "Once the voucher gets added to the EPay balance, it can be utilized till the balance gets exhausted or expires. No credit note or refund for the unused balance amount will be given.",
+   "partial_redemption": "Once the voucher gets added to the EPay balance, it can be utilized till the balance gets exhausted or expires. No credit note or refund for the unused balance amount will be given.",
+   "validity": "Validity Valid for a range of 6 - 12 months",
+   "works_in_store": "This is a Vijay Sales Insta Gift Voucher (GV) / Gift Card (GC) and would be accepted at the stores"
+  }
+ },
+ "maximize:vijay-sales-1342": {
+  "excludes": [
+   "date: specific block out dates"
+  ],
+  "max_vouchers_per_bill": "unlimited",
+  "one_time_use": "no",
+  "partial_redemption": "yes",
+  "validity": "up to 12 months",
+  "works_in_store": "yes",
+  "works_online": "no",
+  "quotes": {
+   "excludes": "This Instant Gift Voucher cannot be redeemed on specific block out dates.",
+   "max_vouchers_per_bill": "Multiple vouchers can be used against one bill.",
+   "one_time_use": "Multi-Use or Single Use? Balance remains until fully utilized or expired",
+   "partial_redemption": "Multi-Use or Single Use? Balance remains until fully utilized or expired",
+   "validity": "Validity Valid for upto 12 months",
+   "works_in_store": "This is a Vijay Sales Insta Gift Voucher (GV) / Gift Card (GC) and would be accepted at the stores.",
+   "works_online": "Where to Redeem? Can only be used at Checkout Counters."
+  }
+ },
+ "maximize:vrott": {
+  "can_combine_with_store_offers": "no",
+  "max_vouchers_per_bill": 1,
+  "one_time_use": "yes",
+  "partial_redemption": "no",
+  "spend_scope": "VROTT subscription only",
+  "validity": "up to 6 months",
+  "works_online": "yes",
+  "quotes": {
+   "can_combine_with_store_offers": "GV/GC cannot be clubbed with any other existing offer on the website.",
+   "max_vouchers_per_bill": "Only one GV/GC can be used for one subscription.",
+   "one_time_use": "This is a one-time-use GV/GC with an expiration date.",
+   "partial_redemption": "Multi-Use or Single Use? Must use the full balance in one go",
+   "spend_scope": "This is a VROTT subscription Gift Voucher/Gift Card (GV/GC) and is accepted on https://vrott.tv/.",
+   "validity": "Validity Valid for upto 6 months",
+   "works_online": "This is a VROTT subscription Gift Voucher/Gift Card (GV/GC) and is accepted on https://vrott.tv/."
+  }
+ },
+ "maximize:w-for-women": {
+  "can_combine_with_store_offers": "no",
+  "max_vouchers_per_bill": "unlimited",
+  "one_time_use": "yes",
+  "partial_redemption": "no",
+  "validity": "6 months from the date of issue",
+  "works_in_store": "yes",
+  "works_online": "no",
+  "quotes": {
+   "can_combine_with_store_offers": "Can be clubbed with other offers? No, can't club with other offers / coupons",
+   "max_vouchers_per_bill": "Multiple E-Gift Vouchers can be used in one transaction",
+   "one_time_use": "E-Gift Voucher is valid for one transaction only and no store credit is allowed",
+   "partial_redemption": "Partial redemption is not allowed",
+   "validity": "E-Gift Voucher is valid for 6 months from the date of issue",
+   "works_in_store": "This E-Gift Voucher is valid only at Exclusive Brand Outlets",
+   "works_online": "This E-Gift Voucher is valid only at Exclusive Brand Outlets"
+  }
+ },
+ "maximize:wakefit": {
+  "can_combine_with_store_offers": "no",
+  "delivery_wait": "normally instant, can be delayed up to 24 hours",
+  "excludes": [
+   "location: offline stores",
+   "location: Multi Brand Store",
+   "location: other websites (marketplaces) such as amazon.in or flipkart.com"
+  ],
+  "max_vouchers_per_bill": 1,
+  "one_time_use": "yes",
+  "partial_redemption": "no",
+  "validity": "up to 6 months",
+  "works_in_store": "no",
+  "works_online": "yes",
+  "quotes": {
+   "can_combine_with_store_offers": "Can be clubbed with other offers? No, can't club with other offers / coupons",
+   "delivery_wait": "E-Gift Cards are normally delivered instantly. But sometimes due to system issues, the delivery can be delayed up to 24 hours.",
+   "excludes": "This E-Gift card cannot be redeemed at any offline stores, Multi Brand Store, or any other websites (marketplaces) such as amazon.in or flipkart.com, etc.",
+   "max_vouchers_per_bill": "ONLY ONE E-GIFT CARD CAN BE REDEEMED AGAINST ONE INVOICE",
+   "one_time_use": "Multi-Use or Single Use? Must use the full balance in one go",
+   "partial_redemption": "Multi-Use or Single Use? Must use the full balance in one go",
+   "validity": "Validity Valid for upto 6 months",
+   "works_in_store": "This E-Gift card cannot be redeemed at any offline stores, Multi Brand Store, or any other websites (marketplaces) such as amazon.in or flipkart.com, etc.",
+   "works_online": "This E-Gift Card is valid only at the Wakefit website (www.wakefit.co)"
+  }
+ },
+ "maximize:water-bill-payment-1298": {
+  "can_combine_with_store_offers": "no",
+  "max_vouchers_per_bill": "unlimited",
+  "one_time_use": "no",
+  "partial_redemption": "yes",
+  "spend_scope": "Bill payments to BBPS-listed billers on GyFTR's bills and utilities platform only",
+  "validity": "up to 6 months from purchase",
+  "works_online": "yes",
+  "quotes": {
+   "can_combine_with_store_offers": "Can be clubbed with other offers? No, can''t club with other offers / coupons",
+   "max_vouchers_per_bill": "Can the cards be clubbed? Use several gift cards in one purchase",
+   "one_time_use": "Multi-Use or Single Use? Can be used multiple times",
+   "partial_redemption": "After conversion into e-Pay balance, the GV is valid for partial redemption. The remaining balance stays in the e-Pay balance and can be used for multiple transactions within the validity period.",
+   "spend_scope": "GV/e-Pay is valid only for services and billers available on GyFTR's bills and utilities platform and linked portals. The service is valid only for BBPS-listed billers and may not be available for all providers.",
+   "validity": "Validity Valid upto 6 Months from purchase",
+   "works_online": "This Water Bill Payment GV (Gift Voucher)/e-Pay is accepted on the GyFTR Water Bill Payment website."
+  }
+ },
+ "maximize:wellbeing-nutrition": {
+  "can_combine_with_store_offers": "yes",
+  "max_vouchers_per_bill": "unlimited",
+  "one_time_use": "no",
+  "partial_redemption": "yes",
+  "validity": "up to 6 months from purchase",
+  "works_in_store": "no",
+  "works_online": "yes",
+  "quotes": {
+   "can_combine_with_store_offers": "The Gift Voucher/e-Pay can be used along with ongoing discounts or offers available on the brand website.",
+   "max_vouchers_per_bill": "Multiple Gift Vouchers can be combined and added to the e-Pay balance.",
+   "one_time_use": "Multi-Use or Single Use? Can be used multiple times",
+   "partial_redemption": "After conversion into e-Pay balance, the Gift Voucher/Gift Card is valid for partial redemption. The remaining balance will stay in the e-Pay wallet and can be used for multiple transactions within the validity period.",
+   "validity": "Validity Valid upto 6 Months from purchase",
+   "works_in_store": "This is a Wellbeing Nutrition Gift Voucher/Gift Card that can be redeemed only on the website wellbeingnutrition.com.",
+   "works_online": "This is a Wellbeing Nutrition Gift Voucher/Gift Card that can be redeemed only on the website wellbeingnutrition.com."
+  }
+ },
+ "maximize:wendy-s": {
+  "can_combine_with_store_offers": "no",
+  "max_vouchers_per_bill": "unlimited",
+  "one_time_use": "no",
+  "partial_redemption": "yes",
+  "validity": "up to 6 months",
+  "works_in_store": "no",
+  "works_online": "yes",
+  "quotes": {
+   "can_combine_with_store_offers": "Can be clubbed with other offers? No, can't club with other offers / coupons",
+   "max_vouchers_per_bill": "Multiple GVs can be combined and added to the EatSure Wallet balance.",
+   "one_time_use": "Multi-Use or Single Use? Can be used multiple times",
+   "partial_redemption": "GVs will be converted into EatSure Wallet balance, which can be used partially.",
+   "validity": "Validity Valid for upto 6 months",
+   "works_in_store": "Gift Vouchers (GV) are valid only for online orders placed through the EatSure application/website at www.eatsure.com.",
+   "works_online": "Gift Vouchers (GV) are valid only for online orders placed through the EatSure application/website at www.eatsure.com."
+  }
+ },
+ "maximize:westside-233": {
+  "can_combine_with_store_offers": "yes",
+  "excludes": [
+   "Cafes and food courts within Westside",
+   "cafes within Westside",
+   "food courts within Westside"
+  ],
+  "max_vouchers_per_bill": 1,
+  "one_time_use": "yes",
+  "partial_redemption": "no",
+  "validity": "1 year",
+  "works_in_store": "yes",
+  "works_online": "no",
+  "quotes": {
+   "can_combine_with_store_offers": "The voucher is redeemable during End of Season Sales, promotions, and offers.",
+   "excludes": "The voucher cannot be used at cafes or food courts within Westside.",
+   "max_vouchers_per_bill": "Can the cards be clubbed? Multiple cards can''t be clubbed",
+   "one_time_use": "Partial redemption is not allowed. This voucher can be redeemed only once.",
+   "partial_redemption": "Partial redemption is not allowed. This voucher can be redeemed only once.",
+   "validity": "The E-Gift Voucher is valid for only 1 year. Its validity cannot be extended under any circumstances.",
+   "works_in_store": "The gift card is valid at all Westside stores in India only.",
+   "works_online": "On buying this E-Gift Voucher, customers can purchase any products or merchandise at Westside stores only."
+  }
+ },
+ "maximize:westside-no-cooling-period": {
+  "can_combine_with_store_offers": "yes",
+  "excludes": [
+   "Food courts and cafés inside Westside",
+   "food courts inside Westside",
+   "cafés inside Westside",
+   "date: block-out dates"
+  ],
+  "max_vouchers_per_bill": "unlimited",
+  "one_time_use": "no",
+  "partial_redemption": "yes",
+  "validity": "up to 12 months",
+  "works_in_store": "yes",
+  "works_online": "no",
+  "quotes": {
+   "can_combine_with_store_offers": "GVs can be used during sale periods and with existing offers in the store.",
+   "excludes": "This GV is accepted at all listed Westside stores across India and can be redeemed for any merchandise at the store, except food courts & cafés inside Westside.",
+   "max_vouchers_per_bill": "Multiple GVs can be used in a single bill/transaction.",
+   "one_time_use": "QR Code GVs generated via the GyFTR mobile app (Vouchagram India Pvt. Ltd.) can be used multiple times at all listed Westside stores.",
+   "partial_redemption": "Once a GV is added to the e-Pay balance, it can be used until the balance is consumed or expires. No refund or credit note will be issued for unused balance.",
+   "validity": "Validity Valid for upto 12 months",
+   "works_in_store": "This GV is accepted at all listed Westside stores across India and can be redeemed for any merchandise at the store, except food courts & cafés inside Westside.",
+   "works_online": "GV cannot be redeemed for online purchases."
+  }
+ },
+ "maximize:wildcraft": {
+  "can_combine_with_store_offers": "no",
+  "max_vouchers_per_bill": 5,
+  "one_time_use": "yes",
+  "partial_redemption": "no",
+  "validity": "180 days from the date of activation",
+  "works_in_store": "yes",
+  "works_online": "no",
+  "quotes": {
+   "can_combine_with_store_offers": "Can be clubbed with other offers? No, can't club with other offers / coupons",
+   "max_vouchers_per_bill": "A maximum of five gift cards can be redeemed against a single invoice.",
+   "one_time_use": "Multi-Use or Single Use? Must use the full balance in one go",
+   "partial_redemption": "Multi-Use or Single Use? Must use the full balance in one go",
+   "validity": "The card is valid for 180 days from the date of activation.",
+   "works_in_store": "The Gift Card is valid only at Wildcraft offline stores across India, not on their e-commerce portal.",
+   "works_online": "The Gift Card is valid only at Wildcraft offline stores across India, not on their e-commerce portal."
+  }
+ },
+ "maximize:william-penn": {
+  "can_combine_with_store_offers": "yes",
+  "excludes": [
+   "Airport stores",
+   "location: airport stores",
+   "date: specific block-out dates"
+  ],
+  "max_vouchers_per_bill": "unlimited",
+  "one_time_use": "yes",
+  "partial_redemption": "yes",
+  "validity": "up to 6 months",
+  "works_in_store": "yes",
+  "works_online": "no",
+  "quotes": {
+   "can_combine_with_store_offers": "Can be clubbed with other offers? Yes, clubbable with other offers / coupons",
+   "excludes": "William Penn Insta Gift Voucher (GV) / Gift Card (GC) is accepted at listed outlets only (not valid at airport stores). For outlet list visit https://www.gyftr.com/william-penn.",
+   "max_vouchers_per_bill": "Multiple GV/GCs can be used in one bill, but each GV/GC is valid for one-time use only.",
+   "one_time_use": "Multiple GV/GCs can be used in one bill, but each GV/GC is valid for one-time use only.",
+   "partial_redemption": "Any unused balance remains in the EPay account until exhaustion or expiry.",
+   "validity": "Validity Valid for upto 6 months",
+   "works_in_store": "William Penn Insta Gift Voucher (GV) / Gift Card (GC) is accepted at listed outlets only (not valid at airport stores). For outlet list visit https://www.gyftr.com/william-penn.",
+   "works_online": "William Penn Insta Gift Voucher (GV) / Gift Card (GC) is accepted at listed outlets only (not valid at airport stores). For outlet list visit https://www.gyftr.com/william-penn."
+  }
+ },
+ "maximize:wonderchef": {
+  "can_combine_with_store_offers": "yes",
+  "excludes": [
+   "date: specific blackout dates"
+  ],
+  "max_vouchers_per_bill": "unlimited",
+  "one_time_use": "no",
+  "partial_redemption": "yes",
+  "validity": "up to 6 months",
+  "works_in_store": "yes",
+  "works_online": "yes",
+  "quotes": {
+   "can_combine_with_store_offers": "The GV/e-Pay can be combined with existing offers and used during sales.",
+   "excludes": "The GV/e-Pay cannot be redeemed on specific blackout dates, which Wonderchef may add or remove at its sole discretion.",
+   "max_vouchers_per_bill": "Can the cards be clubbed? Use several gift cards in one purchase",
+   "one_time_use": "Multi-Use or Single Use? Can be used multiple times",
+   "partial_redemption": "After conversion into e-Pay balance, the GV supports partial redemption. The unused balance remains in the e-Pay balance and can be used until the balance is exhausted or expires. No credit note or refund will be provided for the unused balance.",
+   "validity": "Validity Valid for upto 6 months",
+   "works_in_store": "This is a Wonderchef GV/e-Pay accepted only at listed Wonderchef outlets and on the Wonderchef website.",
+   "works_online": "This is a Wonderchef GV/e-Pay accepted only at listed Wonderchef outlets and on the Wonderchef website."
+  }
+ },
+ "maximize:wonderchef-471": {
+  "can_combine_with_store_offers": "no",
+  "delivery_wait": "usually instant, may be delayed up to 24 hours",
+  "max_vouchers_per_bill": "unlimited",
+  "one_time_use": "yes",
+  "partial_redemption": "no",
+  "validity": "365 days from the date of issue",
+  "works_online": "yes",
+  "quotes": {
+   "can_combine_with_store_offers": "Can be clubbed with other offers? No, can't club with other offers / coupons",
+   "delivery_wait": "E-Gift Cards are usually delivered instantly, but delivery may be delayed up to 24 hours due to system issues.",
+   "max_vouchers_per_bill": "Multiple E-Gift Cards can be redeemed in the same bill.",
+   "one_time_use": "The E-Gift Card can be redeemed only once; partial redemption is not allowed.",
+   "partial_redemption": "The E-Gift Card can be redeemed only once; partial redemption is not allowed.",
+   "validity": "The value on the card is valid for 365 days from the date of issue.",
+   "works_online": "This E-Gift Card is redeemable for products and services at all Wonderchef.com."
+  }
+ },
+ "maximize:woodland-301": {
+  "can_combine_with_store_offers": "yes",
+  "excludes": [
+   "location: retail stores once the voucher is added to the e-Pay wallet"
+  ],
+  "max_vouchers_per_bill": "unlimited",
+  "one_time_use": "no",
+  "partial_redemption": "yes",
+  "validity": "6 - 12 months",
+  "works_in_store": "yes",
+  "works_online": "yes",
+  "quotes": {
+   "can_combine_with_store_offers": "Can be clubbed with other offers? Yes, clubbable with other offers / coupons",
+   "excludes": "Once the Gift Vouchers are added to the e-Pay wallet (balance), they cannot be used in retail stores.",
+   "max_vouchers_per_bill": "Multiple GVs can be combined and added to the e-Pay balance.",
+   "one_time_use": "Multi-Use or Single Use? Can be used multiple times",
+   "partial_redemption": "The GV can be converted into e-Pay and used partially at the holder's convenience.",
+   "validity": "Validity Valid for a range of 6 - 12 months",
+   "works_in_store": "This is a Woodland Gift Voucher (GV)/e-Pay and can be redeemed for any product on the listed stores and at woodlandworldwide.com.",
+   "works_online": "This is a Woodland Gift Voucher (GV)/e-Pay and can be redeemed for any product on the listed stores and at woodlandworldwide.com."
+  }
+ },
+ "maximize:world-of-titan": {
+  "can_combine_with_store_offers": "no",
+  "delivery_wait": "24 hours delayed redemption; in-store usable 8 hours after issuance",
+  "excludes": [
+   "Discounted products",
+   "Titan Nebula collection watches"
+  ],
+  "max_vouchers_per_bill": 5,
+  "one_time_use": "yes",
+  "partial_redemption": "no",
+  "validity": "6 months from the date of issuance",
+  "works_in_store": "yes",
+  "works_online": "yes",
+  "quotes": {
+   "can_combine_with_store_offers": "Cannot be clubbed with any other store offers or promotions.",
+   "delivery_wait": "24 hours delayed redemption For offline redemption, the card becomes usable 8 hours after issuance.",
+   "excludes": "Not applicable on discounted products.\nCannot be clubbed with any other store offers or promotions.\nNot valid for Titan Nebula collection watches.",
+   "max_vouchers_per_bill": "Multiple Gift Cards (up to 5) can be used in a single transaction.",
+   "one_time_use": "Gift Card is single-use only. Partial redemption is not allowed.",
+   "partial_redemption": "Gift Card is single-use only. Partial redemption is not allowed.",
+   "validity": "Valid for 6 months from the date of issuance.",
+   "works_in_store": "Redeemable at all company-authorized Titan World stores across India.",
+   "works_online": "Can also be redeemed online at www.titan.co.in instantly. For offline redemption, the card becomes usable 8 hours after issuance."
+  }
+ },
+ "maximize:world-of-titan-smartwatch": {
+  "can_combine_with_store_offers": "no",
+  "delivery_wait": "in-store redemption 8 hours after issuance (online instant)",
+  "excludes": [
+   "Discounted products",
+   "Titan Nebula collection watches"
+  ],
+  "max_vouchers_per_bill": 5,
+  "one_time_use": "yes",
+  "partial_redemption": "no",
+  "validity": "6 months from the date of issuance",
+  "works_in_store": "yes",
+  "works_online": "yes",
+  "quotes": {
+   "can_combine_with_store_offers": "Cannot be clubbed with any other store offers or promotions.",
+   "delivery_wait": "Redeemable at company-authorized Titan World Stores after 8 hours from the time of issuance. Redeemable online at www.titan.co.in instantly.",
+   "excludes": "Not applicable on discounted products.\nCannot be clubbed with any other store offers or promotions.\nNot valid on Titan Nebula collection watches.",
+   "max_vouchers_per_bill": "Multiple Gift Cards (up to 5) can be used in a single transaction.",
+   "one_time_use": "Gift Card is single-use only; partial redemption is not allowed.",
+   "partial_redemption": "Gift Card is single-use only; partial redemption is not allowed.",
+   "validity": "Valid for 6 months from the date of issuance.",
+   "works_in_store": "Redeemable at company-authorized Titan World Stores after 8 hours from the time of issuance.",
+   "works_online": "Redeemable online at www.titan.co.in instantly."
+  }
+ },
+ "maximize:yalla-ludo": {
+  "can_combine_with_store_offers": "no",
+  "max_vouchers_per_bill": "unlimited",
+  "one_time_use": "yes",
+  "partial_redemption": "yes",
+  "spend_scope": "Yalla Ludo in-game currency, items, and rewards",
+  "validity": "upto 6 months (converted in-game currency does not expire)",
+  "works_in_store": "no",
+  "works_online": "yes",
+  "quotes": {
+   "can_combine_with_store_offers": "Cannot be clubbed with existing promotional offers.",
+   "max_vouchers_per_bill": "Can the cards be clubbed? Use several gift cards in one purchase",
+   "one_time_use": "Voucher code is valid for one-time redemption only.",
+   "partial_redemption": "Once redeemed, the account balance can be used across multiple transactions until exhausted.",
+   "spend_scope": "Can only be used to purchase Yalla Ludo in-game currency, items, and rewards.",
+   "validity": "Validity Valid for upto 6 months Once converted into in-game currency, the balance does not expire.",
+   "works_in_store": "Redeemable only on the Yalla Ludo website or Yalla Ludo App.",
+   "works_online": "Redeemable only on the Yalla Ludo website or Yalla Ludo App."
+  }
+ },
+ "maximize:yatra-470": {
+  "can_combine_with_store_offers": "no",
+  "max_vouchers_per_bill": 3,
+  "one_time_use": "no",
+  "partial_redemption": "yes",
+  "spend_scope": "Domestic and international flights and hotels, and domestic buses",
+  "validity": "12 months from the date of issue",
+  "works_in_store": "no",
+  "works_online": "yes",
+  "quotes": {
+   "can_combine_with_store_offers": "The E-Gift Card cannot be clubbed with any ongoing offer, discount, cashback or promotion run by Yatra.com.",
+   "max_vouchers_per_bill": "A maximum of 3 E-Gift Cards can be combined and used in a single transaction.",
+   "one_time_use": "The E-Gift Card supports multiple and partial redemptions. Multiple transactions can be performed until the card value is exhausted during the validity period.",
+   "partial_redemption": "The E-Gift Card supports multiple and partial redemptions. Multiple transactions can be performed until the card value is exhausted during the validity period.",
+   "spend_scope": "The E-Gift Card is valid for booking domestic and international flights, domestic and international hotels, and domestic buses.",
+   "validity": "The Yatra E-Gift Card is valid for 12 months from the date of issue.",
+   "works_in_store": "The E-Gift Card can be redeemed only at www.yatra.com.",
+   "works_online": "The E-Gift Card can be redeemed only at www.yatra.com."
+  }
+ },
+ "maximize:yatra-flight-–-1000-1318": {
+  "can_combine_with_store_offers": "no",
+  "excludes": [
+   "Hotels",
+   "Buses",
+   "Cabs",
+   "Trains",
+   "Prime Membership",
+   "Any services other than flights",
+   "customers redirected from third-party affiliates or channels such as Skyscanner"
+  ],
+  "max_vouchers_per_bill": 3,
+  "one_time_use": "yes",
+  "partial_redemption": "no",
+  "spend_scope": "Flight bookings only",
+  "validity": "30 days from the date of issue",
+  "works_in_store": "no",
+  "works_online": "yes",
+  "quotes": {
+   "can_combine_with_store_offers": "The EGV cannot be combined with any ongoing offer, discount, cashback, or promotion run by Yatra.com.",
+   "excludes": "The EGV is not applicable to hotels, buses, cabs, trains, Prime Membership, or any services other than flights.",
+   "max_vouchers_per_bill": "Up to three Gift Cards can be combined and used in a single transaction.",
+   "one_time_use": "The EGV is valid for one-time redemption only. Any remaining balance will be forfeited.",
+   "partial_redemption": "The EGV is valid for one-time redemption only. Any remaining balance will be forfeited.",
+   "spend_scope": "The EGV is valid for flight bookings only.",
+   "validity": "The E-Gift Voucher (EGV) is valid for 30 days from the date of issue.",
+   "works_in_store": "The EGV can be redeemed only on www.yatra.com or the Yatra mobile application.",
+   "works_online": "The EGV can be redeemed only on www.yatra.com or the Yatra mobile application."
+  }
+ },
+ "maximize:yatra-flight-–-500-1317": {
+  "can_combine_with_store_offers": "no",
+  "excludes": [
+   "Hotels",
+   "Buses",
+   "Cabs",
+   "Trains",
+   "Prime Membership",
+   "Any services other than flights",
+   "customers redirected from third-party affiliates or channels such as Skyscanner"
+  ],
+  "max_vouchers_per_bill": 3,
+  "one_time_use": "yes",
+  "partial_redemption": "no",
+  "spend_scope": "Flight bookings only",
+  "validity": "30 days from the date of issue",
+  "works_in_store": "no",
+  "works_online": "yes",
+  "quotes": {
+   "can_combine_with_store_offers": "The EGV cannot be combined with any ongoing offer, discount, cashback, or promotion run by Yatra.com.",
+   "excludes": "The EGV is not applicable to hotels, buses, cabs, trains, Prime Membership, or any services other than flights.",
+   "max_vouchers_per_bill": "Up to three Gift Cards can be combined and used in a single transaction.",
+   "one_time_use": "The EGV is valid for one-time redemption only. Any remaining balance will be forfeited.",
+   "partial_redemption": "The EGV is valid for one-time redemption only. Any remaining balance will be forfeited.",
+   "spend_scope": "The EGV is valid for flight bookings only.",
+   "validity": "The E-Gift Voucher (EGV) is valid for 30 days from the date of issue.",
+   "works_in_store": "The EGV can be redeemed only on www.yatra.com or the Yatra mobile application.",
+   "works_online": "The EGV can be redeemed only on www.yatra.com or the Yatra mobile application."
+  }
+ },
+ "maximize:yatra-hotel": {
+  "can_combine_with_store_offers": "no",
+  "delivery_wait": "normally instant, may be delayed up to 24-48 hours",
+  "excludes": [
+   "Flights",
+   "Holidays",
+   "Buses",
+   "Prime",
+   "any other category except domestic hotels"
+  ],
+  "max_vouchers_per_bill": "unlimited",
+  "one_time_use": "no",
+  "partial_redemption": "yes",
+  "spend_scope": "Domestic hotel bookings only",
+  "validity": "up to 12 months from purchase",
+  "works_in_store": "no",
+  "works_online": "yes",
+  "quotes": {
+   "can_combine_with_store_offers": "This Gift Card cannot be clubbed with any other ongoing offer, discount, cash back, or promotion run by Yatra.com.",
+   "delivery_wait": "E-Gift Cards are normally delivered instantly but may be delayed up to 24-48 hours due to system issues.",
+   "excludes": "The Gift Card is not applicable for bookings of Flights, Holidays, Buses, Prime, or any other categories except Domestic Hotels Bookings.",
+   "max_vouchers_per_bill": "Can the cards be clubbed? Use several gift cards in one purchase",
+   "one_time_use": "Multi-Use or Single Use? Can be used multiple times",
+   "partial_redemption": "Multi-Use or Single Use? Can be used multiple times",
+   "spend_scope": "Redemption is valid only for Domestic Hotel bookings made through www.yatra.com Desktop or App only.",
+   "validity": "Validity Valid upto 12 Months from purchase",
+   "works_in_store": "Redemption is valid only for Domestic Hotel bookings made through www.yatra.com Desktop or App only.",
+   "works_online": "Redemption is valid only for Domestic Hotel bookings made through www.yatra.com Desktop or App only."
+  }
+ },
+ "maximize:yatra-hotels-and-holidays": {
+  "can_combine_with_store_offers": "no",
+  "excludes": [
+   "Flights",
+   "Buses",
+   "Prime Membership",
+   "Cabs",
+   "Any services other than Hotels (Domestic) and Holidays",
+   "any services other than domestic hotels and holidays"
+  ],
+  "max_vouchers_per_bill": 1,
+  "one_time_use": "no",
+  "partial_redemption": "yes",
+  "spend_scope": "Domestic hotels and domestic/international holidays only",
+  "validity": "12 months from the date of issue",
+  "works_in_store": "no",
+  "works_online": "yes",
+  "quotes": {
+   "can_combine_with_store_offers": "EGV cannot be clubbed with any other offer, discount, cashback, or promotion.",
+   "excludes": "EGV is not applicable on Flights, Buses, Prime Membership, Cabs, or any services other than Hotels (Domestic) and Holidays.",
+   "max_vouchers_per_bill": "Two or more EGVs cannot be combined in a single transaction.",
+   "one_time_use": "EGV is valid for multiple/partial redemption until the full value is exhausted within the validity period.",
+   "partial_redemption": "EGV is valid for multiple/partial redemption until the full value is exhausted within the validity period.",
+   "spend_scope": "EGV is valid for booking of: Hotels (Domestic), Holidays (Domestic/International)",
+   "validity": "EGV is valid for a period of 12 months from the date of issue.",
+   "works_in_store": "EGV can be redeemed only at www.yatra.com .",
+   "works_online": "EGV can be redeemed only at www.yatra.com ."
+  }
+ },
+ "maximize:youmee": {
+  "can_combine_with_store_offers": "no",
+  "excludes": [
+   "date: 31st December"
+  ],
+  "max_vouchers_per_bill": 1,
+  "one_time_use": "yes",
+  "partial_redemption": "no",
+  "spend_scope": "Dine-in and takeaway orders only",
+  "validity": "6 months from the date of issue",
+  "works_in_store": "yes",
+  "works_online": "no",
+  "quotes": {
+   "can_combine_with_store_offers": "Cannot be clubbed with any other ongoing offer or promotion.",
+   "excludes": "Not valid on 31st December.",
+   "max_vouchers_per_bill": "Only one Gift Card can be used per bill.",
+   "one_time_use": "Gift Card is valid for one-time redemption only.",
+   "partial_redemption": "Multi-Use or Single Use? Must use the full balance in one go",
+   "spend_scope": "Valid only for dine-in and takeaway orders.",
+   "validity": "Gift Card validity is 6 months from the date of issue.",
+   "works_in_store": "Redeemable across participating Lite Bite Foods outlets.",
+   "works_online": "Valid only for dine-in and takeaway orders."
+  }
+ },
+ "maximize:zambar": {
+  "can_combine_with_store_offers": "no",
+  "excludes": [
+   "date: 31st December"
+  ],
+  "max_vouchers_per_bill": 1,
+  "one_time_use": "yes",
+  "partial_redemption": "no",
+  "spend_scope": "Dine-in and takeaway orders only",
+  "validity": "6 months from the date of issue",
+  "works_in_store": "yes",
+  "works_online": "no",
+  "quotes": {
+   "can_combine_with_store_offers": "Cannot be clubbed with any other ongoing offer or promotion.",
+   "excludes": "Not valid on 31st December.",
+   "max_vouchers_per_bill": "Only one Gift Card can be used per bill.",
+   "one_time_use": "Gift Card is valid for one-time redemption only.",
+   "partial_redemption": "Multi-Use or Single Use? Must use the full balance in one go",
+   "spend_scope": "Valid only for dine-in and takeaway orders.",
+   "validity": "Gift Card validity is 6 months from the date of issue.",
+   "works_in_store": "Redeemable across participating Lite Bite Foods outlets.",
+   "works_online": "Valid only for dine-in and takeaway orders."
+  }
+ },
+ "maximize:zee5-709": {
+  "can_combine_with_store_offers": "no",
+  "excludes": [
+   "Regional language plans",
+   "date: blackout dates"
+  ],
+  "max_vouchers_per_bill": 1,
+  "one_time_use": "yes",
+  "partial_redemption": "no",
+  "validity": "up to 6 months",
+  "works_in_store": "no",
+  "works_online": "yes",
+  "quotes": {
+   "can_combine_with_store_offers": "Cannot be combined with other offers unless stated.",
+   "excludes": "The gift card cannot be used for regional language plans offered by the platform.",
+   "max_vouchers_per_bill": "Only one gift voucher can be used per transaction.",
+   "one_time_use": "Multi-Use or Single Use? Must use the full balance in one go",
+   "partial_redemption": "Multi-Use or Single Use? Must use the full balance in one go",
+   "validity": "Validity Valid for upto 6 months",
+   "works_in_store": "Redeemable only on Zee5 website/app.",
+   "works_online": "Redeemable only on Zee5 website/app."
+  }
+ },
+ "maximize:zee5-bangla-and-odia-annual-pack-1376": {
+  "can_combine_with_store_offers": "no",
+  "excludes": [
+   "FIFA World Cup",
+   "content in other languages",
+   "location: outside India"
+  ],
+  "max_vouchers_per_bill": 1,
+  "one_time_use": "yes",
+  "partial_redemption": "no",
+  "spend_scope": "Language pack: premium content only in the respective language",
+  "validity": "up to 12 months",
+  "works_in_store": "no",
+  "works_online": "yes",
+  "quotes": {
+   "can_combine_with_store_offers": "Can be clubbed with other offers? No, can''t club with other offers / coupons",
+   "excludes": "The FIFA World Cup is not included in this pack and cannot be accessed with this offering.",
+   "max_vouchers_per_bill": "Can the cards be clubbed? Multiple cards can''t be clubbed",
+   "one_time_use": "The code is valid for a one-time transaction only.",
+   "partial_redemption": "Multi-Use or Single Use? Must use the full balance in one go",
+   "spend_scope": "For the language pack, premium content is available only in the respective language.",
+   "validity": "Validity Valid for upto 12 months",
+   "works_in_store": "The code is redeemable only on the ZEE5 Android app and the website www.zee5.com. For iOS users, they can log in to the ZEE5 website on their device and redeem the code.",
+   "works_online": "The code is redeemable only on the ZEE5 Android app and the website www.zee5.com. For iOS users, they can log in to the ZEE5 website on their device and redeem the code."
+  }
+ },
+ "maximize:zee5-kannada-annual-pack-1377": {
+  "can_combine_with_store_offers": "no",
+  "excludes": [
+   "FIFA World Cup",
+   "content in other languages",
+   "location: outside India"
+  ],
+  "max_vouchers_per_bill": 1,
+  "one_time_use": "yes",
+  "partial_redemption": "no",
+  "spend_scope": "Language pack: premium content only in the respective language",
+  "validity": "up to 12 months",
+  "works_in_store": "no",
+  "works_online": "yes",
+  "quotes": {
+   "can_combine_with_store_offers": "Can be clubbed with other offers? No, can''t club with other offers / coupons",
+   "excludes": "The FIFA World Cup is not included in this pack and cannot be accessed with this offering.",
+   "max_vouchers_per_bill": "Can the cards be clubbed? Multiple cards can''t be clubbed",
+   "one_time_use": "The code is valid for a one-time transaction only.",
+   "partial_redemption": "Multi-Use or Single Use? Must use the full balance in one go",
+   "spend_scope": "For the language pack, premium content is available only in the respective language.",
+   "validity": "Validity Valid for upto 12 months",
+   "works_in_store": "The code is redeemable only on the ZEE5 Android app and the website www.zee5.com. For iOS users, they can log in to the ZEE5 website on their device and redeem the code.",
+   "works_online": "The code is redeemable only on the ZEE5 Android app and the website www.zee5.com. For iOS users, they can log in to the ZEE5 website on their device and redeem the code."
+  }
+ },
+ "maximize:zee5-malayalam-annual-pack-1378": {
+  "can_combine_with_store_offers": "no",
+  "excludes": [
+   "FIFA World Cup",
+   "content in other languages",
+   "location: outside India"
+  ],
+  "max_vouchers_per_bill": 1,
+  "one_time_use": "yes",
+  "partial_redemption": "no",
+  "spend_scope": "Language pack: premium content only in the respective language",
+  "validity": "up to 12 months",
+  "works_in_store": "no",
+  "works_online": "yes",
+  "quotes": {
+   "can_combine_with_store_offers": "Can be clubbed with other offers? No, can''t club with other offers / coupons",
+   "excludes": "The FIFA World Cup is not included in this pack and cannot be accessed with this offering.",
+   "max_vouchers_per_bill": "Can the cards be clubbed? Multiple cards can''t be clubbed",
+   "one_time_use": "The code is valid for a one-time transaction only.",
+   "partial_redemption": "Multi-Use or Single Use? Must use the full balance in one go",
+   "spend_scope": "For the language pack, premium content is available only in the respective language.",
+   "validity": "Validity Valid for upto 12 months",
+   "works_in_store": "The code is redeemable only on the ZEE5 Android app and the website www.zee5.com. For iOS users, they can log in to the ZEE5 website on their device and redeem the code.",
+   "works_online": "The code is redeemable only on the ZEE5 Android app and the website www.zee5.com. For iOS users, they can log in to the ZEE5 website on their device and redeem the code."
+  }
+ },
+ "maximize:zee5-marathi-annual-pack-1375": {
+  "can_combine_with_store_offers": "no",
+  "excludes": [
+   "FIFA World Cup",
+   "content in other languages",
+   "location: outside India"
+  ],
+  "max_vouchers_per_bill": 1,
+  "one_time_use": "yes",
+  "partial_redemption": "no",
+  "spend_scope": "Language pack: premium content only in the respective language",
+  "validity": "up to 12 months",
+  "works_in_store": "no",
+  "works_online": "yes",
+  "quotes": {
+   "can_combine_with_store_offers": "Can be clubbed with other offers? No, can''t club with other offers / coupons",
+   "excludes": "The FIFA World Cup is not included in this pack and cannot be accessed with this offering.",
+   "max_vouchers_per_bill": "Can the cards be clubbed? Multiple cards can''t be clubbed",
+   "one_time_use": "The code is valid for a one-time transaction only.",
+   "partial_redemption": "Multi-Use or Single Use? Must use the full balance in one go",
+   "spend_scope": "For the language pack, premium content is available only in the respective language.",
+   "validity": "Validity Valid for upto 12 months",
+   "works_in_store": "The code is redeemable only on the ZEE5 Android app and the website www.zee5.com. For iOS users, they can log in to the ZEE5 website on their device and redeem the code.",
+   "works_online": "The code is redeemable only on the ZEE5 Android app and the website www.zee5.com. For iOS users, they can log in to the ZEE5 website on their device and redeem the code."
+  }
+ },
+ "maximize:zee5-tamil-annual-pack-1379": {
+  "can_combine_with_store_offers": "no",
+  "excludes": [
+   "FIFA World Cup",
+   "content in other languages",
+   "location: outside India"
+  ],
+  "max_vouchers_per_bill": 1,
+  "one_time_use": "yes",
+  "partial_redemption": "no",
+  "spend_scope": "Language pack: premium content only in the respective language",
+  "validity": "up to 12 months",
+  "works_in_store": "no",
+  "works_online": "yes",
+  "quotes": {
+   "can_combine_with_store_offers": "Can be clubbed with other offers? No, can''t club with other offers / coupons",
+   "excludes": "The FIFA World Cup is not included in this pack and cannot be accessed with this offering.",
+   "max_vouchers_per_bill": "Can the cards be clubbed? Multiple cards can''t be clubbed",
+   "one_time_use": "The code is valid for a one-time transaction only.",
+   "partial_redemption": "Multi-Use or Single Use? Must use the full balance in one go",
+   "spend_scope": "For the language pack, premium content is available only in the respective language.",
+   "validity": "Validity Valid for upto 12 months",
+   "works_in_store": "The code is redeemable only on the ZEE5 Android app and the website www.zee5.com. For iOS users, they can log in to the ZEE5 website on their device and redeem the code.",
+   "works_online": "The code is redeemable only on the ZEE5 Android app and the website www.zee5.com. For iOS users, they can log in to the ZEE5 website on their device and redeem the code."
+  }
+ },
+ "maximize:zee5-telugu-annual-pack-1380": {
+  "can_combine_with_store_offers": "no",
+  "excludes": [
+   "FIFA World Cup",
+   "content in other languages",
+   "location: outside India"
+  ],
+  "max_vouchers_per_bill": 1,
+  "one_time_use": "yes",
+  "partial_redemption": "no",
+  "spend_scope": "Language pack: premium content only in the respective language",
+  "validity": "up to 12 months",
+  "works_in_store": "no",
+  "works_online": "yes",
+  "quotes": {
+   "can_combine_with_store_offers": "Can be clubbed with other offers? No, can''t club with other offers / coupons",
+   "excludes": "The FIFA World Cup is not included in this pack and cannot be accessed with this offering.",
+   "max_vouchers_per_bill": "Can the cards be clubbed? Multiple cards can''t be clubbed",
+   "one_time_use": "The code is valid for a one-time transaction only.",
+   "partial_redemption": "Multi-Use or Single Use? Must use the full balance in one go",
+   "spend_scope": "For the language pack, premium content is available only in the respective language.",
+   "validity": "Validity Valid for upto 12 months",
+   "works_in_store": "The code is redeemable only on the ZEE5 Android app and the website www.zee5.com. For iOS users, they can log in to the ZEE5 website on their device and redeem the code.",
+   "works_online": "The code is redeemable only on the ZEE5 Android app and the website www.zee5.com. For iOS users, they can log in to the ZEE5 website on their device and redeem the code."
+  }
+ },
+ "maximize:zepto": {
+  "can_combine_with_store_offers": "no",
+  "excludes": [
+   "Precious metals (gold, silver products)",
+   "Online commerce vouchers",
+   "Other products or categories determined by Zepto or sellers",
+   "precious metals such as gold",
+   "silver products",
+   "other products determined by Zepto/sellers",
+   "purchase of other Gift Cards",
+   "payment on a credit account",
+   "location: outside India"
+  ],
+  "max_vouchers_per_bill": 1,
+  "monthly_purchase_cap": 25000,
+  "one_time_use": "no",
+  "partial_redemption": "yes",
+  "validity": "12 months from the date of issuance",
+  "works_online": "yes",
+  "quotes": {
+   "can_combine_with_store_offers": "Can be clubbed with other offers? No, can't club with other offers / coupons",
+   "excludes": "Users may not be able to utilise the Gift Card for certain products, including precious metals such as gold, silver products, online commerce vouchers, and such other products or categories as may be determined by Zepto and/or its sellers from time to time.",
+   "max_vouchers_per_bill": "Can the cards be clubbed? Multiple cards can't be clubbed",
+   "monthly_purchase_cap": "The aggregated value of all such Gift Cards per user per month shall not exceed ₹25,000.",
+   "one_time_use": "If the order value is less than the Gift Card amount, the outstanding balance after deduction of the order value can be used for subsequent transactions, subject to the validity of the Gift Card.",
+   "partial_redemption": "If the order value is less than the Gift Card amount, the outstanding balance after deduction of the order value can be used for subsequent transactions, subject to the validity of the Gift Card.",
+   "validity": "The Gift Card is valid for 12 months from the date of issuance.",
+   "works_online": "The Gift Card can be redeemed online on the Zepto Platform."
+  }
+ },
+ "maximize:zomato-1237": {
+  "can_combine_with_store_offers": "yes",
+  "excludes": [
+   "Dining bills",
+   "purchase of another Gift Card"
+  ],
+  "max_vouchers_per_bill": "unlimited",
+  "one_time_use": "no",
+  "partial_redemption": "yes",
+  "spend_scope": "Food delivery orders only",
+  "validity": "1 year from the date of purchase/activation",
+  "works_in_store": "no",
+  "works_online": "yes",
+  "quotes": {
+   "can_combine_with_store_offers": "The Gift Card can be combined with promotional codes and other digital payment options.",
+   "excludes": "Effective 1 July 2025, Zomato Money can be used only for food delivery orders and not for dining bills on Zomato.",
+   "max_vouchers_per_bill": "Can the cards be clubbed? Use several gift cards in one purchase.",
+   "one_time_use": "Multi-Use or Single Use? Can be used multiple times",
+   "partial_redemption": "Multi-Use or Single Use? Can be used multiple times",
+   "spend_scope": "Effective 1 July 2025, Zomato Money can be used only for food delivery orders and not for dining bills on Zomato.",
+   "validity": "The Gift Card is valid for 1 years from the date of purchase/activation.",
+   "works_in_store": "Effective 1 July 2025, Zomato Money can be used only for food delivery orders and not for dining bills on Zomato.",
+   "works_online": "The Gift Card is redeemable only on Zomato and Razorpay-approved platforms, including the Zomato website and mobile application."
+  }
+ },
+ "maximize:zomato-1313": {
+  "can_combine_with_store_offers": "yes",
+  "excludes": [
+   "Dining bills",
+   "purchase of another Gift Card"
+  ],
+  "max_vouchers_per_bill": "unlimited",
+  "one_time_use": "no",
+  "partial_redemption": "yes",
+  "spend_scope": "Food delivery orders only",
+  "validity": "4 years from the date of purchase/activation",
+  "works_in_store": "no",
+  "works_online": "yes",
+  "quotes": {
+   "can_combine_with_store_offers": "The Gift Card can be combined with promotional codes and other digital payment options.",
+   "excludes": "Effective 1 July 2025, Zomato Money can be used only for food delivery orders and not for dining bills on Zomato.",
+   "max_vouchers_per_bill": "Can the cards be clubbed? Use several gift cards in one purchase.",
+   "one_time_use": "Multi-Use or Single Use? Can be used multiple times",
+   "partial_redemption": "Multi-Use or Single Use? Can be used multiple times",
+   "spend_scope": "Effective 1 July 2025, Zomato Money can be used only for food delivery orders and not for dining bills on Zomato.",
+   "validity": "The Gift Card is valid for 4 years from the date of purchase/activation.",
+   "works_in_store": "Effective 1 July 2025, Zomato Money can be used only for food delivery orders and not for dining bills on Zomato.",
+   "works_online": "The Gift Card is redeemable only on Zomato and Razorpay-approved platforms, including the Zomato website and mobile application."
+  }
+ },
+ "maximize:zoomcar": {
+  "can_combine_with_store_offers": "yes",
+  "max_vouchers_per_bill": "unlimited",
+  "one_time_use": "yes",
+  "partial_redemption": "yes",
+  "spend_scope": "Self-drive services on Zoomcar (daily rentals and subscription bookings)",
+  "validity": "6 months from the date of issuance (ZCash balance valid 1 year once redeemed)",
+  "works_in_store": "no",
+  "works_online": "yes",
+  "quotes": {
+   "can_combine_with_store_offers": "The GV/GC can be clubbed with existing offers.",
+   "max_vouchers_per_bill": "The amount will be credited to Zoom Cash. You can add multiple vouchers and proceed to book your trip.",
+   "one_time_use": "This is a one-time use GV/GC. However, multiple GV/GCs can be added to the customer’s account as ZCash, and the balance can be used partially or fully across multiple transactions.",
+   "partial_redemption": "This is a one-time use GV/GC. However, multiple GV/GCs can be added to the customer’s account as ZCash, and the balance can be used partially or fully across multiple transactions.",
+   "spend_scope": "The offer is valid for all self-drive services on Zoomcar, including daily rentals and subscription-based bookings available on the app.",
+   "validity": "The GV/GC is valid for 6 months from the date of issuance, and once redeemed into ZCash, the balance will remain valid for 1 year.",
+   "works_in_store": "This is a Zoomcar Gift Voucher (GV) / Gift Card (GC) and is accepted only on the Zoomcar mobile application.",
+   "works_online": "This is a Zoomcar Gift Voucher (GV) / Gift Card (GC) and is accepted only on the Zoomcar mobile application."
+  }
+ },
+ "maximize:zouk": {
+  "can_combine_with_store_offers": "yes",
+  "max_vouchers_per_bill": "unlimited",
+  "one_time_use": "no",
+  "partial_redemption": "yes",
+  "validity": "up to 6 months from purchase",
+  "works_in_store": "no",
+  "works_online": "yes",
+  "quotes": {
+   "can_combine_with_store_offers": "The GV/e-Pay can be clubbed with existing offers available on the website.",
+   "max_vouchers_per_bill": "Multiple Gift Vouchers can be combined and added to the GyFTR e-Pay balance.",
+   "one_time_use": "Multi-Use or Single Use? Can be used multiple times once converted to e-Pay",
+   "partial_redemption": "Once converted to e-Pay, the balance can be used partially across multiple transactions until expiry.",
+   "validity": "Validity Valid upto 6 Months from purchase",
+   "works_in_store": "This is a Zouk Gift Voucher (GV)/e-Pay redeemable only on the Zouk website.",
+   "works_online": "This is a Zouk Gift Voucher (GV)/e-Pay redeemable only on the Zouk website."
+  }
+ },
+ "maximize:zudio-1339": {
+  "can_combine_with_store_offers": "yes",
+  "delivery_wait": "usually instant, may be delayed by up to 24–48 hours",
+  "excludes": [
+   "location: Zudio Shop-in-Shop (SIS) stores",
+   "location: stores with combined operations with Star Bazaar Hypermarket or Star Quick"
+  ],
+  "max_vouchers_per_bill": "unlimited",
+  "one_time_use": "yes",
+  "partial_redemption": "no",
+  "validity": "12 months from the date of purchase/activation",
+  "works_in_store": "yes",
+  "works_online": "no",
+  "quotes": {
+   "can_combine_with_store_offers": "The E-Gift Voucher can be used during sale periods and along with existing offers available in stores.",
+   "delivery_wait": "However, due to system issues, delivery may be delayed by up to 24–48 hours.",
+   "excludes": "It is not valid at Zudio Shop-in-Shop (SIS) stores or stores that have combined operations with Star Bazaar Hypermarket or Star Quick.",
+   "max_vouchers_per_bill": "Multiple E-Gift Vouchers can be combined in a single transaction.",
+   "one_time_use": "The voucher is valid for one-time redemption only. The complete voucher amount must be utilised in a single transaction. Partial redemption and multiple transactions are not permitted.",
+   "partial_redemption": "The voucher is valid for one-time redemption only. The complete voucher amount must be utilised in a single transaction. Partial redemption and multiple transactions are not permitted.",
+   "validity": "The E-Gift Voucher is valid for 12 months from the date of purchase/activation.",
+   "works_in_store": "The E-Gift Voucher can be redeemed only at selected standalone Zudio stores. It is not valid at Zudio Shop-in-Shop (SIS) stores or stores that have combined operations with Star Bazaar Hypermarket or Star Quick.",
+   "works_online": "The E-Gift Voucher can be used only offline at selected Zudio stores and cannot be redeemed online."
+  }
+ }
+}
