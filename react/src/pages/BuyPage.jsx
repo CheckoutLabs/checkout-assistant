@@ -119,7 +119,7 @@ export default function BuyPage() {
   }, [state.status, rivalUrl]);
 
   return (
-    <InfoPageShell title={`${name} Gift Voucher`} subtitle="Sold by Dealo. Pay by UPI, voucher in seconds." maxW="560px">
+    <InfoPageShell title={`${name} Gift Voucher`} subtitle="Buy it on Dealo. Hubble, our official voucher partner, takes the payment and sends your code." maxW="560px">
       {state.status === 'loading' && (
         <Text color="text3" fontSize="14px">
           Checking today’s rate…

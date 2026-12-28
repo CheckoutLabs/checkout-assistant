@@ -112,7 +112,7 @@ export function HubbleBrandCard({ brand, merchant, query, initialAmount = null, 
             {brand.brand_name} Gift Voucher
           </Text>
           <Text fontSize="12px" color="text3" mt="1px">
-            sold by Dealo
+            Code sent by Hubble
           </Text>
         </Box>
       </Flex>

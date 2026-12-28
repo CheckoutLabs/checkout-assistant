@@ -188,7 +188,7 @@ function shopBody(shop) {
     rows
       .map((r) => {
         const own = r.source === 'dealo';
-        const name = own ? 'Dealo (sold by Dealo, code in seconds)' : SELLER_NAME[r.source];
+        const name = own ? 'Dealo (buy here, Hubble sends the code in seconds)' : SELLER_NAME[r.source];
         const who = own ? link(`/buy/${buySlug(shop.hubble.brand_name || shop.name)}/`, name) : compare ? esc(name) : link(r.url, name);
         const extra = compare ? `<td>${inr2(payOn(r.pct))}</td><td>${esc(shortDate(own ? shop.checked : r.checked))}</td>` : '';
         const rules = ((own ? shop.hubble?.labels : r.labels) || []).map((l) => l.label).join(' · ');
@@ -551,7 +551,7 @@ const ROUTES = [
       title: `Buy ${name} Gift Voucher`,
       description: `Buy a discounted ${name} gift voucher on Dealo. Pay by UPI, voucher in seconds.`,
       heading: `${name} Gift Voucher`,
-      intro: 'Sold by Dealo. Pay by UPI, voucher in seconds.',
+      intro: 'Buy it on Dealo. Hubble, our official voucher partner, takes the payment and sends your code.',
     },
   })),
 ];
