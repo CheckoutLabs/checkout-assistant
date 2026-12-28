@@ -551,7 +551,7 @@ const ROUTES = [
       title: `Buy ${name} Gift Voucher`,
       description: `Buy a discounted ${name} gift voucher on Dealo. Pay by UPI, voucher in seconds.`,
       heading: `${name} Gift Voucher`,
-      intro: 'Buy it on Dealo. Hubble, our official voucher partner, takes the payment and sends your code.',
+      intro: 'Pay through Hubble, our official partner.',
     },
   })),
 ];
