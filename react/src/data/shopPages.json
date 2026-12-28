@@ -29759,10 +29759,17 @@
       "works": [
         "OFFLINE"
       ],
-      "cards": [],
+      "cards": [
+        1000,
+        2000,
+        3000,
+        5000,
+        7500,
+        10000
+      ],
       "min_amount": 1000,
-      "max_amount": 25000,
-      "typed": true,
+      "max_amount": 50000,
+      "typed": false,
       "steps": [
         "Visit taj listed outlets, Taj SeleQtions, Vivanta hotels and Ama Trails & Stays in India. This doesn’t include Ginger hotels",
         "Select you choice of services. For prepaid room reservations Worldwide, share the card no. & PIN at the reception",
