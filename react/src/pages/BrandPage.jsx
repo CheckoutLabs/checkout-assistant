@@ -118,7 +118,7 @@ function SellerRow({ shop, seller, cheapest, plain = false, lead = false }) {
   const name = SELLER_NAME[seller.source];
   const labels = (isDealo ? shop.hubble?.labels : seller.labels) || [];
   const sub = isDealo
-    ? 'Sold by Dealo · code in seconds'
+    ? 'Buy here · Hubble sends the code in seconds'
     : plain
       ? `${seller.card_pct === 0 ? 'Bank app only' : 'Official seller'}${seller.checked ? ` · checked ${shortDate(seller.checked)}` : ''}`
       : seller.card_pct > 0 && seller.card_pct < seller.pct

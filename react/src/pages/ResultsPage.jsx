@@ -44,7 +44,7 @@ import { buildPriceList, shouldShowPriceList } from '@/utils/priceList';
 // "please wait" status line.
 const ROUTE_TIPS = [
   'Vouchers are real store credit — not a trick.',
-  "We’re not the seller. We just find your best deal.",
+  'Buying on Dealo? Hubble, our official partner, sends your code.',
   "Read the gift voucher site’s redemption steps first.",
   'Follow the steps in order for the full discount.',
   'In-store? Ask the cashier if they take vouchers first.',

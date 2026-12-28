@@ -4,7 +4,8 @@ import InfoPageShell from '@/components/common/InfoPageShell';
 import { usePageTitle } from '@/hooks/usePageTitle';
 import { PAGE_META } from '@/seo/pageMeta';
 
-const LAST_UPDATED = 'October 3, 2026';
+const ORDER_SUPPORT_EMAIL = 'support@myhubble.money';
+const LAST_UPDATED = 'December 28, 2026';
 
 function Section({ title, children }) {
   return (
@@ -26,9 +27,26 @@ export default function TermsPage() {
     <InfoPageShell title="Terms of Use" subtitle={`Last updated ${LAST_UPDATED}`}>
       <Section title="What Dealo is">
         Dealo (getdealo) is a free tool that suggests the cheapest legitimate way to buy a product — typically a
-        discounted Gift Voucher, sometimes combined with a cashback card. Dealo does not sell products, vouchers, or
-        cards itself; it points you to official partners and stores where you complete the purchase directly. These
-        terms also cover Dealo when you use it inside ChatGPT or Claude.
+        discounted Gift Voucher, sometimes combined with a cashback card. For many shops you can buy the voucher on
+        Dealo, through our official voucher partner, Hubble. For the rest, Dealo points you to other official voucher
+        sellers and stores, and you buy from them directly. Dealo does not sell the products themselves. These terms
+        also cover Dealo when you use it inside ChatGPT or Claude.
+      </Section>
+
+      <Section title="When you buy a voucher on Dealo">
+        <Box as="ul" m={0} pl="18px">
+          <li>Hubble takes your payment and sends your voucher code. Your money does not pass through Dealo.</li>
+          <li>Dealo earns a small share from Hubble. It adds nothing to your price.</li>
+          <li>The shop’s own voucher terms apply, and so do Hubble’s terms. Most vouchers cannot be cancelled or refunded once bought.</li>
+          <li>
+            If money left your account but no code came, or a code does not work, email Hubble at{' '}
+            <Text as="a" href={`mailto:${ORDER_SUPPORT_EMAIL}`} color="brand" fontWeight={700} textDecoration="underline">
+              {ORDER_SUPPORT_EMAIL}
+            </Text>{' '}
+            with the shop name, the amount and your order details. You can also write to us from the Contact page and
+            we will help you follow it up.
+          </li>
+        </Box>
       </Section>
 
       <Section title="No guarantee of price or availability">
@@ -42,8 +60,8 @@ export default function TermsPage() {
 
       <Section title="Your responsibility">
         You’re responsible for reviewing the product, price, and terms on the store’s own page before you pay, and
-        for following the voucher partner’s own terms when you redeem a Gift Voucher. Dealo is a recommendation
-        tool, not a party to your purchase.
+        for following the voucher partner’s own terms when you redeem a Gift Voucher. When you buy from
+        another voucher seller or a store, that purchase is between you and them.
       </Section>
 
       <Section title="Acceptable use">
