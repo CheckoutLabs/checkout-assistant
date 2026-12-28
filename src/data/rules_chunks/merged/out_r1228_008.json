@@ -1,0 +1,1136 @@
+{
+ "maximize:marriott-india-spa": {
+  "can_combine_with_store_offers": "no",
+  "excludes": [
+   "Use outside India",
+   "Advance bookings, deposits, negotiated/group rates, meetings, catering, third-party bookings, travel agents",
+   "location: outside India",
+   "advance bookings",
+   "deposits",
+   "negotiated/group rates",
+   "meetings",
+   "catering",
+   "third-party bookings",
+   "travel agents"
+  ],
+  "max_vouchers_per_bill": 1,
+  "one_time_use": "yes",
+  "partial_redemption": "no",
+  "spend_scope": "Eligible spa services and other hotel-operated services at participating hotels",
+  "validity": "1 year from date of activation/issuance",
+  "works_in_store": "yes",
+  "works_online": "no",
+  "quotes": {
+   "can_combine_with_store_offers": "Can be clubbed with other offers? No, can't club with other offers / coupons",
+   "excludes": "Cannot be used outside India.\nNot valid for advance bookings, deposits, negotiated/group rates, meetings, catering, third-party bookings, or travel agents.",
+   "max_vouchers_per_bill": "Can the cards be clubbed? Multiple cards can't be clubbed",
+   "one_time_use": "This is a single-use Gift Card.",
+   "partial_redemption": "Partial redemption is not allowed.",
+   "spend_scope": "Applicable on eligible Spa services and other hotel-operated services at participating hotels.",
+   "validity": "Valid for 1 year from the date of activation/issuance.",
+   "works_in_store": "Where to Redeem? Redeem at select stores",
+   "works_online": "Valid only at participating Marriott Hotels in India."
+  }
+ },
+ "maximize:maruti-suzuki-1366": {
+  "can_combine_with_store_offers": "yes",
+  "max_vouchers_per_bill": 1,
+  "one_time_use": "yes",
+  "partial_redemption": "no",
+  "spend_scope": "Purchase of Maruti Suzuki vehicles only",
+  "validity": "up to 6 Months from purchase",
+  "works_in_store": "no",
+  "works_online": "yes",
+  "quotes": {
+   "can_combine_with_store_offers": "The voucher can be clubbed with any ongoing offers, discounts, or promotions at Maruti Suzuki dealerships.",
+   "max_vouchers_per_bill": "Only one voucher can be used per booking. A new voucher can be purchased only after the booking form for the existing voucher has been submitted.",
+   "one_time_use": "Multi-Use or Single Use? Must use the full balance in one go",
+   "partial_redemption": "Multi-Use or Single Use? Must use the full balance in one go",
+   "spend_scope": "This is a Maruti Value Voucher issued by GyFTR for the purchase of Maruti Suzuki vehicles.",
+   "validity": "Validity Valid upto 6 Months from purchase",
+   "works_in_store": "It can be redeemed only on the dedicated Maruti Suzuki redemption page at gyftr.com/redeem/maruti-suzuki.",
+   "works_online": "This is a Maruti Value Voucher issued by GyFTR for the purchase of Maruti Suzuki vehicles. It can be redeemed only on the dedicated Maruti Suzuki redemption page at gyftr.com/redeem/maruti-suzuki."
+  }
+ },
+ "maximize:masala-library-1331": {
+  "can_combine_with_store_offers": "no",
+  "excludes": [
+   "Redemption on 25 December, 31 December, 1 January and 14 February",
+   "date: 25 December, 31 December, 1 January, 14 February"
+  ],
+  "max_vouchers_per_bill": "unlimited",
+  "one_time_use": "no",
+  "partial_redemption": "yes",
+  "validity": "up to 6 months",
+  "works_in_store": "yes",
+  "works_online": "no",
+  "quotes": {
+   "can_combine_with_store_offers": "The GV/e-Pay cannot be clubbed with any existing offers.",
+   "excludes": "The GV/e-Pay cannot be redeemed on 25 December, 31 December, 1 January, or 14 February.",
+   "max_vouchers_per_bill": "Multiple GVs can be combined and added to the e-Pay balance.",
+   "one_time_use": "The remaining balance stays in the e-Pay balance and can be used for multiple transactions within the validity period.",
+   "partial_redemption": "After conversion into e-Pay balance, the GV supports partial redemption.",
+   "validity": "Validity Valid for upto 6 months",
+   "works_in_store": "This is a Masala Library GV (Gift Voucher)/e-Pay and will only be accepted at the listed retail outlets of Masala Library.",
+   "works_online": "This is a Masala Library GV (Gift Voucher)/e-Pay and will only be accepted at the listed retail outlets of Masala Library."
+  }
+ },
+ "maximize:max-fashion-(online)-948": {
+  "can_combine_with_store_offers": "yes",
+  "delivery_wait": "Usually instant; may be delayed up to 24–48 hours",
+  "max_vouchers_per_bill": "unlimited",
+  "one_time_use": "no",
+  "partial_redemption": "yes",
+  "validity": "Minimum 6 months",
+  "works_in_store": "no",
+  "works_online": "yes",
+  "quotes": {
+   "can_combine_with_store_offers": "Can be clubbed with other offers? Yes, clubbable with other offers / coupons",
+   "delivery_wait": "E-Gift Cards are generally delivered instantly but delivery may be delayed up to 24–48 hours due to system issues",
+   "max_vouchers_per_bill": "Multiple E-Gift Cards can be redeemed in a single invoice",
+   "one_time_use": "E-Gift Cards can be partially redeemed and used multiple times until the balance is exhausted",
+   "partial_redemption": "E-Gift Cards can be partially redeemed and used multiple times until the balance is exhausted",
+   "validity": "E-Gift Cards are valid for a minimum period of 6 months",
+   "works_in_store": "E-Gift Cards cannot be redeemed at physical or brick-and-mortar Max stores",
+   "works_online": "E-Gift Cards can be redeemed only on Max Online platforms including website and mobile apps at maxfashion.com"
+  }
+ },
+ "maximize:me-n-moms": {
+  "can_combine_with_store_offers": "yes",
+  "max_vouchers_per_bill": "unlimited",
+  "one_time_use": "no",
+  "partial_redemption": "yes",
+  "validity": "up to 6 months",
+  "works_in_store": "no",
+  "works_online": "yes",
+  "quotes": {
+   "can_combine_with_store_offers": "Can be clubbed with other offers? Yes, clubbable with other offers / coupons",
+   "max_vouchers_per_bill": "Can the cards be clubbed? Use several gift cards in one purchase",
+   "one_time_use": "After conversion, it is valid for partial redemption; the remaining balance stays in the e-Pay account and can be used for multiple transactions within validity.",
+   "partial_redemption": "After conversion, it is valid for partial redemption; the remaining balance stays in the e-Pay account and can be used for multiple transactions within validity.",
+   "validity": "Validity Valid for upto 6 months",
+   "works_in_store": "This GV/GC is accepted only on www.menmoms.in",
+   "works_online": "This GV/GC is accepted only on www.menmoms.in"
+  }
+ },
+ "maximize:mg-motor-1367": {
+  "can_combine_with_store_offers": "yes",
+  "max_vouchers_per_bill": 1,
+  "one_time_use": "yes",
+  "partial_redemption": "no",
+  "spend_scope": "Purchase of MG vehicles only",
+  "validity": "up to 6 Months from purchase",
+  "works_in_store": "no",
+  "works_online": "yes",
+  "quotes": {
+   "can_combine_with_store_offers": "The voucher can be clubbed with any ongoing offers, discounts, or promotions at MG dealerships.",
+   "max_vouchers_per_bill": "Only one voucher can be used per booking. A new voucher can be purchased only after the booking form for the existing voucher has been submitted.",
+   "one_time_use": "Multi-Use or Single Use? Must use the full balance in one go",
+   "partial_redemption": "Multi-Use or Single Use? Must use the full balance in one go",
+   "spend_scope": "This is an MG Automobile Voucher issued by GyFTR for the purchase of MG vehicles.",
+   "validity": "Validity Valid upto 6 Months from purchase",
+   "works_in_store": "It can be redeemed only on the dedicated MG redemption page at gyftr.com/redeem/mg.",
+   "works_online": "This is an MG Automobile Voucher issued by GyFTR for the purchase of MG vehicles. It can be redeemed only on the dedicated MG redemption page at gyftr.com/redeem/mg."
+  }
+ },
+ "maximize:mia-by-tanishq": {
+  "can_combine_with_store_offers": "no",
+  "max_vouchers_per_bill": 1,
+  "one_time_use": "yes",
+  "partial_redemption": "no",
+  "spend_scope": "Mia studded products only",
+  "validity": "180 days from date of issuance",
+  "works_in_store": "yes",
+  "works_online": "no",
+  "quotes": {
+   "can_combine_with_store_offers": "Can be clubbed with other offers? No, can't club with other offers / coupons",
+   "max_vouchers_per_bill": "Can the cards be clubbed? Multiple cards can't be clubbed",
+   "one_time_use": "This e-Gift card allowed for one-time redemption only.",
+   "partial_redemption": "Any unused balance on the e-Gift card, will not be refunded or credited.",
+   "spend_scope": "This e-Gift card is valid only on Mia Studded Products at the participating Mia by Tanishq Authorised Showrooms in India.",
+   "validity": "This e-Gift Card is valid for 180 days from the date of issuance and it can not be further re-validated for any reason whatsoever.",
+   "works_in_store": "This e-Gift card is valid only on Mia Studded Products at the participating Mia by Tanishq Authorised Showrooms in India.",
+   "works_online": "This e-Gift card is valid only on Mia Studded Products at the participating Mia by Tanishq Authorised Showrooms in India."
+  }
+ },
+ "maximize:michael-kors-luxe": {
+  "can_combine_with_store_offers": "no",
+  "excludes": [
+   "Airport stores",
+   "location: airport stores",
+   "merchandise that is not full-priced"
+  ],
+  "max_vouchers_per_bill": "unlimited",
+  "one_time_use": "yes",
+  "partial_redemption": "no",
+  "spend_scope": "Full-priced merchandise only",
+  "validity": "12 months from date of purchase",
+  "works_in_store": "yes",
+  "works_online": "yes",
+  "quotes": {
+   "can_combine_with_store_offers": "Can be clubbed with other offers? No, can't club with other offers / coupons",
+   "excludes": "It is not valid at airport stores.",
+   "max_vouchers_per_bill": "Multiple Luxe Gift Cards can be used in a single transaction.",
+   "one_time_use": "The Luxe Gift Card can be redeemed only once until expiry and only against full-priced merchandise.",
+   "partial_redemption": "If the value of the merchandise exceeds the gift card value, the difference must be paid by the bearer. No refund or credit note will be issued for any unused balance.",
+   "spend_scope": "The Luxe Gift Card can be redeemed only once until expiry and only against full-priced merchandise.",
+   "validity": "Luxe Gift Card is issued by Pine Labs Limited (formerly known as Pine Labs Private Limited) and is valid for 12 months from the date of purchase.",
+   "works_in_store": "The gift card is redeemable at more than 45 participating brands across India.",
+   "works_online": "The gift card can also be redeemed on the following brand websites:"
+  }
+ },
+ "maximize:microsoft-office": {
+  "can_combine_with_store_offers": "no",
+  "max_vouchers_per_bill": 1,
+  "one_time_use": "yes",
+  "partial_redemption": "no",
+  "spend_scope": "One Microsoft 365 subscription only",
+  "validity": "up to 6 Months from purchase",
+  "works_in_store": "no",
+  "works_online": "yes",
+  "quotes": {
+   "can_combine_with_store_offers": "Cannot be clubbed with any existing offers or promotions.",
+   "max_vouchers_per_bill": "Only one Gift Voucher can be used per subscription.",
+   "one_time_use": "One-time redemption only.",
+   "partial_redemption": "Multi-Use or Single Use? Must use the full balance in one go",
+   "spend_scope": "Valid for one Microsoft 365 subscription only.",
+   "validity": "Validity Valid upto 6 Months from purchase",
+   "works_in_store": "Redeemable only online at Office.com/setup.",
+   "works_online": "Redeemable only online at Office.com/setup."
+  }
+ },
+ "maximize:milkbasket": {
+  "can_combine_with_store_offers": "yes",
+  "max_vouchers_per_bill": "unlimited",
+  "one_time_use": "no",
+  "partial_redemption": "yes",
+  "validity": "up to 12 Months from purchase",
+  "works_in_store": "no",
+  "works_online": "yes",
+  "quotes": {
+   "can_combine_with_store_offers": "Can be clubbed with other offers? Yes, clubbable with other offers / coupons",
+   "max_vouchers_per_bill": "Can the cards be clubbed? Use several gift cards in one purchase",
+   "one_time_use": "After conversion into e-Pay balance, this GV is valid for partial redemption. The balance would remain in the e-Pay balance and can be used for multiple transactions within the validity period.",
+   "partial_redemption": "After conversion into e-Pay balance, this GV is valid for partial redemption. The balance would remain in the e-Pay balance and can be used for multiple transactions within the validity period.",
+   "validity": "Validity Valid upto 12 Months from purchase",
+   "works_in_store": "This Milkbasket GV (Gift Voucher)/e-Pay can only be redeemed on the Milkbasket App.",
+   "works_online": "This Milkbasket GV (Gift Voucher)/e-Pay can only be redeemed on the Milkbasket App."
+  }
+ },
+ "maximize:miniklub-729": {
+  "can_combine_with_store_offers": "no",
+  "max_vouchers_per_bill": 1,
+  "one_time_use": "yes",
+  "partial_redemption": "no",
+  "validity": "One year from date of issue",
+  "works_in_store": "yes",
+  "works_online": "yes",
+  "quotes": {
+   "can_combine_with_store_offers": "Can be clubbed with other offers? No, can''t club with other offers / coupons",
+   "max_vouchers_per_bill": "Can the cards be clubbed? Multiple cards can''t be clubbed",
+   "one_time_use": "Can be redeemed only once and in full. If the merchandise value exceeds the card value, the difference must be paid by the bearer.",
+   "partial_redemption": "No refunds or credit notes will be issued for any unused portion of the Gift Card.",
+   "validity": "Valid for one year from the date of issue.",
+   "works_in_store": "Gift Cards are redeemable at Miniklub online and exclusive stores.",
+   "works_online": "Gift Cards are redeemable at Miniklub online and exclusive stores."
+  }
+ },
+ "maximize:minus30": {
+  "can_combine_with_store_offers": "yes",
+  "max_vouchers_per_bill": 1,
+  "one_time_use": "no",
+  "partial_redemption": "yes",
+  "validity": "6 months",
+  "works_in_store": "no",
+  "works_online": "yes",
+  "quotes": {
+   "can_combine_with_store_offers": "The Gift Voucher (GV) can be used over and above any discounts offered by the brand on its website. However, only one code can be redeemed either a Gift Voucher or a promo code along with Brand offer.",
+   "max_vouchers_per_bill": "The Gift Voucher (GV) can be used over and above any discounts offered by the brand on its website. However, only one code can be redeemed either a Gift Voucher or a promo code along with Brand offer.",
+   "one_time_use": "After conversion into e-Pay balance, this GV is valid for partial redemption. The balance would remain in the e-Pay balance and can be used for multiple transactions within the validity period.",
+   "partial_redemption": "After conversion into e-Pay balance, this GV is valid for partial redemption. The balance would remain in the e-Pay balance and can be used for multiple transactions within the validity period.",
+   "validity": "Minus30 Gift Voucher is valid for 6 months.",
+   "works_in_store": "This is a Minus30 GV (Gift Voucher)/e-Pay that will be accepted on the Minus30 website at https://minus30.co/.",
+   "works_online": "This is a Minus30 GV (Gift Voucher)/e-Pay that will be accepted on the Minus30 website at https://minus30.co/."
+  }
+ },
+ "maximize:miraggio": {
+  "can_combine_with_store_offers": "no",
+  "max_vouchers_per_bill": 1,
+  "one_time_use": "no",
+  "partial_redemption": "yes",
+  "validity": "1 year from date of issue",
+  "works_in_store": "no",
+  "works_online": "yes",
+  "quotes": {
+   "can_combine_with_store_offers": "Can be clubbed with other offers? No, can't club with other offers / coupons",
+   "max_vouchers_per_bill": "Only one Gift Card can be redeemed per order.",
+   "one_time_use": "Multi-Use or Single Use? Can be used multiple times",
+   "partial_redemption": "Partial redemption is allowed. The remaining balance can be used until the card expires.",
+   "validity": "Valid for 1 year from the date of issue.",
+   "works_in_store": "Redeemable only on the Miraggio website.",
+   "works_online": "Redeemable only on the Miraggio website."
+  }
+ },
+ "maximize:mmtc-pamp-gold-coin-1285": {
+  "can_combine_with_store_offers": "yes",
+  "max_vouchers_per_bill": "unlimited",
+  "one_time_use": "no",
+  "partial_redemption": "yes",
+  "spend_scope": "Gold Coins and Gold Bars only",
+  "validity": "up to 6 Months from purchase",
+  "works_in_store": "no",
+  "works_online": "yes",
+  "quotes": {
+   "can_combine_with_store_offers": "The GV/e-Pay can be clubbed with existing offers.",
+   "max_vouchers_per_bill": "Multiple GVs can be combined and added to the e-Pay balance.",
+   "one_time_use": "The remaining balance will stay in the e-Pay balance and can be used for multiple transactions within the validity period.",
+   "partial_redemption": "After conversion into e-Pay balance, the GV is valid for partial redemption.",
+   "spend_scope": "The GV/e-Pay can only be used to purchase Gold Coins and Gold Bars on the MMTC-PAMP website.",
+   "validity": "Validity Valid upto 6 Months from purchase",
+   "works_in_store": "This is an MMTC PAMP Gold Coin GV (Gift Voucher)/e-Pay and is accepted only on the MMTC-PAMP website.",
+   "works_online": "This is an MMTC PAMP Gold Coin GV (Gift Voucher)/e-Pay and is accepted only on the MMTC-PAMP website."
+  }
+ },
+ "maximize:mmtc-pamp-silver-coin-1286": {
+  "can_combine_with_store_offers": "yes",
+  "max_vouchers_per_bill": "unlimited",
+  "one_time_use": "no",
+  "partial_redemption": "yes",
+  "spend_scope": "Silver Coins and Silver Bars only",
+  "validity": "up to 6 Months from purchase",
+  "works_in_store": "no",
+  "works_online": "yes",
+  "quotes": {
+   "can_combine_with_store_offers": "The GV/e-Pay can be clubbed with existing offers.",
+   "max_vouchers_per_bill": "Multiple GVs can be combined and added to the e-Pay balance.",
+   "one_time_use": "The remaining balance will stay in the e-Pay balance and can be used for multiple transactions within the validity period.",
+   "partial_redemption": "After conversion into e-Pay balance, the GV is valid for partial redemption.",
+   "spend_scope": "The GV/e-Pay can only be used to purchase Silver Coins and Silver Bars on the MMTC-PAMP website.",
+   "validity": "Validity Valid upto 6 Months from purchase",
+   "works_in_store": "This is an MMTC PAMP Silver Coin GV (Gift Voucher)/e-Pay and will be accepted on the MMTC-PAMP website.",
+   "works_online": "This is an MMTC PAMP Silver Coin GV (Gift Voucher)/e-Pay and will be accepted on the MMTC-PAMP website."
+  }
+ },
+ "maximize:mobile-postpaid-bill-payment-1294": {
+  "can_combine_with_store_offers": "no",
+  "max_vouchers_per_bill": "unlimited",
+  "one_time_use": "no",
+  "partial_redemption": "yes",
+  "spend_scope": "Mobile postpaid bill payments for BBPS-listed billers on GyFTR bills and utilities platform",
+  "validity": "up to 6 Months from purchase",
+  "works_in_store": "no",
+  "works_online": "yes",
+  "quotes": {
+   "can_combine_with_store_offers": "Can be clubbed with other offers? No, can''t club with other offers / coupons",
+   "max_vouchers_per_bill": "Can the cards be clubbed? Use several gift cards in one purchase",
+   "one_time_use": "After conversion into e-Pay balance, the GV is valid for partial redemption. The remaining balance stays in the e-Pay balance and can be used for multiple transactions within the validity period.",
+   "partial_redemption": "After conversion into e-Pay balance, the GV is valid for partial redemption. The remaining balance stays in the e-Pay balance and can be used for multiple transactions within the validity period.",
+   "spend_scope": "GV/e-Pay is valid only for services and billers available on GyFTR's bills and utilities platform and linked portals. The service is valid only for BBPS-listed billers and may not be available for all providers, operators, boards, or banks.",
+   "validity": "Validity Valid upto 6 Months from purchase",
+   "works_in_store": "Where to Redeem? Redeem online on website / app",
+   "works_online": "This Mobile Postpaid Recharge GV (Gift Voucher)/e-Pay is accepted on the GyFTR Mobile Postpaid Bill Payment website."
+  }
+ },
+ "maximize:mobile-prepaid-recharge-1295": {
+  "can_combine_with_store_offers": "no",
+  "max_vouchers_per_bill": "unlimited",
+  "one_time_use": "no",
+  "partial_redemption": "yes",
+  "spend_scope": "Mobile prepaid recharges with BBPS-listed billers on GyFTR bills and utilities platform",
+  "validity": "up to 6 Months from purchase",
+  "works_in_store": "no",
+  "works_online": "yes",
+  "quotes": {
+   "can_combine_with_store_offers": "Can be clubbed with other offers? No, can''t club with other offers / coupons",
+   "max_vouchers_per_bill": "Can the cards be clubbed? Use several gift cards in one purchase",
+   "one_time_use": "After conversion into e-Pay balance, the GV is valid for partial redemption. The remaining balance stays in the e-Pay balance and can be used for multiple transactions within the validity period.",
+   "partial_redemption": "After conversion into e-Pay balance, the GV is valid for partial redemption. The remaining balance stays in the e-Pay balance and can be used for multiple transactions within the validity period.",
+   "spend_scope": "GV/e-Pay is valid only for services and billers available on GyFTR's bills and utilities platform and linked portals. The service is valid only for BBPS-listed billers and may not be available for all providers.",
+   "validity": "Validity Valid upto 6 Months from purchase",
+   "works_in_store": "Where to Redeem? Redeem online on website / app",
+   "works_online": "This is a Mobile Prepaid Recharge GV (Gift Voucher)/e-Pay accepted on the GyFTR Mobile Prepaid Recharge website."
+  }
+ },
+ "maximize:mokobara": {
+  "can_combine_with_store_offers": "no",
+  "excludes": [
+   "purchase of other gift cards"
+  ],
+  "max_vouchers_per_bill": "unlimited",
+  "one_time_use": "no",
+  "partial_redemption": "yes",
+  "validity": "up to 6 months",
+  "works_in_store": "yes",
+  "works_online": "yes",
+  "quotes": {
+   "can_combine_with_store_offers": "Can be clubbed with other offers? No, can't club with other offers / coupons",
+   "excludes": "This E-Gift Card cannot be used to purchase other gift cards.",
+   "max_vouchers_per_bill": "Multiple E-Gift Cards can be combined in a single order. E-Gift Cards cannot be redeemed for cash or credit and cannot be reloaded.",
+   "one_time_use": "If the order value is less than the amount of the E-Gift Card, the remaining balance will reflect under the same E-Gift Card and can be used for subsequent transactions.",
+   "partial_redemption": "If the order value is less than the amount of the E-Gift Card, the remaining balance will reflect under the same E-Gift Card and can be used for subsequent transactions.",
+   "validity": "Validity Valid for upto 6 months",
+   "works_in_store": "Mokobara Lifestyle Private Limited E- Gift Card is redeemable only on www.mokobara.com and exclusive brand retail stores.",
+   "works_online": "Mokobara Lifestyle Private Limited E- Gift Card is redeemable only on www.mokobara.com and exclusive brand retail stores."
+  }
+ },
+ "maximize:mother-care-luxe": {
+  "can_combine_with_store_offers": "no",
+  "excludes": [
+   "Airport stores",
+   "location: airport stores",
+   "merchandise that is not full-priced"
+  ],
+  "max_vouchers_per_bill": "unlimited",
+  "one_time_use": "yes",
+  "partial_redemption": "no",
+  "spend_scope": "Full-priced merchandise only",
+  "validity": "12 months from date of purchase",
+  "works_in_store": "yes",
+  "works_online": "yes",
+  "quotes": {
+   "can_combine_with_store_offers": "Can be clubbed with other offers? No, can't club with other offers / coupons",
+   "excludes": "It is not valid at airport stores.",
+   "max_vouchers_per_bill": "Multiple Luxe Gift Cards can be used in a single transaction.",
+   "one_time_use": "The Luxe Gift Card can be redeemed only once until expiry and only against full-priced merchandise.",
+   "partial_redemption": "If the value of the merchandise exceeds the gift card value, the difference must be paid by the bearer. No refund or credit note will be issued for any unused balance.",
+   "spend_scope": "The Luxe Gift Card can be redeemed only once until expiry and only against full-priced merchandise.",
+   "validity": "Luxe Gift Card is issued by Pine Labs Limited (formerly known as Pine Labs Private Limited) and is valid for 12 months from the date of purchase.",
+   "works_in_store": "The gift card is redeemable at more than 45 participating brands across India.",
+   "works_online": "The gift card can also be redeemed on the following brand websites:"
+  }
+ },
+ "maximize:mpj-gold-jewellery": {
+  "can_combine_with_store_offers": "no",
+  "delivery_wait": "Generally instant; may take up to 24–48 hours",
+  "excludes": [
+   "Gold coins and silver coins",
+   "Gold Coins",
+   "Silver Coins"
+  ],
+  "max_vouchers_per_bill": 1,
+  "one_time_use": "yes",
+  "partial_redemption": "no",
+  "spend_scope": "Gold, Diamond, Platinum and Silver Jewellery only",
+  "validity": "90 days from date of activation/issuance",
+  "works_in_store": "yes",
+  "works_online": "no",
+  "quotes": {
+   "can_combine_with_store_offers": "Can be clubbed with other offers? No, can''t club with other offers / coupons",
+   "delivery_wait": "Delivery is generally instant but may take up to 24–48 hours due to technical issues.",
+   "excludes": "Not valid on Gold Coins and Silver Coins.",
+   "max_vouchers_per_bill": "Can the cards be clubbed? Multiple cards can''t be clubbed",
+   "one_time_use": "Gift Voucher is single-use only.",
+   "partial_redemption": "Partial redemption is not allowed. Any unused balance will be forfeited.",
+   "spend_scope": "Applicable on: Gold Jewellery, Diamond Jewellery, Platinum Jewellery, Silver Jewellery",
+   "validity": "Valid for 90 days from the date of activation/issuance.",
+   "works_in_store": "Redeemable only at participating MPJ Jewellers showrooms.",
+   "works_online": "Redeemable only at participating MPJ Jewellers showrooms."
+  }
+ },
+ "maximize:mpj-nbsp-diamond-jewellery": {
+  "can_combine_with_store_offers": "no",
+  "delivery_wait": "Generally instant; may take up to 24–48 hours",
+  "excludes": [
+   "Gold coins, silver coins and other excluded products",
+   "gold coins",
+   "silver coins",
+   "other excluded products"
+  ],
+  "max_vouchers_per_bill": 1,
+  "one_time_use": "yes",
+  "partial_redemption": "no",
+  "spend_scope": "Diamond-studded jewellery only",
+  "validity": "90 days from date of activation/issuance",
+  "works_in_store": "yes",
+  "works_online": "no",
+  "quotes": {
+   "can_combine_with_store_offers": "Can be clubbed with other offers? No, can''t club with other offers / coupons",
+   "delivery_wait": "Delivery is generally instant but may take up to 24–48 hours due to technical issues.",
+   "excludes": "Not valid for gold coins, silver coins, or other excluded products.",
+   "max_vouchers_per_bill": "Can the cards be clubbed? Multiple cards can''t be clubbed",
+   "one_time_use": "Gift Voucher is single-use only.",
+   "partial_redemption": "Partial redemption is not allowed. Any unused balance will be forfeited.",
+   "spend_scope": "Applicable only on diamond-studded jewellery.",
+   "validity": "Valid for 90 days from the date of activation/issuance.",
+   "works_in_store": "Redeemable only at participating MPJ Jewellers showrooms.",
+   "works_online": "Redeemable only at participating MPJ Jewellers showrooms."
+  }
+ },
+ "maximize:muthoot-gold-voucher": {
+  "can_combine_with_store_offers": "yes",
+  "delivery_wait": "Product dispatch within 10 days (gold/silver coins) or 15 days (gold jewelry/silver articles) of redemption",
+  "max_vouchers_per_bill": "unlimited",
+  "one_time_use": "yes",
+  "partial_redemption": "no",
+  "validity": "6 months from date of issue",
+  "works_in_store": "no",
+  "works_online": "yes",
+  "quotes": {
+   "can_combine_with_store_offers": "Can be clubbed with other offers? Yes, clubbable with other offers / coupons",
+   "delivery_wait": "Upon receiving the redemption request, if the selected product is gold or silver coins, dispatch will be within 10 days. If the selected product is gold jewelry or silver articles, dispatch will be within 15 days from redemption request approval.",
+   "max_vouchers_per_bill": "Can the cards be clubbed? Use several gift cards in one purchase",
+   "one_time_use": "GV/GC is redeemable only once and cannot be split for partial use.",
+   "partial_redemption": "GV/GC is redeemable only once and cannot be split for partial use.",
+   "validity": "GV/GC is valid for six months from the date of issue, redeemable only for the assigned value, and cannot be revalidated once expired or canceled.",
+   "works_in_store": "Muthoot Exim GV/GC (Gift Voucher/Gift Card) is accepted only on https://buygold.muthoot.com and can be redeemed for all articles available on the website.",
+   "works_online": "Muthoot Exim GV/GC (Gift Voucher/Gift Card) is accepted only on https://buygold.muthoot.com and can be redeemed for all articles available on the website."
+  }
+ },
+ "maximize:myntra-429": {
+  "can_combine_with_store_offers": "yes",
+  "excludes": [
+   "Gold & Silver coins and Fine Jewellery",
+   "Sellers Titan Company Ltd, Bluestone Jewellery & Lifestyle, Aditya Birla Fashion & Retail",
+   "Gold & Silver coins",
+   "Fine Jewellery",
+   "other gift cards",
+   "sellers: Titan Company Ltd, Bluestone Jewellery & Lifestyle Pvt. Ltd., Aditya Birla Fashion & Retail Ltd"
+  ],
+  "max_vouchers_per_bill": "unlimited",
+  "one_time_use": "no",
+  "partial_redemption": "yes",
+  "validity": "1 year",
+  "works_in_store": "no",
+  "works_online": "yes",
+  "quotes": {
+   "can_combine_with_store_offers": "Can be clubbed with other offers? Yes, clubbable with other offers / coupons",
+   "excludes": "Gift Cards are not applicable on the purchase of items from restricted categories including Gold & Silver coins Fine Jewellery\nThis E-Gift Card shall have a validity period of 1 year.\nThis E-Gift Card cannot be used to purchase other gift cards.\nMultiple E-Gift Cards can be clubbed in a single order.\nE-Gift Cards cannot be redeemed for cash or credit and cannot be reloaded.\nThis E-Gift Card can be redeemed online against sellers listed on www.myntra.com or the Myntra Mobile App only.\nIn cases where the order is cancelled, the E-Gift Card amount shall be refunded to the source E-Gift Card, not to the user's cashback account.\nIf the order value exceeds the E-Gift Card amount, the balance must be paid by Credit Card, Debit Card, Internet Banking, or Cash on Delivery.\nIf the order value is less than the E-Gift Card amount, the balance will remain on the same card for future use.\nExtra VAT may apply on certain products, but the final price will not exceed the M.R.P.\nAll taxes, duties, and other charges must be borne by the customer.\nE-Gift Cards can be purchased on www.myntra.com or the Myntra App using Credit Card, Debit Card, and Net Banking only.\nGift Cards can be redeemed by selecting the payment mode as Gift Card.\nCustomers are responsible for the safety and security of the E-Gift Cards. Myntra.com and Pine Labs are not liable if the card is lost, stolen, or misused.\nCustomers must protect the E-Gift Card PIN and number. No refunds will be issued for misuse due to user fault.\nMyntra and Pine Labs are not responsible for the quality of products purchased using the E-Gift Card. Product warranty is governed by respective manufacturers.\nMyntra and Pine Labs reserve the right to cancel cards purchased fraudulently or with incorrect/insufficient KYC details. Funds will be returned to the source.\nE-Gift Cards are prepaid instruments regulated by RBI. Myntra/Pine Labs may be required to share purchaser/redeemer KYC and transaction details with RBI or authorities.\nPine Labs/Myntra may contact purchasers/redeemers for such information as required by regulatory authorities.\nPurchasing companies must keep Gift Card PINs and passwords confidential.\nMyntra reserves the right to change, extend, or withdraw these terms without notice.\nOrders are subject to availability and governed by Myntra's standard terms. For returns, refer to the Return Policy or write to returns@myntra.com.\nAll disputes are subject to the jurisdiction of courts in Bangalore only.\nGift Cards are not valid for purchases from the following sellers: Titan Company Ltd, Bluestone Jewellery & Lifestyle Pvt. Ltd., and Aditya Birla Fashion & Retail Ltd.",
+   "max_vouchers_per_bill": "Multiple E-Gift Cards can be clubbed in a single order.",
+   "one_time_use": "If the order value is less than the E-Gift Card amount, the balance will remain on the same card for future use.",
+   "partial_redemption": "If the order value is less than the E-Gift Card amount, the balance will remain on the same card for future use.",
+   "validity": "This E-Gift Card shall have a validity period of 1 year.",
+   "works_in_store": "This E-Gift Card can be redeemed online against sellers listed on www.myntra.com or the Myntra Mobile App only.",
+   "works_online": "This E-Gift Card can be redeemed online against sellers listed on www.myntra.com or the Myntra Mobile App only."
+  }
+ },
+ "maximize:nasher-miles-1361": {
+  "can_combine_with_store_offers": "yes",
+  "max_vouchers_per_bill": "unlimited",
+  "one_time_use": "no",
+  "partial_redemption": "yes",
+  "validity": "up to 6 Months from purchase",
+  "works_in_store": "no",
+  "works_online": "yes",
+  "quotes": {
+   "can_combine_with_store_offers": "The GV/e-Pay can be clubbed with existing offers and used during sale periods.",
+   "max_vouchers_per_bill": "Multiple gift vouchers can be combined and added to the e-Pay balance.",
+   "one_time_use": "The remaining balance stays in the e-Pay account and can be used for multiple transactions within the validity period.",
+   "partial_redemption": "After conversion into e-Pay balance, the voucher supports partial redemption.",
+   "validity": "Validity Valid upto 6 Months from purchase",
+   "works_in_store": "This is a Nasher Miles Gift Voucher (GV)/e-Pay and is accepted only on the Nasher Miles website at https://nashermiles.com.",
+   "works_online": "This is a Nasher Miles Gift Voucher (GV)/e-Pay and is accepted only on the Nasher Miles website at https://nashermiles.com."
+  }
+ },
+ "maximize:natural-salon-10k": {
+  "can_combine_with_store_offers": "no",
+  "delivery_wait": "Generally instant; may take up to 24–48 hours",
+  "max_vouchers_per_bill": 1,
+  "one_time_use": "no",
+  "partial_redemption": "yes",
+  "spend_scope": "Salon services only",
+  "validity": "365 days from date of activation",
+  "works_in_store": "yes",
+  "works_online": "no",
+  "quotes": {
+   "can_combine_with_store_offers": "Multiple discounts, vouchers, or promotional offers cannot be combined.",
+   "delivery_wait": "Gift Card delivery is generally instant but may take up to 24–48 hours in case of technical delays.",
+   "max_vouchers_per_bill": "Can the cards be clubbed? Multiple cards can't be clubbed",
+   "one_time_use": "The Gift Card can be redeemed multiple times until the available balance is exhausted or the validity period expires.",
+   "partial_redemption": "The Gift Card can be redeemed multiple times until the available balance is exhausted or the validity period expires.",
+   "spend_scope": "Applicable on salon services at more than 700 Naturals Salon outlets.",
+   "validity": "Valid for 365 days from the date of activation.",
+   "works_in_store": "Valid for redemption at participating Naturals Salon outlets across India.",
+   "works_online": "Where to Redeem? Redeem at select stores"
+  }
+ },
+ "maximize:natural-salon-20k": {
+  "can_combine_with_store_offers": "no",
+  "delivery_wait": "Generally instant; may take up to 24–48 hours",
+  "max_vouchers_per_bill": 1,
+  "one_time_use": "no",
+  "partial_redemption": "yes",
+  "spend_scope": "Salon services only",
+  "validity": "365 days from date of activation",
+  "works_in_store": "yes",
+  "works_online": "no",
+  "quotes": {
+   "can_combine_with_store_offers": "Multiple discounts, vouchers, or promotional offers cannot be combined.",
+   "delivery_wait": "Gift Card delivery is generally instant but may take up to 24–48 hours in case of technical delays.",
+   "max_vouchers_per_bill": "Can the cards be clubbed? Multiple cards can't be clubbed",
+   "one_time_use": "The Gift Card can be redeemed multiple times until the available balance is exhausted or the validity period expires.",
+   "partial_redemption": "The Gift Card can be redeemed multiple times until the available balance is exhausted or the validity period expires.",
+   "spend_scope": "Applicable on salon services at more than 700 Naturals Salon outlets.",
+   "validity": "Valid for 365 days from the date of activation.",
+   "works_in_store": "Valid for redemption at participating Naturals Salon outlets across India.",
+   "works_online": "Where to Redeem? Redeem at select stores"
+  }
+ },
+ "maximize:natural-salon-4k": {
+  "can_combine_with_store_offers": "no",
+  "delivery_wait": "Generally instant; may take up to 24–48 hours",
+  "max_vouchers_per_bill": 1,
+  "one_time_use": "no",
+  "partial_redemption": "yes",
+  "spend_scope": "Salon services only",
+  "validity": "365 days from date of activation",
+  "works_in_store": "yes",
+  "works_online": "no",
+  "quotes": {
+   "can_combine_with_store_offers": "Multiple discounts, vouchers, or promotional offers cannot be combined.",
+   "delivery_wait": "Gift Cards are generally delivered instantly but may take up to 24–48 hours due to technical issues.",
+   "max_vouchers_per_bill": "Can the cards be clubbed? Multiple cards can't be clubbed",
+   "one_time_use": "The Gift Card balance can be used until exhausted or until expiry.",
+   "partial_redemption": "The Gift Card balance can be used until exhausted or until expiry.",
+   "spend_scope": "Redeemable against salon services at 700+ Naturals Salon outlets across India.",
+   "validity": "Valid for 365 days from the date of activation.",
+   "works_in_store": "Redeemable against salon services at 700+ Naturals Salon outlets across India.",
+   "works_online": "Where to Redeem? Redeem at select stores"
+  }
+ },
+ "maximize:naturals-1270": {
+  "can_combine_with_store_offers": "yes",
+  "excludes": [
+   "Product / package / membership purchase at the outlet",
+   "gift card purchase"
+  ],
+  "max_vouchers_per_bill": "unlimited",
+  "one_time_use": "no",
+  "partial_redemption": "yes",
+  "spend_scope": "Services at salons, spas and clinics listed on the LUZO app",
+  "validity": "12 months from date of purchase",
+  "works_in_store": "yes",
+  "works_online": "yes",
+  "quotes": {
+   "can_combine_with_store_offers": "Can be clubbed with other offers? Yes, clubbable with other offers / coupons",
+   "excludes": "Cannot be used for product / package / membership purchase at the outlet.",
+   "max_vouchers_per_bill": "Can the cards be clubbed? Use several gift cards in one purchase",
+   "one_time_use": "Partial redemption is allowed and the balance can be used for multiple payments via the app until the balance is exhausted or expired.",
+   "partial_redemption": "Partial redemption is allowed and the balance can be used for multiple payments via the app until the balance is exhausted or expired.",
+   "spend_scope": "Only valid at salons, spas and clinics listed on the LUZO app.",
+   "validity": "Gift card is valid for 12 months from the date of purchase.",
+   "works_in_store": "Only valid at salons, spas and clinics listed on the LUZO app.",
+   "works_online": "Where to Redeem? Redeem Online on website / app"
+  }
+ },
+ "maximize:nautica": {
+  "can_combine_with_store_offers": "yes",
+  "max_vouchers_per_bill": "unlimited",
+  "one_time_use": "no",
+  "partial_redemption": "yes",
+  "validity": "up to 6 Months from purchase",
+  "works_in_store": "yes",
+  "works_online": "no",
+  "quotes": {
+   "can_combine_with_store_offers": "Gift Vouchers can be clubbed with existing offers.",
+   "max_vouchers_per_bill": "Multiple Gift Vouchers can be combined and added to the e-Pay wallet balance.",
+   "one_time_use": "After conversion to e-Pay, partial redemption is allowed and the remaining balance can be used for future purchases within the validity period.",
+   "partial_redemption": "After conversion to e-Pay, partial redemption is allowed and the remaining balance can be used for future purchases within the validity period.",
+   "validity": "Validity Valid upto 6 Months from purchase",
+   "works_in_store": "This Gift Voucher/e-Pay is accepted only at listed Nautica retail outlets.",
+   "works_online": "This Gift Voucher/e-Pay is accepted only at listed Nautica retail outlets."
+  }
+ },
+ "maximize:neeman-s": {
+  "can_combine_with_store_offers": "yes",
+  "max_vouchers_per_bill": "unlimited",
+  "one_time_use": "no",
+  "partial_redemption": "yes",
+  "validity": "up to 6 Months from purchase",
+  "works_in_store": "no",
+  "works_online": "yes",
+  "quotes": {
+   "can_combine_with_store_offers": "The GV/GC can be used along with existing discounts on the Neeman’s website.",
+   "max_vouchers_per_bill": "Can the cards be clubbed? Use several gift cards in one purchase",
+   "one_time_use": "After conversion into e-Pay, this GV/GC is valid for partial redemption. Any remaining balance stays in the e-Pay wallet and can be used for multiple transactions within the validity period.",
+   "partial_redemption": "After conversion into e-Pay, this GV/GC is valid for partial redemption. Any remaining balance stays in the e-Pay wallet and can be used for multiple transactions within the validity period.",
+   "validity": "Validity Valid upto 6 Months from purchase",
+   "works_in_store": "This is a Neeman’s Gift Voucher (GV) or Gift Card (GC) accepted only on Neeman’s official website. It cannot be returned or refunded once issued.",
+   "works_online": "This is a Neeman’s Gift Voucher (GV) or Gift Card (GC) accepted only on Neeman’s official website. It cannot be returned or refunded once issued."
+  }
+ },
+ "maximize:neerus-1172": {
+  "can_combine_with_store_offers": "no",
+  "excludes": [
+   "Partner stores",
+   "location: partner stores"
+  ],
+  "max_vouchers_per_bill": 1,
+  "one_time_use": "yes",
+  "partial_redemption": "no",
+  "validity": "6 months from date of issue",
+  "works_in_store": "yes",
+  "works_online": "no",
+  "quotes": {
+   "can_combine_with_store_offers": "Can be clubbed with other offers? No, can't club with other offers / coupons",
+   "excludes": "This Gift Voucher is valid only at Neeru’s Exclusive outlets and cannot be redeemed at partner stores.",
+   "max_vouchers_per_bill": "Can the cards be clubbed? Multiple cards can't be clubbed",
+   "one_time_use": "Multi-Use or Single Use? Must use the full balance in one go",
+   "partial_redemption": "If the bill amount is less than the voucher value, the remaining balance cannot be refunded or carried forward.",
+   "validity": "The voucher is valid for 6 months from the date of issue.",
+   "works_in_store": "This Gift Voucher is valid only at Neeru’s Exclusive outlets and cannot be redeemed at partner stores.",
+   "works_online": "This Gift Voucher is valid only at Neeru’s Exclusive outlets and cannot be redeemed at partner stores."
+  }
+ },
+ "maximize:nestasia": {
+  "can_combine_with_store_offers": "yes",
+  "max_vouchers_per_bill": "unlimited",
+  "one_time_use": "no",
+  "partial_redemption": "yes",
+  "validity": "up to 12 Months from purchase",
+  "works_in_store": "yes",
+  "works_online": "no",
+  "quotes": {
+   "can_combine_with_store_offers": "Gift Vouchers can be clubbed with existing offers and discounts.",
+   "max_vouchers_per_bill": "Multiple Gift Vouchers can be combined and added to the e-Pay balance.",
+   "one_time_use": "Once converted to e-Pay, the balance can be used partially across multiple transactions during the validity period.",
+   "partial_redemption": "Once converted to e-Pay, the balance can be used partially across multiple transactions during the validity period.",
+   "validity": "Validity Valid upto 12 Months from purchase",
+   "works_in_store": "The Gift Voucher is redeemable only at participating Nestasia stores.",
+   "works_online": "The Gift Voucher is redeemable only at participating Nestasia stores."
+  }
+ },
+ "maximize:netmeds": {
+  "can_combine_with_store_offers": "no",
+  "excludes": [
+   "Toiletries, Cosmetics, Wellness, FMCG and similar products",
+   "Toiletries",
+   "Cosmetics",
+   "Wellness",
+   "FMCG products",
+   "similar non-medicine products",
+   "Delivery and/or COD charges",
+   "date: orders must be placed at least 7 working days before the end of validity"
+  ],
+  "max_vouchers_per_bill": "unlimited",
+  "one_time_use": "no",
+  "partial_redemption": "yes",
+  "spend_scope": "Medicines only",
+  "validity": "up to 6 months",
+  "works_in_store": "no",
+  "works_online": "yes",
+  "quotes": {
+   "can_combine_with_store_offers": "The GV/e-Pay cannot be clubbed with ongoing offers and promo codes available on the website.",
+   "excludes": "Toiletries, Cosmetics, Wellness, FMCG products, or products of a similar kind cannot be purchased using GV/e-Pay.",
+   "max_vouchers_per_bill": "Multiple GVs can be combined and added to the e-Pay balance.",
+   "one_time_use": "The GV can be converted into e-Pay, and then it can be used partially at the holder's convenience.",
+   "partial_redemption": "The GV can be converted into e-Pay, and then it can be used partially at the holder's convenience.",
+   "spend_scope": "This GV/e-Pay entitles customers to order medicines ONLY.",
+   "validity": "Validity Valid for upto 6 months",
+   "works_in_store": "This is a Netmeds GV(Gift Voucher)/e-Pay and would be accepted on https://www.netmeds.com/ and Netmeds mobile application.",
+   "works_online": "This is a Netmeds GV(Gift Voucher)/e-Pay and would be accepted on https://www.netmeds.com/ and Netmeds mobile application."
+  }
+ },
+ "maximize:next": {
+  "can_combine_with_store_offers": "yes",
+  "max_vouchers_per_bill": "unlimited",
+  "one_time_use": "no",
+  "partial_redemption": "yes",
+  "validity": "up to 6 Months from purchase",
+  "works_in_store": "yes",
+  "works_online": "no",
+  "quotes": {
+   "can_combine_with_store_offers": "The GV/e-Pay can be clubbed with existing offers.",
+   "max_vouchers_per_bill": "Multiple Gift Vouchers can be combined and added to the e-Pay balance.",
+   "one_time_use": "After conversion into e-Pay balance, partial redemption is allowed and the remaining balance can be used for multiple transactions within the validity period.",
+   "partial_redemption": "After conversion into e-Pay balance, partial redemption is allowed and the remaining balance can be used for multiple transactions within the validity period.",
+   "validity": "Validity Valid upto 6 Months from purchase",
+   "works_in_store": "This Next GV/e-Pay is accepted at listed Next retail stores/outlets.",
+   "works_online": "Where to Redeem? Redeem at select stores"
+  }
+ },
+ "maximize:nilkamal-homes": {
+  "can_combine_with_store_offers": "yes",
+  "delivery_wait": "Usually instant; may be delayed up to 24–48 hours",
+  "max_vouchers_per_bill": "unlimited",
+  "one_time_use": "yes",
+  "partial_redemption": "no",
+  "validity": "One year from date of purchase",
+  "works_in_store": "yes",
+  "works_online": "yes",
+  "quotes": {
+   "can_combine_with_store_offers": "The E-Gift can be utilized with combination of other promotional offers at store or website.",
+   "delivery_wait": "E-Gift Cards are normally delivered instantly. But sometimes due to system issues, the delivery can be delayed up-to 24 - 48 hours.",
+   "max_vouchers_per_bill": "Can the cards be clubbed? Use several gift cards in one purchase",
+   "one_time_use": "E– Gift cards can be redeemed only once.",
+   "partial_redemption": "Balance if any, of the E-Gift after purchase shall not be carried forward.",
+   "validity": "This E-Gift card is valid for one year from the date of Purchase.",
+   "works_in_store": "The E – Gift cards can be redeemed at www.nilkamalhomes.com and at Nilkamal Homes stores only.",
+   "works_online": "The E – Gift cards can be redeemed at www.nilkamalhomes.com and at Nilkamal Homes stores only."
+  }
+ },
+ "maximize:nilkamal-homes-1184": {
+  "can_combine_with_store_offers": "yes",
+  "delivery_wait": "Usually instant; may be delayed up to 24–48 hours",
+  "excludes": [
+   "location: only Nilkamal Company Owned stores"
+  ],
+  "max_vouchers_per_bill": 1,
+  "one_time_use": "yes",
+  "partial_redemption": "no",
+  "validity": "One year from date of purchase",
+  "works_in_store": "yes",
+  "works_online": "yes",
+  "quotes": {
+   "can_combine_with_store_offers": "The E-Gift Card can be used in combination with other promotional offers at the store or website.",
+   "delivery_wait": "E-Gift Cards are normally delivered instantly, but due to system issues, delivery may be delayed by up to 24–48 hours.",
+   "excludes": "The E-Gift Card can be redeemed on the Nilkamal Furniture website and at Nilkamal Company Owned stores only.",
+   "max_vouchers_per_bill": "Can the cards be clubbed? Multiple cards can''t be clubbed",
+   "one_time_use": "The E-Gift Card can be redeemed only once.",
+   "partial_redemption": "If the purchase value is less than the E-Gift Card value, the remaining balance cannot be carried forward.",
+   "validity": "The E-Gift Card is valid for one year from the date of purchase.",
+   "works_in_store": "The E-Gift Card can be redeemed on the Nilkamal Furniture website and at Nilkamal Company Owned stores only.",
+   "works_online": "The E-Gift Card can be redeemed on the Nilkamal Furniture website and at Nilkamal Company Owned stores only."
+  }
+ },
+ "maximize:noise-1320": {
+  "can_combine_with_store_offers": "yes",
+  "excludes": [
+   "Certain deeply discounted SKUs during special promotions such as Diwali (Noise's choice)",
+   "certain deeply discounted SKUs during special promotions (e.g. Diwali), at Noise's choice"
+  ],
+  "max_vouchers_per_bill": "unlimited",
+  "one_time_use": "no",
+  "partial_redemption": "yes",
+  "validity": "up to 6 Months from purchase",
+  "works_in_store": "no",
+  "works_online": "yes",
+  "quotes": {
+   "can_combine_with_store_offers": "The GV/e-Pay can be clubbed with existing offers and used during sales.",
+   "excludes": "However, Noise may choose not to apply the GV/e-Pay to certain deeply discounted SKUs during special promotions, such as Diwali.",
+   "max_vouchers_per_bill": "Multiple GVs can be combined and added to the e-Pay balance.",
+   "one_time_use": "The remaining balance stays in the e-Pay balance and can be used for multiple transactions within the validity period.",
+   "partial_redemption": "After conversion into e-Pay balance, the GV supports partial redemption.",
+   "validity": "Validity Valid upto 6 Months from purchase",
+   "works_in_store": "This is a Noise Gift Voucher (GV) or e-Pay and will be accepted only on the Noise website at https://www.gonoise.com.",
+   "works_online": "This is a Noise Gift Voucher (GV) or e-Pay and will be accepted only on the Noise website at https://www.gonoise.com."
+  }
+ },
+ "maximize:nua-women": {
+  "can_combine_with_store_offers": "yes",
+  "excludes": [
+   "Subscriptions"
+  ],
+  "max_vouchers_per_bill": "unlimited",
+  "one_time_use": "no",
+  "partial_redemption": "yes",
+  "validity": "up to 6 Months from purchase",
+  "works_in_store": "no",
+  "works_online": "yes",
+  "quotes": {
+   "can_combine_with_store_offers": "GV can be used over and above existing website discounts",
+   "excludes": "Valid for all products & services on Nua website except subscriptions",
+   "max_vouchers_per_bill": "Can the cards be clubbed? Use several gift cards in one purchase",
+   "one_time_use": "Remaining balance stays in e-Pay and can be used for multiple transactions within validity",
+   "partial_redemption": "After conversion, partial redemption allowed",
+   "validity": "Validity Valid upto 6 Months from purchase",
+   "works_in_store": "Redeemable only on Nua official website: https://nuawoman.com",
+   "works_online": "Redeemable only on Nua official website: https://nuawoman.com"
+  }
+ },
+ "maximize:nykaa": {
+  "can_combine_with_store_offers": "yes",
+  "excludes": [
+   "Gold, Silver and Jewellery",
+   "Gold",
+   "Silver",
+   "Jewellery"
+  ],
+  "max_vouchers_per_bill": 1,
+  "min_order_value": "In store, the order value must be at least the card value",
+  "one_time_use": "no",
+  "partial_redemption": "yes",
+  "validity": "365 days",
+  "works_in_store": "yes",
+  "works_online": "yes",
+  "quotes": {
+   "can_combine_with_store_offers": "Wallet or Gift Cards cannot be used for Gold, Silver, or Jewellery, and cannot be redeemed for cash, credit, or reloaded; they can be combined with promo codes and other payments.",
+   "excludes": "Wallet or Gift Cards cannot be used for Gold, Silver, or Jewellery, and cannot be redeemed for cash, credit, or reloaded; they can be combined with promo codes and other payments.",
+   "max_vouchers_per_bill": "Only 1 Gift Card per order is allowed, but registered users may add multiple cards to Wallet.",
+   "min_order_value": "Offline redemption: if order exceeds card value, pay balance; if less, card cannot be applied.",
+   "one_time_use": "Online redemption: if order exceeds card value, pay balance; if less, the remaining balance stays on card.",
+   "partial_redemption": "Online redemption: if order exceeds card value, pay balance; if less, the remaining balance stays on card.",
+   "validity": "Gift Cards are issued via nykaa.com/giftcard/list , valid for 365 days, and are non-transferable, non-cancellable, and non-refundable.",
+   "works_in_store": "Gift Cards can be redeemed on nykaa.com, nykaaman.com, nykaafashion.com, and Nykaa stores.",
+   "works_online": "Gift Cards can be redeemed on nykaa.com, nykaaman.com, nykaafashion.com, and Nykaa stores."
+  }
+ },
+ "maximize:nykaa-657": {
+  "can_combine_with_store_offers": "no",
+  "excludes": [
+   "Gold/Silver coins and bars, Jewellery, cross-border products",
+   "Gold/Silver Coins",
+   "Gold/Silver Bars",
+   "Jewellery",
+   "cross-border products",
+   "other gift cards"
+  ],
+  "max_vouchers_per_bill": "unlimited",
+  "one_time_use": "no",
+  "partial_redemption": "yes",
+  "validity": "365 days from date of issue",
+  "works_in_store": "yes",
+  "works_online": "yes",
+  "quotes": {
+   "can_combine_with_store_offers": "Can be clubbed with other offers? No, can''t club with other offers / coupons",
+   "excludes": "This gift card cannot be used to purchase Gold/Silver Coins, Gold/Silver Bars, Jewellery and cross-border products",
+   "max_vouchers_per_bill": "Can the cards be clubbed? Use several gift cards in one purchase",
+   "one_time_use": "If the order value is less than the amount of the Gift Card, the outstanding balance (after deduction of order value) will reflect under the same Gift Card.",
+   "partial_redemption": "If the order value is less than the amount of the Gift Card, the outstanding balance (after deduction of order value) will reflect under the same Gift Card.",
+   "validity": "This Gift Card shall have a validity period of 365 days from the date of issue",
+   "works_in_store": "This Gift Card is redeemable on the online ecommerce platforms of Nykaa group entities to include www.nykaa.com, www.nykaaman.com, www.nykaafashion.com, and across all Nykaa Retail stores.",
+   "works_online": "This Gift Card is redeemable on the online ecommerce platforms of Nykaa group entities to include www.nykaa.com, www.nykaaman.com, www.nykaafashion.com, and across all Nykaa Retail stores."
+  }
+ },
+ "maximize:nykaa-fashion": {
+  "can_combine_with_store_offers": "yes",
+  "excludes": [
+   "Gold/Silver coins, Gold/Silver bars and Jewellery",
+   "Gold/Silver Coins",
+   "Gold/Silver Bars",
+   "Jewellery",
+   "other gift cards"
+  ],
+  "max_vouchers_per_bill": 1,
+  "min_order_value": "In store, the order value must be at least the card value",
+  "one_time_use": "no",
+  "partial_redemption": "yes",
+  "validity": "365 days from date of issue",
+  "works_in_store": "yes",
+  "works_online": "yes",
+  "quotes": {
+   "can_combine_with_store_offers": "The Gift Card can be combined with promotional codes and with other payment options",
+   "excludes": "Nykaa Gift Cards E Gift Cards Nykaa Wallet Balance cannot be used to purchase Gold Silver Coins Gold Silver Bars and Jewellery",
+   "max_vouchers_per_bill": "You can redeem only 1 Gift Card per order",
+   "min_order_value": "For offline transaction If the amount of your Gift Card does not cover your order amount you will have to pay the remaining amount through other payment methods If the order value is less than the Gift Card amount Gift Card won t be applied to the order",
+   "one_time_use": "For online transaction If the order value exceeds the Gift Card amount the balance must be paid by other payment option If the order value is less than the amount of the Gift Card the outstanding balance after deduction of order value will reflect under the same Gift Card",
+   "partial_redemption": "For online transaction If the order value exceeds the Gift Card amount the balance must be paid by other payment option If the order value is less than the amount of the Gift Card the outstanding balance after deduction of order value will reflect under the same Gift Card",
+   "validity": "This Gift Card shall have a validity period of 365 days from the date of issue",
+   "works_in_store": "This Gift Card is redeemable on the online ecommerce platforms of Nykaa group entities to include www.nykaa.com www.nykaaman.com www.nykaafashion.com and across all Nykaa Retail stores",
+   "works_online": "This Gift Card is redeemable on the online ecommerce platforms of Nykaa group entities to include www.nykaa.com www.nykaaman.com www.nykaafashion.com and across all Nykaa Retail stores"
+  }
+ },
+ "maximize:nykaa-men": {
+  "can_combine_with_store_offers": "yes",
+  "excludes": [
+   "Gold/Silver coins, Gold/Silver bars and Jewellery",
+   "Gold or Silver Coins",
+   "Gold or Silver Bars",
+   "Jewellery",
+   "other gift cards"
+  ],
+  "max_vouchers_per_bill": 1,
+  "min_order_value": "In store, the order value must be at least the card value",
+  "one_time_use": "no",
+  "partial_redemption": "yes",
+  "validity": "365 days from date of issue",
+  "works_in_store": "yes",
+  "works_online": "yes",
+  "quotes": {
+   "can_combine_with_store_offers": "The Gift Card can be combined with promotional codes and other payment options.",
+   "excludes": "Nykaa Gift Cards, E-Gift Cards and Nykaa Wallet Balance cannot be used to purchase Gold or Silver Coins, Gold or Silver Bars, or Jewellery.",
+   "max_vouchers_per_bill": "Only one Gift Card can be redeemed per order. Registered users can add multiple Nykaa Gift Cards to their Nykaa Wallet and use the combined wallet balance for redemption.",
+   "min_order_value": "If the order value is lower than the Gift Card amount, the Gift Card will not be applied to the order.",
+   "one_time_use": "If the order value is lower than the Gift Card amount, the remaining balance will reflect on the same Gift Card.",
+   "partial_redemption": "If the order value is lower than the Gift Card amount, the remaining balance will reflect on the same Gift Card.",
+   "validity": "The Gift Card is valid for 365 days from the date of issue.",
+   "works_in_store": "The Gift Card is redeemable on Nykaa group e-commerce platforms, including Nykaa.com, NykaaMan.com and NykaaFashion.com, as well as across Nykaa Retail Stores.",
+   "works_online": "The Gift Card is redeemable on Nykaa group e-commerce platforms, including Nykaa.com, NykaaMan.com and NykaaFashion.com, as well as across Nykaa Retail Stores."
+  }
+ },
+ "maximize:ode-spa-salon": {
+  "can_combine_with_store_offers": "no",
+  "delivery_wait": "Usually instant; may be delayed up to 24 hours",
+  "excludes": [
+   "returned, refunded, or cancelled orders"
+  ],
+  "max_vouchers_per_bill": 5,
+  "one_time_use": "yes",
+  "partial_redemption": "no",
+  "validity": "180 days from date of activation",
+  "works_in_store": "yes",
+  "works_online": "yes",
+  "quotes": {
+   "can_combine_with_store_offers": "Can be clubbed with other offers? No, can't club with other offers / coupons",
+   "delivery_wait": "E-Gift Cards are normally delivered instantly; however, due to occasional system issues, delivery may be delayed up to 24 hours.",
+   "excludes": "This card is not applicable on returned, refunded, or cancelled orders (if applicable).",
+   "max_vouchers_per_bill": "A maximum of five gift cards can be redeemed against a single invoice.",
+   "one_time_use": "Multi-Use or Single Use? Must use the full balance in one go",
+   "partial_redemption": "Multi-Use or Single Use? Must use the full balance in one go",
+   "validity": "Card validity: 180 days from the date of activation.",
+   "works_in_store": "This Gift Card is valid across all ODE Spa outlets. Please refer to the outlet list at https://www.woohoo.in/odespa-store-list.",
+   "works_online": "Where to Redeem? Redeem Online & checkout counters"
+  }
+ },
+ "maximize:oh-calcutta": {
+  "can_combine_with_store_offers": "no",
+  "excludes": [
+   "Meal Combos",
+   "Blockout dates (at the brand's discretion)",
+   "date: blockout dates"
+  ],
+  "max_vouchers_per_bill": "unlimited",
+  "one_time_use": "yes",
+  "partial_redemption": "no",
+  "spend_scope": "Food and non-alcoholic beverages only",
+  "validity": "up to 6 months",
+  "works_in_store": "yes",
+  "works_online": "no",
+  "quotes": {
+   "can_combine_with_store_offers": "Cannot be clubbed with other offers or vouchers. Cannot be used on Meal Combos.",
+   "excludes": "Cannot be clubbed with other offers or vouchers. Cannot be used on Meal Combos.\nInform the cashier before billing that you will use a Gift Voucher.\nOnly listed outlets will accept the GV/GC; outlets may change without notice.\nMultiple vouchers can be used in one bill.\nThis is a one-time use voucher.\nNo refunds/credit will be issued for unused balances.\nCannot be revalidated after expiry.\nValid only for food and non-alcoholic beverages.\nCannot be redeemed on blockout dates, which may change at the brand’s discretion.",
+   "max_vouchers_per_bill": "Multiple vouchers can be used in one bill.",
+   "one_time_use": "This is a one-time use voucher.",
+   "partial_redemption": "No refunds/credit will be issued for unused balances.",
+   "spend_scope": "Valid only for food and non-alcoholic beverages.",
+   "validity": "Validity Valid for upto 6 months",
+   "works_in_store": "Valid only at listed outlets. Outlet list available at www.gyftr.com.",
+   "works_online": "Valid only at listed outlets."
+  }
+ },
+ "maximize:ola-cabs-287": {
+  "can_combine_with_store_offers": "no",
+  "excludes": [
+   "Ola Drive, Ola Share, Rentals, Outstation, Food, Luxury, Auto, Bike & Shuttle",
+   "Specific block-out dates",
+   "Ola Drive",
+   "Ola Share",
+   "Rentals",
+   "Outstation",
+   "Food",
+   "Luxury",
+   "Auto",
+   "Bike",
+   "Shuttle",
+   "taxes, tolls and miscellaneous charges",
+   "date: specific block out dates"
+  ],
+  "max_vouchers_per_bill": 1,
+  "one_time_use": "yes",
+  "partial_redemption": "no",
+  "spend_scope": "Ride fare only (not taxes, tolls or miscellaneous charges)",
+  "validity": "up to 6 months",
+  "works_in_store": "no",
+  "works_online": "yes",
+  "quotes": {
+   "can_combine_with_store_offers": "Ola GV / GC cannot be clubbed with any other Promo code.",
+   "excludes": "The GV / GC can be redeemed towards any category other than Ola Drive, Ola Share, Rentals, Outstation, Food, Luxury, Auto, Bike & Shuttle.\nThis is a One-time use GV / GC. It cannot be redeemed partially.\nTo use your OLA GV / GC, open the OLA App on your mobile/website. Enter the voucher code in apply coupon section BEFORE booking the ride.\nOnly ONE GV / GC can be used in one bill.\nGift voucher is redeemable only against the fare of the ride. Any taxes, tolls and miscellaneous charges will not be included in the voucher value.\nPlease visit https://www.olacabs.com/fares to check list of cities where OLA services are available.\nThe person who has the Ola GV / GC Code is deemed to be the beneficiary.\nThe GV / GC cannot be used to pay any state toll, in case applicable on the ride.\nNo Credit note / Refund for the unused amount of the GV / GC will be given.\nOla GV / GC cannot be clubbed with any other Promo code.\nOla GV / GC cannot be redeemed on specific block out dates. Ola may add or delete any date on its sole discretion.",
+   "max_vouchers_per_bill": "Only ONE GV / GC can be used in one bill.",
+   "one_time_use": "This is a One-time use GV / GC. It cannot be redeemed partially.",
+   "partial_redemption": "This is a One-time use GV / GC. It cannot be redeemed partially.",
+   "spend_scope": "Gift voucher is redeemable only against the fare of the ride. Any taxes, tolls and miscellaneous charges will not be included in the voucher value.",
+   "validity": "Validity Valid for upto 6 months",
+   "works_in_store": "This is an Ola Insta Gift Voucher (GV) / Gift Card (GC) and would be accepted on Ola App and website.",
+   "works_online": "This is an Ola Insta Gift Voucher (GV) / Gift Card (GC) and would be accepted on Ola App and website."
+  }
+ },
+ "maximize:organic-india": {
+  "can_combine_with_store_offers": "no",
+  "excludes": [
+   "Block-out dates",
+   "date: block-out dates"
+  ],
+  "max_vouchers_per_bill": "unlimited",
+  "one_time_use": "no",
+  "partial_redemption": "yes",
+  "validity": "6 months from issuance",
+  "works_in_store": "yes",
+  "works_online": "no",
+  "quotes": {
+   "can_combine_with_store_offers": "GVs cannot be clubbed with ongoing promotions or on block-out dates.",
+   "excludes": "GVs cannot be clubbed with ongoing promotions or on block-out dates.",
+   "max_vouchers_per_bill": "Multiple GVs/GCs can be used in one bill.",
+   "one_time_use": "Unused amount will remain as e-Pay balance and can be used later till exhausted or expired.",
+   "partial_redemption": "Unused amount will remain as e-Pay balance and can be used later till exhausted or expired.",
+   "validity": "Validity: 6 months from issuance.",
+   "works_in_store": "This Gift Voucher is valid only at listed Organic India outlets.",
+   "works_online": "This Gift Voucher is valid only at listed Organic India outlets."
+  }
+ },
+ "maximize:ovenstory": {
+  "can_combine_with_store_offers": "no",
+  "delivery_wait": "Usually instant; may take up to 24 hours",
+  "max_vouchers_per_bill": 1,
+  "one_time_use": "no",
+  "partial_redemption": "yes",
+  "validity": "12 months from date of issue",
+  "works_in_store": "no",
+  "works_online": "yes",
+  "quotes": {
+   "can_combine_with_store_offers": "Can be clubbed with other offers? No, can't club with other offers / coupons",
+   "delivery_wait": "Gift Cards are usually delivered instantly via email/SMS, but may take up to 24 hours in case of system delays.",
+   "max_vouchers_per_bill": "Only one Gift Card can be used per order.",
+   "one_time_use": "Gift Cards can be redeemed multiple times until the balance is exhausted.",
+   "partial_redemption": "Gift Cards can be redeemed multiple times until the balance is exhausted.",
+   "validity": "The validity of the Gift Card is 12 months from the date of issue.",
+   "works_in_store": "The Oven Story Gift Card is redeemable only on the EatSure iOS/Android app.",
+   "works_online": "The Oven Story Gift Card is redeemable only on the EatSure iOS/Android app."
+  }
+ },
+ "maximize:pa-pa-ya-1327": {
+  "can_combine_with_store_offers": "no",
+  "excludes": [
+   "Redemption on 25 December, 31 December, 1 January and 14 February",
+   "date: 25 December, 31 December, 1 January, 14 February"
+  ],
+  "max_vouchers_per_bill": "unlimited",
+  "one_time_use": "no",
+  "partial_redemption": "yes",
+  "validity": "up to 6 months",
+  "works_in_store": "yes",
+  "works_online": "no",
+  "quotes": {
+   "can_combine_with_store_offers": "The GV/e-Pay cannot be clubbed with any existing offers.",
+   "excludes": "The GV/e-Pay cannot be redeemed on the following block-out dates: 25 December, 31 December, 1 January, and 14 February.",
+   "max_vouchers_per_bill": "Multiple GVs can be combined and added to the e-Pay balance.",
+   "one_time_use": "The remaining balance stays in the e-Pay balance and can be used for multiple transactions within the validity period.",
+   "partial_redemption": "After conversion into e-Pay balance, the GV supports partial redemption.",
+   "validity": "Validity Valid for upto 6 months",
+   "works_in_store": "This is a Pa Pa Ya Gift Voucher (GV)/e-Pay and will only be accepted at the listed retail outlets of Pa Pa Ya.",
+   "works_online": "This is a Pa Pa Ya Gift Voucher (GV)/e-Pay and will only be accepted at the listed retail outlets of Pa Pa Ya."
+  }
+ },
+ "maximize:palmonas": {
+  "can_combine_with_store_offers": "yes",
+  "max_vouchers_per_bill": "unlimited",
+  "one_time_use": "no",
+  "partial_redemption": "yes",
+  "validity": "up to 12 Months from purchase",
+  "works_in_store": "no",
+  "works_online": "yes",
+  "quotes": {
+   "can_combine_with_store_offers": "The Gift Voucher GV/e-Pay can be used over and above any discounts offered by the brand on its website.",
+   "max_vouchers_per_bill": "Can the cards be clubbed? Use several gift cards in one purchase",
+   "one_time_use": "After conversion into e-Pay balance, this GV is valid for partial redemption. The balance would remain in the e-Pay balance and can be used for multiple transactions within the validity period.",
+   "partial_redemption": "After conversion into e-Pay balance, this GV is valid for partial redemption. The balance would remain in the e-Pay balance and can be used for multiple transactions within the validity period.",
+   "validity": "Validity Valid upto 12 Months from purchase",
+   "works_in_store": "This is a Palmonas GV (Gift Voucher)/e-Pay that will be accepted on the Palmonas website at https://palmonas.com.",
+   "works_online": "This is a Palmonas GV (Gift Voucher)/e-Pay that will be accepted on the Palmonas website at https://palmonas.com."
+  }
+ },
+ "maximize:pantaloons": {
+  "can_combine_with_store_offers": "yes",
+  "delivery_wait": "Can be redeemed only 4 hours after purchase",
+  "excludes": [
+   "Shop-in-shops and jewellery",
+   "location: shop-in-shops",
+   "jewellery"
+  ],
+  "max_vouchers_per_bill": "unlimited",
+  "one_time_use": "yes",
+  "partial_redemption": "no",
+  "validity": "up to 6 months",
+  "works_in_store": "yes",
+  "works_online": "no",
+  "quotes": {
+   "can_combine_with_store_offers": "Can be clubbed with other offers? Yes, clubbable with other offers / coupons",
+   "delivery_wait": "Pantaloons GV/GC can only be redeemed AFTER 4 HOURS from the time of purchase across listed Pantaloons outlets.",
+   "excludes": "Pantaloons Insta Gift Voucher (GV) / Gift Card (GC) is not valid at shop-in-shops & on jewellery.",
+   "max_vouchers_per_bill": "More than one GV / GC can be used in one bill.",
+   "one_time_use": "Pantaloons Insta Gift Voucher (GV) / Gift Card (GC) is redeemable only once and only by the bearer.",
+   "partial_redemption": "Pantaloons Insta Gift Voucher (GV) / Gift Card (GC) must be redeemed in full and partial redemption is not allowed.",
+   "validity": "Validity Valid for upto 6 months",
+   "works_in_store": "This is a Pantaloons Insta Gift Voucher (GV) / Gift Card (GC) and can be redeemed for any product at participating Pantaloons stores across India.",
+   "works_online": "This is a Pantaloons Insta Gift Voucher (GV) / Gift Card (GC) and can be redeemed for any product at participating Pantaloons stores across India."
+  }
+ }
+}

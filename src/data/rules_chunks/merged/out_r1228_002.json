@@ -1,0 +1,1154 @@
+{
+ "gyftr:nykaa": {
+  "can_combine_with_store_offers": "yes",
+  "excludes": [
+   "Other gift cards",
+   "Gold/Silver Coins",
+   "Gold/Silver Bars",
+   "Jewellery"
+  ],
+  "max_vouchers_per_bill": 1,
+  "one_time_use": "yes",
+  "partial_redemption": "yes",
+  "works_in_store": "yes",
+  "works_online": "yes",
+  "quotes": {
+   "can_combine_with_store_offers": "The GV/GC can be clubbed with existing offers, promotional codes, and with other payment options.",
+   "excludes": "This GV/GC cannot be used to purchase other gift cards\n5. The GV/GC can be clubbed with existing offers, promotional codes, and with other payment options.\n6. You can redeem only 1 GV/GC per order. To redeem multiple GV/GCs, please add the GV/GC to the Nykaa Wallet.\n7. The GV/GC is not valid for partial redemption. However, once the GV/GC is added to the Nykaa Wallet balance, the balance can be used partially.\n8. GV/GCs are non-refundable, may not be exchanged, transferred, cancelled, or resold, and may not be redeemed for cash.\n9. GyFTR/Nykaa is not responsible for lost, damaged, or stolen GV/GCs.\n10. GyFTR/Nykaa reserves the right to add, alter, amend, and revise the terms and conditions without prior notice, and without assigning any reasons.\n11. Any dispute related to the GV/GC should be referred to the issuing company, and the decision of the issuing company shall be final.\n12. Nykaa reserves the right to cancel the GV/GC if the same have been found to be purchased with fraudulent means and/or the beneficiary/Know Your Customer (\"KYC\") details as per RBI Guidelines are found to be incorrect/insufficient. In such cases, the funds shall be credited back to the same source from where these were received from. You agree to provide truthful and accurate information during the purchase of GV/GCs. Nykaa may call for further information and documents from you in compliance to know Your Customer and Anti Money Laundering guidelines issued by RBI from time to time. In the event the information provided by you, end beneficiary/Know Your Customer(KYC) details are found to be incorrect/ insufficient, Nykaa retains the right to cancel or block the GV/GCs issued.\n13. You agree and understand that GV/GCs are a prepaid payment Instrument subjected to regulations by RBI Under the RBI guidelines, Nykaa may be required to share KYC details of the purchaser/ redeemer of the GV/GC and/or any other information with relation to the purchase of the GV/GC and/or transaction undertaken using the GV/GC with RBI or such statutory authorities. Nykaa may contact the purchaser/redeemer of the GV/GC for any such information.\n14. If the order value exceeds the GV/GC amount, the balance must be paid by another payment option.\n15. Nykaa does not warrant that the services and products provided to you pursuant to this Agreement will be free of interruptions, errors, bugs, viruses or security problems.\n16. Nykaa E-Retail Pvt. Ltd. does not make any warranties, express or implied, with respect to GV/GCs, including, without limitation, any express or implied warranty of merchantability or fitness for a particular purpose. In the event a GV/GC is non-functional, your sole remedy will be the issuance of another GV/GC for the value remaining in the non-functional card.\n17. Nykaa Gift Cards/E Gift Cards/Nykaa Wallet Balance cannot be used to purchase Gold/Silver Coins, Gold/Silver Bars, and Jewellery.",
+   "max_vouchers_per_bill": "You can redeem only 1 GV/GC per order.",
+   "one_time_use": "can be used only once. However, once added to the Nykaa Wallet",
+   "partial_redemption": "once the GV/GC is added to the Nykaa Wallet balance, the balance can be used partially.",
+   "works_in_store": "The GV/GC can also be redeemed at the listed Nykaa Retail stores (Luxe and Trend formats)",
+   "works_online": "Gift Vouchers CAN be used Online."
+  }
+ },
+ "gyftr:nykaa-fashion": {
+  "can_combine_with_store_offers": "yes",
+  "excludes": [
+   "Other gift cards",
+   "Gold/Silver Coins",
+   "Gold/Silver Bars",
+   "Jewellery"
+  ],
+  "max_vouchers_per_bill": 1,
+  "one_time_use": "yes",
+  "partial_redemption": "yes",
+  "works_in_store": "yes",
+  "works_online": "yes",
+  "quotes": {
+   "can_combine_with_store_offers": "The GV/GC can be clubbed with existing offers, promotional codes, and with other payment options.",
+   "excludes": "This GV/GC cannot be used to purchase other gift cards\n5. The GV/GC can be clubbed with existing offers, promotional codes, and with other payment options.\n6. You can redeem only 1 GV/GC per order. To redeem multiple GV/GCs, please add the GV/GC to the Nykaa Wallet.\n7. The GV/GC is not valid for partial redemption. However, once the GV/GC is added to the Nykaa Wallet balance, the balance can be used partially.\n8. GV/GCs are non-refundable, may not be exchanged, transferred, cancelled, or resold, and may not be redeemed for cash.\n9. GyFTR/Nykaa is not responsible for lost, damaged, or stolen GV/GCs.\n10. GyFTR/Nykaa reserves the right to add, alter, amend, and revise the terms and conditions without prior notice, and without assigning any reasons.\n11. Any dispute related to the GV/GC should be referred to the issuing company, and the decision of the issuing company shall be final.\n12. Nykaa reserves the right to cancel the GV/GC if the same have been found to be purchased with fraudulent means and/or the beneficiary/Know Your Customer (\"KYC\") details as per RBI Guidelines are found to be incorrect/insufficient. In such cases, the funds shall be credited back to the same source from where these were received from. You agree to provide truthful and accurate information during the purchase of GV/GCs. Nykaa may call for further information and documents from you in compliance to know Your Customer and Anti Money Laundering guidelines issued by RBI from time to time. In the event the information provided by you, end beneficiary/Know Your Customer(KYC) details are found to be incorrect/ insufficient, Nykaa retains the right to cancel or block the GV/GCs issued.\n13. You agree and understand that GV/GCs are a prepaid payment Instrument subjected to regulations by RBI Under the RBI guidelines, Nykaa may be required to share KYC details of the purchaser/ redeemer of the GV/GC and/or any other information with relation to the purchase of the GV/GC and/or transaction undertaken using the GV/GC with RBI or such statutory authorities. Nykaa may contact the purchaser/redeemer of the GV/GC for any such information.\n14. If the order value exceeds the GV/GC amount, the balance must be paid by another payment option.\n15. Nykaa does not warrant that the services and products provided to you pursuant to this Agreement will be free of interruptions, errors, bugs, viruses or security problems.\n16. Nykaa E-Retail Pvt. Ltd. does not make any warranties, express or implied, with respect to GV/GCs, including, without limitation, any express or implied warranty of merchantability or fitness for a particular purpose. In the event a GV/GC is non-functional, your sole remedy will be the issuance of another GV/GC for the value remaining in the non-functional card.\n17. Nykaa Gift Cards/E Gift Cards/Nykaa Wallet Balance cannot be used to purchase Gold/Silver Coins, Gold/Silver Bars, and Jewellery.",
+   "max_vouchers_per_bill": "You can redeem only 1 GV/GC per order.",
+   "one_time_use": "The Nykaa Fashion Gift Card can only be used once.",
+   "partial_redemption": "once the GV/GC is added to the Nykaa Wallet balance, the balance can be used partially.",
+   "works_in_store": "The GV/GC can also be redeemed at the listed Nykaa Retail stores (Luxe and Trend formats)",
+   "works_online": "Gift Vouchers CAN be used Online."
+  }
+ },
+ "gyftr:nykaa-man": {
+  "can_combine_with_store_offers": "yes",
+  "excludes": [
+   "Other gift cards",
+   "Gold/Silver Coins",
+   "Gold/Silver Bars",
+   "Jewellery"
+  ],
+  "max_vouchers_per_bill": 1,
+  "one_time_use": "yes",
+  "partial_redemption": "yes",
+  "works_in_store": "yes",
+  "works_online": "yes",
+  "quotes": {
+   "can_combine_with_store_offers": "The GV/GC can be clubbed with existing offers, promotional codes, and with other payment options.",
+   "excludes": "This GV/GC cannot be used to purchase other gift cards\n5. The GV/GC can be clubbed with existing offers, promotional codes, and with other payment options.\n6. You can redeem only 1 GV/GC per order. To redeem multiple GV/GCs, please add the GV/GC to the Nykaa Wallet.\n7. The GV/GC is not valid for partial redemption. However, once the GV/GC is added to the Nykaa Wallet balance, the balance can be used partially.\n8. GV/GCs are non-refundable, may not be exchanged, transferred, cancelled, or resold, and may not be redeemed for cash.\n9. GyFTR/Nykaa is not responsible for lost, damaged, or stolen GV/GCs.\n10. GyFTR/Nykaa reserves the right to add, alter, amend, and revise the terms and conditions without prior notice, and without assigning any reasons.\n11. Any dispute related to the GV/GC should be referred to the issuing company, and the decision of the issuing company shall be final.\n12. Nykaa reserves the right to cancel the GV/GC if the same have been found to be purchased with fraudulent means and/or the beneficiary/Know Your Customer (\"KYC\") details as per RBI Guidelines are found to be incorrect/insufficient. In such cases, the funds shall be credited back to the same source from where these were received from. You agree to provide truthful and accurate information during the purchase of GV/GCs. Nykaa may call for further information and documents from you in compliance to know Your Customer and Anti Money Laundering guidelines issued by RBI from time to time. In the event the information provided by you, end beneficiary/Know Your Customer(KYC) details are found to be incorrect/ insufficient, Nykaa retains the right to cancel or block the GV/GCs issued.\n13. You agree and understand that GV/GCs are a prepaid payment Instrument subjected to regulations by RBI Under the RBI guidelines, Nykaa may be required to share KYC details of the purchaser/ redeemer of the GV/GC and/or any other information with relation to the purchase of the GV/GC and/or transaction undertaken using the GV/GC with RBI or such statutory authorities. Nykaa may contact the purchaser/redeemer of the GV/GC for any such information.\n14. If the order value exceeds the GV/GC amount, the balance must be paid by another payment option.\n15. Nykaa does not warrant that the services and products provided to you pursuant to this Agreement will be free of interruptions, errors, bugs, viruses or security problems.\n16. Nykaa E-Retail Pvt. Ltd. does not make any warranties, express or implied, with respect to GV/GCs, including, without limitation, any express or implied warranty of merchantability or fitness for a particular purpose. In the event a GV/GC is non-functional, your sole remedy will be the issuance of another GV/GC for the value remaining in the non-functional card.\n17. Nykaa Gift Cards/E Gift Cards/Nykaa Wallet Balance cannot be used to purchase Gold/Silver Coins, Gold/Silver Bars, and Jewellery.",
+   "max_vouchers_per_bill": "You can redeem only 1 GV/GC per order.",
+   "one_time_use": "can be used only once. However, once added to the Nykaa Wallet",
+   "partial_redemption": "once the GV/GC is added to the Nykaa Wallet balance, the balance can be used partially.",
+   "works_in_store": "The GV/GC can also be redeemed at the listed Nykaa Retail stores (Luxe and Trend formats)",
+   "works_online": "Gift Vouchers CAN be used Online."
+  }
+ },
+ "gyftr:official-bgmi-voucher": {
+  "can_combine_with_store_offers": "no",
+  "excludes": [
+   "Other in-game or third-party services"
+  ],
+  "max_vouchers_per_bill": 1,
+  "one_time_use": "yes",
+  "partial_redemption": "no",
+  "spend_scope": "Unknown Cash (UC) in BGMI only",
+  "works_in_store": "no",
+  "works_online": "yes",
+  "quotes": {
+   "can_combine_with_store_offers": "The GV/GC cannot be clubbed with any existing offers or promotions.",
+   "excludes": "cannot be used for any other in-game or third-party services.",
+   "max_vouchers_per_bill": "Only one GV/GC can be used per order.",
+   "one_time_use": "This is a one-time use GV/GC.",
+   "partial_redemption": "The remaining balance in the GV/GC will be forfeited once the card is redeemed.",
+   "spend_scope": "The GV/GC can only be used to purchase Unknown Cash (UC) in BGMI",
+   "works_in_store": "will be accepted only online at https://www.swag.gg/gift-cards/bgmi.",
+   "works_online": "will be accepted only online at https://www.swag.gg/gift-cards/bgmi."
+  }
+ },
+ "gyftr:organic-tattva": {
+  "can_combine_with_store_offers": "yes",
+  "max_vouchers_per_bill": "unlimited",
+  "one_time_use": "no",
+  "partial_redemption": "yes",
+  "works_online": "yes",
+  "quotes": {
+   "can_combine_with_store_offers": "The GV/e-Pay can be clubbed with existing offers.",
+   "max_vouchers_per_bill": "Multiple Gift Vouchers CAN be added to the e-Pay balance.",
+   "one_time_use": "Gift Voucher CAN be used multiple times once converted to e-Pay balance.",
+   "partial_redemption": "After conversion into e-Pay balance, the GV/e-Pay is valid for partial redemption.",
+   "works_online": "will be accepted on the Organic Tattva website at https://organictattva.com."
+  }
+ },
+ "gyftr:pa-pa-ya": {
+  "can_combine_with_store_offers": "no",
+  "excludes": [
+   "25th December",
+   "31st December",
+   "1st January",
+   "14th February",
+   "date: 25 December, 31 December, 1 January, 14 February"
+  ],
+  "max_vouchers_per_bill": "unlimited",
+  "one_time_use": "no",
+  "partial_redemption": "yes",
+  "works_in_store": "yes",
+  "works_online": "no",
+  "quotes": {
+   "can_combine_with_store_offers": "The GV/e-Pay cannot be clubbed with any existing offers.",
+   "excludes": "The GV/e-Pay cannot be redeemed on the following block-out dates: 25th December, 31st December, 1st January, and 14th February.",
+   "max_vouchers_per_bill": "Multiple GVs can be combined and added to the e-Pay balance.",
+   "one_time_use": "can be used for multiple transactions within the validity period.",
+   "partial_redemption": "After conversion into e-Pay balance, this GV is valid for partial redemption.",
+   "works_in_store": "will only be accepted at the listed retail outlets of Pa Pa Ya.",
+   "works_online": "will only be accepted at the listed retail outlets of Pa Pa Ya."
+  }
+ },
+ "gyftr:pantaloons": {
+  "can_combine_with_store_offers": "yes",
+  "delivery_wait": "redeemable only 4 hours after purchase (at stores)",
+  "excludes": [
+   "Shop-in-shops",
+   "Jewellery"
+  ],
+  "max_vouchers_per_bill": "unlimited",
+  "one_time_use": "yes",
+  "partial_redemption": "yes",
+  "works_in_store": "yes",
+  "works_online": "yes",
+  "quotes": {
+   "can_combine_with_store_offers": "The GV/e-Pay can be clubbed with existing offers.",
+   "delivery_wait": "GV/GC can only be redeemed only AFTER 4 HOURS from the time of purchase, across listed Pantaloons outlets.",
+   "excludes": "The GV/e-Pay is not valid at shop-in-shops or on jewellery.",
+   "max_vouchers_per_bill": "Multiple GVs can be used in one bill at Pantaloons stores.",
+   "one_time_use": "The Pantaloons Gift Card can be used only once.",
+   "partial_redemption": "After conversion into e-Pay balance, this GV is valid for partial redemption.",
+   "works_in_store": "GV/GC can be redeemed for any product at participating pantaloons stores across India.",
+   "works_online": "on the Pantaloons website at https://www.pantaloons.com, and on the Pantaloons mobile app."
+  }
+ },
+ "gyftr:phonepe-gift-card": {
+  "can_combine_with_store_offers": "yes",
+  "excludes": [
+   "UPI transactions",
+   "PhonePe Wallet top-ups",
+   "Another PhonePe Gift Card",
+   "Cash withdrawal"
+  ],
+  "max_vouchers_per_bill": "unlimited",
+  "one_time_use": "no",
+  "partial_redemption": "yes",
+  "spend_scope": "Purchases at eligible merchants on PhonePe and supported partner platforms/stores",
+  "works_online": "yes",
+  "quotes": {
+   "can_combine_with_store_offers": "The GV/GC can be clubbed with existing offers.",
+   "excludes": "The GV/GC cannot be used for UPI transactions, PhonePe Wallet top-ups, purchase of another PhonePe Gift Card, or cash withdrawal.",
+   "max_vouchers_per_bill": "Multiple GV/GCs can be linked to the same PhonePe account.",
+   "one_time_use": "can be used across multiple transactions until the balance is exhausted.",
+   "partial_redemption": "can be used across multiple transactions until the balance is exhausted.",
+   "spend_scope": "The GV/GC can be used only for purchases at eligible merchants on the PhonePe platform and supported partner platforms/stores.",
+   "works_online": "it will be accepted only on the PhonePe app."
+  }
+ },
+ "gyftr:porter": {
+  "can_combine_with_store_offers": "no",
+  "excludes": [
+   "Mini Truck with 2 Labour",
+   "Trucks",
+   "Two-Wheelers",
+   "Enterprise business services",
+   "\"Mini Truck with 2 Labour\" category"
+  ],
+  "max_vouchers_per_bill": 1,
+  "min_order_value": "Order value must be at least the voucher value",
+  "one_time_use": "yes",
+  "partial_redemption": "no",
+  "spend_scope": "Intracity and Intercity House Shifting under Packers & Movers",
+  "works_in_store": "no",
+  "works_online": "yes",
+  "quotes": {
+   "can_combine_with_store_offers": "The GV/GC CANNOT be clubbed with the existing offers.",
+   "excludes": "It is not valid for the \"Mini Truck with 2 Labour\" category under Packers & Movers, or for booking Trucks, Two-Wheelers, or Enterprise business services on the Porter platform.",
+   "max_vouchers_per_bill": "Multiple GV/GCs cannot be redeemed in a single booking/order.",
+   "min_order_value": "The value of the GV/GC redeemed must be less than or equal to the total booking/order value.",
+   "one_time_use": "This is a one-time use only GV/GC, and it cannot be partially redeemed or revalidated once expired.",
+   "partial_redemption": "This is a one-time use only GV/GC, and it cannot be partially redeemed or revalidated once expired.",
+   "spend_scope": "This GV/GC is applicable only for Intracity and Intercity House Shifting under Packers & Movers services.",
+   "works_in_store": "Porter Packers & Movers Gift Cards can only be redeemed online on the Porter App.",
+   "works_online": "Porter Packers & Movers Gift Cards can only be redeemed online on the Porter App."
+  }
+ },
+ "gyftr:pvr": {
+  "can_combine_with_store_offers": "yes",
+  "excludes": [
+   "Food-only purchases",
+   "APP100 coupon code",
+   "Listed management properties (e.g. INOX City Centre Mall Siliguri, INOX Hind Kolkata, PVR Opulent Ghaziabad, PVR LEH)",
+   "location: INOX screens",
+   "location: listed PVR INOX management properties (e.g. INOX City Centre Mall Siliguri, INOX Hind Kolkata, PVR LEH, PVR Anjana Mall Agra)",
+   "date: block-out dates set by PVR INOX"
+  ],
+  "max_vouchers_per_bill": "unlimited",
+  "one_time_use": "yes",
+  "partial_redemption": "no",
+  "spend_scope": "Movie tickets, or tickets plus food in one transaction",
+  "works_in_store": "no",
+  "works_online": "yes",
+  "quotes": {
+   "can_combine_with_store_offers": "Gift Vouchers CAN be clubbed with on-going promotion/offers.",
+   "excludes": "4. The GV/GC can be clubbed with the existing offers, except the ‘APP100’ coupon code.\n5. Multiple GV/GC can be used against one bill.\n6. Redemption may be restricted on specific block-out dates as updated by PVR INOX on its website.\n7. The GV/GC cannot be redeemed for food-only purchases. They are valid only for:\na. Movie ticket bookings only, or\nb. Combined ticket and food bookings within a single transaction.\n8. The GV/GC is not valid at PVR INOX management properties, including INOX City Centre Mall (Siliguri), INOX ML Acropolis Mall (Siliguri), INOX Vega Circle (Sevoke Road, Siliguri), INOX West Point Mall (Gangtok), INOX Hind (Kolkata), INOX NH22 Mall (Panchkula), INOX Ambuja City Centre Mall (Raipur), INOX Genesis Mall (Bhiwadi), INOX ABS Mall (Jorhat), INOX Raj Imperial (Surat), INOX Selvam Square Mall (Vellore), INOX Shivpora (Srinagar), PVR Opulent (Ghaziabad), PVR Kesar (Gwalior), PVR Zora the Mall (Raipur), PVR INOX KA Mall (Jabalpur), PVR VED Transcuber (Vadodara), PVR LEH, and PVR Anjana Mall (Agra).",
+   "max_vouchers_per_bill": "Multiple vouchers can be used in one bill/transaction.",
+   "one_time_use": "This is a one-time use GV/GC.",
+   "partial_redemption": "The remaining balance in the GV/GC will be forfeited once the card is redeemed.",
+   "spend_scope": "They are valid only for:\na. Movie ticket bookings only, or\nb. Combined ticket and food bookings within a single transaction.",
+   "works_in_store": "Gift Vouchers CANNOT be used directly at Cinema Halls.",
+   "works_online": "Gift Vouchers CAN be used ONLINE at www.pvrcinemas.com & PVR Cinemas Mobile App"
+  }
+ },
+ "gyftr:seniority": {
+  "can_combine_with_store_offers": "no",
+  "excludes": [
+   "date: block-out dates set by Seniority"
+  ],
+  "max_vouchers_per_bill": 1,
+  "one_time_use": "yes",
+  "partial_redemption": "no",
+  "works_online": "yes",
+  "quotes": {
+   "can_combine_with_store_offers": "Seniority GV cannot be clubbed with any one of the existing offer on its website.",
+   "excludes": "Seniority GV cannot be redeemed on specific block out dates as may be intimated / updated by Seniority on its website from time to time.",
+   "max_vouchers_per_bill": "Multiple GV cannot be used in one bill/transaction.",
+   "one_time_use": "This is a ONE time use GV with an expiration date.",
+   "partial_redemption": "Any such unused balance amount shall stand lapsed automatically.",
+   "works_online": "would be accepted on their Website at https://www.seniority.in/."
+  }
+ },
+ "gyftr:ssunsu": {
+  "can_combine_with_store_offers": "no",
+  "max_vouchers_per_bill": "unlimited",
+  "one_time_use": "yes",
+  "partial_redemption": "no",
+  "works_in_store": "no",
+  "works_online": "yes",
+  "quotes": {
+   "can_combine_with_store_offers": "GV/e-Pay can be used on slash-priced items but not with promo codes.",
+   "max_vouchers_per_bill": "Multiple Gift Vouchers CAN be combined & added to the e-Pay balance.",
+   "one_time_use": "This is a one-time use GV/GC.",
+   "partial_redemption": "The remaining balance in the GV/GC will be forfeited once the card is redeemed.",
+   "works_in_store": "The GV/e-Pay will be accepted only on www.ssunsu.in.",
+   "works_online": "The GV/e-Pay will be accepted only on www.ssunsu.in."
+  }
+ },
+ "gyftr:starbucks": {
+  "max_vouchers_per_bill": 1,
+  "one_time_use": "yes",
+  "partial_redemption": "yes",
+  "works_in_store": "yes",
+  "works_online": "yes",
+  "quotes": {
+   "max_vouchers_per_bill": "Multiple GV/GC cannot be used in one bill.",
+   "one_time_use": "A Starbucks Gift Voucher can be used once.",
+   "partial_redemption": "once added to the Starbucks Card Balance, you can use it at your leisure.",
+   "works_in_store": "The GV/GC is redeemable on the Starbucks India app & at the listed outlets.",
+   "works_online": "The GV/GC is redeemable on the Starbucks India app & at the listed outlets."
+  }
+ },
+ "gyftr:subscription-by-zomato": {
+  "can_combine_with_store_offers": "yes",
+  "delivery_wait": "usually instant; up to 24-48 hours",
+  "excludes": [
+   "Other gift cards",
+   "other GV/GC (gift cards)"
+  ],
+  "partial_redemption": "yes",
+  "validity": "1 year from date of issue",
+  "works_online": "yes",
+  "quotes": {
+   "can_combine_with_store_offers": "The GV/GC can be combined with promotional codes and other digital payment options at Zomato’s or its affiliates’ discretion.",
+   "delivery_wait": "GV/GC are normally delivered instantly, but delivery may be delayed up to 24-48 hours due to system issues.",
+   "excludes": "it can’t be used to purchase other GV/GC",
+   "partial_redemption": "The unused GV/GC balances in the Zomato Account can’t be transferred to another Zomato Account.",
+   "validity": "The GV/GC is valid for a period of 1 year from the date of issue.",
+   "works_online": "it can be redeemed towards the purchase of eligible products on the Zomato Platform."
+  }
+ },
+ "gyftr:taj-wellness-gift-card": {
+  "one_time_use": "yes",
+  "spend_scope": "Spa services at participating J Wellness Circle Spas (Taj, SeleQtions, Vivanta)",
+  "works_in_store": "yes",
+  "works_online": "no",
+  "quotes": {
+   "one_time_use": "This is a one-time use GV/GC.",
+   "spend_scope": "The GV/GC can only be redeemed at the participating J Wellness Circle Spas across Taj, SeleQtions, and Vivanta hotels on all days of the week.",
+   "works_in_store": "The GV/GC can only be redeemed at the participating J Wellness Circle Spas across Taj, SeleQtions, and Vivanta hotels on all days of the week.",
+   "works_online": "The GV/GC can only be redeemed at the participating J Wellness Circle Spas across Taj, SeleQtions, and Vivanta hotels on all days of the week."
+  }
+ },
+ "gyftr:tanishq": {
+  "can_combine_with_store_offers": "yes",
+  "max_vouchers_per_bill": 10,
+  "one_time_use": "yes",
+  "partial_redemption": "no",
+  "spend_scope": "Tanishq gold coins and jewellery only",
+  "works_in_store": "yes",
+  "works_online": "no",
+  "quotes": {
+   "can_combine_with_store_offers": "Voucher can be combined with other ongoing offers at Tanishq stores.",
+   "max_vouchers_per_bill": "10 vouchers can be used in a single transaction.",
+   "one_time_use": "The Tanishq Gift Card can be used only once.",
+   "partial_redemption": "If the value of the purchase is less than the value of the Voucher, the balance is non-refundable.",
+   "spend_scope": "Gift Vouchers are ACCEPTED only on Gold Coins/Jewellery.",
+   "works_in_store": "Gift Vouchers are ACCEPTED at only listed Tanishq Outlets.",
+   "works_online": "Gift Vouchers CANNOT be used Online."
+  }
+ },
+ "gyftr:tata-cliq": {
+  "can_combine_with_store_offers": "yes",
+  "excludes": [
+   "Gold Jewellery",
+   "Bullion",
+   "bullions",
+   "date: block-out dates set by Tata CLiQ"
+  ],
+  "max_vouchers_per_bill": "unlimited",
+  "one_time_use": "no",
+  "partial_redemption": "yes",
+  "works_in_store": "no",
+  "works_online": "yes",
+  "quotes": {
+   "can_combine_with_store_offers": "The GV/GC can be clubbed with the existing offers.",
+   "excludes": "GV/GC is not applicable on the purchase of Gold Jewellery and bullions.",
+   "max_vouchers_per_bill": "Multiple GV/GC can be used in one bill/transaction.",
+   "one_time_use": "The GV/GC can be used multiple times, till the expiration date or till the time the balance is exhausted",
+   "partial_redemption": "The GV/GC can be used multiple times, till the expiration date or till the time the balance is exhausted",
+   "works_in_store": "will be accepted only online on the m-site, the mobile application, and on the website",
+   "works_online": "will be accepted only online on the m-site, the mobile application, and on the website"
+  }
+ },
+ "gyftr:tata-cliq-luxury": {
+  "can_combine_with_store_offers": "yes",
+  "excludes": [
+   "Gold Jewellery",
+   "Bullion",
+   "bullions",
+   "date: block-out dates set by Tata CLiQ"
+  ],
+  "max_vouchers_per_bill": "unlimited",
+  "one_time_use": "no",
+  "partial_redemption": "yes",
+  "works_in_store": "no",
+  "works_online": "yes",
+  "quotes": {
+   "can_combine_with_store_offers": "The GV/GC can be clubbed with the existing offers.",
+   "excludes": "GV/GC is not applicable on the purchase of Gold Jewellery and bullions.",
+   "max_vouchers_per_bill": "Multiple GV/GC can be used in one bill/transaction.",
+   "one_time_use": "The GV/GC can be used multiple times, till the expiration date or till the time the balance is exhausted",
+   "partial_redemption": "The GV/GC can be used multiple times, till the expiration date or till the time the balance is exhausted",
+   "works_in_store": "will be accepted only online on the m-site, the mobile application, and on the website",
+   "works_online": "will be accepted only online on the m-site, the mobile application, and on the website"
+  }
+ },
+ "gyftr:titan": {
+  "can_combine_with_store_offers": "no",
+  "delivery_wait": "redeemable only 8 hours after issuance",
+  "excludes": [
+   "Discounted products",
+   "Titan Nebula collection of Watches",
+   "date: block-out dates set by TITAN"
+  ],
+  "max_vouchers_per_bill": 5,
+  "one_time_use": "yes",
+  "partial_redemption": "no",
+  "works_in_store": "yes",
+  "works_online": "no",
+  "quotes": {
+   "can_combine_with_store_offers": "The GV/GC cannot be clubbed with the existing offers.",
+   "delivery_wait": "The gift voucher can only be redeemed after 8 hour period from the time of its issuance.",
+   "excludes": "Voucher is not applicable on discounted products and cannot be clubbed with any other offer in the store.\nVoucher cannot be redeemed for Titan Nebula collection of Watches.",
+   "max_vouchers_per_bill": "A maximum of 5 GV/GCs can be used against one bill.",
+   "one_time_use": "Voucher partial redemption is not allowed, single time usage only.",
+   "partial_redemption": "Voucher partial redemption is not allowed, single time usage only.",
+   "works_in_store": "This Voucher can be redeemed at all company authorized TITAN WORLD Stores.",
+   "works_online": "Gift Vouchers CANNOT be used Online."
+  }
+ },
+ "gyftr:tvs-motor": {
+  "can_combine_with_store_offers": "yes",
+  "max_vouchers_per_bill": 1,
+  "spend_scope": "TVS Motor two-wheelers",
+  "validity": "30 days from date of issue; after that you pay any price increase",
+  "works_online": "yes",
+  "quotes": {
+   "can_combine_with_store_offers": "The voucher can be clubbed with any ongoing offers, discounts, or promotions at TVS Motor dealerships.",
+   "max_vouchers_per_bill": "Only one Voucher can be used per booking.",
+   "spend_scope": "for the purchase of TVS Motor two-wheelers",
+   "validity": "The voucher is valid for 30 days from the date of issue. Beyond this validity period, the beneficiary will be required to pay any applicable price increase on the vehicle.",
+   "works_online": "it can be redeemed only on the dedicated TVS redemption page at gyftr.com/redeem/tvs."
+  }
+ },
+ "gyftr:urban-company": {
+  "can_combine_with_store_offers": "yes",
+  "max_vouchers_per_bill": "unlimited",
+  "one_time_use": "no",
+  "partial_redemption": "yes",
+  "validity": "12 months from date of issue",
+  "works_in_store": "no",
+  "works_online": "yes",
+  "quotes": {
+   "can_combine_with_store_offers": "The GV/GC can be clubbed with existing offers.",
+   "max_vouchers_per_bill": "Multiple GV/GCs can be added to the UC Wallet.",
+   "one_time_use": "The GV/GC can be used multiple times until the UC Wallet balance is exhausted.",
+   "partial_redemption": "The GV/GC can be used multiple times until the UC Wallet balance is exhausted.",
+   "validity": "The GV/GC is valid for 12 months from the date of issue.",
+   "works_in_store": "will be accepted only on the Urban Company app.",
+   "works_online": "will be accepted only on the Urban Company app."
+  }
+ },
+ "gyftr:vi-movies-and-tv": {
+  "can_combine_with_store_offers": "no",
+  "excludes": [
+   "Active ongoing subscriptions",
+   "SonyLIV content for non-Vi subscribers",
+   "location: outside India"
+  ],
+  "max_vouchers_per_bill": 1,
+  "one_time_use": "yes",
+  "spend_scope": "Vi Movies & TV subscription (India only)",
+  "works_online": "yes",
+  "quotes": {
+   "can_combine_with_store_offers": "The GV/GC cannot be clubbed with any existing offer or subscription.",
+   "excludes": "This GV/GC can be used by new subscribers/existing users once their current subscription has ended. It cannot be applied to an active ongoing subscription.\n9. SonyLIV content is not available for non-Vi subscribers.",
+   "max_vouchers_per_bill": "Only one GV/GC can be used for one subscription.",
+   "one_time_use": "This is a one-time use GV/GC with an expiration date.",
+   "spend_scope": "This is a Vi Movies & TV subscription GV/GC (Gift Voucher/Gift Card) that will be accepted on the Vi Movies & TV website at https://moviesandtv.myvi.in/activate_offer, Android app, or iOS app.\n2. The person who has the GV/GC is deemed to be the beneficiary.\n3. The GV/GC is valid in India only.",
+   "works_online": "will be accepted on the Vi Movies & TV website at https://moviesandtv.myvi.in/activate_offer, Android app, or iOS app."
+  }
+ },
+ "gyftr:water-bill-payment": {
+  "one_time_use": "no",
+  "partial_redemption": "yes",
+  "spend_scope": "Bill payments to BBPS-listed billers on GyFTR bills-utilities and linked portals",
+  "works_online": "yes",
+  "quotes": {
+   "one_time_use": "can be used for multiple transactions within the validity period.",
+   "partial_redemption": "Partial redemption allowed; remaining balance usable until expiry.",
+   "spend_scope": "GV/e-Pay is valid only for services and billers available on https://www.gyftr.com/loyaltylifecycle/bills-utilities and linked portals.",
+   "works_online": "The GV/e-Pay CAN be used Online at www.gyftr.com/loyaltylifecycle/bills-utilities/water-bill"
+  }
+ },
+ "gyftr:wendy's": {
+  "can_combine_with_store_offers": "yes",
+  "max_vouchers_per_bill": "unlimited",
+  "one_time_use": "yes",
+  "partial_redemption": "yes",
+  "works_in_store": "no",
+  "works_online": "yes",
+  "quotes": {
+   "can_combine_with_store_offers": "GV/GC can be used to buy discounted items on the EatSure app, but it cannot be clubbed with other aggregator offers.",
+   "max_vouchers_per_bill": "Multiple GV/GC can be combined and added to the EatSure wallet balance.",
+   "one_time_use": "Wendy's Gift Cards can be used/redeemed only once.",
+   "partial_redemption": "the wallet balance can be used partially.",
+   "works_in_store": "would be accepted only on the EatSure App/Web.",
+   "works_online": "would be accepted only on the EatSure App/Web."
+  }
+ },
+ "gyftr:zomato-gift-card": {
+  "can_combine_with_store_offers": "yes",
+  "delivery_wait": "usually instant; up to 24-48 hours",
+  "excludes": [
+   "Other gift cards",
+   "other GV/GC (gift cards)"
+  ],
+  "one_time_use": "no",
+  "partial_redemption": "yes",
+  "validity": "1 year from date of issue",
+  "works_in_store": "no",
+  "works_online": "yes",
+  "quotes": {
+   "can_combine_with_store_offers": "The GV/Gc can be combined with promotional codes and other payment methods.",
+   "delivery_wait": "GV/GC are normally delivered instantly, but delivery may be delayed up to 24-48 hours due to system issues.",
+   "excludes": "it can’t be used to purchase other GV/GC",
+   "one_time_use": "The GV/GC can be used for Multiple Transactions.",
+   "partial_redemption": "The GV/GC can be used for Multiple Transactions.",
+   "validity": "The GV/GC is valid for a period of 1 year from the date of issue.",
+   "works_in_store": "The GV/GC can be accepted only on the Zomato App.",
+   "works_online": "The GV/GC can be accepted only on the Zomato App."
+  }
+ },
+ "maximize:absolute-barbecues": {
+  "can_combine_with_store_offers": "yes",
+  "excludes": [
+   "Other gift cards or prepaid instruments"
+  ],
+  "max_vouchers_per_bill": "unlimited",
+  "one_time_use": "no",
+  "partial_redemption": "yes",
+  "validity": "up to 12 months",
+  "works_in_store": "yes",
+  "works_online": "no",
+  "quotes": {
+   "can_combine_with_store_offers": "This GV can be used over and above any discounts offered at Absolute Barbeque offline restaurants.",
+   "excludes": "or used to buy other gift cards or prepaid instruments",
+   "max_vouchers_per_bill": "Can the cards be clubbed? Use several gift cards in one purchase",
+   "one_time_use": "Multi-Use or Single Use? Can be used multiple times",
+   "partial_redemption": "After conversion to e-Pay, the GV/GC becomes valid for partial redemption.",
+   "validity": "Validity Valid for upto 12 months",
+   "works_in_store": "accepted at Absolute Barbeque offline restaurants.",
+   "works_online": "accepted at Absolute Barbeque offline restaurants."
+  }
+ },
+ "maximize:absolute-barbecues-388": {
+  "can_combine_with_store_offers": "no",
+  "excludes": [
+   "date: block-out dates set by AB's"
+  ],
+  "max_vouchers_per_bill": 5,
+  "one_time_use": "yes",
+  "partial_redemption": "no",
+  "validity": "365 days from date of issuance (or as per purchase condition)",
+  "works_in_store": "yes",
+  "works_online": "no",
+  "quotes": {
+   "can_combine_with_store_offers": "Can be clubbed with other offers? No, can't club with other offers / coupons",
+   "excludes": "AB's GV / GC cannot be redeemed on specific block out dates.",
+   "max_vouchers_per_bill": "A maximum of 5 GV / GC can be used in one bill.",
+   "one_time_use": "This is a ONE time use GV / GC.",
+   "partial_redemption": "No Credit note / Refund for the unused amount of the GV / GC will be given.",
+   "validity": "The validity period is 365 days from the date of its issuance or depends on the condition of the purchase.",
+   "works_in_store": "would be accepted at AB's outlets in India.",
+   "works_online": "Redeem at select stores"
+  }
+ },
+ "maximize:affinity-1259": {
+  "can_combine_with_store_offers": "yes",
+  "excludes": [
+   "Product purchase at the outlet",
+   "Package purchase",
+   "Membership purchase",
+   "product, package or membership purchases at the outlet",
+   "another gift card"
+  ],
+  "max_vouchers_per_bill": "unlimited",
+  "one_time_use": "no",
+  "partial_redemption": "yes",
+  "spend_scope": "Services at salons, spas and clinics listed on the LUZO app",
+  "validity": "12 months from date of purchase",
+  "works_in_store": "yes",
+  "works_online": "yes",
+  "quotes": {
+   "can_combine_with_store_offers": "Can be clubbed with other offers? Yes, clubbable with other offers / coupons",
+   "excludes": "Cannot be used for product / package / membership purchase at the outlet.",
+   "max_vouchers_per_bill": "Can the cards be clubbed? Use several gift cards in one purchase",
+   "one_time_use": "Multi-Use or Single Use? Can be used multiple times",
+   "partial_redemption": "Partial redemption is allowed and the balance can be used for multiple payments via the app",
+   "spend_scope": "Only valid at salons, spas and clinics listed on the LUZO app.",
+   "validity": "Gift card is valid for 12 months from the date of purchase.",
+   "works_in_store": "Only valid at salons, spas and clinics listed on the LUZO app.",
+   "works_online": "After your services, pay your bill via LUZO and select \"Use Gift Card\" on the payment page to redeem."
+  }
+ },
+ "maximize:air-india": {
+  "can_combine_with_store_offers": "yes",
+  "excludes": [
+   "Upgrades",
+   "Travel insurance",
+   "3rd party services",
+   "Group bookings",
+   "travel agents"
+  ],
+  "max_vouchers_per_bill": 3,
+  "one_time_use": "yes",
+  "partial_redemption": "no",
+  "spend_scope": "Air India tickets and ancillary products",
+  "validity": "up to 12 months",
+  "works_in_store": "no",
+  "works_online": "yes",
+  "quotes": {
+   "can_combine_with_store_offers": "Can be combined with offers, discounts, or promotions on Air India’s website.",
+   "excludes": "Redeemable for tickets and ancillary products only (not upgrades, travel insurance, or 3rd party services).\nFully transferable but cannot be resold.\nOffline redemption is not allowed (e.g., airport counters).\nNot valid for group bookings.",
+   "max_vouchers_per_bill": "Up to 3 GVs/GCs can be used in one transaction.",
+   "one_time_use": "Multi-Use or Single Use? Must use the full balance in one go",
+   "partial_redemption": "Multi-Use or Single Use? Must use the full balance in one go",
+   "spend_scope": "Redeemable for tickets and ancillary products only (not upgrades, travel insurance, or 3rd party services).",
+   "validity": "Validity Valid for upto 12 months",
+   "works_in_store": "Offline redemption is not allowed (e.g., airport counters).",
+   "works_online": "Valid only on Air India website and mobile app."
+  }
+ },
+ "maximize:air-india-1089": {
+  "can_combine_with_store_offers": "yes",
+  "excludes": [
+   "Flight fare",
+   "Travel insurance",
+   "Upgrades",
+   "Third-party services",
+   "Group bookings",
+   "offers tied to a specific payment method",
+   "location: bookings outside Point of Sale India"
+  ],
+  "max_vouchers_per_bill": "unlimited",
+  "one_time_use": "no",
+  "partial_redemption": "yes",
+  "spend_scope": "Seat Selection, Extra Baggage, ZipAhead and Sports Equipment only",
+  "validity": "180 days from date of activation",
+  "works_in_store": "no",
+  "works_online": "yes",
+  "quotes": {
+   "can_combine_with_store_offers": "Gift Cards can be combined with Air India promotional offers, except offers tied to a specific payment method.",
+   "excludes": "Gift Cards cannot be used for: Flight fare, Travel insurance, Upgrades, Third-party services, Group bookings",
+   "max_vouchers_per_bill": "Can the cards be clubbed? Use several gift cards in one purchase",
+   "one_time_use": "Multi-Use or Single Use? Can be used multiple times",
+   "partial_redemption": "Partial redemption is supported where applicable. The remaining balance stays available until expiry.",
+   "spend_scope": "Valid only for purchasing Seat Selection, Extra Baggage, ZipAhead, and Sports Equipment.",
+   "validity": "Valid for 180 days from the date of activation.",
+   "works_in_store": "Gift Cards cannot be redeemed through airport counters, customer service centres, or call centres.",
+   "works_online": "The Air India Ancillary Gift Card is redeemable only on the Air India website and mobile app."
+  }
+ },
+ "maximize:air-india-409": {
+  "can_combine_with_store_offers": "yes",
+  "excludes": [
+   "Travel insurance",
+   "Upgrades",
+   "Third-party goods/services",
+   "Group travel",
+   "travel agents"
+  ],
+  "max_vouchers_per_bill": 3,
+  "one_time_use": "no",
+  "partial_redemption": "yes",
+  "spend_scope": "Air India tickets and ancillary products",
+  "validity": "until the date on the card (listed as up to 12 months)",
+  "works_in_store": "no",
+  "works_online": "yes",
+  "quotes": {
+   "can_combine_with_store_offers": "Gift Cards can be combined with ongoing offers on Air India’s website.",
+   "excludes": "Gift Cards cannot be used for travel insurance, upgrades, or third-party goods/services.\nGift Cards are fully transferable but cannot be resold.\nUnlawful resale is grounds for seizure and cancellation without compensation.\nDenomination range is between INR 1,000 and INR 2,00,000.\nGift Cards cannot be redeemed offline, such as at airport ticketing centres.\nGift Cards cannot be redeemed for group travel.",
+   "max_vouchers_per_bill": "Up to 3 Gift Cards can be used in a single transaction.",
+   "one_time_use": "Multi-Use or Single Use? Can be used multiple times",
+   "partial_redemption": "Unused balance remains until the expiry date",
+   "spend_scope": "Gift Cards can be used only on Air India website and mobile app for tickets and ancillary products.",
+   "validity": "Gift Cards are valid until the date mentioned on them",
+   "works_in_store": "Gift Cards cannot be redeemed offline, such as at airport ticketing centres.",
+   "works_online": "Gift Cards can be used only on Air India website and mobile app for tickets and ancillary products."
+  }
+ },
+ "maximize:airport-sim-1138": {
+  "can_combine_with_store_offers": "no",
+  "excludes": [
+   "location: some keys are region-locked to the country of purchase"
+  ],
+  "max_vouchers_per_bill": 1,
+  "one_time_use": "yes",
+  "partial_redemption": "no",
+  "spend_scope": "Airport Sim game key (activated on Steam or GOG)",
+  "validity": "up to 6 months from purchase",
+  "works_online": "yes",
+  "quotes": {
+   "can_combine_with_store_offers": "Can be clubbed with other offers? No, can''t club with other offers / coupons",
+   "excludes": "Certain game keys may be region-locked and can only be redeemed in the country where they were purchased.",
+   "max_vouchers_per_bill": "Can the cards be clubbed? Multiple cards can''t be clubbed",
+   "one_time_use": "Game can only be redeemed once.",
+   "partial_redemption": "Multi-Use or Single Use? Must use the full balance in one go",
+   "spend_scope": "Redeemable on Steam or GOG, depending on the activation method provided.",
+   "validity": "Validity Valid upto 6 Months from purchase",
+   "works_online": "Redeemable on Steam or GOG, depending on the activation method provided."
+  }
+ },
+ "maximize:ajio": {
+  "excludes": [
+   "Other gift cards",
+   "Fine jewellery",
+   "Silver coins",
+   "Gold coins",
+   "H&M branded products",
+   "silver and gold coins"
+  ],
+  "max_vouchers_per_bill": "unlimited",
+  "one_time_use": "no",
+  "partial_redemption": "yes",
+  "validity": "12 months from date of issue",
+  "works_in_store": "no",
+  "works_online": "yes",
+  "quotes": {
+   "excludes": "The card cannot be used to buy other gift cards.\nIt is non-redeemable for cash or credit and cannot be reloaded.\nNot valid for purchases of fine jewellery, silver, and gold coins.\nE-Gift Card must be added to the AJIO Wallet as AJIO Cash for use.\nOnce added, the value becomes non-transferable to other accounts or bank accounts.\nValidity of the card is 12 months from the date of issue.\nAJIO Cash loaded from the gift card is valid for 365 days from loading.\nPartial usage allowed—remaining balance will stay as AJIO Cash.\nIf purchase exceeds card value, the user must pay the balance amount.\nTaxes and other charges arising from the use of the card are borne by the user.\nHolder is responsible for safety and loss of the gift card.\nOrders placed using the card are subject to product availability and AJIO's terms.\nReturns must follow AJIO's standard Return Policy.\nE-Gift Card is not applicable for H&M branded products.",
+   "max_vouchers_per_bill": "Can the cards be clubbed? Yes, multiple gift cards can be added to AJIO Wallet",
+   "one_time_use": "Multi-Use or Single Use? Can be used multiple times until balance is exhausted",
+   "partial_redemption": "Partial usage allowed—remaining balance will stay as AJIO Cash.",
+   "validity": "Validity of the card is 12 months from the date of issue.",
+   "works_in_store": "is redeemable only on the AJIO desktop website, mobile site, or app.",
+   "works_online": "is redeemable only on the AJIO desktop website, mobile site, or app."
+  }
+ },
+ "maximize:ajio-luxe": {
+  "can_combine_with_store_offers": "no",
+  "excludes": [
+   "Other gift cards"
+  ],
+  "max_vouchers_per_bill": 1,
+  "one_time_use": "yes",
+  "partial_redemption": "yes",
+  "validity": "up to 12 months",
+  "works_in_store": "no",
+  "works_online": "yes",
+  "quotes": {
+   "can_combine_with_store_offers": "Can be clubbed with other offers? No, can't club with other offers / coupons",
+   "excludes": "GV/GC cannot be used to purchase other gift cards.",
+   "max_vouchers_per_bill": "Can the cards be clubbed? Multiple cards can't be clubbed",
+   "one_time_use": "This is a one-time use GV/GC; once added to AJIO Wallet, balance remains as AJIO Cash.",
+   "partial_redemption": "If order value is less than GV/GC, balance stays as AJIO Cash (valid until card expiry).",
+   "validity": "Validity Valid for upto 12 months",
+   "works_in_store": "GV/GC is redeemable only on luxe.ajio.com or AJIO App.",
+   "works_online": "GV/GC is redeemable only on luxe.ajio.com or AJIO App."
+  }
+ },
+ "maximize:ajio-luxe-700": {
+  "can_combine_with_store_offers": "yes",
+  "excludes": [
+   "Other gift cards",
+   "H&M products",
+   "Gold or silver coins",
+   "Fine jewellery",
+   "Other products excluded by AJIO"
+  ],
+  "max_vouchers_per_bill": "unlimited",
+  "one_time_use": "no",
+  "partial_redemption": "yes",
+  "spend_scope": "Eligible AJIO Luxe products only",
+  "validity": "up to 12 months",
+  "works_in_store": "no",
+  "works_online": "yes",
+  "quotes": {
+   "can_combine_with_store_offers": "Can be clubbed with other offers? Yes, clubbable with other offers / coupons",
+   "excludes": "The Gift Card cannot be used to purchase other Gift Cards.\nThe Gift Card value must first be added to your AJIO Wallet as AJIO Cash before redemption.\nOnce added to the AJIO Wallet, the balance can be used across multiple purchases until exhausted or expired.\nAny unused balance will remain in the AJIO Wallet and can be used for future eligible purchases within the validity period.\nIf your purchase exceeds the available Gift Card balance, the remaining amount must be paid using another payment method.\nGift Cards cannot be redeemed for cash, transferred, reloaded, exchanged, or resold.\nGift Cards cannot be used to purchase excluded products such as H&M products, gold or silver coins, fine jewellery, or other products excluded by AJIO.",
+   "max_vouchers_per_bill": "Can the cards be clubbed? Use several gift cards in one purchase",
+   "one_time_use": "Once added to the AJIO Wallet, the balance can be used across multiple purchases until exhausted or expired.",
+   "partial_redemption": "Any unused balance will remain in the AJIO Wallet and can be used for future eligible purchases within the validity period.",
+   "spend_scope": "The Gift Card is valid only for eligible AJIO Luxe products.",
+   "validity": "Validity Valid for upto 12 months",
+   "works_in_store": "Gift Cards can be redeemed only on the AJIO website and mobile application.",
+   "works_online": "Gift Cards can be redeemed only on the AJIO website and mobile application."
+  }
+ },
+ "maximize:aldo": {
+  "max_vouchers_per_bill": "unlimited",
+  "one_time_use": "no",
+  "partial_redemption": "yes",
+  "validity": "up to 6 months",
+  "works_in_store": "yes",
+  "works_online": "no",
+  "quotes": {
+   "max_vouchers_per_bill": "Can the cards be clubbed? Use several gift cards in one purchase",
+   "one_time_use": "Multi-Use or Single Use? Can be used multiple times",
+   "partial_redemption": "Multi-Use or Single Use? Can be used multiple times",
+   "validity": "Validity Valid for upto 6 months",
+   "works_in_store": "Where to Redeem? Redeem at select stores (Aldo, Victoria’s Secret, etc.)",
+   "works_online": "Where to Redeem? Redeem at select stores (Aldo, Victoria’s Secret, etc.)"
+  }
+ },
+ "maximize:aliste": {
+  "can_combine_with_store_offers": "no",
+  "max_vouchers_per_bill": 1,
+  "one_time_use": "yes",
+  "partial_redemption": "no",
+  "spend_scope": "Aliste subscription plans",
+  "validity": "up to 6 months",
+  "works_in_store": "no",
+  "works_online": "yes",
+  "quotes": {
+   "can_combine_with_store_offers": "This GV/GC cannot be combined with any ongoing offers on the website.",
+   "max_vouchers_per_bill": "Only one GV/GC can be used per subscription.",
+   "one_time_use": "This GV/GC is valid for one-time use only and has an expiration date.",
+   "partial_redemption": "Multi-Use or Single Use? Must use the full balance in one go",
+   "spend_scope": "is valid only on subscription.alistetechnologies.com.",
+   "validity": "Validity Valid for upto 6 months",
+   "works_in_store": "is valid only on subscription.alistetechnologies.com.",
+   "works_online": "is valid only on subscription.alistetechnologies.com."
+  }
+ },
+ "maximize:allen-solly": {
+  "can_combine_with_store_offers": "no",
+  "delivery_wait": "usually instant; up to 24 hours",
+  "max_vouchers_per_bill": "unlimited",
+  "one_time_use": "yes",
+  "partial_redemption": "no",
+  "spend_scope": "Merchandise at participating Allen Solly exclusive stores",
+  "validity": "1 year from date of issuance",
+  "works_in_store": "yes",
+  "works_online": "no",
+  "quotes": {
+   "can_combine_with_store_offers": "Can be clubbed with other offers? No, can't club with other offers / coupons",
+   "delivery_wait": "E-Gift Cards are normally delivered instantly, but due to system issues, delivery may be delayed up to 24 hours.",
+   "max_vouchers_per_bill": "Can the cards be clubbed? Use several gift cards in one purchase",
+   "one_time_use": "This E-Gift Card can be redeemed just once.",
+   "partial_redemption": "Multi-Use or Single Use? Must use the full balance in one go",
+   "spend_scope": "solely for the purchase of merchandise at participating Allen Solly exclusive stores only.",
+   "validity": "This EGC shall have a validity period of 1 year from the date of issuance.",
+   "works_in_store": "This E-Gift Card can be used across all Allen Solly stores only.",
+   "works_online": "This E-Gift Card can be used across all Allen Solly stores only."
+  }
+ },
+ "maximize:amazon-448": {
+  "can_combine_with_store_offers": "no",
+  "delivery_wait": "usually instant; up to 24-48 hours",
+  "excludes": [
+   "Amazon Business marketplace"
+  ],
+  "max_vouchers_per_bill": 1,
+  "one_time_use": "no",
+  "partial_redemption": "yes",
+  "spend_scope": "Products on the Amazon Fresh page on Amazon.in",
+  "validity": "12 months from date of activation",
+  "works_online": "yes",
+  "quotes": {
+   "can_combine_with_store_offers": "Can be clubbed with other offers? No, can't club with other offers / coupons",
+   "delivery_wait": "Delivery is usually instant but may be delayed up to 24–48 hours due to system issues.",
+   "excludes": "Not valid on Amazon Business marketplace.",
+   "max_vouchers_per_bill": "Can the cards be clubbed? Multiple cards can't be clubbed",
+   "one_time_use": "Multi-Use or Single Use? Can be used multiple times",
+   "partial_redemption": "Multi-Use or Single Use? Can be used multiple times",
+   "spend_scope": "Can only be used to purchase products listed on the Amazon Fresh page on Amazon.in.",
+   "validity": "Valid for 12 months from the date of activation.",
+   "works_online": "Where to Redeem? Redeem Online on website / app"
+  }
+ },
+ "maximize:amazon-547": {
+  "can_combine_with_store_offers": "no",
+  "delivery_wait": "up to 24 hours",
+  "excludes": [
+   "Physical or digital products",
+   "Global Store items",
+   "Recharges",
+   "Bill payments",
+   "Ticket bookings",
+   "Financial products",
+   "Amazon Pay gift cards",
+   "Mixed orders with ineligible items",
+   "Amazon Business accounts",
+   "Prime via telecom or Google Play",
+   "existing Prime users (new users only)",
+   "telecom-provider or Google Play Prime subscribers"
+  ],
+  "max_vouchers_per_bill": 1,
+  "one_time_use": "yes",
+  "partial_redemption": "no",
+  "spend_scope": "Amazon Prime memberships (3/12 months, Prime Lite, Prime Shopping edition) or zero-value Amazon Pay Anytime Gift Cards",
+  "validity": "12 months from date of activation",
+  "works_online": "yes",
+  "quotes": {
+   "can_combine_with_store_offers": "Can be clubbed with other offers? No, can't club with other offers / coupons",
+   "delivery_wait": "e-gift card delivery may take up to 24 hours",
+   "excludes": "Amazon Prime Voucher cannot be used on Amazon Business accounts.\nCredit and Debit Cards issued outside India cannot be used to purchase Amazon Prime Voucher.\nThe voucher is valid only for new users subscribing to Amazon Prime for the first time.\nAmazon Prime Voucher cannot be used for physical or digital products, Global Store items, recharges, bill payments, ticket bookings, financial products, Amazon Pay gift cards, or mixed orders with ineligible items.\nCustomers with Prime activated via telecom providers (Airtel, Jio, VI, etc.) or Google Play subscriptions are not eligible to redeem this voucher.",
+   "max_vouchers_per_bill": "Can the cards be clubbed? Multiple cards can't be clubbed",
+   "one_time_use": "Amazon Prime Voucher can be redeemed only once per customer",
+   "partial_redemption": "Multi-Use or Single Use? Must use the full balance in one go",
+   "spend_scope": "can be used for Amazon Prime memberships (3/12 months, Prime Lite, Prime Shopping edition) or Amazon Pay Anytime Gift Cards (zero value) on Amazon.in.",
+   "validity": "The voucher has a validity of 12 months from the date of activation",
+   "works_online": "Where to Redeem? Redeem Online on website / app"
+  }
+ },
+ "maximize:amazon-549": {
+  "can_combine_with_store_offers": "no",
+  "excludes": [
+   "Amazon Global Store",
+   "Recharges",
+   "Bill payments",
+   "Ticket bookings",
+   "Financial products",
+   "Pre-loaded Amazon Pay gift cards",
+   "Mixed orders",
+   "Amazon Business accounts",
+   "Prime via telecom",
+   "Prime bought via Google Play",
+   "Amazon Global Store products",
+   "recharges, bill payments, ticket bookings, financial products",
+   "mixed orders with ineligible items",
+   "Prime via telecom providers (Airtel, VI, Jio)"
+  ],
+  "max_vouchers_per_bill": 1,
+  "one_time_use": "yes",
+  "partial_redemption": "no",
+  "spend_scope": "Amazon Prime 12-month membership or zero-value Amazon Pay Anytime Gift Cards",
+  "validity": "12 months from activation",
+  "works_online": "yes",
+  "quotes": {
+   "can_combine_with_store_offers": "Can be clubbed with other offers? No, can't club with other offers / coupons",
+   "excludes": "Cannot be used to buy: Products on Amazon Global Store\nCannot be used to buy: Recharges, bill payments, ticket bookings, financial products\nCannot be used to buy: Amazon Pay gift cards (pre-loaded)\nCannot be used to buy: Mixed orders (with ineligible items)\nCannot be redeemed: On Amazon Business accounts\nCannot be redeemed: If you have Prime via telecom providers (Airtel, VI, Jio)\nCannot be redeemed: if your current Prime subscription was purchased via Google Play",
+   "max_vouchers_per_bill": "Can the cards be clubbed? Multiple cards can't be clubbed",
+   "one_time_use": "Redeemable only once per customer",
+   "partial_redemption": "Multi-Use or Single Use? Must use the full balance in one go",
+   "spend_scope": "Valid for purchasing: Amazon Prime Memberships : 12-month\nAmazon Pay Anytime Gift Cards (inactive, zero-value)",
+   "validity": "Valid for 12 months from activation",
+   "works_online": "Where to Redeem? Redeem Online on website / app"
+  }
+ },
+ "maximize:amazon-prime-voucher---3-months-membership-550": {
+  "can_combine_with_store_offers": "no",
+  "excludes": [
+   "Global Store products",
+   "Bill payments",
+   "Recharges",
+   "Tickets",
+   "Financial products",
+   "Amazon Pay pre-loaded gift cards",
+   "Mixed orders",
+   "Amazon Business accounts",
+   "Telecom-activated Prime users",
+   "Google Play Prime subscribers",
+   "bill payments, recharges, tickets, financial products",
+   "mixed orders with ineligible items",
+   "telecom-activated Prime members",
+   "existing Prime users who subscribed via Google Play"
+  ],
+  "max_vouchers_per_bill": 1,
+  "one_time_use": "yes",
+  "partial_redemption": "no",
+  "spend_scope": "Amazon Prime membership",
+  "validity": "12 months from date of activation",
+  "works_online": "yes",
+  "quotes": {
+   "can_combine_with_store_offers": "Can be clubbed with other offers? No, can't club with other offers / coupons",
+   "excludes": "Cannot be used for: Global Store products, bill payments, recharges, tickets, financial products.\nCannot be used for: Buying Amazon Pay pre-loaded gift cards.\nCannot be used for: Mixed orders (if even one item is ineligible).\nCannot be used for: Redeeming on Amazon Business accounts.\nCannot be used by: Users with telecom-activated Prime memberships (e.g., via Airtel, Jio, VI).\nCannot be used by: Existing Prime users who subscribed via Google Play.",
+   "max_vouchers_per_bill": "Can the cards be clubbed? Multiple cards can't be clubbed",
+   "one_time_use": "Voucher cannot be reused and only one can be applied per customer.",
+   "partial_redemption": "Multi-Use or Single Use? Must use the full balance in one go",
+   "spend_scope": "Amazon Prime memberships activated via this voucher cannot be cancelled.",
+   "validity": "Expiry: 12 months from the date of activation.",
+   "works_online": "Where to Redeem? Redeem Online on website / app"
+  }
+ },
+ "maximize:american-eagle": {
+  "can_combine_with_store_offers": "yes",
+  "delivery_wait": "usually instant; up to 24 hours",
+  "max_vouchers_per_bill": "unlimited",
+  "one_time_use": "yes",
+  "partial_redemption": "no",
+  "validity": "1 year from date of issuance",
+  "works_in_store": "yes",
+  "works_online": "yes",
+  "quotes": {
+   "can_combine_with_store_offers": "Can be clubbed with other offers? Yes, clubbable with other offers / coupons",
+   "delivery_wait": "E-Gift Cards are generally delivered instantly but may be delayed up to 24 hours due to system issues.",
+   "max_vouchers_per_bill": "Can the cards be clubbed? Use several gift cards in one purchase",
+   "one_time_use": "Can be redeemed only once.",
+   "partial_redemption": "Multi-Use or Single Use? Must use the full balance in one go",
+   "validity": "Valid for 1 year from the date of issuance.",
+   "works_in_store": "Redeemable on all merchandise at aeo.in and all exclusive American Eagle Outfitters stores across India.",
+   "works_online": "Redeemable on all merchandise at aeo.in and all exclusive American Eagle Outfitters stores across India."
+  }
+ },
+ "maximize:american-tourister": {
+  "can_combine_with_store_offers": "yes",
+  "excludes": [
+   "Samsonite products discounted more than 30%",
+   "American Tourister products discounted more than 50%"
+  ],
+  "max_vouchers_per_bill": "unlimited",
+  "one_time_use": "yes",
+  "partial_redemption": "no",
+  "spend_scope": "Only products discounted up to 30% (Samsonite) or up to 50% (American Tourister)",
+  "validity": "up to 6 months",
+  "works_in_store": "yes",
+  "works_online": "no",
+  "quotes": {
+   "can_combine_with_store_offers": "Can be clubbed with other offers? Yes, clubbable with other offers / coupons",
+   "excludes": "GV will be Valid for redemption only on products on discount upto 30% in case of Samsonite and upto 50% on American Tourister respectively.",
+   "max_vouchers_per_bill": "Multiple GV's can be used in one single purchase",
+   "one_time_use": "American Tourister GV is a One-Time use Gift Voucher",
+   "partial_redemption": "Partial redemption of the voucher is not permitted.",
+   "spend_scope": "GV will be Valid for redemption only on products on discount upto 30% in case of Samsonite and upto 50% on American Tourister respectively.",
+   "validity": "Validity Valid for upto 6 months",
+   "works_in_store": "Where to Redeem? Redeem at store counters",
+   "works_online": "Where to Redeem? Redeem at store counters"
+  }
+ },
+ "maximize:apollo-diagnostics": {
+  "can_combine_with_store_offers": "no",
+  "excludes": [
+   "Medicines",
+   "Doctor consultations",
+   "FMCG products",
+   "Insurance purchases",
+   "insurance"
+  ],
+  "max_vouchers_per_bill": 1,
+  "one_time_use": "no",
+  "partial_redemption": "yes",
+  "spend_scope": "Diagnostic tests and health check packages on Apollo 24|7 only",
+  "validity": "up to 12 months",
+  "works_in_store": "no",
+  "works_online": "yes",
+  "quotes": {
+   "can_combine_with_store_offers": "Cannot be combined with any other offers, schemes, or discounts.",
+   "excludes": "Not applicable on medicines, doctor consultations, FMCG products, or insurance purchases.",
+   "max_vouchers_per_bill": "Can the cards be clubbed? Multiple cards can't be clubbed",
+   "one_time_use": "the same coupon code can be used multiple times to redeem the remaining balance until the full value is exhausted.",
+   "partial_redemption": "Partial redemption allowed",
+   "spend_scope": "Applicable only for diagnostic tests and health check packages on Apollo 24|7.",
+   "validity": "Validity Valid for upto 12 months",
+   "works_in_store": "Valid only on the Apollo 24|7 app and website",
+   "works_online": "Valid only on the Apollo 24|7 app and website"
+  }
+ },
+ "maximize:apollo-pharmacy-1091": {
+  "can_combine_with_store_offers": "no",
+  "excludes": [
+   "Cash on Delivery orders",
+   "Lab tests",
+   "Doctor consultations",
+   "FMCG products",
+   "Insurance"
+  ],
+  "max_vouchers_per_bill": 1,
+  "one_time_use": "no",
+  "partial_redemption": "yes",
+  "spend_scope": "Medicines (prescription and OTC) and eligible healthcare products",
+  "validity": "12 months from date of issuance",
+  "works_in_store": "yes",
+  "works_online": "yes",
+  "quotes": {
+   "can_combine_with_store_offers": "Cannot be combined with other offers, promotional codes, or corporate credits.",
+   "excludes": "Not eligible for Cash on Delivery (COD).\nNot applicable on lab tests, doctor consultations, FMCG products, or insurance purchases.",
+   "max_vouchers_per_bill": "Can the cards be clubbed? Multiple cards can't be clubbed",
+   "one_time_use": "the same Voucher Code and PIN can be used multiple times to redeem the remaining balance",
+   "partial_redemption": "Partial redemption allowed",
+   "spend_scope": "Valid on medicine purchases including Prescription & OTC products.",
+   "validity": "Voucher validity: 12 months from date of issuance",
+   "works_in_store": "Visit a participating Apollo Pharmacy store.",
+   "works_online": "Online Redemption (Apollo 24|7 App)"
+  }
+ },
+ "maximize:apollo-pharmacy-instore-784": {
+  "can_combine_with_store_offers": "no",
+  "excludes": [
+   "FMCG",
+   "DPCO",
+   "Apollo Brands",
+   "Doctor consultations",
+   "Lab tests and health checks",
+   "Hospital-based pharmacies",
+   "Surgical",
+   "Ayurvedic",
+   "Holland & Barrett",
+   "doctor consultations, lab tests, health checks",
+   "location: hospital-based pharmacies",
+   "location: Apollo 24/7 web and app"
+  ],
+  "max_spend_per_purchase": "2 e-cards per day",
+  "max_vouchers_per_bill": 1,
+  "one_time_use": "yes",
+  "partial_redemption": "no",
+  "spend_scope": "Pharma and medicines only",
+  "validity": "12 months from purchase date",
+  "works_in_store": "yes",
+  "works_online": "no",
+  "quotes": {
+   "can_combine_with_store_offers": "Can be clubbed with other offers? No, can't club with other offers / coupons",
+   "excludes": "This Card is not applicable in Hospitals based Pharmacies.\nAny dispute related to the E-Healing Card should be referred to the issuing company and the decision of the issuing company shall be final. In case of any legal disputes, the courts at Mumbai shall have the exclusive jurisdiction.\nApollo Pharmacy reserves the right to withdraw/ modify E-Healing Card scheme/offer before the completion of validity period without any notice or liability at its sole discretion.\nThis card can only be redeemed on Pharma/ Medicines/ and is not applicable on FMCG, DPCO & Apollo Brands.\nOffers such as SSO, Value Deals & Offers on Any FMCG, Apollo Brands, Surgical, Ayurvedic, and Holland & Barrett are not applicable.\nApollo E-Gift Card is not valid for doctor consultations, lab tests or health checks.",
+   "max_spend_per_purchase": "Customer can redeem only 2 (Two) e-cards / day at the participating Apollo Pharmacy retail outlets.",
+   "max_vouchers_per_bill": "Only One E-Healing Card can be used in one bill / transaction.",
+   "one_time_use": "this is a One-time use E-Healing Card with an expiration date.",
+   "partial_redemption": "Any such unused balance amount shall stand lapsed automatically.",
+   "spend_scope": "This card can only be redeemed on Pharma/ Medicines/",
+   "validity": "E-Healing Card is valid for 12 months from the purchase date.",
+   "works_in_store": "is only accepted at Apollo Pharmacy retail outlets and not applicable at Apollo 24/7 on Web / 247 App.",
+   "works_online": "is only accepted at Apollo Pharmacy retail outlets and not applicable at Apollo 24/7 on Web / 247 App."
+  }
+ },
+ "maximize:appyhigh-prime": {
+  "can_combine_with_store_offers": "no",
+  "excludes": [
+   "date: block-out dates set by AppyHigh"
+  ],
+  "max_vouchers_per_bill": 1,
+  "one_time_use": "yes",
+  "partial_redemption": "no",
+  "spend_scope": "AppyHigh Prime subscription",
+  "validity": "up to 6 months",
+  "works_in_store": "no",
+  "works_online": "yes",
+  "quotes": {
+   "can_combine_with_store_offers": "Cannot be combined with other offers on the website.",
+   "excludes": "Block-out dates may apply, updated by AppyHigh.",
+   "max_vouchers_per_bill": "Only one GV/GC per transaction.",
+   "one_time_use": "One-time use only; balance cannot be refunded.",
+   "partial_redemption": "Unused amount lapses automatically after use.",
+   "spend_scope": "Sign in with email → Click “Get AppyHigh Prime”",
+   "validity": "Validity Valid for upto 6 months",
+   "works_in_store": "GV/GC can be used only on in.appyhigh.com.",
+   "works_online": "GV/GC can be used only on in.appyhigh.com."
+  }
+ },
+ "maximize:archies-gallery": {
+  "can_combine_with_store_offers": "no",
+  "excludes": [
+   "date: block-out dates set by Archies"
+  ],
+  "max_vouchers_per_bill": "unlimited",
+  "one_time_use": "yes",
+  "partial_redemption": "no",
+  "validity": "up to 6 months",
+  "works_in_store": "yes",
+  "works_online": "yes",
+  "quotes": {
+   "can_combine_with_store_offers": "Can be clubbed with other offers? No, can't club with other offers / coupons",
+   "excludes": "This Instant Gift Voucher cannot be redeemed on specific block out dates.",
+   "max_vouchers_per_bill": "Multiple Instant Gift Vouchers can be used against one bill at the outlet",
+   "one_time_use": "Multi-Use or Single Use? Must use the full balance in one go",
+   "partial_redemption": "Partial redemption is not allowed",
+   "validity": "Validity Valid for upto 6 months",
+   "works_in_store": "The Gift Vouchers are acceptable at the outlet and online at archiesonline.com",
+   "works_online": "The Gift Vouchers are acceptable at the outlet and online at archiesonline.com"
+  }
+ },
+ "maximize:armani-exchange-luxe": {
+  "can_combine_with_store_offers": "no",
+  "excludes": [
+   "Airport stores",
+   "discounted (non full-price) merchandise",
+   "location: airport stores"
+  ],
+  "max_vouchers_per_bill": "unlimited",
+  "one_time_use": "yes",
+  "partial_redemption": "no",
+  "spend_scope": "Full-priced merchandise only",
+  "validity": "12 months from date of purchase",
+  "works_in_store": "yes",
+  "works_online": "yes",
+  "quotes": {
+   "can_combine_with_store_offers": "Can be clubbed with other offers? No, can't club with other offers / coupons",
+   "excludes": "It is not valid at airport stores.",
+   "max_vouchers_per_bill": "Multiple Luxe Gift Cards can be used in a single transaction.",
+   "one_time_use": "The Luxe Gift Card can be redeemed only once until expiry and only against full-priced merchandise.",
+   "partial_redemption": "No refund or credit note will be issued for any unused balance.",
+   "spend_scope": "The Luxe Gift Card can be redeemed only once until expiry and only against full-priced merchandise.",
+   "validity": "is valid for 12 months from the date of purchase.",
+   "works_in_store": "The gift card is redeemable at more than 45 participating brands across India.",
+   "works_online": "The gift card can also be redeemed on the following brand websites:"
+  }
+ }
+}
