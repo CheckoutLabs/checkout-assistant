@@ -247,7 +247,7 @@ export function HubbleBrandCard({ brand, merchant, query, initialAmount = null, 
         rightIcon={<I.arrowRight size={16} />}
         _hover={{ bg: 'amber', filter: 'brightness(0.95)' }}
       >
-        {offer ? `Buy ${split ? `${parts.length} vouchers ` : ''}for ${fmt(Math.round(offer.you_pay))}` : 'Buy voucher'}
+        {offer ? `Buy ${split ? `${parts.length} ` : ''}for ${fmt(Math.round(offer.you_pay))}` : 'Buy voucher'}
       </Button>
 
       {problem && !offer && (
