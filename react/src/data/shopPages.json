@@ -998,6 +998,16 @@
     "hubble": null,
     "sellers": [
       {
+        "source": "woohoo",
+        "label": "Woohoo",
+        "pct": 5,
+        "upi_pct": 5,
+        "card_pct": 2,
+        "url": "https://www.woohoo.in/google-play-gift-code",
+        "checked": "2026-12-28",
+        "labels": []
+      },
+      {
         "source": "maximize",
         "label": "Maximize",
         "pct": 3.25,
@@ -1025,8 +1035,8 @@
       }
     ],
     "best": {
-      "source": "maximize",
-      "pct": 3.25
+      "source": "woohoo",
+      "pct": 5
     },
     "online": true,
     "offline": false,
@@ -1041,6 +1051,9 @@
     "multiUse": true,
     "canClub": null,
     "history": {
+      "woohoo": {
+        "2026-12-28": 5
+      },
       "maximize": {
         "2026-11-05": 3.25
       }
@@ -1108,6 +1121,16 @@
         "labels": []
       },
       {
+        "source": "woohoo",
+        "label": "Woohoo",
+        "pct": 2,
+        "upi_pct": 2,
+        "card_pct": null,
+        "url": "https://www.woohoo.in/flipkart-instant-egift-card",
+        "checked": "2026-12-28",
+        "labels": []
+      },
+      {
         "source": "gyftr",
         "label": "Gyftr",
         "pct": 1.5,
@@ -1161,6 +1184,9 @@
         "2026-07-26": 1.25,
         "2026-11-05": 1.75,
         "2026-12-28": 2.05
+      },
+      "woohoo": {
+        "2026-12-28": 2
       },
       "gyftr": {
         "2026-07-02": 1.5
@@ -1241,6 +1267,16 @@
         ]
       },
       {
+        "source": "woohoo",
+        "label": "Woohoo",
+        "pct": 3,
+        "upi_pct": 3,
+        "card_pct": null,
+        "url": "https://www.woohoo.in/croma-egift-card",
+        "checked": "2026-12-28",
+        "labels": []
+      },
+      {
         "source": "maximize",
         "label": "Maximize",
         "pct": 2.5,
@@ -1300,6 +1336,9 @@
       "gyftr": {
         "2026-07-02": 2.0,
         "2026-11-09": 3.0
+      },
+      "woohoo": {
+        "2026-12-28": 3
       },
       "maximize": {
         "2026-07-26": 2.5
@@ -1509,6 +1548,16 @@
     },
     "sellers": [
       {
+        "source": "woohoo",
+        "label": "Woohoo",
+        "pct": 6,
+        "upi_pct": 6,
+        "card_pct": 4,
+        "url": "https://www.woohoo.in/yatra-e-gift-cards-instant-voucher",
+        "checked": "2026-12-28",
+        "labels": []
+      },
+      {
         "source": "maximize",
         "label": "Maximize",
         "pct": 5.25,
@@ -1544,8 +1593,8 @@
       }
     ],
     "best": {
-      "source": "maximize",
-      "pct": 5.25
+      "source": "woohoo",
+      "pct": 6
     },
     "online": true,
     "offline": false,
@@ -1564,6 +1613,9 @@
     "history": {
       "dealo": {
         "2026-11-03": 5.0
+      },
+      "woohoo": {
+        "2026-12-28": 6
       },
       "maximize": {
         "2026-07-26": 5.25
@@ -1758,6 +1810,16 @@
         "labels": []
       },
       {
+        "source": "woohoo",
+        "label": "Woohoo",
+        "pct": 21,
+        "upi_pct": 21,
+        "card_pct": 19,
+        "url": "https://www.woohoo.in/pvr-inox-e-gift-card",
+        "checked": "2026-12-28",
+        "labels": []
+      },
+      {
         "source": "gyftr",
         "label": "Gyftr",
         "pct": 19.0,
@@ -1827,6 +1889,9 @@
         "2026-11-05": 10.0,
         "2026-12-28": 21.5
       },
+      "woohoo": {
+        "2026-12-28": 21
+      },
       "gyftr": {
         "2026-07-02": 18.0,
         "2026-11-09": 16.0,
@@ -1874,6 +1939,16 @@
     },
     "sellers": [
       {
+        "source": "woohoo",
+        "label": "Woohoo",
+        "pct": 5,
+        "upi_pct": 5,
+        "card_pct": 3,
+        "url": "https://www.woohoo.in/bookmyshow-spl-gift-voucher",
+        "checked": "2026-12-28",
+        "labels": []
+      },
+      {
         "source": "maximize",
         "label": "Maximize",
         "pct": 4.0,
@@ -1905,8 +1980,8 @@
       }
     ],
     "best": {
-      "source": "maximize",
-      "pct": 4.0
+      "source": "woohoo",
+      "pct": 5
     },
     "online": true,
     "offline": false,
@@ -1928,6 +2003,9 @@
       "dealo": {
         "2026-11-03": 2.0,
         "2026-12-09": 3.0
+      },
+      "woohoo": {
+        "2026-12-28": 5
       },
       "maximize": {
         "2026-07-26": 3.75,
@@ -1971,6 +2049,16 @@
       ]
     },
     "sellers": [
+      {
+        "source": "woohoo",
+        "label": "Woohoo",
+        "pct": 5,
+        "upi_pct": 5,
+        "card_pct": 4,
+        "url": "https://www.woohoo.in/uber-e-gift-card",
+        "checked": "2026-12-28",
+        "labels": []
+      },
       {
         "source": "maximize",
         "label": "Maximize",
@@ -2047,6 +2135,9 @@
       "dealo": {
         "2026-11-03": 4.0,
         "2026-12-17": 5.0
+      },
+      "woohoo": {
+        "2026-12-28": 5
       },
       "maximize": {
         "2026-11-05": 4.0
@@ -2151,6 +2242,16 @@
         "value_cap": null,
         "checked": "2026-12-28",
         "labels": []
+      },
+      {
+        "source": "woohoo",
+        "label": "Woohoo",
+        "pct": 3,
+        "upi_pct": 3,
+        "card_pct": null,
+        "url": "https://www.woohoo.in/bigbasket-e-gift-card-instant-voucher",
+        "checked": "2026-12-28",
+        "labels": []
       }
     ],
     "best": {
@@ -2186,6 +2287,9 @@
       },
       "maximize": {
         "2026-11-05": 3.0
+      },
+      "woohoo": {
+        "2026-12-28": 3
       }
     }
   },
@@ -2357,6 +2461,16 @@
     },
     "sellers": [
       {
+        "source": "woohoo",
+        "label": "Woohoo",
+        "pct": 1,
+        "upi_pct": 1,
+        "card_pct": null,
+        "url": "https://www.woohoo.in/zepto-e-gift-instant-voucher",
+        "checked": "2026-12-28",
+        "labels": []
+      },
+      {
         "source": "maximize",
         "label": "Maximize",
         "pct": 0.75,
@@ -2399,6 +2513,9 @@
     "history": {
       "dealo": {
         "2026-12-13": 1.0
+      },
+      "woohoo": {
+        "2026-12-28": 1
       },
       "maximize": {
         "2026-07-26": 1.25,
@@ -2709,6 +2826,16 @@
         "value_cap": null,
         "checked": "2026-12-28",
         "labels": []
+      },
+      {
+        "source": "woohoo",
+        "label": "Woohoo",
+        "pct": 5,
+        "upi_pct": 5,
+        "card_pct": 3,
+        "url": "https://www.woohoo.in/ikea-ind-e-gift-instant-voucher",
+        "checked": "2026-12-28",
+        "labels": []
       }
     ],
     "best": {
@@ -2735,6 +2862,9 @@
       },
       "maximize": {
         "2026-11-05": 5.0
+      },
+      "woohoo": {
+        "2026-12-28": 5
       }
     }
   },
@@ -2797,6 +2927,16 @@
         "value_cap": null,
         "checked": "2026-12-28",
         "labels": []
+      },
+      {
+        "source": "woohoo",
+        "label": "Woohoo",
+        "pct": 6,
+        "upi_pct": 6,
+        "card_pct": 4,
+        "url": "https://www.woohoo.in/urban-ladder-e-gift-instant-voucher",
+        "checked": "2026-12-28",
+        "labels": []
       }
     ],
     "best": {
@@ -2823,6 +2963,9 @@
       },
       "maximize": {
         "2026-07-26": 6.0
+      },
+      "woohoo": {
+        "2026-12-28": 6
       }
     }
   },
@@ -2925,6 +3068,16 @@
             "quote": "The GV/e-Pay can be clubbed with the existing offers. GV/e-Pay cannot be redeemed on specific block-out dates as may be intimated /updated by Jubilant FoodWorks Ltd./ Domino’s on its website from time to time."
           }
         ]
+      },
+      {
+        "source": "woohoo",
+        "label": "Woohoo",
+        "pct": 9,
+        "upi_pct": 9,
+        "card_pct": 7,
+        "url": "https://www.woohoo.in/dominos-e-gift-voucher",
+        "checked": "2026-12-28",
+        "labels": []
       }
     ],
     "best": {
@@ -2961,6 +3114,9 @@
         "2026-07-02": 17.0,
         "2026-11-09": 12.0,
         "2026-12-28": 14.0
+      },
+      "woohoo": {
+        "2026-12-28": 9
       }
     }
   },
@@ -3175,6 +3331,16 @@
         ]
       },
       {
+        "source": "woohoo",
+        "label": "Woohoo",
+        "pct": 6,
+        "upi_pct": 6,
+        "card_pct": null,
+        "url": "https://www.woohoo.in/kfc-e-gift-instant-voucher",
+        "checked": "2026-12-28",
+        "labels": []
+      },
+      {
         "source": "gyftr",
         "label": "Gyftr",
         "pct": 3.0,
@@ -3227,6 +3393,9 @@
       },
       "maximize": {
         "2026-11-05": 6.25
+      },
+      "woohoo": {
+        "2026-12-28": 6
       },
       "gyftr": {
         "2026-07-02": 3.0
@@ -3292,6 +3461,16 @@
         "labels": []
       },
       {
+        "source": "woohoo",
+        "label": "Woohoo",
+        "pct": 10,
+        "upi_pct": 10,
+        "card_pct": null,
+        "url": "https://www.woohoo.in/subway-instant-voucher",
+        "checked": "2026-12-28",
+        "labels": []
+      },
+      {
         "source": "gyftr",
         "label": "Gyftr",
         "pct": 7.0,
@@ -3347,6 +3526,9 @@
       "maximize": {
         "2026-07-26": 10.0,
         "2026-12-28": 13.0
+      },
+      "woohoo": {
+        "2026-12-28": 10
       },
       "gyftr": {
         "2026-07-02": 25.0,
@@ -3433,6 +3615,16 @@
         "value_cap": null,
         "checked": "2026-12-28",
         "labels": []
+      },
+      {
+        "source": "woohoo",
+        "label": "Woohoo",
+        "pct": 6,
+        "upi_pct": 6,
+        "card_pct": null,
+        "url": "https://www.woohoo.in/starbucks-e-gift-instant-voucher",
+        "checked": "2026-12-28",
+        "labels": []
       }
     ],
     "best": {
@@ -3464,6 +3656,9 @@
       },
       "gyftr": {
         "2026-07-02": 8.0
+      },
+      "woohoo": {
+        "2026-12-28": 6
       }
     }
   },
@@ -3619,6 +3814,16 @@
     },
     "sellers": [
       {
+        "source": "woohoo",
+        "label": "Woohoo",
+        "pct": 11,
+        "upi_pct": 11,
+        "card_pct": null,
+        "url": "https://www.woohoo.in/westside-e-gift-card",
+        "checked": "2026-12-28",
+        "labels": []
+      },
+      {
         "source": "maximize",
         "label": "Maximize",
         "pct": 10.0,
@@ -3651,8 +3856,8 @@
       }
     ],
     "best": {
-      "source": "dealo",
-      "pct": 10.0
+      "source": "woohoo",
+      "pct": 11
     },
     "online": false,
     "offline": true,
@@ -3675,6 +3880,9 @@
     "history": {
       "dealo": {
         "2026-12-24": 10.0
+      },
+      "woohoo": {
+        "2026-12-28": 11
       },
       "maximize": {
         "2026-12-28": 10.0
@@ -3775,6 +3983,16 @@
             "quote": "The GV/GC can be clubbed with existing offers on its website/app/store."
           }
         ]
+      },
+      {
+        "source": "woohoo",
+        "label": "Woohoo",
+        "pct": 4,
+        "upi_pct": 4,
+        "card_pct": null,
+        "url": "https://www.woohoo.in/decathlon-e-gift-card",
+        "checked": "2026-12-28",
+        "labels": []
       }
     ],
     "best": {
@@ -3809,6 +4027,9 @@
       },
       "gyftr": {
         "2026-07-02": 4.0
+      },
+      "woohoo": {
+        "2026-12-28": 4
       }
     }
   },
@@ -4061,6 +4282,16 @@
             "quote": "The GV/e-Pay can be clubbed with any one of the existing offers."
           }
         ]
+      },
+      {
+        "source": "woohoo",
+        "label": "Woohoo",
+        "pct": 10,
+        "upi_pct": 10,
+        "card_pct": 10,
+        "url": "https://www.woohoo.in/skechers-e-gift-instant-voucher",
+        "checked": "2026-12-28",
+        "labels": []
       }
     ],
     "best": {
@@ -4087,6 +4318,9 @@
       },
       "gyftr": {
         "2026-07-02": 10.0
+      },
+      "woohoo": {
+        "2026-12-28": 10
       }
     }
   },
@@ -4184,6 +4418,16 @@
             "quote": "The GV/e-Pay can be clubbed with the existing offers."
           }
         ]
+      },
+      {
+        "source": "woohoo",
+        "label": "Woohoo",
+        "pct": 7,
+        "upi_pct": 7,
+        "card_pct": 7,
+        "url": "https://www.woohoo.in/bata-e-gift-card-instant-voucher",
+        "checked": "2026-12-28",
+        "labels": []
       }
     ],
     "best": {
@@ -4214,6 +4458,9 @@
       },
       "gyftr": {
         "2026-07-02": 7.0
+      },
+      "woohoo": {
+        "2026-12-28": 7
       }
     }
   },
@@ -4320,6 +4567,16 @@
             "quote": "The GV/GC can be clubbed with existing offers on its website/app/store."
           }
         ]
+      },
+      {
+        "source": "woohoo",
+        "label": "Woohoo",
+        "pct": 10,
+        "upi_pct": 10,
+        "card_pct": 9,
+        "url": "https://www.woohoo.in/lenskart-e-gift-voucher",
+        "checked": "2026-12-28",
+        "labels": []
       }
     ],
     "best": {
@@ -4350,6 +4607,9 @@
       },
       "gyftr": {
         "2026-07-02": 10.0
+      },
+      "woohoo": {
+        "2026-12-28": 10
       }
     }
   },
@@ -4415,6 +4675,16 @@
             "quote": "Gift Cards can be clubbed with selected offers and promotions."
           }
         ]
+      },
+      {
+        "source": "woohoo",
+        "label": "Woohoo",
+        "pct": 7,
+        "upi_pct": 7,
+        "card_pct": 5,
+        "url": "https://www.woohoo.in/boat-e-gift-card",
+        "checked": "2026-12-28",
+        "labels": []
       }
     ],
     "best": {
@@ -4442,6 +4712,9 @@
       },
       "maximize": {
         "2026-07-26": 7.0
+      },
+      "woohoo": {
+        "2026-12-28": 7
       }
     }
   },
@@ -5573,6 +5846,16 @@
             "quote": "The Gift Card cannot be combined with any other ongoing offers, discounts, cashback or promotional schemes available on the Goibibo website or app."
           }
         ]
+      },
+      {
+        "source": "woohoo",
+        "label": "Woohoo",
+        "pct": 6,
+        "upi_pct": 6,
+        "card_pct": 6,
+        "url": "https://www.woohoo.in/goibibo-generic-e-gift-card-instant-voucher",
+        "checked": "2026-12-28",
+        "labels": []
       }
     ],
     "best": {
@@ -5600,6 +5883,9 @@
       },
       "maximize": {
         "2026-12-28": 6.25
+      },
+      "woohoo": {
+        "2026-12-28": 6
       }
     }
   },
@@ -5916,6 +6202,16 @@
     },
     "sellers": [
       {
+        "source": "woohoo",
+        "label": "Woohoo",
+        "pct": 9,
+        "upi_pct": 9,
+        "card_pct": 7,
+        "url": "https://www.woohoo.in/mokobara-e-gift-instant-voucher",
+        "checked": "2026-12-28",
+        "labels": []
+      },
+      {
         "source": "maximize",
         "label": "Maximize",
         "pct": 8.0,
@@ -5939,8 +6235,8 @@
       }
     ],
     "best": {
-      "source": "maximize",
-      "pct": 8.0
+      "source": "woohoo",
+      "pct": 9
     },
     "online": true,
     "offline": true,
@@ -5956,6 +6252,9 @@
         "2026-11-10": 7.0,
         "2026-12-09": 7.5,
         "2026-12-10": 7.0
+      },
+      "woohoo": {
+        "2026-12-28": 9
       },
       "maximize": {
         "2026-07-26": 8.0
@@ -6061,6 +6360,16 @@
         "value_cap": null,
         "checked": "2026-12-28",
         "labels": []
+      },
+      {
+        "source": "woohoo",
+        "label": "Woohoo",
+        "pct": 6,
+        "upi_pct": 6,
+        "card_pct": 5,
+        "url": "https://www.woohoo.in/snitch-e-gift-instant-voucher",
+        "checked": "2026-12-28",
+        "labels": []
       }
     ],
     "best": {
@@ -6089,6 +6398,9 @@
       },
       "maximize": {
         "2026-11-05": 7.5
+      },
+      "woohoo": {
+        "2026-12-28": 6
       }
     }
   },
@@ -6428,6 +6740,16 @@
         "value_cap": null,
         "checked": "2026-12-28",
         "labels": []
+      },
+      {
+        "source": "woohoo",
+        "label": "Woohoo",
+        "pct": 9.5,
+        "upi_pct": 9.5,
+        "card_pct": 7.5,
+        "url": "https://www.woohoo.in/tata-cliq-luxury-egift-card",
+        "checked": "2026-12-28",
+        "labels": []
       }
     ],
     "best": {
@@ -6460,6 +6782,9 @@
       },
       "maximize": {
         "2026-11-05": 10.0
+      },
+      "woohoo": {
+        "2026-12-28": 9.5
       }
     }
   },
@@ -6505,6 +6830,16 @@
       "labels": []
     },
     "sellers": [
+      {
+        "source": "woohoo",
+        "label": "Woohoo",
+        "pct": 28,
+        "upi_pct": 28,
+        "card_pct": 26,
+        "url": "https://www.woohoo.in/cinepolis-qc-e-gift-instant-voucher",
+        "checked": "2026-12-28",
+        "labels": []
+      },
       {
         "source": "maximize",
         "label": "Maximize",
@@ -6563,8 +6898,8 @@
       }
     ],
     "best": {
-      "source": "maximize",
-      "pct": 27.25
+      "source": "woohoo",
+      "pct": 28
     },
     "online": true,
     "offline": false,
@@ -6582,6 +6917,9 @@
         "2026-11-18": 25.0,
         "2026-12-09": 25.5,
         "2026-12-10": 20.0
+      },
+      "woohoo": {
+        "2026-12-28": 28
       },
       "maximize": {
         "2026-07-26": 25.0,
@@ -6813,7 +7151,18 @@
         }
       ]
     },
-    "sellers": [],
+    "sellers": [
+      {
+        "source": "woohoo",
+        "label": "Woohoo",
+        "pct": 10,
+        "upi_pct": 10,
+        "card_pct": 10,
+        "url": "https://www.woohoo.in/luxe-e-gift-hamleys-instant-voucher",
+        "checked": "2026-12-28",
+        "labels": []
+      }
+    ],
     "best": {
       "source": "dealo",
       "pct": 10.0
@@ -6834,6 +7183,9 @@
     "history": {
       "dealo": {
         "2026-11-18": 10.0
+      },
+      "woohoo": {
+        "2026-12-28": 10
       }
     }
   },
@@ -7349,6 +7701,16 @@
     },
     "sellers": [
       {
+        "source": "woohoo",
+        "label": "Woohoo",
+        "pct": 12,
+        "upi_pct": 12,
+        "card_pct": null,
+        "url": "https://www.woohoo.in/cafe-coffee-day-e-gift-instant-voucher",
+        "checked": "2026-12-28",
+        "labels": []
+      },
+      {
         "source": "maximize",
         "label": "Maximize",
         "pct": 11.75,
@@ -7375,8 +7737,8 @@
       }
     ],
     "best": {
-      "source": "maximize",
-      "pct": 11.75
+      "source": "woohoo",
+      "pct": 12
     },
     "online": false,
     "offline": true,
@@ -7391,6 +7753,9 @@
     "history": {
       "dealo": {
         "2026-11-23": 10.0
+      },
+      "woohoo": {
+        "2026-12-28": 12
       },
       "maximize": {
         "2026-11-05": 11.75
@@ -10076,6 +10441,16 @@
             "quote": "This is a one-time use Gift Voucher."
           }
         ]
+      },
+      {
+        "source": "woohoo",
+        "label": "Woohoo",
+        "pct": 20,
+        "upi_pct": 20,
+        "card_pct": 19,
+        "url": "https://www.woohoo.in/just-lil-things-e-gift-instant-voucher",
+        "checked": "2026-12-28",
+        "labels": []
       }
     ],
     "best": {
@@ -10100,6 +10475,9 @@
       },
       "maximize": {
         "2026-07-26": 22.0
+      },
+      "woohoo": {
+        "2026-12-28": 20
       }
     }
   },
@@ -11262,6 +11640,16 @@
             "quote": "The GV/e-Pay can be clubbed with the existing offers and schemes."
           }
         ]
+      },
+      {
+        "source": "woohoo",
+        "label": "Woohoo",
+        "pct": 5,
+        "upi_pct": 5,
+        "card_pct": 5,
+        "url": "https://www.woohoo.in/soch-e-gift-card",
+        "checked": "2026-12-28",
+        "labels": []
       }
     ],
     "best": {
@@ -11296,6 +11684,9 @@
       "gyftr": {
         "2026-07-02": 5.0,
         "2026-11-09": 8.0
+      },
+      "woohoo": {
+        "2026-12-28": 5
       }
     }
   },
@@ -11474,6 +11865,16 @@
     },
     "sellers": [
       {
+        "source": "woohoo",
+        "label": "Woohoo",
+        "pct": 13.5,
+        "upi_pct": 13.5,
+        "card_pct": 12,
+        "url": "https://www.woohoo.in/miraggio-e-gift-card",
+        "checked": "2026-12-28",
+        "labels": []
+      },
+      {
         "source": "maximize",
         "label": "Maximize",
         "pct": 13.25,
@@ -11506,8 +11907,8 @@
       }
     ],
     "best": {
-      "source": "maximize",
-      "pct": 13.25
+      "source": "woohoo",
+      "pct": 13.5
     },
     "online": true,
     "offline": false,
@@ -11527,6 +11928,9 @@
     "history": {
       "dealo": {
         "2026-11-23": 12.0
+      },
+      "woohoo": {
+        "2026-12-28": 13.5
       },
       "maximize": {
         "2026-07-26": 13.25
@@ -11622,6 +12026,16 @@
             "quote": "This is a one-time use GV/GC. If the order value exceeds the GV/GC value, the difference must be paid using an alternative payment option. If the order value is less than the GV/GC value, it can’t be redeemed."
           }
         ]
+      },
+      {
+        "source": "woohoo",
+        "label": "Woohoo",
+        "pct": 12,
+        "upi_pct": 12,
+        "card_pct": 12,
+        "url": "https://www.woohoo.in/speedo-egift-card",
+        "checked": "2026-12-28",
+        "labels": []
       }
     ],
     "best": {
@@ -11648,6 +12062,9 @@
       },
       "gyftr": {
         "2026-07-02": 13.0
+      },
+      "woohoo": {
+        "2026-12-28": 12
       }
     }
   },
@@ -11883,6 +12300,16 @@
     },
     "sellers": [
       {
+        "source": "woohoo",
+        "label": "Woohoo",
+        "pct": 13.5,
+        "upi_pct": 13.5,
+        "card_pct": 12,
+        "url": "https://www.woohoo.in/chicco-e-gift-card",
+        "checked": "2026-12-28",
+        "labels": []
+      },
+      {
         "source": "maximize",
         "label": "Maximize",
         "pct": 12.75,
@@ -11907,8 +12334,8 @@
       }
     ],
     "best": {
-      "source": "maximize",
-      "pct": 12.75
+      "source": "woohoo",
+      "pct": 13.5
     },
     "online": true,
     "offline": true,
@@ -11925,6 +12352,9 @@
     "history": {
       "dealo": {
         "2026-11-23": 11.0
+      },
+      "woohoo": {
+        "2026-12-28": 13.5
       },
       "maximize": {
         "2026-11-05": 12.75
@@ -13945,6 +14375,16 @@
             "quote": "Vouchers cannot be combined with any other ongoing offer, discount, cashback, or promotion by EaseMyTrip."
           }
         ]
+      },
+      {
+        "source": "woohoo",
+        "label": "Woohoo",
+        "pct": 10,
+        "upi_pct": 10,
+        "card_pct": null,
+        "url": "https://www.woohoo.in/easemytrip-hotel-e-gift-card",
+        "checked": "2026-12-28",
+        "labels": []
       }
     ],
     "best": {
@@ -13973,6 +14413,9 @@
       },
       "maximize": {
         "2026-07-26": 10.0
+      },
+      "woohoo": {
+        "2026-12-28": 10
       }
     }
   },
@@ -14595,6 +15038,16 @@
             "quote": "This is a one-time use GV/GC."
           }
         ]
+      },
+      {
+        "source": "woohoo",
+        "label": "Woohoo",
+        "pct": 10,
+        "upi_pct": 10,
+        "card_pct": 10,
+        "url": "https://www.woohoo.in/luxe-e-gift-superdry-instant-voucher",
+        "checked": "2026-12-28",
+        "labels": []
       }
     ],
     "best": {
@@ -14625,6 +15078,9 @@
       "gyftr": {
         "2026-07-02": 13.0,
         "2026-11-09": 10.0
+      },
+      "woohoo": {
+        "2026-12-28": 10
       }
     }
   },
@@ -14876,7 +15332,18 @@
         }
       ]
     },
-    "sellers": [],
+    "sellers": [
+      {
+        "source": "woohoo",
+        "label": "Woohoo",
+        "pct": 10,
+        "upi_pct": 10,
+        "card_pct": 10,
+        "url": "https://www.woohoo.in/luxe-e-gift-armani-exchange-instant-voucher",
+        "checked": "2026-12-28",
+        "labels": []
+      }
+    ],
     "best": {
       "source": "dealo",
       "pct": 10.0
@@ -14901,6 +15368,9 @@
     "history": {
       "dealo": {
         "2026-11-23": 10.0
+      },
+      "woohoo": {
+        "2026-12-28": 10
       }
     }
   },
@@ -14979,6 +15449,16 @@
             "quote": "This is a one-time use GV/GC."
           }
         ]
+      },
+      {
+        "source": "woohoo",
+        "label": "Woohoo",
+        "pct": 10,
+        "upi_pct": 10,
+        "card_pct": 10,
+        "url": "https://www.woohoo.in/luxe-e-gift-michael-kors-instant-voucher",
+        "checked": "2026-12-28",
+        "labels": []
       }
     ],
     "best": {
@@ -15008,6 +15488,9 @@
       },
       "gyftr": {
         "2026-11-09": 10.0
+      },
+      "woohoo": {
+        "2026-12-28": 10
       }
     }
   },
@@ -15084,6 +15567,16 @@
             "quote": "The Luxe Gift Card is valid for one-time use only until expiry. If the purchase value exceeds the Gift Card value, the balance amount must be paid by the customer. No refund or credit note will be issued for any unused balance."
           }
         ]
+      },
+      {
+        "source": "woohoo",
+        "label": "Woohoo",
+        "pct": 10,
+        "upi_pct": 10,
+        "card_pct": 10,
+        "url": "https://www.woohoo.in/luxe-e-gift-coach-instant-voucher",
+        "checked": "2026-12-28",
+        "labels": []
       }
     ],
     "best": {
@@ -15113,6 +15606,9 @@
       },
       "maximize": {
         "2026-11-05": 10.0
+      },
+      "woohoo": {
+        "2026-12-28": 10
       }
     }
   },
@@ -15191,6 +15687,16 @@
             "quote": "This is a one-time use GV/GC."
           }
         ]
+      },
+      {
+        "source": "woohoo",
+        "label": "Woohoo",
+        "pct": 10,
+        "upi_pct": 10,
+        "card_pct": 10,
+        "url": "https://www.woohoo.in/luxe-e-gift-hugo-boss-instant-voucher",
+        "checked": "2026-12-28",
+        "labels": []
       }
     ],
     "best": {
@@ -15220,6 +15726,9 @@
       },
       "gyftr": {
         "2026-11-09": 10.0
+      },
+      "woohoo": {
+        "2026-12-28": 10
       }
     }
   },
@@ -15298,6 +15807,16 @@
             "quote": "This is a one-time use GV/GC."
           }
         ]
+      },
+      {
+        "source": "woohoo",
+        "label": "Woohoo",
+        "pct": 10,
+        "upi_pct": 10,
+        "card_pct": 10,
+        "url": "https://www.woohoo.in/luxe-e-gift-kate-spade-instant-voucher",
+        "checked": "2026-12-28",
+        "labels": []
       }
     ],
     "best": {
@@ -15327,6 +15846,9 @@
       },
       "gyftr": {
         "2026-11-09": 10.0
+      },
+      "woohoo": {
+        "2026-12-28": 10
       }
     }
   },
@@ -15467,6 +15989,16 @@
             "quote": "This is a one-time use GV/GC."
           }
         ]
+      },
+      {
+        "source": "woohoo",
+        "label": "Woohoo",
+        "pct": 10,
+        "upi_pct": 10,
+        "card_pct": 10,
+        "url": "https://www.woohoo.in/brooks-brothers-luxe-e-gift-card-instant-voucher",
+        "checked": "2026-12-28",
+        "labels": []
       }
     ],
     "best": {
@@ -15496,6 +16028,9 @@
       },
       "gyftr": {
         "2026-11-09": 10.0
+      },
+      "woohoo": {
+        "2026-12-28": 10
       }
     }
   },
@@ -15673,6 +16208,16 @@
             "quote": "This is a one-time use GV/GC."
           }
         ]
+      },
+      {
+        "source": "woohoo",
+        "label": "Woohoo",
+        "pct": 10,
+        "upi_pct": 10,
+        "card_pct": 10,
+        "url": "https://www.woohoo.in/satya-paul-luxe-e-gift-card-instant-voucher",
+        "checked": "2026-12-28",
+        "labels": []
       }
     ],
     "best": {
@@ -15702,6 +16247,9 @@
       },
       "gyftr": {
         "2026-11-09": 10.0
+      },
+      "woohoo": {
+        "2026-12-28": 10
       }
     }
   },
@@ -15776,6 +16324,16 @@
             "quote": "This is a one-time use GV/GC."
           }
         ]
+      },
+      {
+        "source": "woohoo",
+        "label": "Woohoo",
+        "pct": 10,
+        "upi_pct": 10,
+        "card_pct": 10,
+        "url": "https://www.woohoo.in/mother-care-luxe-e-gift-card-instant-voucher",
+        "checked": "2026-12-28",
+        "labels": []
       }
     ],
     "best": {
@@ -15805,6 +16363,9 @@
       },
       "gyftr": {
         "2026-11-09": 10.0
+      },
+      "woohoo": {
+        "2026-12-28": 10
       }
     }
   },
@@ -16249,6 +16810,16 @@
             "quote": "The GV/e-Pay can be clubbed with the existing offers."
           }
         ]
+      },
+      {
+        "source": "woohoo",
+        "label": "Woohoo",
+        "pct": 8,
+        "upi_pct": 8,
+        "card_pct": null,
+        "url": "https://www.woohoo.in/health-and-glow-e-gift-instant-voucher",
+        "checked": "2026-12-28",
+        "labels": []
       }
     ],
     "best": {
@@ -16276,6 +16847,9 @@
       },
       "gyftr": {
         "2026-08-05": 8.0
+      },
+      "woohoo": {
+        "2026-12-28": 8
       }
     }
   },
@@ -16320,6 +16894,16 @@
     },
     "sellers": [
       {
+        "source": "woohoo",
+        "label": "Woohoo",
+        "pct": 13.5,
+        "upi_pct": 13.5,
+        "card_pct": 11,
+        "url": "https://www.woohoo.in/indian-terrain-e-gift-instant-vouchers",
+        "checked": "2026-12-28",
+        "labels": []
+      },
+      {
         "source": "maximize",
         "label": "Maximize",
         "pct": 13.25,
@@ -16356,8 +16940,8 @@
       }
     ],
     "best": {
-      "source": "maximize",
-      "pct": 13.25
+      "source": "woohoo",
+      "pct": 13.5
     },
     "online": false,
     "offline": true,
@@ -16375,6 +16959,9 @@
     "history": {
       "dealo": {
         "2026-11-23": 10.0
+      },
+      "woohoo": {
+        "2026-12-28": 13.5
       },
       "maximize": {
         "2026-07-26": 13.25
@@ -16451,6 +17038,16 @@
             "quote": "This gift card redemption cannot be combined with any existing discount or offer. Valid on MRP sale only"
           }
         ]
+      },
+      {
+        "source": "woohoo",
+        "label": "Woohoo",
+        "pct": 8,
+        "upi_pct": 8,
+        "card_pct": null,
+        "url": "https://www.woohoo.in/linen-club-e-gift-instant-voucher",
+        "checked": "2026-12-28",
+        "labels": []
       }
     ],
     "best": {
@@ -16477,6 +17074,9 @@
       },
       "maximize": {
         "2026-07-26": 10.25
+      },
+      "woohoo": {
+        "2026-12-28": 8
       }
     }
   },
@@ -16699,6 +17299,16 @@
             "quote": "This is a ONE time use GV / GC."
           }
         ]
+      },
+      {
+        "source": "woohoo",
+        "label": "Woohoo",
+        "pct": 13,
+        "upi_pct": 13,
+        "card_pct": 12,
+        "url": "https://www.woohoo.in/chumbak-e-gift-card",
+        "checked": "2026-12-28",
+        "labels": []
       }
     ],
     "best": {
@@ -16725,6 +17335,9 @@
       },
       "maximize": {
         "2026-07-26": 13.0
+      },
+      "woohoo": {
+        "2026-12-28": 13
       }
     }
   },
@@ -16954,6 +17567,16 @@
             "quote": "Voucher cannot be clubbed with any other offer running at outlets"
           }
         ]
+      },
+      {
+        "source": "woohoo",
+        "label": "Woohoo",
+        "pct": 8,
+        "upi_pct": 8,
+        "card_pct": 6,
+        "url": "https://www.woohoo.in/punjab-grill-e-gift-card-instant-voucher",
+        "checked": "2026-12-28",
+        "labels": []
       }
     ],
     "best": {
@@ -16981,6 +17604,9 @@
       },
       "maximize": {
         "2026-07-26": 8.5
+      },
+      "woohoo": {
+        "2026-12-28": 8
       }
     }
   },
@@ -17048,6 +17674,16 @@
         "value_cap": null,
         "checked": "2026-12-28",
         "labels": []
+      },
+      {
+        "source": "woohoo",
+        "label": "Woohoo",
+        "pct": 13,
+        "upi_pct": 13,
+        "card_pct": 12,
+        "url": "https://www.woohoo.in/bikanervala-e-gift-instant-voucher",
+        "checked": "2026-12-28",
+        "labels": []
       }
     ],
     "best": {
@@ -17075,6 +17711,9 @@
       },
       "maximize": {
         "2026-07-26": 13.0
+      },
+      "woohoo": {
+        "2026-12-28": 13
       }
     }
   },
@@ -17185,6 +17824,16 @@
             "quote": "This is a one-time use GV/GC, and partial redemption is not allowed."
           }
         ]
+      },
+      {
+        "source": "woohoo",
+        "label": "Woohoo",
+        "pct": 5,
+        "upi_pct": 5,
+        "card_pct": 4,
+        "url": "https://www.woohoo.in/helios-e-gift-card-instant-voucher",
+        "checked": "2026-12-28",
+        "labels": []
       }
     ],
     "best": {
@@ -17214,6 +17863,9 @@
       },
       "gyftr": {
         "2026-07-02": 5.0
+      },
+      "woohoo": {
+        "2026-12-28": 5
       }
     }
   },
@@ -17773,6 +18425,16 @@
         "value_cap": null,
         "checked": "2026-12-28",
         "labels": []
+      },
+      {
+        "source": "woohoo",
+        "label": "Woohoo",
+        "pct": 10,
+        "upi_pct": 10,
+        "card_pct": 8,
+        "url": "https://www.woohoo.in/eatsure-b2c-e-gift-instant-voucher",
+        "checked": "2026-12-28",
+        "labels": []
       }
     ],
     "best": {
@@ -17804,6 +18466,9 @@
       },
       "maximize": {
         "2026-07-26": 10.0
+      },
+      "woohoo": {
+        "2026-12-28": 10
       }
     }
   },
@@ -17898,6 +18563,16 @@
             "quote": "GV/GC can be used to buy discounted items on the EatSure app, but it cannot be clubbed with other aggregator offers."
           }
         ]
+      },
+      {
+        "source": "woohoo",
+        "label": "Woohoo",
+        "pct": 10,
+        "upi_pct": 10,
+        "card_pct": 8,
+        "url": "https://www.woohoo.in/behrouz-biryani-e-gift-card-instant-voucher",
+        "checked": "2026-12-28",
+        "labels": []
       }
     ],
     "best": {
@@ -17929,6 +18604,9 @@
       "gyftr": {
         "2026-07-02": 12.0,
         "2026-11-09": 10.0
+      },
+      "woohoo": {
+        "2026-12-28": 10
       }
     }
   },
@@ -18023,6 +18701,16 @@
             "quote": "GVs cannot be clubbed with aggregator offers (like Zomato, Swiggy)."
           }
         ]
+      },
+      {
+        "source": "woohoo",
+        "label": "Woohoo",
+        "pct": 10,
+        "upi_pct": 10,
+        "card_pct": 8,
+        "url": "https://www.woohoo.in/faasos-e-gift-card-instant-voucher",
+        "checked": "2026-12-28",
+        "labels": []
       }
     ],
     "best": {
@@ -18053,6 +18741,9 @@
       },
       "maximize": {
         "2026-07-26": 10.0
+      },
+      "woohoo": {
+        "2026-12-28": 10
       }
     }
   },
@@ -18117,6 +18808,16 @@
         ]
       },
       {
+        "source": "woohoo",
+        "label": "Woohoo",
+        "pct": 10,
+        "upi_pct": 10,
+        "card_pct": 8,
+        "url": "https://www.woohoo.in/ovenstory-e-gift-card-instant-voucher",
+        "checked": "2026-12-28",
+        "labels": []
+      },
+      {
         "source": "maximize",
         "label": "Maximize",
         "pct": 9.75,
@@ -18172,6 +18873,9 @@
       "gyftr": {
         "2026-07-02": 12.0,
         "2026-11-09": 10.0
+      },
+      "woohoo": {
+        "2026-12-28": 10
       },
       "maximize": {
         "2026-11-05": 9.75
@@ -18268,6 +18972,16 @@
             "quote": "GV/GC can be used to buy discounted items on the EatSure app, but it cannot be clubbed with other aggregator offers."
           }
         ]
+      },
+      {
+        "source": "woohoo",
+        "label": "Woohoo",
+        "pct": 10,
+        "upi_pct": 10,
+        "card_pct": 8,
+        "url": "https://www.woohoo.in/sweet-truth-dessert-e-gift-card-instant-voucher",
+        "checked": "2026-12-28",
+        "labels": []
       }
     ],
     "best": {
@@ -18299,6 +19013,9 @@
       "gyftr": {
         "2026-07-02": 12.0,
         "2026-11-09": 10.0
+      },
+      "woohoo": {
+        "2026-12-28": 10
       }
     }
   },
@@ -18523,6 +19240,16 @@
         "value_cap": null,
         "checked": "2026-12-28",
         "labels": []
+      },
+      {
+        "source": "woohoo",
+        "label": "Woohoo",
+        "pct": 10,
+        "upi_pct": 10,
+        "card_pct": 8,
+        "url": "https://www.woohoo.in/wendys-e-gift-card-instant-voucher",
+        "checked": "2026-12-28",
+        "labels": []
       }
     ],
     "best": {
@@ -18554,6 +19281,9 @@
       },
       "maximize": {
         "2026-07-26": 10.0
+      },
+      "woohoo": {
+        "2026-12-28": 10
       }
     }
   },
@@ -18617,6 +19347,16 @@
             "quote": "This GV can be used over and above any discounts offered at Absolute Barbeque offline restaurants."
           }
         ]
+      },
+      {
+        "source": "woohoo",
+        "label": "Woohoo",
+        "pct": 8.5,
+        "upi_pct": 8.5,
+        "card_pct": null,
+        "url": "https://www.woohoo.in/absolute-barbecues-e-gift-instant-voucher",
+        "checked": "2026-12-28",
+        "labels": []
       }
     ],
     "best": {
@@ -18643,6 +19383,9 @@
       },
       "maximize": {
         "2026-07-26": 10.0
+      },
+      "woohoo": {
+        "2026-12-28": 8.5
       }
     }
   },
@@ -18704,6 +19447,16 @@
         "labels": []
       },
       {
+        "source": "woohoo",
+        "label": "Woohoo",
+        "pct": 6.5,
+        "upi_pct": 6.5,
+        "card_pct": 5,
+        "url": "https://www.woohoo.in/barbeque-nation-e-gift-card-instant-voucher",
+        "checked": "2026-12-28",
+        "labels": []
+      },
+      {
         "source": "gyftr",
         "label": "Gyftr",
         "pct": 5.0,
@@ -18758,6 +19511,9 @@
       },
       "maximize": {
         "2026-07-26": 8.25
+      },
+      "woohoo": {
+        "2026-12-28": 6.5
       },
       "gyftr": {
         "2026-07-02": 5.0
@@ -19466,6 +20222,16 @@
     },
     "sellers": [
       {
+        "source": "woohoo",
+        "label": "Woohoo",
+        "pct": 4,
+        "upi_pct": 4,
+        "card_pct": 1,
+        "url": "https://www.woohoo.in/freshmenu-e-gift-instant",
+        "checked": "2026-12-28",
+        "labels": []
+      },
+      {
         "source": "maximize",
         "label": "Maximize",
         "pct": 3.75,
@@ -19494,8 +20260,8 @@
       }
     ],
     "best": {
-      "source": "maximize",
-      "pct": 3.75
+      "source": "woohoo",
+      "pct": 4
     },
     "online": true,
     "offline": false,
@@ -19512,6 +20278,9 @@
     "history": {
       "dealo": {
         "2026-11-24": 3.0
+      },
+      "woohoo": {
+        "2026-12-28": 4
       },
       "maximize": {
         "2026-07-26": 3.75
@@ -19686,10 +20455,21 @@
         }
       ]
     },
-    "sellers": [],
+    "sellers": [
+      {
+        "source": "woohoo",
+        "label": "Woohoo",
+        "pct": 6.5,
+        "upi_pct": 6.5,
+        "card_pct": 4.5,
+        "url": "https://www.woohoo.in/spar-hypermarket-e-gift-card",
+        "checked": "2026-12-28",
+        "labels": []
+      }
+    ],
     "best": {
-      "source": "dealo",
-      "pct": 4.5
+      "source": "woohoo",
+      "pct": 6.5
     },
     "online": false,
     "offline": true,
@@ -19704,6 +20484,9 @@
     "history": {
       "dealo": {
         "2026-11-24": 4.5
+      },
+      "woohoo": {
+        "2026-12-28": 6.5
       }
     }
   },
@@ -19746,6 +20529,16 @@
       "labels": []
     },
     "sellers": [
+      {
+        "source": "woohoo",
+        "label": "Woohoo",
+        "pct": 4,
+        "upi_pct": 4,
+        "card_pct": 2,
+        "url": "https://www.woohoo.in/reliance-smart-e-gift-voucher",
+        "checked": "2026-12-28",
+        "labels": []
+      },
       {
         "source": "maximize",
         "label": "Maximize",
@@ -19812,8 +20605,8 @@
       }
     ],
     "best": {
-      "source": "maximize",
-      "pct": 3.5
+      "source": "woohoo",
+      "pct": 4
     },
     "online": false,
     "offline": true,
@@ -19829,6 +20622,9 @@
     "history": {
       "dealo": {
         "2026-11-24": 3.0
+      },
+      "woohoo": {
+        "2026-12-28": 4
       },
       "maximize": {
         "2026-11-05": 3.5
@@ -20095,6 +20891,16 @@
         "value_cap": null,
         "checked": "2026-12-28",
         "labels": []
+      },
+      {
+        "source": "woohoo",
+        "label": "Woohoo",
+        "pct": 8,
+        "upi_pct": 8,
+        "card_pct": 6,
+        "url": "https://www.woohoo.in/forever-new-instant-voucher",
+        "checked": "2026-12-28",
+        "labels": []
       }
     ],
     "best": {
@@ -20122,6 +20928,9 @@
       },
       "maximize": {
         "2026-07-26": 8.75
+      },
+      "woohoo": {
+        "2026-12-28": 8
       }
     }
   },
@@ -20239,6 +21048,16 @@
             "quote": "Gift Vouchers/e-Pay CAN be used during the sale."
           }
         ]
+      },
+      {
+        "source": "woohoo",
+        "label": "Woohoo",
+        "pct": 7,
+        "upi_pct": 7,
+        "card_pct": 7,
+        "url": "https://www.woohoo.in/hush-puppies-b2c-e-gift-instant-voucher-01",
+        "checked": "2026-12-28",
+        "labels": []
       }
     ],
     "best": {
@@ -20270,6 +21089,9 @@
       },
       "gyftr": {
         "2026-07-02": 7.0
+      },
+      "woohoo": {
+        "2026-12-28": 7
       }
     }
   },
@@ -20363,6 +21185,16 @@
     },
     "sellers": [
       {
+        "source": "woohoo",
+        "label": "Woohoo",
+        "pct": 8.5,
+        "upi_pct": 8.5,
+        "card_pct": 7,
+        "url": "https://www.woohoo.in/pantaloons-e-gift-instant-voucher",
+        "checked": "2026-12-28",
+        "labels": []
+      },
+      {
         "source": "maximize",
         "label": "Maximize",
         "pct": 7.75,
@@ -20437,8 +21269,8 @@
       }
     ],
     "best": {
-      "source": "maximize",
-      "pct": 7.75
+      "source": "woohoo",
+      "pct": 8.5
     },
     "online": false,
     "offline": true,
@@ -20454,6 +21286,9 @@
     "history": {
       "dealo": {
         "2026-11-24": 7.0
+      },
+      "woohoo": {
+        "2026-12-28": 8.5
       },
       "maximize": {
         "2026-07-26": 7.75
@@ -20566,6 +21401,16 @@
             "quote": "Aurelia GV or GC can be used during sale."
           }
         ]
+      },
+      {
+        "source": "woohoo",
+        "label": "Woohoo",
+        "pct": 9,
+        "upi_pct": 9,
+        "card_pct": null,
+        "url": "https://www.woohoo.in/tcns-aurelia-e-gift-instant-voucher",
+        "checked": "2026-12-28",
+        "labels": []
       }
     ],
     "best": {
@@ -20595,6 +21440,9 @@
       },
       "gyftr": {
         "2026-07-02": 9.0
+      },
+      "woohoo": {
+        "2026-12-28": 9
       }
     }
   },
@@ -21274,6 +22122,16 @@
         "value_cap": null,
         "checked": "2026-12-28",
         "labels": []
+      },
+      {
+        "source": "woohoo",
+        "label": "Woohoo",
+        "pct": 8,
+        "upi_pct": 8,
+        "card_pct": 7,
+        "url": "https://www.woohoo.in/taneira-e-gift-instant-voucher",
+        "checked": "2026-12-28",
+        "labels": []
       }
     ],
     "best": {
@@ -21300,6 +22158,9 @@
       },
       "maximize": {
         "2026-07-26": 8.0
+      },
+      "woohoo": {
+        "2026-12-28": 8
       }
     }
   },
@@ -21360,6 +22221,16 @@
         "value_cap": null,
         "checked": "2026-12-28",
         "labels": []
+      },
+      {
+        "source": "woohoo",
+        "label": "Woohoo",
+        "pct": 6,
+        "upi_pct": 6,
+        "card_pct": null,
+        "url": "https://www.woohoo.in/v-mart-e-gift-instant-voucher",
+        "checked": "2026-12-28",
+        "labels": []
       }
     ],
     "best": {
@@ -21383,6 +22254,9 @@
       },
       "maximize": {
         "2026-07-26": 9.25
+      },
+      "woohoo": {
+        "2026-12-28": 6
       }
     }
   },
@@ -22331,6 +23205,16 @@
             "quote": "The GV/e-Pay can be clubbed with the existing offers. Multiple vouchers can be used against one bill."
           }
         ]
+      },
+      {
+        "source": "woohoo",
+        "label": "Woohoo",
+        "pct": 7,
+        "upi_pct": 7,
+        "card_pct": 6,
+        "url": "https://www.woohoo.in/wildcraft-e-gift-card-instant-voucher",
+        "checked": "2026-12-28",
+        "labels": []
       }
     ],
     "best": {
@@ -22360,6 +23244,9 @@
       },
       "gyftr": {
         "2026-07-02": 7.0
+      },
+      "woohoo": {
+        "2026-12-28": 7
       }
     }
   },
@@ -23071,6 +23958,16 @@
     },
     "sellers": [
       {
+        "source": "woohoo",
+        "label": "Woohoo",
+        "pct": 9,
+        "upi_pct": 9,
+        "card_pct": 7,
+        "url": "https://www.woohoo.in/bear-house-e-gift-instant-voucher",
+        "checked": "2026-12-28",
+        "labels": []
+      },
+      {
         "source": "maximize",
         "label": "Maximize",
         "pct": 8.25,
@@ -23096,8 +23993,8 @@
       }
     ],
     "best": {
-      "source": "maximize",
-      "pct": 8.25
+      "source": "woohoo",
+      "pct": 9
     },
     "online": true,
     "offline": false,
@@ -23114,6 +24011,9 @@
     "history": {
       "dealo": {
         "2026-11-24": 7.0
+      },
+      "woohoo": {
+        "2026-12-28": 9
       },
       "maximize": {
         "2026-07-26": 8.25
@@ -24581,6 +25481,16 @@
             "quote": "This is a one-time use GV/GC."
           }
         ]
+      },
+      {
+        "source": "woohoo",
+        "label": "Woohoo",
+        "pct": 10,
+        "upi_pct": 10,
+        "card_pct": 10,
+        "url": "https://www.woohoo.in/scotch-soda-luxe-e-gift-card-instant-voucher",
+        "checked": "2026-12-28",
+        "labels": []
       }
     ],
     "best": {
@@ -24610,6 +25520,9 @@
       },
       "gyftr": {
         "2026-11-09": 10.0
+      },
+      "woohoo": {
+        "2026-12-28": 10
       }
     }
   },
@@ -25310,6 +26223,16 @@
             "quote": "This is a one-time use GV/GC."
           }
         ]
+      },
+      {
+        "source": "woohoo",
+        "label": "Woohoo",
+        "pct": 10,
+        "upi_pct": 10,
+        "card_pct": 10,
+        "url": "https://www.woohoo.in/gas-luxe-e-gift-card-instant-voucher",
+        "checked": "2026-12-28",
+        "labels": []
       }
     ],
     "best": {
@@ -25339,6 +26262,9 @@
       },
       "gyftr": {
         "2026-11-09": 10.0
+      },
+      "woohoo": {
+        "2026-12-28": 10
       }
     }
   },
@@ -25597,6 +26523,16 @@
     },
     "sellers": [
       {
+        "source": "woohoo",
+        "label": "Woohoo",
+        "pct": 10,
+        "upi_pct": 10,
+        "card_pct": 9,
+        "url": "https://www.woohoo.in/skinn-e-gift-card",
+        "checked": "2026-12-28",
+        "labels": []
+      },
+      {
         "source": "maximize",
         "label": "Maximize",
         "pct": 5.0,
@@ -25634,8 +26570,8 @@
       }
     ],
     "best": {
-      "source": "dealo",
-      "pct": 6.0
+      "source": "woohoo",
+      "pct": 10
     },
     "online": false,
     "offline": true,
@@ -25656,6 +26592,9 @@
     "history": {
       "dealo": {
         "2026-11-24": 6.0
+      },
+      "woohoo": {
+        "2026-12-28": 10
       },
       "maximize": {
         "2026-11-05": 5.0
@@ -27365,10 +28304,21 @@
         }
       ]
     },
-    "sellers": [],
+    "sellers": [
+      {
+        "source": "woohoo",
+        "label": "Woohoo",
+        "pct": 5,
+        "upi_pct": 5,
+        "card_pct": 2.5,
+        "url": "https://www.woohoo.in/district-e-gift-instant-voucher",
+        "checked": "2026-12-28",
+        "labels": []
+      }
+    ],
     "best": {
-      "source": "dealo",
-      "pct": 4.0
+      "source": "woohoo",
+      "pct": 5
     },
     "online": true,
     "offline": false,
@@ -27388,6 +28338,9 @@
     "history": {
       "dealo": {
         "2026-11-24": 4.0
+      },
+      "woohoo": {
+        "2026-12-28": 5
       }
     }
   },
@@ -28536,6 +29489,16 @@
         "value_cap": null,
         "checked": "2026-12-28",
         "labels": []
+      },
+      {
+        "source": "woohoo",
+        "label": "Woohoo",
+        "pct": 8,
+        "upi_pct": 8,
+        "card_pct": 6,
+        "url": "https://www.woohoo.in/crossword-e-gift-card",
+        "checked": "2026-12-28",
+        "labels": []
       }
     ],
     "best": {
@@ -28565,6 +29528,9 @@
       },
       "gyftr": {
         "2026-07-02": 8.0
+      },
+      "woohoo": {
+        "2026-12-28": 8
       }
     }
   },
@@ -28645,6 +29611,16 @@
         "value_cap": null,
         "checked": "2026-12-28",
         "labels": []
+      },
+      {
+        "source": "woohoo",
+        "label": "Woohoo",
+        "pct": 12,
+        "upi_pct": 12,
+        "card_pct": 12,
+        "url": "https://www.woohoo.in/miniklub-e-gift-instant-voucher",
+        "checked": "2026-12-28",
+        "labels": []
       }
     ],
     "best": {
@@ -28672,6 +29648,9 @@
       },
       "maximize": {
         "2026-11-05": 13.25
+      },
+      "woohoo": {
+        "2026-12-28": 12
       }
     }
   },
@@ -28705,6 +29684,16 @@
     },
     "sellers": [
       {
+        "source": "woohoo",
+        "label": "Woohoo",
+        "pct": 6,
+        "upi_pct": 6,
+        "card_pct": null,
+        "url": "https://www.woohoo.in/toscano-e-gift-card-instant-voucher",
+        "checked": "2026-12-28",
+        "labels": []
+      },
+      {
         "source": "maximize",
         "label": "Maximize",
         "pct": 5.25,
@@ -28729,8 +29718,8 @@
       }
     ],
     "best": {
-      "source": "maximize",
-      "pct": 5.25
+      "source": "woohoo",
+      "pct": 6
     },
     "online": false,
     "offline": true,
@@ -28748,6 +29737,9 @@
       "dealo": {
         "2026-11-24": 12.0,
         "2026-12-02": 5.0
+      },
+      "woohoo": {
+        "2026-12-28": 6
       },
       "maximize": {
         "2026-07-26": 13.0,
@@ -28948,6 +29940,16 @@
         ]
       },
       {
+        "source": "woohoo",
+        "label": "Woohoo",
+        "pct": 9,
+        "upi_pct": 9,
+        "card_pct": 7,
+        "url": "https://www.woohoo.in/itc-hotels-e-gift-instant-voucher",
+        "checked": "2026-12-28",
+        "labels": []
+      },
+      {
         "source": "maximize",
         "label": "Maximize",
         "pct": 8.25,
@@ -28994,6 +29996,9 @@
       "gyftr": {
         "2026-07-02": 9.0
       },
+      "woohoo": {
+        "2026-12-28": 9
+      },
       "maximize": {
         "2026-11-05": 8.25
       }
@@ -29034,6 +30039,16 @@
     },
     "sellers": [
       {
+        "source": "woohoo",
+        "label": "Woohoo",
+        "pct": 8,
+        "upi_pct": 8,
+        "card_pct": 6,
+        "url": "https://www.woohoo.in/marriott-hotels-india-e-gift-instant-voucher",
+        "checked": "2026-12-28",
+        "labels": []
+      },
+      {
         "source": "maximize",
         "label": "Maximize",
         "pct": 7.75,
@@ -29062,8 +30077,8 @@
       }
     ],
     "best": {
-      "source": "maximize",
-      "pct": 7.75
+      "source": "woohoo",
+      "pct": 8
     },
     "online": false,
     "offline": true,
@@ -29083,6 +30098,9 @@
     "history": {
       "dealo": {
         "2026-11-25": 7.0
+      },
+      "woohoo": {
+        "2026-12-28": 8
       },
       "maximize": {
         "2026-07-26": 7.75

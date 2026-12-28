@@ -603,6 +603,56 @@ def apply_card_rules(page: dict) -> dict:
     return page
 
 
+# Woohoo has no saved master here: its rates live in the shop search's price
+# list (public read-only key, same as src/services/registry_search.py).
+REGISTRY_URL = "https://faqsmddycnwjbkmfsvfq.supabase.co/rest/v1/registry_snapshot?select=data&order=id.desc&limit=1"
+REGISTRY_KEY = "sb_publishable_77-HPosfyM3yGhpPnpdXUg_0fr0jWSF"
+
+
+def woohoo_rows() -> dict[str, dict] | None:
+    """{shop name: Woohoo's row}, or None when the price list cannot be read."""
+    try:
+        req = urllib.request.Request(REGISTRY_URL, headers={"apikey": REGISTRY_KEY})
+        data = json.load(urllib.request.urlopen(req, timeout=120))[0]["data"]
+    except Exception as exc:
+        print(f"  Woohoo: price list not read ({exc}); keeping last rates")
+        return None
+    held = set(data.get("held") or [])
+    rates: dict[int, dict] = {}
+    for r in data["rates"]:
+        rates.setdefault(r["listingId"], {})[r["mode"]] = r
+    listings: dict[int, list[dict]] = {}
+    for x in data["ls"]:
+        if x["id"] not in held and any(r["p"] > 0 for r in rates.get(x["id"], {}).values()):
+            listings.setdefault(x["optionId"], []).append(x)
+    names: dict[int, set[str]] = {b["id"]: {norm(b["name"])} for b in data["brands"]}
+    for a in data.get("aliases") or []:
+        names.get(a["brandId"], set()).add(norm(a["alias"]))
+    options: dict[int, list[int]] = {}
+    for o in data["options"]:
+        if o["id"] in listings:
+            options.setdefault(o["brandId"], []).append(o["id"])
+    out: dict[str, dict] = {}
+    for brand, ids in options.items():
+        # A brand with several kinds of voucher (Swiggy Money, Swiggy One) is
+        # left out: the page cannot tell which kind Dealo's row is.
+        if len(ids) != 1:
+            continue
+        rows = []
+        for x in listings[ids[0]]:
+            upi = rates[x["id"]].get("UPI")
+            if x["platform"] != "WOOHOO" or not upi or upi["p"] <= 0:
+                continue
+            card = rates[x["id"]].get("CREDIT")
+            rows.append({"source": "woohoo", "label": "Woohoo", "pct": upi["p"], "upi_pct": upi["p"],
+                         "card_pct": card["p"] if card else None, "url": x.get("sourceUrl"),
+                         "checked": upi["readAt"][:10], "labels": []})
+        if rows:
+            for n in names[brand]:
+                out[n] = max(rows, key=lambda r: r["pct"])
+    return out
+
+
 def main() -> None:
     masters = {src: load(src) for src, _ in SOURCES}
     previous = {}
@@ -612,6 +662,7 @@ def main() -> None:
     with ThreadPoolExecutor(6) as ex:
         hubble = dict(zip([s[0] for s in SHOPS], ex.map(lambda s: hubble_rate_for(s[1], s[3]), SHOPS)))
 
+    woohoo = woohoo_rows()
     pages = []
     failed = 0
     for slug, name, website, aliases in SHOPS:
@@ -633,7 +684,14 @@ def main() -> None:
             checked = previous.get(slug, {}).get("checked") or checked
             failed += 1
             print(f"  {name}: kept last Hubble rate")
-        best_partner = max(sellers, key=lambda r: r["pct"]) if sellers else None
+        # Woohoo joins the table and the "best" figure only: the page's facts
+        # (online, limits, terms) stay those of the cards read above.
+        if woohoo is None:
+            w = next((r for r in previous.get(slug, {}).get("sellers", []) if r["source"] == "woohoo"), None)
+        else:
+            w = next((woohoo[n] for n in sorted(wanted) if n in woohoo), None)
+        listed = sellers + ([w] if w else [])
+        best_partner = max(listed, key=lambda r: r["pct"]) if listed else None
         top = max([r["pct"] for r in sellers] + ([h["pct"]] if h else []), default=0)
         if top < MIN_PCT and slug not in CURATED and slug not in BELOW_MIN_OK:
             print(f"  skip {name}: best {top}%")
@@ -665,7 +723,7 @@ def main() -> None:
             "website": f"https://www.{website}/",
             "checked": checked,
             "hubble": h,
-            "sellers": sorted(sellers, key=lambda r: -r["pct"]),
+            "sellers": sorted(listed, key=lambda r: -r["pct"]),
             "best": best,
             # Where Dealo sells the voucher the page shows Dealo's card alone,
             # so "works online / in store" must be true of that card, not of
@@ -679,7 +737,7 @@ def main() -> None:
             **({"ruleEvidence": page_rules["ruleEvidence"]} if page_rules.get("ruleEvidence") else {}),
             **({"kind": "subscription", "noun": SUBSCRIPTIONS[slug]} if slug in SUBSCRIPTIONS else {}),
         })
-        print(f"  {name}: dealo {h['pct'] if h else '-'}%  " + "  ".join(f"{r['label']} {r['pct']}%" for r in sellers))
+        print(f"  {name}: dealo {h['pct'] if h else '-'}%  " + "  ".join(f"{r['label']} {r['pct']}%" for r in listed))
 
     # The daily refresh (.github/workflows/refresh-shop-pages.yml) runs this
     # unattended, so a bad day must leave the live pages alone: the server

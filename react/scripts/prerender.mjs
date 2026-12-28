@@ -321,7 +321,7 @@ Key facts:
 - Free, no login. India only. Online shopping only.
 - A rate is the percentage off the card's face value: a card at 4% off costs ₹960 for every ₹1,000 of face value.
 - Cashback is never counted as a saving. Only cards that are in stock are shown.
-- Dealo sells many cards itself through Hubble, an official issuer; the rest come from Gyftr or Maximize, which are official gift voucher sellers.
+- Dealo sells many cards itself through Hubble, an official issuer; the rest come from Gyftr, Maximize or Woohoo, which are official gift voucher sellers.
 - Dealo never handles card details: the shopper buys the card, then pays at the shop with the card's code.
 - Each shop page says whether the card also works on sale prices and what it cannot be used for.
 
