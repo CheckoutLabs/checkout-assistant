@@ -264,12 +264,13 @@ export default function BrandPage() {
   // page no other shop's page has (see rateHistory in seo/pageMeta.js).
   const history = sub ? [] : rateHistory(shop, rows);
   const terms = sub ? [] : cardTerms(shop, hubble);
+  const firstStep = hubble ? 'Tap Dealo above and pick the voucher amount.' : 'Pick the seller above with the best rate.';
   const steps = sub
     ? [hubble ? 'Tap Dealo above and pick the plan amount.' : 'Pick the seller above with the best rate.', ...(subSteps.length ? subSteps : [`Redeem the code on ${shop.name}.`])]
     : curated?.steps?.length
-    ? curated.steps
+    ? [firstStep, ...curated.steps]
     : [
-        hubble ? 'Tap Dealo above and pick the voucher amount.' : 'Pick the seller above with the best rate.',
+        firstStep,
         `Buy a ${shop.name} gift voucher for the amount you plan to spend.`,
         // Where Dealo sells the voucher, the steps are the ones for Dealo's own
         // voucher, not a partner's (a partner's can name its own app).
