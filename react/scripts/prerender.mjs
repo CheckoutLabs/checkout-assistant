@@ -198,10 +198,11 @@ function shopBody(shop) {
       .join('') +
     '</tbody></table>';
   const examples = shop.hubble ? payExamples(shop, shop.hubble.pct, SHOP_EXTRAS[shop.slug]?.amounts) : [];
+  const firstStep = shop.hubble ? 'Tap Dealo above and pick the voucher amount.' : 'Pick the seller above with the best rate.';
   const steps = curated?.steps?.length
-    ? curated.steps
+    ? [firstStep, ...curated.steps]
     : [
-        shop.hubble ? 'Tap Dealo above and pick the voucher amount.' : 'Pick the seller above with the best rate.',
+        firstStep,
         `Buy a ${shop.name} gift voucher for the amount you plan to spend.`,
         // Where Dealo sells the voucher, the steps are the ones for Dealo's own
         // voucher, not a partner's (a partner's can name its own app).

@@ -25,7 +25,6 @@ export const BRAND_DEALS = [
     blurb:
       "Amazon’s own voucher partner sells Amazon Pay Gift Vouchers at a small discount. Add one to your Amazon Pay balance before you buy, and it works exactly like store credit at checkout — same Amazon, same product, less money out.",
     steps: [
-      'Search your product on Dealo and pick the exact one you want.',
       'Buy the Amazon Gift Voucher at the discounted rate — real store credit, not a workaround.',
       'Add it to your Amazon Pay balance and check out on amazon.in as usual.',
     ],
@@ -44,7 +43,6 @@ export const BRAND_DEALS = [
     blurb:
       "Flipkart Gift Vouchers are issued by Flipkart’s official payments partner and sell at a discount. Load one into your Flipkart wallet and spend it like store credit — same store, same product, lower total.",
     steps: [
-      'Search your product on Dealo and pick the exact listing you mean.',
       'Buy the Flipkart Gift Voucher at the discounted rate.',
       'Add it under Saved Cards & Wallets on Flipkart, then pay with it at checkout.',
     ],
@@ -63,7 +61,6 @@ export const BRAND_DEALS = [
     blurb:
       "Myntra Gift Vouchers sell at a discount through Myntra’s official partner. Add one to your Myntra Credit balance and it spends like store credit on any regular order.",
     steps: [
-      'Search your product on Dealo and pick the exact item you want.',
       'Buy the Myntra Gift Voucher at the discounted rate.',
       'Add it under Myntra Credit in your profile, then pay with it at checkout.',
     ],
@@ -82,7 +79,6 @@ export const BRAND_DEALS = [
     blurb:
       "Croma Gift Vouchers work both on croma.com and at any Croma store — hand the voucher code to the cashier before billing, or apply it at checkout online.",
     steps: [
-      'Search your product on Dealo and pick the exact model you want.',
       'Buy the Croma Gift Voucher at the discounted rate.',
       'Apply it at checkout on croma.com, or show it to the cashier in-store before billing.',
     ],
@@ -101,7 +97,6 @@ export const BRAND_DEALS = [
     blurb:
       'Reliance Digital Gift Vouchers are redeemed in-store only, at any listed Reliance Digital outlet. Show the voucher code to the cashier before billing to apply it.',
     steps: [
-      'Search your product on Dealo to confirm the best price and check store stock separately.',
       'Buy the Reliance Digital Gift Voucher at the discounted rate.',
       'Visit the store and share the voucher code with the cashier before billing.',
     ],
@@ -120,7 +115,6 @@ export const BRAND_DEALS = [
     blurb:
       "AJIO Gift Vouchers sell at one of the largest discounts we track. Add one to your AJIO Wallet and it spends like AJIO Cash on any regular order.",
     steps: [
-      'Search your product on Dealo and pick the exact item you want.',
       'Buy the AJIO Gift Voucher at the discounted rate.',
       "Add it under 'Have a Gift Card?' in your AJIO Wallet, then pay with it at checkout.",
     ],
