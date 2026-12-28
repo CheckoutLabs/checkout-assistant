@@ -51,13 +51,17 @@ jobs:
           echo "server did not wake"; exit 1
       - name: Read today's rates
         run: uv run scripts/build_shop_pages.py
+      - name: Read today's vouchers for the buy pages
+        # The buy pages work without this, so it never holds back the rates.
+        continue-on-error: true
+        run: uv run scripts/build_buy_pages.py
       - name: Save to main (rebuilds the website)
         run: |
-          if git diff --quiet -- react/src/data/shopPages.json; then
+          if git diff --quiet -- react/src/data/shopPages.json react/src/data/buyPages.json; then
             echo "nothing changed"; exit 0
           fi
           git config user.name "dealo-bot"
           git config user.email "dealo-bot@users.noreply.github.com"
-          git add react/src/data/shopPages.json
+          git add react/src/data/shopPages.json react/src/data/buyPages.json
           git commit -m "Shop pages: rates checked $(TZ=Asia/Kolkata date +%-d\ %b\ %Y)"
           git push origin HEAD:main

@@ -2,6 +2,7 @@ import { lazy, Suspense } from 'react';
 import { createBrowserRouter } from 'react-router-dom';
 
 import AppLayout from '@/components/layout/AppLayout';
+import BuyRoute from './BuyRoute';
 import SearchPage from '@/pages/SearchPage';
 import ProductSelectPage from '@/pages/ProductSelectPage';
 import ResultsPage from '@/pages/ResultsPage';
@@ -28,7 +29,6 @@ const JoinCommunityPage = lazy(() => import('@/pages/JoinCommunityPage'));
 const PrivacyPage = lazy(() => import('@/pages/PrivacyPage'));
 const TermsPage = lazy(() => import('@/pages/TermsPage'));
 const ChatAppsPage = lazy(() => import('@/pages/ChatAppsPage'));
-const BuyPage = lazy(() => import('@/pages/BuyPage'));
 const ShopPage = lazy(() => import('@/pages/ShopPage'));
 const ShortLinkPage = lazy(() => import('@/pages/ShortLinkPage'));
 const NotFoundPage = lazy(() => import('@/pages/NotFoundPage'));
@@ -63,7 +63,7 @@ export const router = createBrowserRouter([
       { path: ROUTES.privacy, element: lazyPage(PrivacyPage) },
       { path: ROUTES.terms, element: lazyPage(TermsPage) },
       { path: ROUTES.chatApps, element: lazyPage(ChatAppsPage) },
-      { path: ROUTES.buy, element: lazyPage(BuyPage) },
+      { path: ROUTES.buy, element: <BuyRoute /> },
       { path: ROUTES.shop, element: lazyPage(ShopPage) },
 
       // Short links for posts: /ig, /ig/dominos, /c/<creator> (seo/shortLinks.js).

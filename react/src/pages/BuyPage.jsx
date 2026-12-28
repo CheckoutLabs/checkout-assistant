@@ -1,10 +1,11 @@
-import { useEffect, useState } from 'react';
+import { useEffect, useMemo, useState } from 'react';
 import { Box, Button, Text } from '@chakra-ui/react';
 import { useLocation, useNavigate, useParams } from 'react-router-dom';
 
 import InfoPageShell from '@/components/common/InfoPageShell';
 import { HubbleBrandCard } from '@/components/dashboard/BrandVoucherCard';
 import { hubbleApi } from '@/api/hubble.api';
+import { buySeed } from '@/lib/buySeed';
 import { searchApi } from '@/api/search.api';
 import { usePageTitle } from '@/hooks/usePageTitle';
 import { ROUTES } from '@/routes/paths';
@@ -52,8 +53,12 @@ export default function BuyPage() {
   const src = params.get('src') || 'link';
   const inStore = params.get('store') === '1';
 
+  // This morning's voucher, shown while the live one loads. The card asks for
+  // the live price itself, and Buy waits for it.
+  const seed = useMemo(() => (HUBBLE_ON ? buySeed(slug, inStore) : null), [slug, inStore]);
   const [state, setState] = useState({ status: HUBBLE_ON ? 'loading' : 'missing', brand: null, rival: null });
-  const name = state.brand?.brand_name || state.rival?.brand_name || shopName(slug);
+  const shown = state.brand || (state.status === 'loading' ? seed : null);
+  const name = shown?.brand_name || state.rival?.brand_name || shopName(slug);
 
   usePageTitle(`Buy ${name} Gift Voucher`, `Buy a discounted ${name} gift voucher on Dealo. Pay by UPI, voucher in seconds.`);
 
@@ -120,13 +125,13 @@ export default function BuyPage() {
 
   return (
     <InfoPageShell title={`${name} Gift Voucher`} subtitle="Pay through Hubble, our official partner." maxW="560px">
-      {state.status === 'loading' && (
+      {state.status === 'loading' && !shown && (
         <Text color="text3" fontSize="14px">
           Checking today’s rate…
         </Text>
       )}
-      {state.status === 'ready' && (
-        <HubbleBrandCard brand={state.brand} merchant={state.brand.brand_name} query={`buy:${slug}`} initialAmount={amount} src={src} />
+      {shown && (
+        <HubbleBrandCard brand={shown} merchant={shown.brand_name} query={`buy:${slug}`} initialAmount={amount} src={src} />
       )}
       {state.status === 'missing' && (
         <Text color="text3" fontSize="14px">

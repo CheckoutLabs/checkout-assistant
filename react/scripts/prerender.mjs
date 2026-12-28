@@ -19,7 +19,7 @@
  * kept by hand in public/), so the sitemap can no longer list a URL that this
  * script hasn't produced a file for.
  */
-import { mkdir, readFile, writeFile } from 'node:fs/promises';
+import { readdir, mkdir, readFile, writeFile } from 'node:fs/promises';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 
@@ -84,7 +84,7 @@ const DIST = path.join(HERE, '..', 'dist');
 // matches what the page shows once it boots.
 // Privacy, Terms and the chat-apps help page, rendered from their real
 // components by the SSR build step in package.json (see src/seo/staticPages.jsx).
-const { renderStaticPage } = await import(path.join(HERE, '..', 'dist-ssr', 'staticPages.js'));
+const { renderStaticPage, renderBuyPage } = await import(path.join(HERE, '..', 'dist-ssr', 'staticPages.js'));
 
 // Every voucher Hubble sells gets a /buy/<slug>/ file, so a link shared on
 // WhatsApp answers 200 with its own title (the preview reads the file, never
@@ -97,6 +97,11 @@ const HUBBLE_CATALOGUE = JSON.parse(
 const inr2 = (n) => `₹${n.toLocaleString('en-IN', { minimumFractionDigits: Number.isInteger(Math.round(n * 100) / 100) ? 0 : 2, maximumFractionDigits: 2 })}`;
 const buySlug = (name) => name.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '');
 const BUY_PAGES = [...new Map(HUBBLE_CATALOGUE.map((b) => [buySlug(b.name), b.name])).entries()];
+
+// Each voucher as read this morning (scripts/build_buy_pages.py), drawn into its
+// buy page. One that couldn't be read keeps the plain page and the splash.
+const BUY_SEEDS = JSON.parse(await readFile(path.join(HERE, '..', 'src', 'data', 'buyPages.json'), 'utf8'));
+const BUY_CHUNK = (await readdir(path.join(DIST, 'assets'))).find((f) => /^BuyPage-.*\.js$/.test(f));
 
 const ALL_BRAND_DEALS = JSON.parse(
   await readFile(path.join(HERE, '..', 'src', 'data', 'allBrandDeals.json'), 'utf8'),
@@ -544,6 +549,7 @@ const ROUTES = [
   ...BUY_PAGES.map(([slug, name]) => ({
     path: `/buy/${slug}/`,
     sitemap: false,
+    seed: BUY_SEEDS[slug] && { slug, ...BUY_SEEDS[slug] },
     meta: {
       title: `Buy ${name} Gift Voucher`,
       description: `Buy a discounted ${name} gift voucher on Dealo. Pay by UPI, voucher in seconds.`,
@@ -638,6 +644,14 @@ function renderRoute(html, route) {
     .map((d) => `<script type="application/ld+json" data-prerendered>${JSON.stringify(d).replace(/</g, '\\u003c')}</script>`)
     .join('\n    ');
   if (jsonLd) out = out.replace('</head>', `    ${jsonLd}\n  </head>`);
+
+  if (route.seed) {
+    const { html: page, after } = renderBuyPage(route.seed.slug, route.seed);
+    if (BUY_CHUNK) out = out.replace('</head>', `  <link rel="modulepreload" crossorigin href="/assets/${BUY_CHUNK}">\n  </head>`);
+    const root = /<div id="root">[\s\S]*?<\/svg><\/div><\/div>/;
+    if (!root.test(out)) throw new Error('prerender: index.html #root should hold only the boot splash');
+    return out.replace(root, () => `<div id="root">${page}</div>\n    ${after}`);
+  }
 
   const body = route.body ? route.body() : head(route.meta);
   const nav = `<nav>${NAV.map(([href, text]) => link(href, text)).join(' · ')}</nav>`;

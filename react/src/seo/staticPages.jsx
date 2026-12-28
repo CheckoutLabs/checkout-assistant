@@ -51,3 +51,5 @@ export function renderStaticPage(path) {
     .replace(/\s(class|style|data-[a-z-]+)="[^"]*"/g, '')
     .replace(/<button[\s\S]*?<\/button>/g, '');
 }
+
+export { renderBuyPage } from './buyFirstPaint';
