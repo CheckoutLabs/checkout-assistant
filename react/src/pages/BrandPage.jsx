@@ -112,14 +112,57 @@ function H2({ children }) {
   );
 }
 
+const GOLD = '#F2C14E'; // Dealo's buy button on the navy card, as in shop search (ShopPage).
+
+/** Dealo's own voucher: the biggest thing on the page, navy, first, and the
+ * only one with a button. Same look as the Dealo card in shop search. */
+function DealoCard({ shop, seller }) {
+  const labels = shop.hubble?.labels || [];
+  return (
+    <Box
+      as={RouterLink}
+      to={`${ROUTES.buyFor(buySlug(seller.brand_name || shop.name))}?src=page`}
+      onClick={() => track('Clicked Brand Voucher Link', { brand: shop.name, source: 'dealo', pct: seller.pct, placement: 'brand-page' })}
+      className="dealo-press" aria-label={`Buy the ${shop.name} gift card on Dealo, ${pct(seller.pct)} off`}
+      display="flex" flexDirection="column" gap="14px" bg="brand" color="onBrand" borderRadius="20px" p="20px" mb="10px"
+      boxShadow="0 10px 28px rgba(31,58,95,0.28)" _hover={{ textDecoration: 'none' }}
+    >
+      <Flex align="center" gap="8px">
+        <Text fontWeight={800} fontSize="20px">Dealo</Text>
+        <Flex align="center" gap="4px" px="10px" py="3px" borderRadius="999px" bg={GOLD} color="text" fontSize="12px" fontWeight={800}>
+          <I.zap size={12} />1 tap
+        </Flex>
+      </Flex>
+      <Flex align="flex-end" justify="space-between" gap="10px" flexWrap="wrap">
+        <Text fontFamily="mono" fontWeight={800} fontSize="44px" lineHeight={1}>{pct(seller.pct)} off</Text>
+        <Text fontSize="14px" fontWeight={700} opacity={0.85}>
+          {inr(BILL)} card for {inr(payOn(seller.pct))}
+        </Text>
+      </Flex>
+      {labels.length > 0 && (
+        <Flex gap="6px" flexWrap="wrap">
+          {labels.map((l) => (
+            <Text key={l.label} title={l.quote} fontSize="11.5px" fontWeight={600} px="8px" py="2px" borderRadius="999px" bg="rgba(247,245,239,0.14)">
+              {l.label}
+            </Text>
+          ))}
+        </Flex>
+      )}
+      <Flex h="56px" align="center" justify="center" gap="8px" borderRadius="14px" bg={GOLD} color="text" fontWeight={800} fontSize="17px">
+        Buy on Dealo <I.arrowRight size={18} />
+      </Flex>
+      <Text fontSize="12.5px" textAlign="center" opacity={0.8}>
+        Pay from your bank app · code in seconds
+      </Text>
+    </Box>
+  );
+}
+
 /** One seller's row: who, today's rate, what happens on tap. */
-function SellerRow({ shop, seller, cheapest, plain = false, lead = false }) {
-  const isDealo = seller.source === 'dealo';
+function SellerRow({ shop, seller, cheapest, plain = false }) {
   const name = SELLER_NAME[seller.source];
-  const labels = (isDealo ? shop.hubble?.labels : seller.labels) || [];
-  const sub = isDealo
-    ? 'Buy here · Hubble sends the code in seconds'
-    : plain
+  const labels = seller.labels || [];
+  const sub = plain
       ? `${seller.card_pct === 0 ? 'Bank app only' : 'Official seller'}${seller.checked ? ` · checked ${shortDate(seller.checked)}` : ''}`
       : seller.card_pct > 0 && seller.card_pct < seller.pct
       ? `${pct(seller.pct)} from your bank app · ${pct(seller.card_pct)} by card`
@@ -133,8 +176,7 @@ function SellerRow({ shop, seller, cheapest, plain = false, lead = false }) {
     p: '12px 14px',
     borderRadius: '14px',
     border: '1.5px solid',
-    // `lead`: Dealo's row above the other sellers, the one row to tap.
-    borderColor: cheapest ? 'green' : lead ? 'brand' : 'border',
+    borderColor: cheapest ? 'green' : 'border',
     bg: cheapest ? 'greenSoft' : 'surface2',
     _hover: plain ? undefined : { textDecoration: 'none', borderColor: cheapest ? 'green' : 'borderStrong' },
   };
@@ -171,7 +213,7 @@ function SellerRow({ shop, seller, cheapest, plain = false, lead = false }) {
       </Text>
       {/* Same width whether or not there is an arrow, so the rates line up. */}
       <Box color="text2" flexShrink={0} w="16px">
-        {isDealo ? <I.arrowRight size={16} /> : plain ? null : <I.external size={14} />}
+        {plain ? null : <I.external size={14} />}
       </Box>
     </>
   );
@@ -179,18 +221,6 @@ function SellerRow({ shop, seller, cheapest, plain = false, lead = false }) {
   if (plain) {
     return (
       <Box {...common} border="1px solid" opacity={0.92}>
-        {body}
-      </Box>
-    );
-  }
-  if (isDealo) {
-    return (
-      <Box
-        className="dealo-press" as={RouterLink}
-        to={`${ROUTES.buyFor(buySlug(seller.brand_name || shop.name))}?src=page`}
-        onClick={() => track('Clicked Brand Voucher Link', { brand: shop.name, source: 'dealo', pct: seller.pct, placement: 'brand-page' })}
-        {...common}
-      >
         {body}
       </Box>
     );
@@ -302,7 +332,14 @@ export default function BrandPage() {
       <H2>{compare ? 'Every seller Dealo checks' : hubble ? 'Today’s rate' : 'Today’s rate, every seller'}</H2>
       <Flex direction="column" gap="8px" mb="10px">
         {rows.map((r) => (
-          <SellerRow key={r.source} shop={shop} seller={r} cheapest={!hubble && r.pct === topPct} plain={compare && r.source !== 'dealo'} lead={compare && r.source === 'dealo'} />
+          r.source === 'dealo' ? (
+            <Box key={r.source}>
+              <DealoCard shop={shop} seller={r} />
+              {compare && <Text m="14px 0 0" fontSize="13px" fontWeight={700} color="text2">Other sites</Text>}
+            </Box>
+          ) : (
+            <SellerRow key={r.source} shop={shop} seller={r} cheapest={!hubble && r.pct === topPct} plain={compare} />
+          )
         ))}
       </Flex>
       {sub && plans.length > 0 && (
