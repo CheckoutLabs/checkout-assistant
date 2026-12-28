@@ -71,6 +71,9 @@ class Settings(BaseSettings):
     WHATSAPP_PHONE_NUMBER_ID: str = ""
     WHATSAPP_ACCESS_TOKEN: str = ""
     WHATSAPP_VERIFY_TOKEN: str = "dealo_webhook_2026"
+    # Meta app secret (App settings > Basic). Meta signs every message with it;
+    # once set, unsigned or wrongly signed messages are refused. Empty = no check.
+    WHATSAPP_APP_SECRET: str = ""
     WHATSAPP_FLOW_ID: str = ""  # empty = photo picker falls back to the text list
 
     # --- Mixpanel (server-side, WhatsApp) ---

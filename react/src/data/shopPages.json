@@ -862,7 +862,43 @@
     "name": "JioMart",
     "website": "https://www.jiomart.com/",
     "checked": "2026-12-28",
-    "hubble": null,
+    "hubble": {
+      "pct": 1.0,
+      "brand_name": "Jio Mart",
+      "in_store": false,
+      "works": [
+        "ONLINE"
+      ],
+      "cards": [],
+      "min_amount": 250,
+      "max_amount": 2000,
+      "typed": true,
+      "steps": [
+        "Download JioMart App and log in or visit the Website.",
+        "Select the product and services that you want to buy",
+        "On payment page select Add gift card option",
+        "Add the gift card pin (Not card number) and pay the outstanding amount by any other method"
+      ],
+      "terms": [
+        "Comes with 12 months validity and is can be redeemed at the JioMart online platform in India",
+        "This GV cannot be used on 3P products (Third party products listed on Jio Mart Platform)",
+        "This Gift Voucher is not valid on purchase of Gold/Silver Coins and fine jewellery",
+        "Multiple vouchers cannot be used in one transaction",
+        "This is a one-time use card and any unused balance will lapse",
+        "Gift cards, once purchased, cannot be cancelled or refunded",
+        "This Card is NOT valid on purchase of Gold/Silver coins, Mobiles ,Oil ,Ghee, Sugar, Baby Food, Milk and Milk Products, Alcohol & Tobacco",
+        "Gift Voucher cannot be exchanged for cash. This Gift Voucher can be redeemed only once.",
+        "This Gift Voucher cannot be redeemed in parts and needs to be redeemed for full value.",
+        "This Gift Voucher is redeemable for a single order only. Also, multiple Gift Vouchers cannot be redeemed in a single order.",
+        "No extension of the Validity period nor refund of the value of Gift Voucher in case of failure to use the Gift Voucher on or before the validity period."
+      ],
+      "labels": [
+        {
+          "label": "Use it all in one go",
+          "quote": "This is a one-time use card and any unused balance will lapse"
+        }
+      ]
+    },
     "sellers": [
       {
         "source": "maximize",
@@ -921,8 +957,8 @@
       }
     ],
     "best": {
-      "source": "maximize",
-      "pct": 0.75
+      "source": "dealo",
+      "pct": 1.0
     },
     "online": true,
     "offline": false,
@@ -936,6 +972,9 @@
     "restrictions": [],
     "multiUse": false,
     "canClub": false,
+    "ruleEvidence": {
+      "oneTime": "This is a one-time use card and any unused balance will lapse"
+    },
     "history": {
       "dealo": {
         "2026-11-26": 1.0
@@ -3303,7 +3342,6 @@
         "OFFLINE"
       ],
       "cards": [
-        100,
         250,
         500,
         1500,
@@ -3312,7 +3350,7 @@
         4000,
         5000
       ],
-      "min_amount": 100,
+      "min_amount": 250,
       "max_amount": 15000,
       "typed": false,
       "steps": [],
@@ -3718,50 +3756,7 @@
     "name": "PUMA",
     "website": "https://www.in.puma.com/",
     "checked": "2026-12-28",
-    "hubble": {
-      "pct": 9.5,
-      "brand_name": "Puma",
-      "in_store": true,
-      "works": [
-        "OFFLINE"
-      ],
-      "cards": [
-        500,
-        750,
-        1000,
-        1500,
-        10000
-      ],
-      "min_amount": 500,
-      "max_amount": 50000,
-      "typed": false,
-      "steps": [
-        "Visit any ‘Full price’ PUMA store. To locate the nearest store please visit https://in.puma.com/in/en/storelocator",
-        "Choose any merchandise available in the store",
-        "Show the E-Gift Card to the cashier",
-        "Pay pending amount (If any), to purchase the product."
-      ],
-      "terms": [
-        "Gift card can only be redeemed at any ‘full price’ PUMA stores and cannot be redeemed in ‘Factory Outlets’, ‘Multi Brand Outlets’ or puma.com",
-        "Puma Vouchers can be clubbed with the on-going offers/schemes",
-        "E-Gift Voucher is for one time use only, partial redemption option not available. The remaining balance, if any, will not be refunded in any medium.",
-        "Only 1 gift card can be in a single transaction."
-      ],
-      "labels": [
-        {
-          "label": "In stores only",
-          "quote": "Gift card can only be redeemed at any ‘full price’ PUMA stores and cannot be redeemed in ‘Factory Outlets’, ‘Multi Brand Outlets’ or puma.com"
-        },
-        {
-          "label": "Use it all in one go",
-          "quote": "E-Gift Voucher is for one time use only, partial redemption option not available. The remaining balance, if any, will not be refunded in any medium."
-        },
-        {
-          "label": "Works with offers",
-          "quote": "Puma Vouchers can be clubbed with the on-going offers/schemes"
-        }
-      ]
-    },
+    "hubble": null,
     "sellers": [
       {
         "source": "gyftr",
@@ -3851,11 +3846,6 @@
     "restrictions": [],
     "multiUse": false,
     "canClub": true,
-    "ruleEvidence": {
-      "where": "Gift card can only be redeemed at any ‘full price’ PUMA stores and cannot be redeemed in ‘Factory Outlets’, ‘Multi Brand Outlets’ or puma.com",
-      "oneTime": "E-Gift Voucher is for one time use only, partial redemption option not available. The remaining balance, if any, will not be refunded in any medium.",
-      "clubOffers": "Puma Vouchers can be clubbed with the on-going offers/schemes"
-    },
     "history": {
       "dealo": {
         "2026-11-03": 11.0,
@@ -11755,73 +11745,6 @@
       },
       "maximize": {
         "2026-10-19": 12.75
-      }
-    }
-  },
-  {
-    "slug": "kalki",
-    "name": "Kalki",
-    "website": "https://www.kalkifashion.com/",
-    "checked": "2026-12-28",
-    "hubble": {
-      "pct": 11.0,
-      "brand_name": "Kalki",
-      "in_store": false,
-      "works": [
-        "OFFLINE",
-        "ONLINE"
-      ],
-      "cards": [
-        500,
-        1000,
-        2000,
-        2500,
-        5000
-      ],
-      "min_amount": 500,
-      "max_amount": 25000,
-      "typed": false,
-      "steps": [
-        "Visit https://in.kalkifashion.com/ and log in using your registered mobile number. Select your preferred products, add them to the cart, and proceed to checkout.",
-        "At checkout, choose Add Balance to GyFTR E-Pay, enter your Gift Voucher code, and click Add.",
-        "You can add multiple vouchers using the + Add Balance option. Enter the amount you wish to redeem from your available balance and click Redeem. The redeemed amount will be deducted from your total order value."
-      ],
-      "terms": [
-        "Comes with the validity of 6 months and can be used on the KALKI Fashion website at in.kalkifashion.com/ and retail outlets.",
-        "The Gift card/E-Pay can be used over and above any discounts offered by the brand on its website.",
-        "The gift voucher cannot be used with promo codes.",
-        "The GV/e-Pay can be used for all purchases of products and services at the KALKI website"
-      ],
-      "labels": [
-        {
-          "label": "Works with offers",
-          "quote": "The Gift card/E-Pay can be used over and above any discounts offered by the brand on its website."
-        }
-      ]
-    },
-    "sellers": [],
-    "best": {
-      "source": "dealo",
-      "pct": 11.0
-    },
-    "online": true,
-    "offline": true,
-    "stack": null,
-    "steps": [
-      "Visit kalkifashion.com and log in using your registered mobile number. Select your preferred products, add them to the cart, and proceed to checkout.",
-      "At checkout, choose Add Balance to GyFTR E-Pay, enter your Gift Voucher code, and click Add.",
-      "You can add multiple vouchers using the + Add Balance option. Enter the amount you wish to redeem from your available balance and click Redeem. The redeemed amount will be deducted from your total order value.",
-      "At the store, share the registered mobile number with the cashier once products are scanned for invoicing by the cashier. Cashier to inform available Gift Vouchers and e-Pay balance. Customer to confirm the amount to be used for redemption and proceed further for balance payment, if any. Cashier to proceed with invoicing."
-    ],
-    "restrictions": [],
-    "multiUse": true,
-    "canClub": true,
-    "ruleEvidence": {
-      "clubOffers": "The Gift card/E-Pay can be used over and above any discounts offered by the brand on its website."
-    },
-    "history": {
-      "dealo": {
-        "2026-11-23": 11.0
       }
     }
   },
@@ -21067,29 +20990,7 @@
     "name": "Taneira",
     "website": "https://www.taneira.com/",
     "checked": "2026-12-28",
-    "hubble": {
-      "pct": 6.0,
-      "brand_name": "Taneira",
-      "in_store": true,
-      "works": [
-        "OFFLINE"
-      ],
-      "cards": [],
-      "min_amount": 500,
-      "max_amount": 49999,
-      "typed": true,
-      "steps": [
-        "Visit the outlet near you.",
-        "Before making the purchase confirm about the acceptance of Gift Card at the store.",
-        "Choose the products you would like to buy.",
-        "Show your Gift Card details to the cashier at the time of billing & pay any balance amount by cash or card."
-      ],
-      "terms": [
-        "Comes with 6 months validity and is redeemable on purchase of products at any Taneira store",
-        "Gift cards, once purchased, cannot be cancelled or refunded"
-      ],
-      "labels": []
-    },
+    "hubble": null,
     "sellers": [
       {
         "source": "gyftr",
@@ -21179,35 +21080,7 @@
     "name": "V-Mart",
     "website": "https://www.vmart.co.in/",
     "checked": "2026-12-28",
-    "hubble": {
-      "pct": 6.0,
-      "brand_name": "VMart",
-      "in_store": true,
-      "works": [
-        "OFFLINE"
-      ],
-      "cards": [
-        500,
-        1000,
-        2000,
-        5000
-      ],
-      "min_amount": 500,
-      "max_amount": 5000,
-      "typed": false,
-      "steps": [
-        "Visit the outlet near you. To locate the nearest outlet please visit https://stores.vmartretail.com/",
-        "Before making the purchase confirm about the acceptance of Gift Card at the store",
-        "Choose the products you would like to buy.",
-        "Show your Gift Card details to the cashier at the time of billing & pay any balance amount by cash or card"
-      ],
-      "terms": [
-        "Comes with 1-year validity and is valid at all V-Mart & Unlimited stores across India (for a list of stores, please visit http://stores.vmart.co.in/)",
-        "This ia a gift card is one-time redeemable",
-        "Gift card redemption is not allowed for FMCG / Kirana sales"
-      ],
-      "labels": []
-    },
+    "hubble": null,
     "sellers": [
       {
         "source": "maximize",
@@ -21258,115 +21131,11 @@
     }
   },
   {
-    "slug": "new-balance",
-    "name": "New Balance",
-    "website": "https://www.newbalance.com/",
-    "checked": "2026-12-28",
-    "hubble": {
-      "pct": 5.5,
-      "brand_name": "New Balance",
-      "in_store": true,
-      "works": [
-        "OFFLINE"
-      ],
-      "cards": [
-        2000,
-        3000,
-        5000,
-        7500
-      ],
-      "min_amount": 2000,
-      "max_amount": 50000,
-      "typed": false,
-      "steps": [
-        "Visit the nearest store that accepts the gift card.",
-        "Share the gift card details with the cashier at the time of billing.",
-        "Pay the outstanding amount with other modes of payment."
-      ],
-      "terms": [
-        "Comes with the validity of 6 months and can be redeemed at the all listed new balance outlets.",
-        "The Gift card balance cannot be transferred to another account, exchanged for cash, or any other form of currency.",
-        "Partial redemption of the gift card is not permitted.",
-        "The gift card can be clubbed with any one of the existing offers.",
-        "Multiple gift cards can be used in one bill/transaction.",
-        "The gift card can be used during the sale.",
-        "New balance reserves the right to change/edit the terms and conditions for the gift card at any point without any notice or liability.",
-        "No refunds and no returns on Gift cards, E-Gift cards, E-Gift vouchers."
-      ],
-      "labels": [
-        {
-          "label": "Works with offers",
-          "quote": "The gift card can be clubbed with any one of the existing offers."
-        }
-      ]
-    },
-    "sellers": [],
-    "best": {
-      "source": "dealo",
-      "pct": 5.5
-    },
-    "online": false,
-    "offline": true,
-    "stack": null,
-    "steps": [],
-    "restrictions": [],
-    "multiUse": null,
-    "canClub": true,
-    "ruleEvidence": {
-      "clubOffers": "The gift card can be clubbed with any one of the existing offers."
-    },
-    "history": {
-      "dealo": {
-        "2026-11-24": 5.5
-      }
-    }
-  },
-  {
     "slug": "rareism",
     "name": "Rareism",
     "website": "https://www.rareism.com/",
     "checked": "2026-12-28",
-    "hubble": {
-      "pct": 5.5,
-      "brand_name": "Rareism",
-      "in_store": false,
-      "works": [
-        "OFFLINE",
-        "ONLINE"
-      ],
-      "cards": [
-        250,
-        500,
-        1000,
-        2000,
-        3000,
-        5000,
-        7500,
-        10000
-      ],
-      "min_amount": 250,
-      "max_amount": 50000,
-      "typed": false,
-      "steps": [
-        "Visit online website--https://rarerabbitapp.onelink.me/SMJT/wr52v8rz",
-        "Select your desired product.",
-        "Add the product to your Bag and proceed to checkout.",
-        "On the Payment Page, select “Redeem a Gift Card.”",
-        "Enter your Gift Card Number and PIN.",
-        "Click “Redeem.” The Gift Card amount will be deducted from the total bill amount."
-      ],
-      "terms": [
-        "Comes with 6-month validity and E Gift voucher can only be used on \"The House of Rare’s (THOR)\" exclusive stores (https://rarerabbitapp.onelink.me/SMJT/wr52v8rz ) , App and Website (https://rarerabbitapp.onelink.me/SMJT/wr52v8rz) Only.",
-        "E-Gift Vouchers can be clubbed with the on-going offers & schemes.",
-        "The House of Rare (THOR) includes brands Rare Rabbit, Rareism, Rare Ones & Rare’Z."
-      ],
-      "labels": [
-        {
-          "label": "Works with offers",
-          "quote": "E-Gift Vouchers can be clubbed with the on-going offers & schemes."
-        }
-      ]
-    },
+    "hubble": null,
     "sellers": [
       {
         "source": "maximize",
@@ -21446,10 +21215,7 @@
     ],
     "restrictions": [],
     "multiUse": false,
-    "canClub": true,
-    "ruleEvidence": {
-      "clubOffers": "E-Gift Vouchers can be clubbed with the on-going offers & schemes."
-    },
+    "canClub": null,
     "history": {
       "dealo": {
         "2026-11-24": 5.5
@@ -21720,46 +21486,7 @@
     "name": "Reliance Trends",
     "website": "https://www.trends.ajio.com/",
     "checked": "2026-12-28",
-    "hubble": {
-      "pct": 5.0,
-      "brand_name": "Reliance Trends",
-      "in_store": true,
-      "works": [
-        "OFFLINE"
-      ],
-      "cards": [
-        500,
-        1000,
-        1500,
-        2000,
-        2500,
-        3000,
-        5000,
-        7500,
-        9999
-      ],
-      "min_amount": 500,
-      "max_amount": 10000,
-      "typed": false,
-      "steps": [
-        "Please check the nearest outlet by visiting https://storelocator.ril.com/reliancetrends/",
-        "Select your choice of product",
-        "Share your brand card no. with the cashier at the time of billing & pay the remaining amount by any other payment mode"
-      ],
-      "terms": [
-        "Comes with 6 months validity",
-        "Gift Vouchers can be used at all Listed Outlets at https://storelocator.ril.com/Retail.aspx",
-        "This Gift Voucher can be redeemed only once. Any unused amount will lapse.",
-        "Multiple Gift Vouchers CAN be used in one bill",
-        "Gift Vouchers CANNOT be used online"
-      ],
-      "labels": [
-        {
-          "label": "In stores only",
-          "quote": "Gift Vouchers CANNOT be used online"
-        }
-      ]
-    },
+    "hubble": null,
     "sellers": [
       {
         "source": "maximize",
@@ -21841,9 +21568,6 @@
     "restrictions": [],
     "multiUse": false,
     "canClub": true,
-    "ruleEvidence": {
-      "where": "Gift Vouchers CANNOT be used online"
-    },
     "history": {
       "dealo": {
         "2026-11-24": 5.0
@@ -21861,48 +21585,7 @@
     "name": "Tasva",
     "website": "https://www.tasva.com/",
     "checked": "2026-12-28",
-    "hubble": {
-      "pct": 5.0,
-      "brand_name": "Tasva",
-      "in_store": true,
-      "works": [
-        "OFFLINE"
-      ],
-      "cards": [],
-      "min_amount": 100,
-      "max_amount": 50000,
-      "typed": true,
-      "steps": [
-        "Please check the gift card acceptance at the store before shopping. To locate the nearest store please visit https://www.tasva.com/store-locator",
-        "Select your choice of product.",
-        "Share your Gift Voucher with the cashier at the time of billing & pay the remaining amount by cash or card if required."
-      ],
-      "terms": [
-        "Comes with the validity of 6 months and it’s redeemable only at the listed stores.",
-        "Do inform the cashier that you plan to use the Gift card to make payments before billing.",
-        "Only the listed Tasva outlets, at its sole discretion, accept the Gift cards. Tasva may add or remove an outlet without giving any prior notice.",
-        "This is a one-time use Gift card. The remaining balance in the Gift card will be forfeited once the card is redeemed. No Credit note/Refund for the unused amount of the Gift card will be given.",
-        "In case the value of the merchandise exceeds the value of the Gift card, the difference must be paid by cash, credit card, or debit card.",
-        "The Gift card can be clubbed with the existing offers.",
-        "Multiple Gift cards can be used against one bill.",
-        "The Gift card is valid for all the products available in the listed Tasva stores.",
-        "No refunds and no returns on Gift cards, E-gift cards and E-Gift vouchers."
-      ],
-      "labels": [
-        {
-          "label": "In stores only",
-          "quote": "Comes with the validity of 6 months and it’s redeemable only at the listed stores."
-        },
-        {
-          "label": "Use it all in one go",
-          "quote": "This is a one-time use Gift card. The remaining balance in the Gift card will be forfeited once the card is redeemed. No Credit note/Refund for the unused amount of the Gift card will be given."
-        },
-        {
-          "label": "Works with offers",
-          "quote": "The Gift card can be clubbed with the existing offers."
-        }
-      ]
-    },
+    "hubble": null,
     "sellers": [
       {
         "source": "gyftr",
@@ -21993,13 +21676,8 @@
       "Share your Gift Voucher with the cashier at the time of billing & pay the remaining amount by cash or card if required."
     ],
     "restrictions": [],
-    "multiUse": false,
+    "multiUse": true,
     "canClub": true,
-    "ruleEvidence": {
-      "where": "Comes with the validity of 6 months and it’s redeemable only at the listed stores.",
-      "oneTime": "This is a one-time use Gift card. The remaining balance in the Gift card will be forfeited once the card is redeemed. No Credit note/Refund for the unused amount of the Gift card will be given.",
-      "clubOffers": "The Gift card can be clubbed with the existing offers."
-    },
     "history": {
       "dealo": {
         "2026-11-24": 5.0
@@ -22017,29 +21695,7 @@
     "name": "W",
     "website": "https://www.wforwoman.com/",
     "checked": "2026-12-28",
-    "hubble": {
-      "pct": 5.0,
-      "brand_name": "W",
-      "in_store": true,
-      "works": [
-        "OFFLINE"
-      ],
-      "cards": [],
-      "min_amount": 250,
-      "max_amount": 5000,
-      "typed": true,
-      "steps": [
-        "To Locate the nearest outlet that accepts this gift voucher Please visit https://stores.wforwoman.com/location/maharashtra",
-        "Select your choice of products",
-        "Share your gift voucher with the cashier at the time of billing & pay the remaining amount by cash or card if required."
-      ],
-      "terms": [
-        "Comes with 6 months validity and is valid in Exclusive Brand Outlets",
-        "Gift Voucher is valid in one transaction only but Multiple cards can be used in one transaction",
-        "Gift cards, once purchased, cannot be cancelled or refunded"
-      ],
-      "labels": []
-    },
+    "hubble": null,
     "sellers": [
       {
         "source": "gyftr",
@@ -22107,39 +21763,7 @@
     "name": "Wildcraft",
     "website": "https://www.wildcraft.com/",
     "checked": "2026-12-28",
-    "hubble": {
-      "pct": 5.0,
-      "brand_name": "Wildcraft",
-      "in_store": true,
-      "works": [
-        "OFFLINE"
-      ],
-      "cards": [
-        500,
-        1000,
-        2000,
-        2500
-      ],
-      "min_amount": 500,
-      "max_amount": 2500,
-      "typed": false,
-      "steps": [
-        "To locate the nearest outlet please visit https://stores.wildcraft.com/",
-        "Share the registered mobile number with cashier, once products are scanned for invoicing by the cashier",
-        "Cashier to confirm the available Gift Voucher and its balance. Customer to confirm the amount to be used for redemption and proceed further for balance payment, if any Cashier to proceed with invoicing"
-      ],
-      "terms": [
-        "Comes with 6-month validity and would be accepted at WILDCRAFT (company owned) stores only",
-        "Multiple vouchers can be used against one bill and Gift Vouchers can be used during Sale",
-        "Gift cards, once purchased, cannot be cancelled or refunded"
-      ],
-      "labels": [
-        {
-          "label": "Works with offers",
-          "quote": "Multiple vouchers can be used against one bill and Gift Vouchers can be used during Sale"
-        }
-      ]
-    },
+    "hubble": null,
     "sellers": [
       {
         "source": "maximize",
@@ -22220,10 +21844,7 @@
     ],
     "restrictions": [],
     "multiUse": true,
-    "canClub": true,
-    "ruleEvidence": {
-      "clubOffers": "Multiple vouchers can be used against one bill and Gift Vouchers can be used during Sale"
-    },
+    "canClub": false,
     "history": {
       "dealo": {
         "2026-11-24": 5.0
@@ -22237,104 +21858,11 @@
     }
   },
   {
-    "slug": "shiv-naresh",
-    "name": "Shiv Naresh",
-    "website": "https://www.shivnaresh.in/",
-    "checked": "2026-12-28",
-    "hubble": {
-      "pct": 4.5,
-      "brand_name": "Shiv Naresh",
-      "in_store": false,
-      "works": [
-        "ONLINE"
-      ],
-      "cards": [
-        1000,
-        2000
-      ],
-      "min_amount": 1000,
-      "max_amount": 2000,
-      "typed": false,
-      "steps": [
-        "Log in/Register on Shiv Naresh Website",
-        "Choose your product. Add to cart.",
-        "Add your Gift Voucher / Discount code at the checkout or Billing , pay the rest by cash or card. if required."
-      ],
-      "terms": [
-        "Comes with 6 months validity and can be used online only on shivnaresh.in",
-        "Only One Gift Voucher can be used in one bill",
-        "Multiple GV / GCs cannot be clubbed in a single order",
-        "Gift cards, once purchased, cannot be cancelled or refunded"
-      ],
-      "labels": []
-    },
-    "sellers": [],
-    "best": {
-      "source": "dealo",
-      "pct": 4.5
-    },
-    "online": true,
-    "offline": false,
-    "stack": null,
-    "steps": [
-      "Log in/Register on Shiv Naresh Website",
-      "Choose your product. Add to cart.",
-      "Add your Gift Voucher / Discount code at the checkout or Billing , pay the rest by cash or card. if required."
-    ],
-    "restrictions": [
-      "other gift cards"
-    ],
-    "multiUse": true,
-    "canClub": null,
-    "history": {
-      "dealo": {
-        "2026-11-24": 4.5
-      }
-    }
-  },
-  {
     "slug": "libas",
     "name": "Libas",
     "website": "https://www.libas.in/",
     "checked": "2026-12-28",
-    "hubble": {
-      "pct": 4.0,
-      "brand_name": "Libas",
-      "in_store": false,
-      "works": [
-        "ONLINE"
-      ],
-      "cards": [
-        500,
-        1000,
-        2000,
-        2500,
-        5000,
-        10000
-      ],
-      "min_amount": 500,
-      "max_amount": 50000,
-      "typed": false,
-      "steps": [
-        "Visit the Libas website at Libas.in, choose the products of your choice, proceed to checkout, and log in.",
-        "At the checkout page, click on “Add balance to your GyFTR E-Pay & Use”, enter the Voucher Code, and click Add.",
-        "The Voucher amount will be added to your e-Pay balance."
-      ],
-      "terms": [
-        "Comes with the validity of 6 months and can be used at www.libas.in.",
-        "The Gift card can be clubbed with the existing offers.",
-        "The Gift card can be used for all purchases of products and services on the official Libas website.",
-        "The Gift card can be converted into e-Pay as per the convenience of the holder.",
-        "The Gift card balance cannot be transferred to another e-Pay account, exchanged for cash, or converted into any other form of currency.",
-        "The e-Pay balance must be linked to the registered mobile number."
-      ],
-      "labels": [
-        {
-          "label": "Works with offers",
-          "quote": "The Gift card can be clubbed with the existing offers."
-        }
-      ]
-    },
+    "hubble": null,
     "sellers": [
       {
         "source": "gyftr",
@@ -22414,10 +21942,7 @@
     ],
     "restrictions": [],
     "multiUse": true,
-    "canClub": true,
-    "ruleEvidence": {
-      "clubOffers": "The Gift card can be clubbed with the existing offers."
-    },
+    "canClub": null,
     "history": {
       "dealo": {
         "2026-11-24": 4.0
@@ -22431,104 +21956,11 @@
     }
   },
   {
-    "slug": "myntra-luxe",
-    "name": "Myntra Luxe",
-    "website": "https://www.myntra.com/",
-    "checked": "2026-12-28",
-    "hubble": {
-      "pct": 4.0,
-      "brand_name": "Myntra LUXE",
-      "in_store": false,
-      "works": [
-        "ONLINE"
-      ],
-      "cards": [],
-      "min_amount": 10,
-      "max_amount": 10000,
-      "typed": true,
-      "steps": [
-        "Open the app or website, visit the profile section and click on “Payments & Currencies”",
-        "Select the “gift cards” option and scroll down and click on “Manage gift cards”",
-        "Click on Add Gift Card and enter the Gift Card number and PIN.",
-        "Click on Gift Card or Myntra Credit at the time of checkout."
-      ],
-      "terms": [
-        "Comes with 1 year validity",
-        "Upto 15 virtual cards can be clubbed in a single order and gift card can be used multiple times as long as it carries a balance",
-        "All brand funded offers can be clubbed during purchase",
-        "This Gift Card cannot be used to purchase other gift cards",
-        "In cases where the order is cancelled, the Gift Card amount shall be refunded to the source Gift Card. The Gift Card amount shall not be refunded to the user's cashback account",
-        "If the order value exceeds the Gift Card amount, the balance must be paid by Credit Card/Debit Card/Internet Banking/. The Cash on Delivery payment option cannot be used to pay the balance amount",
-        "Gift Cards are not applicable on the following sellers: Titan Company Limited, Bluestone Jewellery & Lifestyle Pvt. Ltd., Aditya Birla Fashion & Retail Pvt. Ltd",
-        "Gift Cards are not applicable on the purchase of items from restricted categories including Gold & Silver, Gold & Silver coins, and Fine Jewellery",
-        "Gift cards are multi-use. So you can use a gift card multiple times as long as it carries a balance.",
-        "Gift cards, once purchased, cannot be cancelled or refunded"
-      ],
-      "labels": [
-        {
-          "label": "Works with offers",
-          "quote": "All brand funded offers can be clubbed during purchase"
-        }
-      ]
-    },
-    "sellers": [],
-    "best": {
-      "source": "dealo",
-      "pct": 4.0
-    },
-    "online": true,
-    "offline": false,
-    "stack": null,
-    "steps": [],
-    "restrictions": [],
-    "multiUse": null,
-    "canClub": true,
-    "ruleEvidence": {
-      "oneTime": "Upto 15 virtual cards can be clubbed in a single order and gift card can be used multiple times as long as it carries a balance",
-      "clubOffers": "All brand funded offers can be clubbed during purchase"
-    },
-    "history": {
-      "dealo": {
-        "2026-11-24": 4.0
-      }
-    }
-  },
-  {
     "slug": "nautica",
     "name": "Nautica",
     "website": "https://www.nautica.in/",
     "checked": "2026-12-28",
-    "hubble": {
-      "pct": 4.0,
-      "brand_name": "Nautica",
-      "in_store": true,
-      "works": [
-        "OFFLINE"
-      ],
-      "cards": [],
-      "min_amount": 100,
-      "max_amount": 40000,
-      "typed": true,
-      "steps": [
-        "Share your registerd mobile number with cashier after your products are scanned.",
-        "A cashier will share the link to add your Gift card to to your Epay wallet balance.",
-        "You can add your gift card to your epay wallet balance via http://brandpts.com/login before billing.",
-        "The cashier will check and inform you about the available gift voucher/Epay balance.",
-        "Confirm the amount you want to redeem and pay the remaining balance, if any."
-      ],
-      "terms": [
-        "Comes with a validity of 6 months and will be accepted at the listed Nautica outlets.",
-        "The Gift card can be clubbed with the existing offers.",
-        "The Gift card can be converted into e-Pay as per convenience of the holder.",
-        "No returns and no refunds on Gift cards, E-Gift cards and E-Gift vouchers."
-      ],
-      "labels": [
-        {
-          "label": "Works with offers",
-          "quote": "The Gift card can be clubbed with the existing offers."
-        }
-      ]
-    },
+    "hubble": null,
     "sellers": [
       {
         "source": "maximize",
@@ -22614,9 +22046,6 @@
     "restrictions": [],
     "multiUse": true,
     "canClub": true,
-    "ruleEvidence": {
-      "clubOffers": "The Gift card can be clubbed with the existing offers."
-    },
     "history": {
       "dealo": {
         "2026-11-24": 4.0
@@ -22635,45 +22064,7 @@
     "name": "Mango",
     "website": "https://www.mango.com/",
     "checked": "2026-12-28",
-    "hubble": {
-      "pct": 3.5,
-      "brand_name": "Mango",
-      "in_store": true,
-      "works": [
-        "OFFLINE"
-      ],
-      "cards": [
-        500,
-        1000,
-        2000,
-        5000,
-        10000
-      ],
-      "min_amount": 500,
-      "max_amount": 10000,
-      "typed": false,
-      "steps": [
-        "To locate the nearest outlet please visit https://shop.mango.com/in/en/stores?msockid=00439da8d18369f72cc38a92d0e76868",
-        "Share the registered mobile number with cashier, once the products are scanned for the invoice by the cashier.",
-        "Inform the cashier available gift voucher and it's balance.",
-        "Inform the cashier an amount to be used for redemption and proceed further for balance payment.",
-        "Cashier to proceed with invoicing."
-      ],
-      "terms": [
-        "Comes with the validity of 6 months and will be accepted at the listed retail stores/outlets.",
-        "The Gift card can be clubbed with the existing offers.",
-        "The Gift card can be converted into e-Pay as per convenience of the holder.",
-        "You are required to add your GV/GC to the e-Pay wallet balance via https://brandpts.com/login before going to the cash counter.",
-        "The GV/e-Pay can be used for all purchases of products and services at the Mango Retail Stores.",
-        "No refunds and no returns on Gift cards, E-gift cards and E-Gift vouchers."
-      ],
-      "labels": [
-        {
-          "label": "Works with offers",
-          "quote": "The Gift card can be clubbed with the existing offers."
-        }
-      ]
-    },
+    "hubble": null,
     "sellers": [
       {
         "source": "gyftr",
@@ -22740,8 +22131,8 @@
       }
     ],
     "best": {
-      "source": "dealo",
-      "pct": 3.5
+      "source": "gyftr",
+      "pct": 3.0
     },
     "online": false,
     "offline": true,
@@ -22754,9 +22145,6 @@
     "restrictions": [],
     "multiUse": true,
     "canClub": true,
-    "ruleEvidence": {
-      "clubOffers": "The Gift card can be clubbed with the existing offers."
-    },
     "history": {
       "dealo": {
         "2026-11-24": 3.5
@@ -22775,44 +22163,7 @@
     "name": "NEXT",
     "website": "https://www.nextdirect.com/",
     "checked": "2026-12-28",
-    "hubble": {
-      "pct": 3.5,
-      "brand_name": "NEXT",
-      "in_store": true,
-      "works": [
-        "OFFLINE"
-      ],
-      "cards": [
-        1000,
-        2000,
-        5000,
-        10000
-      ],
-      "min_amount": 1000,
-      "max_amount": 10000,
-      "typed": false,
-      "steps": [
-        "Visit the nearest outlet which accepts gift cards",
-        "Share the registered mobile number with cashier, once the products are scanned for the invoicing by cashier",
-        "Inform the cashier available gift card and balance.",
-        "Customer to confirm the amount to be used for redemption and proceed further for the balance payment, if any.",
-        "Cashier to proceed with invoicing."
-      ],
-      "terms": [
-        "Comes with the validity of 6 months and will be accepted at the listed retail stores/outlets.",
-        "The Gift card can be clubbed with the existing offers.",
-        "The Gft card can be converted into e-Pay as per convenience of the holder.",
-        "The Gift card balance cannot be transferred to another e-Pay account, exchanged for cash, or any other form of currency.",
-        "The e-Pay balance must be linked to the registered mobile number.",
-        "No returns and no refunds on Gift cards, E-Gift cards and E-Gift vouchers."
-      ],
-      "labels": [
-        {
-          "label": "Works with offers",
-          "quote": "The Gift card can be clubbed with the existing offers."
-        }
-      ]
-    },
+    "hubble": null,
     "sellers": [
       {
         "source": "gyftr",
@@ -22878,8 +22229,8 @@
       }
     ],
     "best": {
-      "source": "dealo",
-      "pct": 3.5
+      "source": "gyftr",
+      "pct": 3.0
     },
     "online": false,
     "offline": true,
@@ -22892,9 +22243,6 @@
     "restrictions": [],
     "multiUse": true,
     "canClub": true,
-    "ruleEvidence": {
-      "clubOffers": "The Gift card can be clubbed with the existing offers."
-    },
     "history": {
       "dealo": {
         "2026-11-24": 3.5
@@ -24007,43 +23355,7 @@
     "name": "Maje",
     "website": "https://www.maje.com/",
     "checked": "2026-12-28",
-    "hubble": {
-      "pct": 10.0,
-      "brand_name": "Maje Luxe Gift Card",
-      "in_store": true,
-      "works": [
-        "OFFLINE"
-      ],
-      "cards": [],
-      "min_amount": 1000,
-      "max_amount": 50000,
-      "typed": true,
-      "steps": [
-        "Activate this gift card : SMS ACT [space] [16-Digit Card Number] [space] [CardPin] to 9704200300",
-        "Locate the nearest outlet that accepts this gift voucher.",
-        "Select your choice of products",
-        "Share your gift voucher with the cashier at the time of billing & pay the remaining amount by cash or card if required."
-      ],
-      "terms": [
-        "Valid for 1 year and in-store use only; not redeemable at airport stores",
-        "This is a one-time use giftcard; multiple cards can be used in 1 transaction",
-        "Luxe Gift Card can only be redeemed against full-priced merchandise"
-      ],
-      "labels": [
-        {
-          "label": "In stores only",
-          "quote": "Valid for 1 year and in-store use only; not redeemable at airport stores"
-        },
-        {
-          "label": "Full-price items only",
-          "quote": "Luxe Gift Card can only be redeemed against full-priced merchandise"
-        },
-        {
-          "label": "Use it all in one go",
-          "quote": "This is a one-time use giftcard; multiple cards can be used in 1 transaction"
-        }
-      ]
-    },
+    "hubble": null,
     "sellers": [
       {
         "source": "gyftr",
@@ -24081,7 +23393,7 @@
       }
     ],
     "best": {
-      "source": "dealo",
+      "source": "gyftr",
       "pct": 10.0
     },
     "online": false,
@@ -24094,13 +23406,7 @@
     ],
     "restrictions": [],
     "multiUse": false,
-    "canClub": false,
-    "fullPriceOnly": true,
-    "ruleEvidence": {
-      "where": "Valid for 1 year and in-store use only; not redeemable at airport stores",
-      "fullPriceOnly": "Luxe Gift Card can only be redeemed against full-priced merchandise",
-      "oneTime": "This is a one-time use giftcard; multiple cards can be used in 1 transaction"
-    },
+    "canClub": null,
     "history": {
       "dealo": {
         "2026-11-24": 10.0
@@ -24115,43 +23421,7 @@
     "name": "Paul & Shark",
     "website": "https://www.paulandshark.com/",
     "checked": "2026-12-28",
-    "hubble": {
-      "pct": 10.0,
-      "brand_name": "Paul & Shark-Luxe Gift Card",
-      "in_store": true,
-      "works": [
-        "OFFLINE"
-      ],
-      "cards": [],
-      "min_amount": 1000,
-      "max_amount": 10000,
-      "typed": true,
-      "steps": [
-        "Activate this gift card : SMS ACT [space] [16-Digit Card Number] [space] [CardPin] to 9704200300",
-        "Locate the nearest outlet that accepts this gift voucher.",
-        "Select your choice of products",
-        "Share your gift voucher with the cashier at the time of billing & pay the remaining amount by cash or card if required."
-      ],
-      "terms": [
-        "Valid for 1 year and in-store use only; not redeemable at airport stores",
-        "This is a one-time use giftcard; multiple cards can be used in 1 transaction",
-        "Luxe Gift Card can only be redeemed against full-priced merchandise"
-      ],
-      "labels": [
-        {
-          "label": "In stores only",
-          "quote": "Valid for 1 year and in-store use only; not redeemable at airport stores"
-        },
-        {
-          "label": "Full-price items only",
-          "quote": "Luxe Gift Card can only be redeemed against full-priced merchandise"
-        },
-        {
-          "label": "Use it all in one go",
-          "quote": "This is a one-time use giftcard; multiple cards can be used in 1 transaction"
-        }
-      ]
-    },
+    "hubble": null,
     "sellers": [
       {
         "source": "gyftr",
@@ -24189,7 +23459,7 @@
       }
     ],
     "best": {
-      "source": "dealo",
+      "source": "gyftr",
       "pct": 10.0
     },
     "online": false,
@@ -24202,13 +23472,7 @@
     ],
     "restrictions": [],
     "multiUse": false,
-    "canClub": false,
-    "fullPriceOnly": true,
-    "ruleEvidence": {
-      "where": "Valid for 1 year and in-store use only; not redeemable at airport stores",
-      "fullPriceOnly": "Luxe Gift Card can only be redeemed against full-priced merchandise",
-      "oneTime": "This is a one-time use giftcard; multiple cards can be used in 1 transaction"
-    },
+    "canClub": null,
     "history": {
       "dealo": {
         "2026-11-24": 10.0
@@ -24219,113 +23483,11 @@
     }
   },
   {
-    "slug": "paul-smith",
-    "name": "Paul Smith",
-    "website": "https://www.paulsmith.com/",
-    "checked": "2026-12-28",
-    "hubble": {
-      "pct": 10.0,
-      "brand_name": "Paul Smith",
-      "in_store": true,
-      "works": [
-        "OFFLINE"
-      ],
-      "cards": [],
-      "min_amount": 1000,
-      "max_amount": 10000,
-      "typed": true,
-      "steps": [
-        "Activate this gift card : SMS ACT [space] [16-Digit Card Number] [space] [CardPin] to 9704200300",
-        "Locate the nearest outlet that accepts this gift voucher.",
-        "Select your choice of products",
-        "Share your gift voucher with the cashier at the time of billing & pay the remaining amount by cash or card if required."
-      ],
-      "terms": [
-        "Valid for 1 year and in-store use only; not redeemable at airport stores",
-        "This is a one-time use giftcard; multiple cards can be used in 1 transaction",
-        "Luxe Gift Card can only be redeemed against full-priced merchandise"
-      ],
-      "labels": [
-        {
-          "label": "In stores only",
-          "quote": "Valid for 1 year and in-store use only; not redeemable at airport stores"
-        },
-        {
-          "label": "Full-price items only",
-          "quote": "Luxe Gift Card can only be redeemed against full-priced merchandise"
-        },
-        {
-          "label": "Use it all in one go",
-          "quote": "This is a one-time use giftcard; multiple cards can be used in 1 transaction"
-        }
-      ]
-    },
-    "sellers": [],
-    "best": {
-      "source": "dealo",
-      "pct": 10.0
-    },
-    "online": false,
-    "offline": true,
-    "stack": null,
-    "steps": [],
-    "restrictions": [],
-    "multiUse": false,
-    "canClub": false,
-    "fullPriceOnly": true,
-    "ruleEvidence": {
-      "where": "Valid for 1 year and in-store use only; not redeemable at airport stores",
-      "fullPriceOnly": "Luxe Gift Card can only be redeemed against full-priced merchandise",
-      "oneTime": "This is a one-time use giftcard; multiple cards can be used in 1 transaction"
-    },
-    "history": {
-      "dealo": {
-        "2026-11-28": 10.0
-      }
-    }
-  },
-  {
     "slug": "sandro",
     "name": "Sandro",
     "website": "https://www.sandro-paris.com/",
     "checked": "2026-12-28",
-    "hubble": {
-      "pct": 10.0,
-      "brand_name": "Sandro-Luxe Gift Card",
-      "in_store": true,
-      "works": [
-        "OFFLINE"
-      ],
-      "cards": [],
-      "min_amount": 1000,
-      "max_amount": 50000,
-      "typed": true,
-      "steps": [
-        "Activate this gift card : SMS ACT [space] [16-Digit Card Number] [space] [CardPin] to 9704200300",
-        "Locate the nearest outlet that accepts this gift voucher.",
-        "Select your choice of products",
-        "Share your gift voucher with the cashier at the time of billing & pay the remaining amount by cash or card if required."
-      ],
-      "terms": [
-        "Valid for 1 year and in-store use only; not redeemable at airport stores",
-        "This is a one-time use giftcard; multiple cards can be used in 1 transaction",
-        "Luxe Gift Card can only be redeemed against full-priced merchandise"
-      ],
-      "labels": [
-        {
-          "label": "In stores only",
-          "quote": "Valid for 1 year and in-store use only; not redeemable at airport stores"
-        },
-        {
-          "label": "Full-price items only",
-          "quote": "Luxe Gift Card can only be redeemed against full-priced merchandise"
-        },
-        {
-          "label": "Use it all in one go",
-          "quote": "This is a one-time use giftcard; multiple cards can be used in 1 transaction"
-        }
-      ]
-    },
+    "hubble": null,
     "sellers": [
       {
         "source": "gyftr",
@@ -24363,7 +23525,7 @@
       }
     ],
     "best": {
-      "source": "dealo",
+      "source": "gyftr",
       "pct": 10.0
     },
     "online": false,
@@ -24376,13 +23538,7 @@
     ],
     "restrictions": [],
     "multiUse": false,
-    "canClub": false,
-    "fullPriceOnly": true,
-    "ruleEvidence": {
-      "where": "Valid for 1 year and in-store use only; not redeemable at airport stores",
-      "fullPriceOnly": "Luxe Gift Card can only be redeemed against full-priced merchandise",
-      "oneTime": "This is a one-time use giftcard; multiple cards can be used in 1 transaction"
-    },
+    "canClub": null,
     "history": {
       "dealo": {
         "2026-11-24": 10.0
@@ -24397,43 +23553,7 @@
     "name": "Scotch & Soda",
     "website": "https://www.scotch-soda.com/",
     "checked": "2026-12-28",
-    "hubble": {
-      "pct": 10.0,
-      "brand_name": "Scotch & Soda-Luxe Gift Card",
-      "in_store": true,
-      "works": [
-        "OFFLINE"
-      ],
-      "cards": [],
-      "min_amount": 1000,
-      "max_amount": 10000,
-      "typed": true,
-      "steps": [
-        "Activate this gift card : SMS ACT [space] [16-Digit Card Number] [space] [CardPin] to 9704200300",
-        "Locate the nearest outlet that accepts this gift voucher.",
-        "Select your choice of products",
-        "Share your gift voucher with the cashier at the time of billing & pay the remaining amount by cash or card if required."
-      ],
-      "terms": [
-        "Valid for 1 year and in-store use only; not redeemable at airport stores",
-        "This is a one-time use giftcard; multiple cards can be used in 1 transaction",
-        "Luxe Gift Card can only be redeemed against full-priced merchandise"
-      ],
-      "labels": [
-        {
-          "label": "In stores only",
-          "quote": "Valid for 1 year and in-store use only; not redeemable at airport stores"
-        },
-        {
-          "label": "Full-price items only",
-          "quote": "Luxe Gift Card can only be redeemed against full-priced merchandise"
-        },
-        {
-          "label": "Use it all in one go",
-          "quote": "This is a one-time use giftcard; multiple cards can be used in 1 transaction"
-        }
-      ]
-    },
+    "hubble": null,
     "sellers": [
       {
         "source": "gyftr",
@@ -24467,7 +23587,7 @@
       }
     ],
     "best": {
-      "source": "dealo",
+      "source": "gyftr",
       "pct": 10.0
     },
     "online": false,
@@ -24480,13 +23600,7 @@
     ],
     "restrictions": [],
     "multiUse": false,
-    "canClub": false,
-    "fullPriceOnly": true,
-    "ruleEvidence": {
-      "where": "Valid for 1 year and in-store use only; not redeemable at airport stores",
-      "fullPriceOnly": "Luxe Gift Card can only be redeemed against full-priced merchandise",
-      "oneTime": "This is a one-time use giftcard; multiple cards can be used in 1 transaction"
-    },
+    "canClub": null,
     "history": {
       "dealo": {
         "2026-11-24": 10.0
@@ -24501,43 +23615,7 @@
     "name": "Tod's",
     "website": "https://www.tods.com/",
     "checked": "2026-12-28",
-    "hubble": {
-      "pct": 10.0,
-      "brand_name": "Tods Luxe Gift Card",
-      "in_store": true,
-      "works": [
-        "OFFLINE"
-      ],
-      "cards": [],
-      "min_amount": 1000,
-      "max_amount": 50000,
-      "typed": true,
-      "steps": [
-        "Activate this gift card : SMS ACT [space] [16-Digit Card Number] [space] [CardPin] to 9704200300",
-        "Locate the nearest outlet that accepts this gift voucher.",
-        "Select your choice of products",
-        "Share your gift voucher with the cashier at the time of billing & pay the remaining amount by cash or card if required."
-      ],
-      "terms": [
-        "Valid for 1 year and in-store use only; not redeemable at airport stores",
-        "This is a one-time use giftcard; multiple cards can be used in 1 transaction",
-        "Luxe Gift Card can only be redeemed against full-priced merchandise"
-      ],
-      "labels": [
-        {
-          "label": "In stores only",
-          "quote": "Valid for 1 year and in-store use only; not redeemable at airport stores"
-        },
-        {
-          "label": "Full-price items only",
-          "quote": "Luxe Gift Card can only be redeemed against full-priced merchandise"
-        },
-        {
-          "label": "Use it all in one go",
-          "quote": "This is a one-time use giftcard; multiple cards can be used in 1 transaction"
-        }
-      ]
-    },
+    "hubble": null,
     "sellers": [
       {
         "source": "gyftr",
@@ -24575,7 +23653,7 @@
       }
     ],
     "best": {
-      "source": "dealo",
+      "source": "gyftr",
       "pct": 10.0
     },
     "online": false,
@@ -24588,13 +23666,7 @@
     ],
     "restrictions": [],
     "multiUse": false,
-    "canClub": false,
-    "fullPriceOnly": true,
-    "ruleEvidence": {
-      "where": "Valid for 1 year and in-store use only; not redeemable at airport stores",
-      "fullPriceOnly": "Luxe Gift Card can only be redeemed against full-priced merchandise",
-      "oneTime": "This is a one-time use giftcard; multiple cards can be used in 1 transaction"
-    },
+    "canClub": null,
     "history": {
       "dealo": {
         "2026-11-24": 10.0
@@ -28613,10 +27685,17 @@
       "works": [
         "OFFLINE"
       ],
-      "cards": [],
+      "cards": [
+        1000,
+        2000,
+        3000,
+        5000,
+        7500,
+        10000
+      ],
       "min_amount": 1000,
-      "max_amount": 25000,
-      "typed": true,
+      "max_amount": 50000,
+      "typed": false,
       "steps": [
         "Visit taj listed outlets, Taj SeleQtions, Vivanta hotels and Ama Trails & Stays in India. This doesn’t include Ginger hotels",
         "Select you choice of services. For prepaid room reservations Worldwide, share the card no. & PIN at the reception",
