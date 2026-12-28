@@ -13527,6 +13527,516 @@
    }
   }
  },
+ "jio-starter-pack": {
+  "checked": "2026-12-28",
+  "brand": {
+   "brand_id": "01M06R73BFC6EFP6R3RQWK21JD",
+   "brand_name": "Jio Starter Pack",
+   "logo": "https://cdn.myhubble.money/voucher-products/jiostarterpack/square-logo/active.webp",
+   "discount_pct": 9.0,
+   "works": [
+    "ONLINE"
+   ],
+   "in_store": false,
+   "min_amount": 349,
+   "max_amount": 5000,
+   "cards": [
+    349
+   ],
+   "typed": false,
+   "max_cards": null,
+   "card": {
+    "facts": [
+     {
+      "icon": "globe",
+      "title": "Online",
+      "sub": "shopping",
+      "tone": "info"
+     },
+     {
+      "icon": "one",
+      "title": "1 card",
+      "sub": "per order",
+      "tone": "no",
+      "quote": "Multiple vouchers cannot be applied in the same transaction.",
+      "source": "Maximize"
+     },
+     {
+      "icon": "cal",
+      "title": "6 months",
+      "sub": "validity",
+      "tone": "info",
+      "quote": "Comes with a validity of 6 months and can be used at https://www.jio.com/selfcare/selfkyc/"
+     }
+    ],
+    "cant": [],
+    "terms": [
+     "Comes with a validity of 6 months and can be used at https://www.jio.com/selfcare/selfkyc/",
+     "The voucher is applicable for Rs. 349 pre-paid plan.",
+     "The Jio Starter Pack Gift Voucher for redemption in Self KYC process is issued by Reliance Retail Limited (RRL).",
+     "The voucher can be redeemed only during ordering a Jio SIM via the online Self KYC process.",
+     "The voucher can be redeemed during Self KYC only for the plan that matches its value only.",
+     "The voucher must be used in a single transaction; multiple vouchers cannot be applied in the same transaction."
+    ],
+    "steps": [
+     "Place an order for new Jio SIM.",
+     "Visit https://www.jio.com/selfcare/selfkyc/?",
+     "Complete your Self KYC (Know Your Customer) verification online using Aadhaar OTP",
+     "Choose ₹349 plan",
+     "To pay, select the payment option as Digital Gift Card",
+     "Redeem your Jio Starter Pack Voucher as payment",
+     "In the case of physical SIM, it will be delivered to your doorstep free of charge, while eSIM can be activated within a few minutes"
+    ],
+    "ways": {
+     "online": [
+      "Place an order for new Jio SIM.",
+      "Visit https://www.jio.com/selfcare/selfkyc/?",
+      "Complete your Self KYC (Know Your Customer) verification online using Aadhaar OTP",
+      "Choose ₹349 plan",
+      "To pay, select the payment option as Digital Gift Card",
+      "Redeem your Jio Starter Pack Voucher as payment",
+      "In the case of physical SIM, it will be delivered to your doorstep free of charge, while eSIM can be activated within a few minutes"
+     ]
+    }
+   }
+  }
+ },
+ "jiohotstar": {
+  "checked": "2026-12-28",
+  "brand": {
+   "brand_id": "01HFBM1T0MW7WVN8PDRWRA8TKE",
+   "brand_name": "JioHotstar",
+   "logo": "https://cdn.myhubble.money/voucher-products/hotstar/square-logo/active.webp",
+   "discount_pct": 7.5,
+   "works": [
+    "ONLINE"
+   ],
+   "in_store": false,
+   "min_amount": 499,
+   "max_amount": 2199,
+   "cards": [
+    499,
+    1099,
+    2199
+   ],
+   "typed": false,
+   "max_cards": null,
+   "card": {
+    "facts": [
+     {
+      "icon": "globe",
+      "title": "Online",
+      "sub": "shopping",
+      "tone": "info"
+     },
+     {
+      "icon": "one",
+      "title": "1 card",
+      "sub": "per order",
+      "tone": "no",
+      "quote": "Only 1 Gift Voucher can be used in one transaction",
+      "source": "Hubble"
+     },
+     {
+      "icon": "repeat",
+      "title": "One use",
+      "sub": "spend it all",
+      "tone": "no",
+      "quote": "This is a one-time use gift card and cannot be used/clubbed with an existing subscription/offer"
+     },
+     {
+      "icon": "cal",
+      "title": "3 months",
+      "sub": "validity",
+      "tone": "info",
+      "quote": "Comes with 3 months validity and can only be used at https://www.jiohotstar.com/in/redeem"
+     }
+    ],
+    "cant": [],
+    "terms": [
+     "Comes with 3 months validity and can only be used at https://www.jiohotstar.com/in/redeem",
+     "Only 1 Gift Voucher can be used in one transaction",
+     "This is a one-time use gift card and cannot be used/clubbed with an existing subscription/offer"
+    ],
+    "steps": [
+     "Visit https://www.jiohotstar.com/in/redeem on your phone or computer browser and log in using your mobile number",
+     "You will receive an OTP on the same number for verification",
+     "Enter OTP and click on Continue",
+     "Enter the Voucher code in the 'Enter a Promo Code' section and click on 'APPLY'",
+     "Login to the JioHotstar app with the same number to enjoy your subscription"
+    ],
+    "ways": {
+     "online": [
+      "Visit https://www.jiohotstar.com/in/redeem on your phone or computer browser and log in using your mobile number",
+      "You will receive an OTP on the same number for verification",
+      "Enter OTP and click on Continue",
+      "Enter the Voucher code in the 'Enter a Promo Code' section and click on 'APPLY'",
+      "Login to the JioHotstar app with the same number to enjoy your subscription"
+     ]
+    }
+   }
+  }
+ },
+ "jos-alukkas-coin": {
+  "checked": "2026-12-28",
+  "brand": {
+   "brand_id": "01HKYV7HPR8SSEKKXPV1HP5Z9K",
+   "brand_name": "Jos Alukkas Coin",
+   "logo": "https://cdn.myhubble.money/voucher-products/jos-alukkas-coin/square-logo/active.webp",
+   "discount_pct": 1.0,
+   "works": [
+    "OFFLINE"
+   ],
+   "in_store": true,
+   "min_amount": 500,
+   "max_amount": 50000,
+   "cards": [],
+   "typed": true,
+   "max_cards": null,
+   "card": {
+    "facts": [
+     {
+      "icon": "store",
+      "title": "In store",
+      "sub": "show the code",
+      "tone": "info"
+     },
+     {
+      "icon": "stack",
+      "title": "Many",
+      "sub": "per bill",
+      "tone": "yes",
+      "quote": "Multiple gift cards can be used for a single transaction",
+      "source": "Hubble"
+     },
+     {
+      "icon": "repeat",
+      "title": "One use",
+      "sub": "spend it all",
+      "tone": "no",
+      "quote": "This is a one-time use card and any unused balance will lapse"
+     },
+     {
+      "icon": "cal",
+      "title": "1 year",
+      "sub": "validity",
+      "tone": "info",
+      "quote": "Comes with 1-year validity and redeemable at all Jos Alukkas stores in India"
+     },
+     {
+      "icon": "undo",
+      "title": "No refund",
+      "sub": "once bought",
+      "tone": "no",
+      "quote": "Gift cards, once purchased, cannot be cancelled or refunded"
+     }
+    ],
+    "cant": [],
+    "terms": [
+     "Comes with 1-year validity and redeemable at all Jos Alukkas stores in India",
+     "Multiple gift cards can be used for a single transaction",
+     "This e-Gift Cards can be used for the purchase of Gold/Diamond/Precious/Platinum/Silver ornaments and Gold Coin/Bar",
+     "This is a one-time use card and any unused balance will lapse",
+     "Gift cards, once purchased, cannot be cancelled or refunded"
+    ],
+    "steps": [
+     "Walk in-to Jos Alukkas store.",
+     "Select the applicable Jos Alukkas product, based on the Gift card type (refer terms & conditions).",
+     "At the Billing Counter, inform the cashier about the choice of making payment using Gift Cards.",
+     "Cashier selects Gift Card as payment mode, submits Gift Card & PIN details in the system and completes the billing process."
+    ],
+    "ways": {
+     "store": [
+      "Walk in-to Jos Alukkas store.",
+      "Select the applicable Jos Alukkas product, based on the Gift card type (refer terms & conditions).",
+      "At the Billing Counter, inform the cashier about the choice of making payment using Gift Cards.",
+      "Cashier selects Gift Card as payment mode, submits Gift Card & PIN details in the system and completes the billing process."
+     ]
+    }
+   }
+  }
+ },
+ "jos-alukkas-jewellery": {
+  "checked": "2026-12-28",
+  "brand": {
+   "brand_id": "01HKYV7HRJY3KN37155J6YZBDY",
+   "brand_name": "Jos Alukkas Jewellery",
+   "logo": "https://cdn.myhubble.money/voucher-products/jos-alukkas-jewellery/square-logo/active.webp",
+   "discount_pct": 3.0,
+   "works": [
+    "OFFLINE"
+   ],
+   "in_store": true,
+   "min_amount": 500,
+   "max_amount": 50000,
+   "cards": [],
+   "typed": true,
+   "max_cards": null,
+   "card": {
+    "facts": [
+     {
+      "icon": "store",
+      "title": "In store",
+      "sub": "show the code",
+      "tone": "info"
+     },
+     {
+      "icon": "stack",
+      "title": "Many",
+      "sub": "per bill",
+      "tone": "yes",
+      "quote": "Multiple gift cards can be used for a single transaction",
+      "source": "Hubble"
+     },
+     {
+      "icon": "repeat",
+      "title": "One use",
+      "sub": "spend it all",
+      "tone": "no",
+      "quote": "This is a one-time use card and any unused balance will lapse"
+     },
+     {
+      "icon": "cal",
+      "title": "1 year",
+      "sub": "validity",
+      "tone": "info",
+      "quote": "Comes with 1-year validity and redeemable at all Jos Alukkas stores in India."
+     },
+     {
+      "icon": "undo",
+      "title": "No refund",
+      "sub": "once bought",
+      "tone": "no",
+      "quote": "Gift cards, once purchased, cannot be cancelled or refunded"
+     }
+    ],
+    "cant": [],
+    "terms": [
+     "Comes with 1-year validity and redeemable at all Jos Alukkas stores in India.",
+     "Multiple gift cards can be used for a single transaction",
+     "This e-Gift Card can be used for the purchase of Gold, Platinum ornaments only, except Gold Coins/Bars, Silver.",
+     "This is a one-time use card and any unused balance will lapse",
+     "Gift cards, once purchased, cannot be cancelled or refunded"
+    ],
+    "steps": [
+     "Walk in-to Jos Alukkas store.",
+     "Select the applicable Jos Alukkas product, based on the Gift card type (refer terms & conditions).",
+     "At the Billing Counter, inform the cashier about the choice of making payment using Gift Cards.",
+     "Cashier selects Gift Card as payment mode, submits Gift Card & PIN details in the system and completes the billing process."
+    ],
+    "ways": {
+     "store": [
+      "Walk in-to Jos Alukkas store.",
+      "Select the applicable Jos Alukkas product, based on the Gift card type (refer terms & conditions).",
+      "At the Billing Counter, inform the cashier about the choice of making payment using Gift Cards.",
+      "Cashier selects Gift Card as payment mode, submits Gift Card & PIN details in the system and completes the billing process."
+     ]
+    }
+   }
+  }
+ },
+ "joyalukkas": {
+  "checked": "2026-12-28",
+  "brand": {
+   "brand_id": "01H25YY2206HKAG3GDC6QSXNRP",
+   "brand_name": "Joyalukkas",
+   "logo": "https://cdn.myhubble.money/voucher-products/joyalukkas/square-logo/active.webp",
+   "discount_pct": 3.5,
+   "works": [
+    "OFFLINE"
+   ],
+   "in_store": true,
+   "min_amount": 500,
+   "max_amount": 100000,
+   "cards": [],
+   "typed": true,
+   "max_cards": null,
+   "card": {
+    "facts": [
+     {
+      "icon": "store",
+      "title": "In store",
+      "sub": "show the code",
+      "tone": "info"
+     },
+     {
+      "icon": "stack",
+      "title": "Many",
+      "sub": "per bill",
+      "tone": "yes",
+      "quote": "Multiple gift cards can be used in a single transaction",
+      "source": "Hubble"
+     },
+     {
+      "icon": "repeat",
+      "title": "Reuse",
+      "sub": "till ₹0",
+      "tone": "yes",
+      "quote": "Comes with 1 year validity. Can be used multiple times."
+     },
+     {
+      "icon": "cal",
+      "title": "1 year",
+      "sub": "validity",
+      "tone": "info",
+      "quote": "Comes with 1 year validity. Can be used multiple times."
+     }
+    ],
+    "cant": [],
+    "terms": [
+     "Comes with 1 year validity. Can be used multiple times.",
+     "Multiple gift cards can be used in a single transaction",
+     "Only valid for offline purchases and is not valid for subscription schemes. The gift card can be used for the purchase of any gold and diamond jewellery except gold bullion/coin.",
+     "EGVs issued by Joyalukkas can be redeemed partially and used multiple times on the Joyalukkas India website or mobile app until the full value is exhausted or the card validity expires. However, EGVs cannot be redeemed partially in offline stores."
+    ],
+    "steps": [
+     "Please check the nearest joyalukkas store by visiting https://www.joyalukkas.in/store-locator",
+     "Select the applicable Joyalukkas product, based on the Gift card type (refer terms & conditions).",
+     "At the Billing Counter, inform the cashier about the choice of making payment using Gift Cards.",
+     "Cashier selects Gift Card as payment mode, submits Gift Card & PIN details in the system and completes the billing process."
+    ],
+    "ways": {
+     "store": [
+      "Please check the nearest joyalukkas store by visiting https://www.joyalukkas.in/store-locator",
+      "Select the applicable Joyalukkas product, based on the Gift card type (refer terms & conditions).",
+      "At the Billing Counter, inform the cashier about the choice of making payment using Gift Cards.",
+      "Cashier selects Gift Card as payment mode, submits Gift Card & PIN details in the system and completes the billing process."
+     ]
+    }
+   }
+  }
+ },
+ "joyalukkas-diamond": {
+  "checked": "2026-12-28",
+  "brand": {
+   "brand_id": "01HKYV7HTTV80XPSTJQJFH5YPK",
+   "brand_name": "Joyalukkas Diamond",
+   "logo": "https://cdn.myhubble.money/voucher-products/joyalukkas-diamond/square-logo/active.webp",
+   "discount_pct": 4.5,
+   "works": [
+    "OFFLINE"
+   ],
+   "in_store": true,
+   "min_amount": 500,
+   "max_amount": 50000,
+   "cards": [
+    500,
+    1000,
+    5000
+   ],
+   "typed": false,
+   "max_cards": null,
+   "card": {
+    "facts": [
+     {
+      "icon": "store",
+      "title": "In store",
+      "sub": "show the code",
+      "tone": "info"
+     },
+     {
+      "icon": "stack",
+      "title": "Many",
+      "sub": "per bill",
+      "tone": "yes",
+      "quote": "This card is valid for 12 months from the date of purchase. Multiple cards can be used for a single transaction.",
+      "source": "Hubble"
+     },
+     {
+      "icon": "cal",
+      "title": "12 months",
+      "sub": "validity",
+      "tone": "info",
+      "quote": "This card is valid for 12 months from the date of purchase. Multiple cards can be used for a single transaction."
+     }
+    ],
+    "cant": [],
+    "terms": [
+     "This card is valid for 12 months from the date of purchase. Multiple cards can be used for a single transaction.",
+     "The card is redeemable at any of the Joyalukkas stores across India and should be presented at the store while redeeming. For List of stores visit joyalukkas.in",
+     "The card can be used for the purchase of any Diamond Jewellery. Should you wish to purchase gold jewellery or bullions, kindly check out our other variants Pure Gold or Gold and Diamond."
+    ],
+    "steps": [
+     "Walk in-to Joayalukkas store. To locate the nearst store please visit https://www.joyalukkas.in/store-locator",
+     "Select the applicable joyalukkas product, base on the gift card type refer terms & conditions.",
+     "At the Billing Counter, inform the cashier about the choice of making payment using Gift Cards",
+     "Cashier selects Gift Card as payment mode, submits Gift Card & PIN details in the system and completes the billing process."
+    ],
+    "ways": {
+     "store": [
+      "Walk in-to Joayalukkas store. To locate the nearst store please visit https://www.joyalukkas.in/store-locator",
+      "Select the applicable joyalukkas product, base on the gift card type refer terms & conditions.",
+      "At the Billing Counter, inform the cashier about the choice of making payment using Gift Cards",
+      "Cashier selects Gift Card as payment mode, submits Gift Card & PIN details in the system and completes the billing process."
+     ]
+    }
+   }
+  }
+ },
+ "joyalukkas-pure-gold": {
+  "checked": "2026-12-28",
+  "brand": {
+   "brand_id": "01K1QQNP32HS12E77EK1GGR054",
+   "brand_name": "Joyalukkas Pure Gold",
+   "logo": "https://cdn.myhubble.money/voucher-products/joyalukkaspuregold/square-logo/active.webp",
+   "discount_pct": 2.0,
+   "works": [
+    "OFFLINE"
+   ],
+   "in_store": true,
+   "min_amount": 500,
+   "max_amount": 100000,
+   "cards": [],
+   "typed": true,
+   "max_cards": null,
+   "card": {
+    "facts": [
+     {
+      "icon": "store",
+      "title": "In store",
+      "sub": "show the code",
+      "tone": "info"
+     },
+     {
+      "icon": "stack",
+      "title": "Many",
+      "sub": "per bill",
+      "tone": "yes",
+      "quote": "Can the cards be clubbed? Use several gift cards in one purchase",
+      "source": "Maximize"
+     },
+     {
+      "icon": "cal",
+      "title": "12 months",
+      "sub": "validity",
+      "tone": "info",
+      "quote": "This e-Gift Card is valid for 12 months from the date of purchase."
+     }
+    ],
+    "cant": [],
+    "terms": [
+     "This e-Gift Card is valid for 12 months from the date of purchase.",
+     "The e-Gift card is redeemable at any of the Joyalukkas stores across India and should be presented at the store while redeeming. For List of stores visit joyalukkas.in",
+     "The e-Gift card can be used for the purchase of any products across Joyalukkas stores in India.",
+     "The e-Gift card is partially redeemable and can be used any number of times, until the full amount is exhausted."
+    ],
+    "steps": [
+     "Walk in-to Joyalukkas store. To visit the nearest store please visit https://www.joyalukkas.in/store-locator",
+     "Select the applicable Joyalukkas product, based on the Gift card type (refer terms & conditions).",
+     "At the Billing Counter, inform the cashier about the choice of making payment using Gift Cards.",
+     "Cashier selects Gift Card as payment mode, submits Gift Card & PIN details in the system and completes the billing process."
+    ],
+    "ways": {
+     "store": [
+      "Walk in-to Joyalukkas store. To visit the nearest store please visit https://www.joyalukkas.in/store-locator",
+      "Select the applicable Joyalukkas product, based on the Gift card type (refer terms & conditions).",
+      "At the Billing Counter, inform the cashier about the choice of making payment using Gift Cards.",
+      "Cashier selects Gift Card as payment mode, submits Gift Card & PIN details in the system and completes the billing process."
+     ]
+    }
+   }
+  }
+ },
  "just-lil-things": {
   "checked": "2026-12-28",
   "brand": {
@@ -13590,6 +14100,230 @@
      "online": [
       "Visit us @ www.justlilthings.in",
       "Proceed to checkout enter your code and redeem gift card amount at the payment section"
+     ]
+    }
+   }
+  }
+ },
+ "kalyan-diamond": {
+  "checked": "2026-12-28",
+  "brand": {
+   "brand_id": "01HKYV7HWKCH9RKZ7M5GQN0RG1",
+   "brand_name": "Kalyan Diamond",
+   "logo": "https://cdn.myhubble.money/voucher-products/kalyan-diamond/square-logo/active.webp",
+   "discount_pct": 4.5,
+   "works": [
+    "OFFLINE"
+   ],
+   "in_store": true,
+   "min_amount": 2000,
+   "max_amount": 200000,
+   "cards": [],
+   "typed": true,
+   "max_cards": null,
+   "card": {
+    "facts": [
+     {
+      "icon": "store",
+      "title": "In store",
+      "sub": "show the code",
+      "tone": "info"
+     },
+     {
+      "icon": "stack",
+      "title": "Up to 10",
+      "sub": "per bill",
+      "tone": "yes",
+      "quote": "A Maximum of 10 cards can be added in a single bill",
+      "source": "Hubble"
+     },
+     {
+      "icon": "repeat",
+      "title": "One use",
+      "sub": "spend it all",
+      "tone": "no",
+      "quote": "This is a one-time use card and any unused balance will lapse"
+     },
+     {
+      "icon": "tag",
+      "title": "No offers",
+      "sub": "on top",
+      "tone": "no",
+      "quote": "This voucher cannot be clubbed with redemption of Gold/Diamond Purchase Advance Schemes"
+     },
+     {
+      "icon": "cal",
+      "title": "1 year",
+      "sub": "validity",
+      "tone": "info",
+      "quote": "Comes with 1-year validity and Diamond, Uncut, Polki, Solitaire, Platinum in Kalyan Stores in India"
+     }
+    ],
+    "cant": [],
+    "terms": [
+     "Comes with 1-year validity and Diamond, Uncut, Polki, Solitaire, Platinum in Kalyan Stores in India",
+     "This E-Gift card is not redeemable on Gold & Silver Coin and Gold Jewellery",
+     "This is a one-time use card and any unused balance will lapse",
+     "A Maximum of 10 cards can be added in a single bill",
+     "This voucher cannot be clubbed with redemption of Gold/Diamond Purchase Advance Schemes",
+     "This voucher cannot be clubbed with Package invoices and Special Priced Items",
+     "Gift cards, once purchased, cannot be cancelled or refunded"
+    ],
+    "steps": [
+     "Walk in-to Kalyan Store. To locate the nearest store please visit https://www.kalyanjewellers.net/store-locator.php",
+     "Select the applicable Kalyan product",
+     "At the Billing Counter, inform the cashier about the choice of making payment using Gift Cards.",
+     "Cashier selects Gift Card as payment mode, submits card details in the system and completes the billing process"
+    ],
+    "ways": {
+     "store": [
+      "Walk in-to Kalyan Store. To locate the nearest store please visit https://www.kalyanjewellers.net/store-locator.php",
+      "Select the applicable Kalyan product",
+      "At the Billing Counter, inform the cashier about the choice of making payment using Gift Cards.",
+      "Cashier selects Gift Card as payment mode, submits card details in the system and completes the billing process"
+     ]
+    }
+   }
+  }
+ },
+ "kalyan-gold-coin": {
+  "checked": "2026-12-28",
+  "brand": {
+   "brand_id": "01HKYV7HYFWY3YGXGBGWK9NVC4",
+   "brand_name": "Kalyan Gold Coin",
+   "logo": "https://cdn.myhubble.money/voucher-products/kalyan-gold-coin/square-logo/active.webp",
+   "discount_pct": 1.25,
+   "works": [
+    "OFFLINE"
+   ],
+   "in_store": true,
+   "min_amount": 2000,
+   "max_amount": 100000,
+   "cards": [],
+   "typed": true,
+   "max_cards": null,
+   "card": {
+    "facts": [
+     {
+      "icon": "store",
+      "title": "In store",
+      "sub": "show the code",
+      "tone": "info"
+     },
+     {
+      "icon": "stack",
+      "title": "Up to 10",
+      "sub": "per bill",
+      "tone": "yes",
+      "quote": "A Maximum of 10 cards can be added in a single bill",
+      "source": "Hubble"
+     },
+     {
+      "icon": "repeat",
+      "title": "One use",
+      "sub": "spend it all",
+      "tone": "no",
+      "quote": "This is a one-time use card and any unused balance will lapse"
+     },
+     {
+      "icon": "tag",
+      "title": "No offers",
+      "sub": "on top",
+      "tone": "no",
+      "quote": "This voucher cannot be clubbed with redemption of Gold/Diamond Purchase Advance Schemes"
+     },
+     {
+      "icon": "cal",
+      "title": "1 year",
+      "sub": "validity",
+      "tone": "info",
+      "quote": "Comes with 1-year validity and on purchase of all Products at Kalyan Jewellers Stores in India"
+     }
+    ],
+    "cant": [],
+    "terms": [
+     "Comes with 1-year validity and on purchase of all Products at Kalyan Jewellers Stores in India",
+     "This is a one-time use card and any unused balance will lapse",
+     "A Maximum of 10 cards can be added in a single bill",
+     "This voucher cannot be clubbed with redemption of Gold/Diamond Purchase Advance Schemes",
+     "This voucher cannot be clubbed with Package invoices and Special Priced Items",
+     "Gift cards, once purchased, cannot be cancelled or refunded"
+    ],
+    "steps": [
+     "Visit the nearby Kalyan Store. To locate the nearest store please visit https://www.kalyanjewellers.net/store-locator.php",
+     "Select the applicable Kalyan product",
+     "At the Billing Counter, inform the cashier about the choice of making payment using Gift Cards.",
+     "Cashier selects Gift Card as payment mode, submits card details in the system and completes the billing process"
+    ],
+    "ways": {
+     "store": [
+      "Visit the nearby Kalyan Store. To locate the nearest store please visit https://www.kalyanjewellers.net/store-locator.php",
+      "Select the applicable Kalyan product",
+      "At the Billing Counter, inform the cashier about the choice of making payment using Gift Cards.",
+      "Cashier selects Gift Card as payment mode, submits card details in the system and completes the billing process"
+     ]
+    }
+   }
+  }
+ },
+ "kalyan-jewellers": {
+  "checked": "2026-12-28",
+  "brand": {
+   "brand_id": "01H25ZHW0YWW58E18Z4SZDV06P",
+   "brand_name": "Kalyan Jewellers",
+   "logo": "https://cdn.myhubble.money/voucher-products/kalyan-jewellers/square-logo/active.webp",
+   "discount_pct": 3.5,
+   "works": [
+    "OFFLINE"
+   ],
+   "in_store": true,
+   "min_amount": 2000,
+   "max_amount": 100000,
+   "cards": [],
+   "typed": true,
+   "max_cards": null,
+   "card": {
+    "facts": [
+     {
+      "icon": "store",
+      "title": "In store",
+      "sub": "show the code",
+      "tone": "info"
+     },
+     {
+      "icon": "stack",
+      "title": "Up to 10",
+      "sub": "per bill",
+      "tone": "yes",
+      "quote": "A maximum of 10 cards can be added in a single bill",
+      "source": "Hubble"
+     },
+     {
+      "icon": "cal",
+      "title": "1 year",
+      "sub": "validity",
+      "tone": "info",
+      "quote": "Comes with 1 year validity. This card can be used only once."
+     }
+    ],
+    "cant": [],
+    "terms": [
+     "Comes with 1 year validity. This card can be used only once.",
+     "This gift card is not redeemable on gold & silver coins. Not valid for subscription schemes.",
+     "A maximum of 10 cards can be added in a single bill"
+    ],
+    "steps": [
+     "Visit the nearby Kalyan Store. To locate the nearest store please visit https://www.kalyanjewellers.net/store-locator.php",
+     "Select the applicable Kalyan product",
+     "At the Billing Counter, inform the cashier about the choice of making payment using Gift Cards.",
+     "Cashier selects Gift Card as payment mode, submits card details in the system and completes the billing process"
+    ],
+    "ways": {
+     "store": [
+      "Visit the nearby Kalyan Store. To locate the nearest store please visit https://www.kalyanjewellers.net/store-locator.php",
+      "Select the applicable Kalyan product",
+      "At the Billing Counter, inform the cashier about the choice of making payment using Gift Cards.",
+      "Cashier selects Gift Card as payment mode, submits card details in the system and completes the billing process"
      ]
     }
    }
@@ -13739,6 +14473,225 @@
       "Locate the nearest outlet that accepts this gift voucher.",
       "Select your choice of products",
       "Share your gift voucher with the cashier at the time of billing & pay the remaining amount by cash or card if required."
+     ]
+    }
+   }
+  }
+ },
+ "ketan-diamonds-diamond-only": {
+  "checked": "2026-12-28",
+  "brand": {
+   "brand_id": "01HQ5YRTHRDMXF60ZK2YRXZ6HP",
+   "brand_name": "Ketan Diamonds Diamond Only",
+   "logo": "https://cdn.myhubble.money/voucher-products/ketan-diamonds-diamond-only/square-logo/active.webp",
+   "discount_pct": 4.0,
+   "works": [
+    "ONLINE"
+   ],
+   "in_store": false,
+   "min_amount": 100,
+   "max_amount": 10000,
+   "cards": [],
+   "typed": true,
+   "max_cards": null,
+   "card": {
+    "facts": [
+     {
+      "icon": "globe",
+      "title": "Online",
+      "sub": "shopping",
+      "tone": "info"
+     },
+     {
+      "icon": "one",
+      "title": "1 card",
+      "sub": "per order",
+      "tone": "no",
+      "quote": "More than One Gift card can be used in one bill/transaction",
+      "source": "Hubble"
+     },
+     {
+      "icon": "repeat",
+      "title": "One use",
+      "sub": "spend it all",
+      "tone": "no",
+      "quote": "This is a one-time use card and any unused balance will lapse"
+     },
+     {
+      "icon": "cal",
+      "title": "6 months",
+      "sub": "validity",
+      "tone": "info",
+      "quote": "Comes with 6 months validity and would only be accepted at Ketan Diamonds website i.e. https://www.ketandiamonds.com and not on any other products/services"
+     },
+     {
+      "icon": "undo",
+      "title": "No refund",
+      "sub": "once bought",
+      "tone": "no",
+      "quote": "Gift cards, once purchased, cannot be cancelled or refunded"
+     }
+    ],
+    "cant": [],
+    "terms": [
+     "Comes with 6 months validity and would only be accepted at Ketan Diamonds website i.e. https://www.ketandiamonds.com and not on any other products/services",
+     "More than One Gift card can be used in one bill/transaction",
+     "This is a one-time use card and any unused balance will lapse",
+     "Ketan Diamonds Gift card can be clubbed with on-going promotions & offers",
+     "Ketan Diamonds Diamond Jewellery Insta Gift Voucher Gift card can only be used to purchase Diamond Jewellery",
+     "Gift cards, once purchased, cannot be cancelled or refunded"
+    ],
+    "steps": [
+     "Visit the website, select the product of your choice & add to cart.",
+     "Enter the voucher number in “Voucher Number” tab and click on “Apply” button to redeem the same.",
+     "Select your mode of payment.",
+     "Click on Proceed to checkout."
+    ],
+    "ways": {
+     "online": [
+      "Visit the website, select the product of your choice & add to cart.",
+      "Enter the voucher number in “Voucher Number” tab and click on “Apply” button to redeem the same.",
+      "Select your mode of payment.",
+      "Click on Proceed to checkout."
+     ]
+    }
+   }
+  }
+ },
+ "ketan-diamonds-gold-coin": {
+  "checked": "2026-12-28",
+  "brand": {
+   "brand_id": "01HQ5YRTKV2THQCWKBNHY9H66E",
+   "brand_name": "Ketan Diamonds Gold Coin",
+   "logo": "https://cdn.myhubble.money/voucher-products/ketan_diamonds_gold_coin/square-logo/active.webp",
+   "discount_pct": 0.25,
+   "works": [
+    "OFFLINE"
+   ],
+   "in_store": true,
+   "min_amount": 100,
+   "max_amount": 10000,
+   "cards": [],
+   "typed": true,
+   "max_cards": null,
+   "card": {
+    "facts": [
+     {
+      "icon": "store",
+      "title": "In store",
+      "sub": "show the code",
+      "tone": "info"
+     },
+     {
+      "icon": "stack",
+      "title": "Many",
+      "sub": "per bill",
+      "tone": "yes",
+      "quote": "Gift Vouchers can be used to buy discounted products; multiple Gift Vouchers can be used in one bill",
+      "source": "Hubble"
+     },
+     {
+      "icon": "repeat",
+      "title": "One use",
+      "sub": "spend it all",
+      "tone": "no",
+      "quote": "This is a one time use gift card"
+     },
+     {
+      "icon": "cal",
+      "title": "6 months",
+      "sub": "validity",
+      "tone": "info",
+      "quote": "Comes with 6 months validity and cannot be used online"
+     }
+    ],
+    "cant": [],
+    "terms": [
+     "Comes with 6 months validity and cannot be used online",
+     "Gift Vouchers can be used to buy discounted products; multiple Gift Vouchers can be used in one bill",
+     "This is a one time use gift card",
+     "Multiple Gift Vouchers can be used in one bill"
+    ],
+    "steps": [],
+    "ways": {}
+   }
+  }
+ },
+ "ketan-diamonds-gold-jewellery": {
+  "checked": "2026-12-28",
+  "brand": {
+   "brand_id": "01HQ5YRTNTWY4J7WJ68FC40S1C",
+   "brand_name": "Ketan Diamonds Gold Jewellery",
+   "logo": "https://cdn.myhubble.money/voucher-products/ketan-diamonds-gold-jewellery/square-logo/active.webp",
+   "discount_pct": 1.0,
+   "works": [
+    "ONLINE"
+   ],
+   "in_store": false,
+   "min_amount": 100,
+   "max_amount": 10000,
+   "cards": [],
+   "typed": true,
+   "max_cards": null,
+   "card": {
+    "facts": [
+     {
+      "icon": "globe",
+      "title": "Online",
+      "sub": "shopping",
+      "tone": "info"
+     },
+     {
+      "icon": "one",
+      "title": "1 card",
+      "sub": "per order",
+      "tone": "no",
+      "quote": "More than One Gift card can be used in one bill/transaction",
+      "source": "Hubble"
+     },
+     {
+      "icon": "repeat",
+      "title": "One use",
+      "sub": "spend it all",
+      "tone": "no",
+      "quote": "This is a one-time use card and any unused balance will lapse"
+     },
+     {
+      "icon": "cal",
+      "title": "6 months",
+      "sub": "validity",
+      "tone": "info",
+      "quote": "Comes with 6 months validity and would only be accepted at Ketan Diamonds website i.e. https://www.ketandiamonds.com and not on any other products/services"
+     },
+     {
+      "icon": "undo",
+      "title": "No refund",
+      "sub": "once bought",
+      "tone": "no",
+      "quote": "Gift cards, once purchased, cannot be cancelled or refunded"
+     }
+    ],
+    "cant": [],
+    "terms": [
+     "Comes with 6 months validity and would only be accepted at Ketan Diamonds website i.e. https://www.ketandiamonds.com and not on any other products/services",
+     "More than One Gift card can be used in one bill/transaction",
+     "This is a one-time use card and any unused balance will lapse",
+     "Ketan Diamonds Gift card can be clubbed with on-going promotions & offers",
+     "Ketan Diamonds Gold Jewellery Insta Gift Voucher Gift card can only be used to purchase Gold Jewellery",
+     "Gift cards, once purchased, cannot be cancelled or refunded"
+    ],
+    "steps": [
+     "Visit the website, select the product of your choice & add to cart.",
+     "Enter the voucher number in “Voucher Number” tab and click on “Apply” button to redeem the same.",
+     "Select your mode of payment.",
+     "Click on Proceed to checkout."
+    ],
+    "ways": {
+     "online": [
+      "Visit the website, select the product of your choice & add to cart.",
+      "Enter the voucher number in “Voucher Number” tab and click on “Apply” button to redeem the same.",
+      "Select your mode of payment.",
+      "Click on Proceed to checkout."
      ]
     }
    }
@@ -13918,6 +14871,351 @@
    }
   }
  },
+ "klook": {
+  "checked": "2026-12-28",
+  "brand": {
+   "brand_id": "01KEY8Z4VGH71EPGQ05P47RNRD",
+   "brand_name": "Klook",
+   "logo": "https://cdn.myhubble.money/voucher-products/klook_1/square-logo/active.webp",
+   "discount_pct": 5.0,
+   "works": [
+    "ONLINE"
+   ],
+   "in_store": false,
+   "min_amount": 1000,
+   "max_amount": 20000,
+   "cards": [
+    1000,
+    2000,
+    5000
+   ],
+   "typed": false,
+   "max_cards": 1,
+   "card": {
+    "facts": [
+     {
+      "icon": "globe",
+      "title": "Online",
+      "sub": "shopping",
+      "tone": "info"
+     },
+     {
+      "icon": "one",
+      "title": "1 card",
+      "sub": "per bill",
+      "tone": "no"
+     },
+     {
+      "icon": "repeat",
+      "title": "One use",
+      "sub": "spend it all",
+      "tone": "no",
+      "quote": "This is a one-time use Gift Card"
+     },
+     {
+      "icon": "tag",
+      "title": "No offers",
+      "sub": "on top",
+      "tone": "no",
+      "quote": "This Gift voucher cannot be combined with existing offers on its website or any other promo coded."
+     }
+    ],
+    "cant": [],
+    "terms": [
+     "This Gift Card will be used on the app or website at www.klook.com",
+     "This is a one-time use Gift Card",
+     "Only one Gift Voucher can be used in one bill.",
+     "This Gift voucher cannot be combined with existing offers on its website or any other promo coded."
+    ],
+    "steps": [
+     "Visit the website or Klook app and sign up with your mobile number/email id.",
+     "Head to your accounts page and go to promo codes",
+     "Enter your Klook voucher and click Redeem and make the payment"
+    ],
+    "ways": {
+     "online": [
+      "Visit the website or Klook app and sign up with your mobile number/email id.",
+      "Head to your accounts page and go to promo codes",
+      "Enter your Klook voucher and click Redeem and make the payment"
+     ]
+    }
+   }
+  }
+ },
+ "lakm-salon": {
+  "checked": "2026-12-28",
+  "brand": {
+   "brand_id": "01H5QS8H65593Q60VBW5KQWFDB",
+   "brand_name": "Lakmé Salon",
+   "logo": "https://cdn.myhubble.money/voucher-products/lakme/square-logo/active.webp",
+   "discount_pct": 4.0,
+   "works": [
+    "OFFLINE"
+   ],
+   "in_store": true,
+   "min_amount": 750,
+   "max_amount": 25000,
+   "cards": [],
+   "typed": true,
+   "max_cards": 1,
+   "card": {
+    "facts": [
+     {
+      "icon": "store",
+      "title": "In store",
+      "sub": "show the code",
+      "tone": "info"
+     },
+     {
+      "icon": "one",
+      "title": "1 card",
+      "sub": "per bill",
+      "tone": "no"
+     },
+     {
+      "icon": "repeat",
+      "title": "One use",
+      "sub": "spend it all",
+      "tone": "no",
+      "quote": "Comes with 1-year validity and can be redeemed only once"
+     },
+     {
+      "icon": "cal",
+      "title": "1 year",
+      "sub": "validity",
+      "tone": "info",
+      "quote": "Comes with 1-year validity and can be redeemed only once"
+     }
+    ],
+    "cant": [],
+    "terms": [
+     "Comes with 1-year validity and can be redeemed only once",
+     "This Gift Card can be redeemed against services at all salons of Lakme Salon Network and only one card can be used per transaction",
+     "If the purchase amount is more than your Gift card value, you may compliment that purchase in any form of payment accepted by Lakme Salon outlets"
+    ],
+    "steps": [
+     "Visit the nearest Lakme Salon outlet. To locate the nearest outlet please visit https://salons.lakmesalon.in/",
+     "Inform the cashier about the Gift Card before availing the service.",
+     "Show the Gift Card details to the cashier at the time of billing & pay any balance amount by card or cash."
+    ],
+    "ways": {
+     "store": [
+      "Visit the nearest Lakme Salon outlet. To locate the nearest outlet please visit https://salons.lakmesalon.in/",
+      "Inform the cashier about the Gift Card before availing the service.",
+      "Show the Gift Card details to the cashier at the time of billing & pay any balance amount by card or cash."
+     ]
+    }
+   }
+  }
+ },
+ "lawrence-mayo": {
+  "checked": "2026-12-28",
+  "brand": {
+   "brand_id": "01HF7GXYM9RWD53H22FGPA8YJW",
+   "brand_name": "Lawrence & Mayo",
+   "logo": "https://cdn.myhubble.money/voucher-products/lawrence-and-mayo/square-logo/active.webp",
+   "discount_pct": 7.0,
+   "works": [
+    "OFFLINE"
+   ],
+   "in_store": true,
+   "min_amount": 100,
+   "max_amount": 20000,
+   "cards": [],
+   "typed": true,
+   "max_cards": null,
+   "card": {
+    "facts": [
+     {
+      "icon": "store",
+      "title": "In store",
+      "sub": "show the code",
+      "tone": "info"
+     },
+     {
+      "icon": "one",
+      "title": "1 card",
+      "sub": "per bill",
+      "tone": "no",
+      "quote": "Can the cards be clubbed? Multiple cards can't be clubbed",
+      "source": "Maximize"
+     },
+     {
+      "icon": "repeat",
+      "title": "One use",
+      "sub": "spend it all",
+      "tone": "no",
+      "quote": "This is a one-time use card and any unused amount will lapse"
+     },
+     {
+      "icon": "cal",
+      "title": "6 months",
+      "sub": "validity",
+      "tone": "info",
+      "quote": "Comes with 6 months validity and is redeemable for merchandise at our Lawrence & Mayo Retail Stores – Nationwide"
+     },
+     {
+      "icon": "undo",
+      "title": "No refund",
+      "sub": "once bought",
+      "tone": "no",
+      "quote": "Gift cards, once purchased, cannot be cancelled or refunded"
+     }
+    ],
+    "cant": [],
+    "terms": [
+     "Comes with 6 months validity and is redeemable for merchandise at our Lawrence & Mayo Retail Stores – Nationwide",
+     "This is a one-time use card and any unused amount will lapse",
+     "Gift cards, once purchased, cannot be cancelled or refunded"
+    ],
+    "steps": [
+     "Visit the outlet near you.",
+     "Before making the purchase confirm about the acceptance of Gift Card at the store",
+     "Choose the products you would like to buy.",
+     "Show your Gift Card details to the cashier at the time of billing & pay any balance amount by cash or card."
+    ],
+    "ways": {
+     "store": [
+      "Visit the outlet near you.",
+      "Before making the purchase confirm about the acceptance of Gift Card at the store",
+      "Choose the products you would like to buy.",
+      "Show your Gift Card details to the cashier at the time of billing & pay any balance amount by cash or card."
+     ]
+    }
+   }
+  }
+ },
+ "le-creuset": {
+  "checked": "2026-12-28",
+  "brand": {
+   "brand_id": "01KEBWGDZGHWJPZP9DVQ9G5VV5",
+   "brand_name": "Le Creuset",
+   "logo": "https://cdn.myhubble.money/voucher-products/le_creuset/square-logo/active.webp",
+   "discount_pct": 7.0,
+   "works": [
+    "OFFLINE"
+   ],
+   "in_store": true,
+   "min_amount": 500,
+   "max_amount": 1000,
+   "cards": [
+    500,
+    1000
+   ],
+   "typed": false,
+   "max_cards": 1,
+   "card": {
+    "facts": [
+     {
+      "icon": "store",
+      "title": "In store",
+      "sub": "show the code",
+      "tone": "info"
+     },
+     {
+      "icon": "one",
+      "title": "1 card",
+      "sub": "per bill",
+      "tone": "no"
+     }
+    ],
+    "cant": [],
+    "terms": [
+     "One voucher can be redeemed against one bill only at any Le Creuset Store in India.",
+     "Voucher cannot be encashed.",
+     "Strictly no extension of the expiry date from the date of issue will be allowed.",
+     "Not Applicable on online purchases.",
+     "The voucher can only be clubbed with AMEX Gift Vouchers.",
+     "The voucher can be redeemed at the following stores.",
+     "• Phoenix Palladium, Mumbai"
+    ],
+    "steps": [
+     "The voucher can be redeemed at the following stores",
+     "- Phoenix Palladium, Mumbai",
+     "- Select Citywalk, New Delhi",
+     "- Ambience Mall, Gurgaon",
+     "- Palladium, Chennai (opening by end of September 2026)",
+     "The customer will need to redeem the voucher at the store by showcasing the soft copy of the Gift Coupon.",
+     "Terms & Conditions apply."
+    ],
+    "ways": {
+     "store": [
+      "The voucher can be redeemed at the following stores",
+      "- Phoenix Palladium, Mumbai",
+      "- Select Citywalk, New Delhi",
+      "- Ambience Mall, Gurgaon",
+      "- Palladium, Chennai (opening by end of September 2026)",
+      "The customer will need to redeem the voucher at the store by showcasing the soft copy of the Gift Coupon.",
+      "Terms & Conditions apply."
+     ]
+    }
+   }
+  }
+ },
+ "lego": {
+  "checked": "2026-12-28",
+  "brand": {
+   "brand_id": "01M2Q04331YYANRBSMS7927HY0",
+   "brand_name": "Lego",
+   "logo": "https://cdn.myhubble.money/voucher-products/lego/square-logo/active.webp",
+   "discount_pct": 2.5,
+   "works": [
+    "OFFLINE",
+    "ONLINE"
+   ],
+   "in_store": false,
+   "min_amount": 500,
+   "max_amount": 50000,
+   "cards": [
+    500,
+    1000,
+    2000,
+    5000,
+    10000
+   ],
+   "typed": false,
+   "max_cards": null,
+   "card": {
+    "facts": [
+     {
+      "icon": "globe",
+      "title": "Online",
+      "sub": "& in store",
+      "tone": "info"
+     },
+     {
+      "icon": "stack",
+      "title": "Many",
+      "sub": "per order",
+      "tone": "yes",
+      "quote": "Multiple GVs can be combined and added to the e-Pay balance.",
+      "source": "Gyftr"
+     },
+     {
+      "icon": "repeat",
+      "title": "Reuse",
+      "sub": "till ₹0",
+      "tone": "yes",
+      "quote": "Gift Voucher CAN be used multiple times once converted to e-Pay balance."
+     }
+    ],
+    "cant": [],
+    "terms": [
+     "Comes with 180 day's validity and would be accepted at LEGO retail outlets and on the LEGO website at https://LEGO.mybrickhouse.com.",
+     "Gift Vouchers are applicable over and above ongoing offers.",
+     "Gift Voucher CAN be used multiple times once converted to e-Pay balance."
+    ],
+    "steps": [],
+    "ways": {
+     "store": [
+      "Visit the nearest outlet which accepts gift cards",
+      "Select your choice of merchandise",
+      "Share your gift voucher with the cashier at the time of billing & pay the remaining amount by cash or card if required"
+     ]
+    }
+   }
+  }
+ },
  "lenskart": {
   "checked": "2026-12-28",
   "brand": {
@@ -14008,6 +15306,165 @@
       "Go to \"My Profile\" and select claim gift card.",
       "Enter the gift card code and pin and then click the claim gift card button.",
       "A confirmation page appears, verifying that the gift card has been successfully added to the wallet"
+     ]
+    }
+   }
+  }
+ },
+ "libas": {
+  "checked": "2026-12-28",
+  "brand": {
+   "brand_id": "01M0QGP82Y7T9QZE45VXN6VF6T",
+   "brand_name": "Libas",
+   "logo": "https://cdn.myhubble.money/voucher-products/libas/square-logo/active.webp",
+   "discount_pct": 4.0,
+   "works": [
+    "ONLINE"
+   ],
+   "in_store": false,
+   "min_amount": 500,
+   "max_amount": 50000,
+   "cards": [
+    500,
+    1000,
+    2000,
+    2500,
+    5000,
+    10000
+   ],
+   "typed": false,
+   "max_cards": null,
+   "card": {
+    "facts": [
+     {
+      "icon": "globe",
+      "title": "Online",
+      "sub": "shopping",
+      "tone": "info"
+     },
+     {
+      "icon": "stack",
+      "title": "Many",
+      "sub": "per order",
+      "tone": "yes",
+      "quote": "Can the cards be clubbed? Use several gift cards in one purchase",
+      "source": "Maximize"
+     },
+     {
+      "icon": "tag",
+      "title": "Offers",
+      "sub": "still apply",
+      "tone": "yes",
+      "quote": "The Gift card can be clubbed with the existing offers."
+     },
+     {
+      "icon": "cal",
+      "title": "6 months",
+      "sub": "validity",
+      "tone": "info",
+      "quote": "Comes with the validity of 6 months and can be used at www.libas.in."
+     }
+    ],
+    "cant": [],
+    "terms": [
+     "Comes with the validity of 6 months and can be used at www.libas.in.",
+     "The Gift card can be clubbed with the existing offers.",
+     "The Gift card can be used for all purchases of products and services on the official Libas website.",
+     "The Gift card can be converted into e-Pay as per the convenience of the holder.",
+     "The Gift card balance cannot be transferred to another e-Pay account, exchanged for cash, or converted into any other form of currency.",
+     "The e-Pay balance must be linked to the registered mobile number."
+    ],
+    "steps": [
+     "Visit the Libas website at Libas.in, choose the products of your choice, proceed to checkout, and log in.",
+     "At the checkout page, click on “Add balance to your GyFTR E-Pay & Use”, enter the Voucher Code, and click Add.",
+     "The Voucher amount will be added to your e-Pay balance."
+    ],
+    "ways": {
+     "online": [
+      "Visit the Libas website at Libas.in, choose the products of your choice, proceed to checkout, and log in.",
+      "At the checkout page, click on “Add balance to your GyFTR E-Pay & Use”, enter the Voucher Code, and click Add.",
+      "The Voucher amount will be added to your e-Pay balance."
+     ]
+    }
+   }
+  }
+ },
+ "liberty-online": {
+  "checked": "2026-12-28",
+  "brand": {
+   "brand_id": "01K9D3HH3YZ7NZE4NVZM1H1D4J",
+   "brand_name": "Liberty Online",
+   "logo": "https://cdn.myhubble.money/voucher-products/libertyonline/square-logo/active.webp",
+   "discount_pct": 7.0,
+   "works": [
+    "ONLINE"
+   ],
+   "in_store": false,
+   "min_amount": 500,
+   "max_amount": 5000,
+   "cards": [
+    500,
+    1000,
+    2000,
+    5000
+   ],
+   "typed": false,
+   "max_cards": null,
+   "card": {
+    "facts": [
+     {
+      "icon": "globe",
+      "title": "Online",
+      "sub": "shopping",
+      "tone": "info"
+     },
+     {
+      "icon": "stack",
+      "title": "Many",
+      "sub": "per order",
+      "tone": "yes",
+      "quote": "Multiple Gift Vouchers can be combined",
+      "source": "Hubble"
+     },
+     {
+      "icon": "tag",
+      "title": "Offers",
+      "sub": "still apply",
+      "tone": "yes",
+      "quote": "The Gift Vouhcer can be clubbed with existing offers"
+     },
+     {
+      "icon": "cal",
+      "title": "6 months",
+      "sub": "validity",
+      "tone": "info",
+      "quote": "Comes with 6 months validity can be used Online at www.libertyshoesonline.com"
+     },
+     {
+      "icon": "undo",
+      "title": "No refund",
+      "sub": "once bought",
+      "tone": "no",
+      "quote": "Gift cards, once purchased, cannot be cancelled or refunded"
+     }
+    ],
+    "cant": [],
+    "terms": [
+     "Comes with 6 months validity can be used Online at www.libertyshoesonline.com",
+     "Multiple Gift Vouchers can be combined",
+     "The Gift Vouhcer can be clubbed with existing offers",
+     "Gift cards, once purchased, cannot be cancelled or refunded"
+    ],
+    "steps": [
+     "Visit the website",
+     "Select desired products & add to cart",
+     "Enter the gift card in 'Gift card - ePay', click 'add'"
+    ],
+    "ways": {
+     "online": [
+      "Visit the website",
+      "Select desired products & add to cart",
+      "Enter the gift card in 'Gift card - ePay', click 'add'"
      ]
     }
    }
@@ -14333,6 +15790,74 @@
       "Choose payment method as 'Voucher' to activate your account or subscription",
       "Enter the voucher code and click on continue",
       "Lionsgate subscription has been activated successfully"
+     ]
+    }
+   }
+  }
+ },
+ "lite-bite-food": {
+  "checked": "2026-12-28",
+  "brand": {
+   "brand_id": "01HGATGAE01ZD66SKQ7HNYPCCQ",
+   "brand_name": "Lite Bite Food",
+   "logo": "https://cdn.myhubble.money/voucher-products/lite-bite-food/square-logo/active.webp",
+   "discount_pct": 8.0,
+   "works": [
+    "OFFLINE"
+   ],
+   "in_store": true,
+   "min_amount": 500,
+   "max_amount": 50000,
+   "cards": [],
+   "typed": true,
+   "max_cards": 1,
+   "card": {
+    "facts": [
+     {
+      "icon": "store",
+      "title": "In store",
+      "sub": "show the code",
+      "tone": "info"
+     },
+     {
+      "icon": "one",
+      "title": "1 card",
+      "sub": "per bill",
+      "tone": "no"
+     },
+     {
+      "icon": "repeat",
+      "title": "One use",
+      "sub": "spend it all",
+      "tone": "no",
+      "quote": "This is a one-time use gift card, any unused balance after redemption will lapse"
+     },
+     {
+      "icon": "cal",
+      "title": "6 months",
+      "sub": "validity",
+      "tone": "info",
+      "quote": "Comes with 6 months validity and is redeemable across all LBF outlets"
+     }
+    ],
+    "cant": [],
+    "terms": [
+     "Comes with 6 months validity and is redeemable across all LBF outlets",
+     "Only one voucher can be redeemed in one bill and is not valid on 31st December",
+     "This is a one-time use gift card, any unused balance after redemption will lapse"
+    ],
+    "steps": [
+     "Visit outlet",
+     "Complete dining",
+     "At time of billing present card number and pin to cashier",
+     "In case card is valid and has balance cashier will redeem in Point of Sale and hand over invoice"
+    ],
+    "ways": {
+     "store": [
+      "Visit outlet",
+      "Complete dining",
+      "At time of billing present card number and pin to cashier",
+      "In case card is valid and has balance cashier will redeem in Point of Sale and hand over invoice"
      ]
     }
    }
