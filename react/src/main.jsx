@@ -3,6 +3,7 @@ import ReactDOM from 'react-dom/client';
 import { ChakraProvider, ColorModeScript } from '@chakra-ui/react';
 
 import theme from '@/theme';
+import { loadBuyPage } from '@/routes/BuyRoute';
 import App from './App';
 import '@/styles/fonts.css';
 import '@/styles/animations.css';
@@ -18,7 +19,8 @@ import '@/lib/installPrompt';
 document.querySelectorAll('script[data-prerendered]').forEach((el) => el.remove());
 
 // Fade the app in over the splash (keyframes in index.html). Once, at boot.
-document.getElementById('root').classList.add('app-in');
+// A buy page has no splash: it already shows the voucher, and fading would blink.
+if (document.getElementById('boot-splash')) document.getElementById('root').classList.add('app-in');
 
 // A tab left open across a website update still runs the old app, and the
 // old app asks for page files by their old names — which the update deleted.
@@ -39,7 +41,7 @@ window.addEventListener('vite:preloadError', (event) => {
   window.location.reload();
 });
 
-ReactDOM.createRoot(document.getElementById('root')).render(
+const start = () => ReactDOM.createRoot(document.getElementById('root')).render(
   <React.StrictMode>
     <ColorModeScript initialColorMode={theme.config.initialColorMode} />
     <ChakraProvider theme={theme}>
@@ -47,3 +49,7 @@ ReactDOM.createRoot(document.getElementById('root')).render(
     </ChakraProvider>
   </React.StrictMode>,
 );
+
+// The ready-drawn buy page stays up until its code is here (routes/BuyRoute.jsx).
+if (document.getElementById('buy-seed')) loadBuyPage().catch(() => {}).then(start);
+else start();

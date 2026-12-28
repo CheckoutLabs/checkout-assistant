@@ -26,7 +26,7 @@ function commitHash8() {
 }
 
 // https://vite.dev/config/
-export default defineConfig({
+export default defineConfig(({ isSsrBuild }) => ({
   plugins: [react()],
   define: {
     'import.meta.env.VITE_APP_VERSION': JSON.stringify(gitVersion()),
@@ -34,6 +34,8 @@ export default defineConfig({
   },
   resolve: {
     alias: {
+      // The build-time render must not count itself as a visitor.
+      ...(isSsrBuild && { '@/utils/analytics': fileURLToPath(new URL('./src/seo/analyticsOff.js', import.meta.url)) }),
       '@': fileURLToPath(new URL('./src', import.meta.url)),
     },
   },
@@ -48,4 +50,4 @@ export default defineConfig({
       },
     },
   },
-});
+}));
