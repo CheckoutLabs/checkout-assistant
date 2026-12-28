@@ -476,6 +476,12 @@ def partner_row(source: str, label: str, brand: dict, slug: str) -> dict | None:
 # dropped rules such as the sellers a card is not valid with.
 
 
+def close_quote(text: str) -> str:
+    """Hubble's steps sometimes leave a quote open (Click on “Cliq Cash) and
+    read as cut off. Same rule as noTags in react/src/utils/format.js."""
+    return re.sub(r"(“[^“”’]*[^“”’\s.])(\.?\s*)$", r"\1”\2", text)
+
+
 def hubble_rate(name: str) -> dict | None:
     """Dealo's own rate from the live backend; None when Hubble doesn't sell it
     or the server can't be reached."""
@@ -499,7 +505,7 @@ def hubble_rate(name: str) -> dict | None:
         "max_amount": b.get("max_amount"),
         "typed": bool(b.get("typed")),
         # The service's own redeem steps and terms, word for word.
-        "steps": [x for x in (b.get("card") or {}).get("steps") or [] if isinstance(x, str)][:6],
+        "steps": [close_quote(x) for x in (b.get("card") or {}).get("steps") or [] if isinstance(x, str)][:6],
         "terms": [x for x in (b.get("card") or {}).get("terms") or [] if isinstance(x, str)],
     }
 

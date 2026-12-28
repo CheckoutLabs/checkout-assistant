@@ -109,4 +109,6 @@ export function tidyTitle(title) {
 
 // Hubble's text sometimes carries formatting marks ("<b>Ajio Wallet</b>");
 // the shopper should only ever see the words.
-export const noTags = (t) => String(t ?? '').replace(/<\/?[a-z][^<>]*>/gi, '');
+// It also leaves a quote open now and then (Click on “Cliq Cash): close it, so
+// the step doesn't read as cut off.
+export const noTags = (t) => String(t ?? '').replace(/<\/?[a-z][^<>]*>/gi, '').replace(/(“[^“”’]*[^“”’\s.])(\.?\s*)$/, '$1”$2');
