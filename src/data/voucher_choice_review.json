@@ -446,10 +446,12 @@
     },
     "Ajio Luxe": {
       "label": "AJIO Luxe",
+      "host": "luxe.ajio.com",
       "same": "ajio-ajio-luxe"
     },
     "AJIO": {
       "label": "AJIO (not Luxe)",
+      "host": "ajio.com",
       "same": "ajio-ajio-not-luxe"
     },
     "GIVA Silver jewellery": {

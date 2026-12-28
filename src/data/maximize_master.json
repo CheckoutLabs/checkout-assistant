@@ -232,23 +232,23 @@
         "custom_min": null,
         "custom_max": null,
         "discounts": {
-          "UPI": 3.0,
+          "UPI": 3,
           "Debit Card": 1.75,
-          "Credit Card": 1.1,
-          "Amazon pay": 1.0,
+          "Credit Card": 0.95,
+          "Pay With Rewards": 0,
+          "Amazon pay": 1,
           "CC on UPI": 0.65,
-          "Pay With Rewards": 0.0,
-          "Diners Club": 0.75,
           "Wallets": 0.65,
-          "Amex": 0.75
+          "Amex": 0.75,
+          "Diners Club": 0.75
         },
         "best_payment_method": "UPI",
-        "best_discount_pct": 3.0,
+        "best_discount_pct": 3,
         "stack_limit": null,
         "value_cap": null,
         "purchase_cap_per_txn": null,
         "status": "active",
-        "last_scraped": "2026-11-05",
+        "last_scraped": "2026-12-28",
         "reseller_qty_cap": 4
       },
       {
@@ -327,11 +327,10 @@
         "custom_max": 10000,
         "discounts": {
           "UPI": 1.25,
-          "Debit Card": 0.0,
-          "Credit Card": 0.0,
-          "CC on UPI": 0.0,
-          "Diners Club": 0.0,
-          "Amex": 0.0
+          "Debit Card": 0,
+          "CC on UPI": 0,
+          "Diners Club": 0,
+          "Amex": 0
         },
         "best_payment_method": "UPI",
         "best_discount_pct": 1.25,
@@ -339,7 +338,7 @@
         "value_cap": null,
         "purchase_cap_per_txn": null,
         "status": "active",
-        "last_scraped": "2026-11-05",
+        "last_scraped": "2026-12-28",
         "reseller_qty_cap": 3
       },
       {
@@ -554,23 +553,23 @@
         "custom_min": 2000,
         "custom_max": 200000,
         "discounts": {
-          "UPI": 5.0,
+          "UPI": 5,
           "Debit Card": 3.75,
-          "Credit Card": 3.1,
-          "Amazon pay": 3.0,
-          "CC on UPI": 2.65,
+          "Credit Card": 2.95,
           "Pay With Rewards": 1.7,
-          "Diners Club": 2.75,
+          "Amazon pay": 3,
+          "CC on UPI": 2.65,
           "Wallets": 2.65,
-          "Amex": 2.75
+          "Amex": 2.75,
+          "Diners Club": 2.75
         },
         "best_payment_method": "UPI",
-        "best_discount_pct": 5.0,
+        "best_discount_pct": 5,
         "stack_limit": 3,
         "value_cap": null,
         "purchase_cap_per_txn": null,
         "status": "active",
-        "last_scraped": "2026-11-05",
+        "last_scraped": "2026-12-28",
         "reseller_qty_cap": 4
       },
       {
@@ -627,23 +626,23 @@
         "custom_min": null,
         "custom_max": null,
         "discounts": {
-          "UPI": 10.0,
+          "UPI": 10,
           "Debit Card": 8.75,
-          "Credit Card": 8.1,
-          "Amazon pay": 8.0,
-          "CC on UPI": 7.65,
+          "Credit Card": 7.95,
           "Pay With Rewards": 6.7,
-          "Diners Club": 7.75,
+          "Amazon pay": 8,
+          "CC on UPI": 7.65,
           "Wallets": 7.65,
-          "Amex": 7.75
+          "Amex": 7.75,
+          "Diners Club": 7.75
         },
         "best_payment_method": "UPI",
-        "best_discount_pct": 10.0,
+        "best_discount_pct": 10,
         "stack_limit": null,
         "value_cap": null,
         "purchase_cap_per_txn": null,
         "status": "active",
-        "last_scraped": "2026-11-05",
+        "last_scraped": "2026-12-28",
         "reseller_qty_cap": 4
       },
       {
@@ -875,13 +874,13 @@
         "discounts": {
           "UPI": 3.75,
           "Debit Card": 2.5,
-          "Credit Card": 1.85,
+          "Credit Card": 1.7,
+          "Pay With Rewards": 0.45,
           "Amazon pay": 1.75,
           "CC on UPI": 1.4,
-          "Pay With Rewards": 0.45,
-          "Diners Club": 1.5,
           "Wallets": 1.4,
-          "Amex": 1.5
+          "Amex": 1.5,
+          "Diners Club": 1.5
         },
         "best_payment_method": "UPI",
         "best_discount_pct": 3.75,
@@ -889,7 +888,7 @@
         "value_cap": null,
         "purchase_cap_per_txn": null,
         "status": "active",
-        "last_scraped": "2026-11-05",
+        "last_scraped": "2026-12-28",
         "reseller_qty_cap": 4
       },
       {
@@ -906,23 +905,23 @@
         "custom_min": 2000,
         "custom_max": 50000,
         "discounts": {
-          "UPI": 7.0,
-          "Debit Card": 5.75,
-          "Credit Card": 5.1,
-          "Amazon pay": 5.0,
-          "CC on UPI": 4.65,
-          "Pay With Rewards": 3.7,
-          "Diners Club": 4.75,
-          "Wallets": 4.65,
-          "Amex": 4.75
+          "UPI": 3,
+          "Debit Card": 1.75,
+          "Credit Card": 0.95,
+          "Pay With Rewards": 0,
+          "Amazon pay": 1,
+          "CC on UPI": 0.65,
+          "Wallets": 0.65,
+          "Amex": 0.75,
+          "Diners Club": 0.75
         },
         "best_payment_method": "UPI",
-        "best_discount_pct": 7.0,
+        "best_discount_pct": 3,
         "stack_limit": null,
         "value_cap": null,
         "purchase_cap_per_txn": null,
         "status": "active",
-        "last_scraped": "2026-11-05",
+        "last_scraped": "2026-12-28",
         "reseller_qty_cap": 4
       }
     ],
@@ -991,14 +990,14 @@
         "custom_max": 50000,
         "discounts": {
           "UPI": 5.25,
-          "Debit Card": 4.0,
-          "Credit Card": 3.35,
+          "Debit Card": 4,
+          "Credit Card": 3.2,
+          "Pay With Rewards": 1.95,
           "Amazon pay": 3.25,
           "CC on UPI": 2.9,
-          "Pay With Rewards": 1.95,
-          "Diners Club": 3.0,
           "Wallets": 2.9,
-          "Amex": 3.0
+          "Amex": 3,
+          "Diners Club": 3
         },
         "best_payment_method": "UPI",
         "best_discount_pct": 5.25,
@@ -1006,7 +1005,7 @@
         "value_cap": null,
         "purchase_cap_per_txn": null,
         "status": "active",
-        "last_scraped": "2026-11-05",
+        "last_scraped": "2026-12-28",
         "reseller_qty_cap": 4
       }
     ],
@@ -1347,14 +1346,14 @@
         "custom_max": null,
         "discounts": {
           "UPI": 9.25,
-          "Debit Card": 8.0,
-          "Credit Card": 7.35,
+          "Debit Card": 8,
+          "Credit Card": 7.2,
+          "Pay With Rewards": 5.95,
           "Amazon pay": 7.25,
           "CC on UPI": 6.9,
-          "Pay With Rewards": 5.95,
-          "Diners Club": 7.0,
           "Wallets": 6.9,
-          "Amex": 7.0
+          "Amex": 7,
+          "Diners Club": 7
         },
         "best_payment_method": "UPI",
         "best_discount_pct": 9.25,
@@ -1362,7 +1361,7 @@
         "value_cap": null,
         "purchase_cap_per_txn": null,
         "status": "active",
-        "last_scraped": "2026-11-05",
+        "last_scraped": "2026-12-28",
         "reseller_qty_cap": 4
       },
       {
@@ -1520,23 +1519,23 @@
         "custom_min": null,
         "custom_max": null,
         "discounts": {
-          "UPI": 13.0,
+          "UPI": 13,
           "Debit Card": 11.75,
-          "Credit Card": 11.1,
-          "Amazon pay": 11.0,
-          "CC on UPI": 10.65,
+          "Credit Card": 10.95,
           "Pay With Rewards": 9.7,
-          "Diners Club": 10.75,
+          "Amazon pay": 11,
+          "CC on UPI": 10.65,
           "Wallets": 10.65,
-          "Amex": 10.75
+          "Amex": 10.75,
+          "Diners Club": 10.75
         },
         "best_payment_method": "UPI",
-        "best_discount_pct": 13.0,
+        "best_discount_pct": 13,
         "stack_limit": null,
         "value_cap": null,
         "purchase_cap_per_txn": null,
         "status": "active",
-        "last_scraped": "2026-11-05",
+        "last_scraped": "2026-12-28",
         "reseller_qty_cap": 4
       }
     ],
@@ -1909,14 +1908,14 @@
         "custom_max": null,
         "discounts": {
           "UPI": 10.25,
-          "Debit Card": 9.0,
-          "Credit Card": 8.35,
+          "Debit Card": 9,
+          "Credit Card": 8.2,
+          "Pay With Rewards": 6.95,
           "Amazon pay": 8.25,
           "CC on UPI": 7.9,
-          "Pay With Rewards": 6.95,
-          "Diners Club": 8.0,
           "Wallets": 7.9,
-          "Amex": 8.0
+          "Amex": 8,
+          "Diners Club": 8
         },
         "best_payment_method": "UPI",
         "best_discount_pct": 10.25,
@@ -1924,7 +1923,7 @@
         "value_cap": null,
         "purchase_cap_per_txn": null,
         "status": "active",
-        "last_scraped": "2026-11-05",
+        "last_scraped": "2026-12-28",
         "reseller_qty_cap": 4
       }
     ],
@@ -2019,23 +2018,23 @@
         "custom_min": null,
         "custom_max": null,
         "discounts": {
-          "UPI": 21.0,
+          "UPI": 21,
           "Debit Card": 19.75,
-          "Credit Card": 19.1,
-          "Amazon pay": 19.0,
-          "CC on UPI": 18.65,
+          "Credit Card": 18.95,
           "Pay With Rewards": 17.7,
-          "Diners Club": 18.75,
+          "Amazon pay": 19,
+          "CC on UPI": 18.65,
           "Wallets": 18.65,
-          "Amex": 18.75
+          "Amex": 18.75,
+          "Diners Club": 18.75
         },
         "best_payment_method": "UPI",
-        "best_discount_pct": 21.0,
+        "best_discount_pct": 21,
         "stack_limit": 1,
         "value_cap": null,
         "purchase_cap_per_txn": null,
         "status": "active",
-        "last_scraped": "2026-11-05",
+        "last_scraped": "2026-12-28",
         "reseller_qty_cap": null
       }
     ],
@@ -2610,13 +2609,13 @@
         "discounts": {
           "UPI": 11.75,
           "Debit Card": 10.5,
-          "Credit Card": 9.85,
+          "Credit Card": 9.7,
+          "Pay With Rewards": 8.45,
           "Amazon pay": 9.75,
           "CC on UPI": 9.4,
-          "Pay With Rewards": 8.45,
-          "Diners Club": 9.5,
           "Wallets": 9.4,
-          "Amex": 9.5
+          "Amex": 9.5,
+          "Diners Club": 9.5
         },
         "best_payment_method": "UPI",
         "best_discount_pct": 11.75,
@@ -2624,7 +2623,7 @@
         "value_cap": null,
         "purchase_cap_per_txn": null,
         "status": "active",
-        "last_scraped": "2026-11-05",
+        "last_scraped": "2026-12-28",
         "reseller_qty_cap": 4
       }
     ],
@@ -2773,23 +2772,23 @@
         "custom_min": 250,
         "custom_max": 10000,
         "discounts": {
-          "UPI": 4.25,
+          "UPI": 5,
           "Debit Card": 3.75,
-          "Credit Card": 3.1,
-          "Amazon pay": 3.0,
-          "CC on UPI": 2.65,
+          "Credit Card": 2.95,
           "Pay With Rewards": 1.7,
-          "Diners Club": 2.75,
+          "Amazon pay": 3,
+          "CC on UPI": 2.65,
           "Wallets": 2.65,
-          "Amex": 2.75
+          "Amex": 2.75,
+          "Diners Club": 2.75
         },
         "best_payment_method": "UPI",
-        "best_discount_pct": 4.25,
+        "best_discount_pct": 5,
         "stack_limit": null,
         "value_cap": null,
         "purchase_cap_per_txn": null,
         "status": "active",
-        "last_scraped": "2026-11-05",
+        "last_scraped": "2026-12-28",
         "reseller_qty_cap": 4
       }
     ],
@@ -2827,23 +2826,23 @@
         "custom_min": 100,
         "custom_max": 5000,
         "discounts": {
-          "UPI": 10.0,
-          "Debit Card": 8.75,
-          "Credit Card": 8.1,
-          "Pay With Rewards": 6.7,
-          "Wallets": 7.65,
-          "Amazon pay": 8.0,
-          "CC on UPI": 7.65,
-          "Amex": 7.75,
-          "Diners Club": 7.75
+          "UPI": 21.5,
+          "Debit Card": 20.25,
+          "Credit Card": 19.45,
+          "Pay With Rewards": 18.2,
+          "Amazon pay": 19.5,
+          "CC on UPI": 19.15,
+          "Wallets": 19.15,
+          "Amex": 19.25,
+          "Diners Club": 19.25
         },
         "best_payment_method": "UPI",
-        "best_discount_pct": 10.0,
+        "best_discount_pct": 21.5,
         "stack_limit": null,
         "value_cap": null,
         "purchase_cap_per_txn": null,
         "status": "active",
-        "last_scraped": "2026-11-05",
+        "last_scraped": "2026-12-28",
         "reseller_qty_cap": 4
       }
     ],
@@ -2936,7 +2935,7 @@
         "stack_limit": 1,
         "value_cap": null,
         "purchase_cap_per_txn": null,
-        "status": "active",
+        "status": "inactive",
         "last_scraped": "2026-11-05",
         "reseller_qty_cap": 4
       }
@@ -3039,13 +3038,10 @@
         "discounts": {
           "UPI": 3.5,
           "Debit Card": 2.25,
-          "Credit Card": 1.6,
-          "Amazon pay": 1.5,
+          "Credit Card": 1.45,
           "CC on UPI": 1.15,
-          "Pay With Rewards": 0.2,
-          "Diners Club": 1.25,
-          "Wallets": 1.15,
-          "Amex": 1.25
+          "Amex": 1.25,
+          "Diners Club": 1.25
         },
         "best_payment_method": "UPI",
         "best_discount_pct": 3.5,
@@ -3053,7 +3049,7 @@
         "value_cap": null,
         "purchase_cap_per_txn": null,
         "status": "active",
-        "last_scraped": "2026-11-05",
+        "last_scraped": "2026-12-28",
         "reseller_qty_cap": 4
       }
     ],
@@ -3092,10 +3088,10 @@
         "discounts": {
           "UPI": 7.75,
           "Debit Card": 6.5,
-          "Credit Card": 5.85,
+          "Credit Card": 5.7,
           "CC on UPI": 5.4,
-          "Diners Club": 5.5,
-          "Amex": 5.5
+          "Amex": 5.5,
+          "Diners Club": 5.5
         },
         "best_payment_method": "UPI",
         "best_discount_pct": 7.75,
@@ -3103,7 +3099,7 @@
         "value_cap": null,
         "purchase_cap_per_txn": null,
         "status": "active",
-        "last_scraped": "2026-11-05",
+        "last_scraped": "2026-12-28",
         "reseller_qty_cap": 4
       }
     ],
@@ -3203,20 +3199,20 @@
         "custom_min": 500,
         "custom_max": 10000,
         "discounts": {
-          "UPI": 7.0,
+          "UPI": 7,
           "Debit Card": 5.75,
-          "Credit Card": 5.1,
+          "Credit Card": 4.95,
           "CC on UPI": 4.65,
-          "Diners Club": 4.75,
-          "Amex": 4.75
+          "Amex": 4.75,
+          "Diners Club": 4.75
         },
         "best_payment_method": "UPI",
-        "best_discount_pct": 7.0,
+        "best_discount_pct": 7,
         "stack_limit": 15,
         "value_cap": null,
         "purchase_cap_per_txn": null,
         "status": "active",
-        "last_scraped": "2026-11-05",
+        "last_scraped": "2026-12-28",
         "reseller_qty_cap": 4
       },
       {
@@ -3284,13 +3280,13 @@
         "discounts": {
           "UPI": 12.75,
           "Debit Card": 11.5,
-          "Credit Card": 10.85,
+          "Credit Card": 10.7,
+          "Pay With Rewards": 9.45,
           "Amazon pay": 10.75,
           "CC on UPI": 10.4,
-          "Pay With Rewards": 9.45,
-          "Diners Club": 10.5,
           "Wallets": 10.4,
-          "Amex": 10.5
+          "Amex": 10.5,
+          "Diners Club": 10.5
         },
         "best_payment_method": "UPI",
         "best_discount_pct": 12.75,
@@ -3298,7 +3294,7 @@
         "value_cap": null,
         "purchase_cap_per_txn": null,
         "status": "active",
-        "last_scraped": "2026-11-05",
+        "last_scraped": "2026-12-28",
         "reseller_qty_cap": 4
       }
     ],
@@ -3335,23 +3331,23 @@
         "custom_min": 500,
         "custom_max": 50000,
         "discounts": {
-          "UPI": 10.0,
+          "UPI": 10,
           "Debit Card": 8.75,
-          "Credit Card": 8.1,
-          "Amazon pay": 8.0,
-          "CC on UPI": 7.65,
+          "Credit Card": 7.95,
           "Pay With Rewards": 6.7,
-          "Diners Club": 7.75,
+          "Amazon pay": 8,
+          "CC on UPI": 7.65,
           "Wallets": 7.65,
-          "Amex": 7.75
+          "Amex": 7.75,
+          "Diners Club": 7.75
         },
         "best_payment_method": "UPI",
-        "best_discount_pct": 10.0,
+        "best_discount_pct": 10,
         "stack_limit": 3,
         "value_cap": null,
         "purchase_cap_per_txn": null,
         "status": "active",
-        "last_scraped": "2026-11-05",
+        "last_scraped": "2026-12-28",
         "reseller_qty_cap": 3
       }
     ],
@@ -3452,14 +3448,14 @@
         "custom_max": 50000,
         "discounts": {
           "UPI": 7.25,
-          "Debit Card": 6.0,
-          "Credit Card": 5.35,
+          "Debit Card": 6,
+          "Credit Card": 5.2,
+          "Pay With Rewards": 3.95,
           "Amazon pay": 5.25,
           "CC on UPI": 4.9,
-          "Pay With Rewards": 3.95,
-          "Diners Club": 5.0,
           "Wallets": 4.9,
-          "Amex": 5.0
+          "Amex": 5,
+          "Diners Club": 5
         },
         "best_payment_method": "UPI",
         "best_discount_pct": 7.25,
@@ -3467,7 +3463,7 @@
         "value_cap": null,
         "purchase_cap_per_txn": null,
         "status": "active",
-        "last_scraped": "2026-11-05",
+        "last_scraped": "2026-12-28",
         "reseller_qty_cap": 4
       }
     ],
@@ -3573,20 +3569,20 @@
         "custom_min": 250,
         "custom_max": 10000,
         "discounts": {
-          "UPI": 6.0,
+          "UPI": 6,
           "Debit Card": 4.75,
-          "Credit Card": 4.1,
+          "Credit Card": 3.95,
           "CC on UPI": 3.65,
-          "Diners Club": 3.75,
-          "Amex": 3.75
+          "Amex": 3.75,
+          "Diners Club": 3.75
         },
         "best_payment_method": "UPI",
-        "best_discount_pct": 6.0,
+        "best_discount_pct": 6,
         "stack_limit": 1,
         "value_cap": null,
         "purchase_cap_per_txn": null,
         "status": "active",
-        "last_scraped": "2026-11-05",
+        "last_scraped": "2026-12-28",
         "reseller_qty_cap": 4
       }
     ],
@@ -3741,23 +3737,23 @@
         "custom_min": 100,
         "custom_max": 10000,
         "discounts": {
-          "UPI": 12.0,
+          "UPI": 12,
           "Debit Card": 10.75,
-          "Credit Card": 10.1,
-          "Amazon pay": 10.0,
-          "CC on UPI": 9.65,
+          "Credit Card": 9.95,
           "Pay With Rewards": 8.7,
-          "Diners Club": 9.75,
+          "Amazon pay": 10,
+          "CC on UPI": 9.65,
           "Wallets": 9.65,
-          "Amex": 9.75
+          "Amex": 9.75,
+          "Diners Club": 9.75
         },
         "best_payment_method": "UPI",
-        "best_discount_pct": 12.0,
+        "best_discount_pct": 12,
         "stack_limit": null,
         "value_cap": null,
         "purchase_cap_per_txn": null,
         "status": "active",
-        "last_scraped": "2026-11-05",
+        "last_scraped": "2026-12-28",
         "reseller_qty_cap": 4
       }
     ],
@@ -3860,23 +3856,23 @@
         "custom_min": 100,
         "custom_max": 50000,
         "discounts": {
-          "UPI": 8.0,
+          "UPI": 8,
           "Debit Card": 6.75,
-          "Credit Card": 6.1,
-          "Amazon pay": 6.0,
-          "CC on UPI": 5.65,
+          "Credit Card": 5.95,
           "Pay With Rewards": 4.7,
-          "Diners Club": 5.75,
+          "Amazon pay": 6,
+          "CC on UPI": 5.65,
           "Wallets": 5.65,
-          "Amex": 5.75
+          "Amex": 5.75,
+          "Diners Club": 5.75
         },
         "best_payment_method": "UPI",
-        "best_discount_pct": 8.0,
+        "best_discount_pct": 8,
         "stack_limit": 5,
         "value_cap": null,
         "purchase_cap_per_txn": null,
         "status": "active",
-        "last_scraped": "2026-11-05",
+        "last_scraped": "2026-12-28",
         "reseller_qty_cap": 4
       }
     ],
@@ -3920,14 +3916,14 @@
         "custom_max": 10000,
         "discounts": {
           "UPI": 6.25,
-          "Debit Card": 5.0,
-          "Credit Card": 4.35,
+          "Debit Card": 5,
+          "Credit Card": 4.2,
+          "Pay With Rewards": 2.95,
           "Amazon pay": 4.25,
           "CC on UPI": 3.9,
-          "Pay With Rewards": 2.95,
-          "Diners Club": 4.0,
           "Wallets": 3.9,
-          "Amex": 4.0
+          "Amex": 4,
+          "Diners Club": 4
         },
         "best_payment_method": "UPI",
         "best_discount_pct": 6.25,
@@ -3935,7 +3931,7 @@
         "value_cap": null,
         "purchase_cap_per_txn": null,
         "status": "active",
-        "last_scraped": "2026-11-05",
+        "last_scraped": "2026-12-28",
         "reseller_qty_cap": 4
       }
     ],
@@ -4364,23 +4360,23 @@
         "custom_min": 100,
         "custom_max": 10000,
         "discounts": {
-          "UPI": 5.0,
+          "UPI": 5,
           "Debit Card": 3.75,
-          "Credit Card": 3.1,
-          "Amazon pay": 3.0,
-          "CC on UPI": 2.65,
+          "Credit Card": 2.95,
           "Pay With Rewards": 1.7,
-          "Diners Club": 2.75,
+          "Amazon pay": 3,
+          "CC on UPI": 2.65,
           "Wallets": 2.65,
-          "Amex": 2.75
+          "Amex": 2.75,
+          "Diners Club": 2.75
         },
         "best_payment_method": "UPI",
-        "best_discount_pct": 5.0,
+        "best_discount_pct": 5,
         "stack_limit": null,
         "value_cap": null,
         "purchase_cap_per_txn": null,
         "status": "active",
-        "last_scraped": "2026-11-05",
+        "last_scraped": "2026-12-28",
         "reseller_qty_cap": 4
       }
     ],
@@ -4473,23 +4469,23 @@
         "custom_min": 100,
         "custom_max": 10000,
         "discounts": {
-          "UPI": 3.0,
+          "UPI": 3,
           "Debit Card": 1.75,
-          "Credit Card": 1.1,
-          "Amazon pay": 1.0,
+          "Credit Card": 0.95,
+          "Pay With Rewards": 0,
+          "Amazon pay": 1,
           "CC on UPI": 0.65,
-          "Pay With Rewards": 0.0,
-          "Diners Club": 0.75,
           "Wallets": 0.65,
-          "Amex": 0.75
+          "Amex": 0.75,
+          "Diners Club": 0.75
         },
         "best_payment_method": "UPI",
-        "best_discount_pct": 3.0,
+        "best_discount_pct": 3,
         "stack_limit": null,
         "value_cap": null,
         "purchase_cap_per_txn": null,
         "status": "active",
-        "last_scraped": "2026-11-05",
+        "last_scraped": "2026-12-28",
         "reseller_qty_cap": 4
       }
     ],
@@ -4543,7 +4539,7 @@
         "stack_limit": 1,
         "value_cap": null,
         "purchase_cap_per_txn": null,
-        "status": "active",
+        "status": "inactive",
         "last_scraped": "2026-11-05",
         "reseller_qty_cap": 4
       }
@@ -4642,23 +4638,23 @@
         "custom_min": 100,
         "custom_max": 10000,
         "discounts": {
-          "UPI": 10.0,
+          "UPI": 10,
           "Debit Card": 8.75,
-          "Credit Card": 8.1,
-          "Amazon pay": 8.0,
-          "CC on UPI": 7.65,
+          "Credit Card": 7.95,
           "Pay With Rewards": 6.7,
-          "Diners Club": 7.75,
+          "Amazon pay": 8,
+          "CC on UPI": 7.65,
           "Wallets": 7.65,
-          "Amex": 7.75
+          "Amex": 7.75,
+          "Diners Club": 7.75
         },
         "best_payment_method": "UPI",
-        "best_discount_pct": 10.0,
+        "best_discount_pct": 10,
         "stack_limit": null,
         "value_cap": null,
         "purchase_cap_per_txn": null,
         "status": "active",
-        "last_scraped": "2026-11-05",
+        "last_scraped": "2026-12-28",
         "reseller_qty_cap": 4
       }
     ],
@@ -4881,13 +4877,13 @@
         "discounts": {
           "UPI": 12.75,
           "Debit Card": 11.5,
-          "Credit Card": 10.85,
+          "Credit Card": 10.7,
+          "Pay With Rewards": 9.45,
           "Amazon pay": 10.75,
           "CC on UPI": 10.4,
-          "Pay With Rewards": 9.45,
-          "Diners Club": 10.5,
           "Wallets": 10.4,
-          "Amex": 10.5
+          "Amex": 10.5,
+          "Diners Club": 10.5
         },
         "best_payment_method": "UPI",
         "best_discount_pct": 12.75,
@@ -4895,7 +4891,7 @@
         "value_cap": null,
         "purchase_cap_per_txn": null,
         "status": "active",
-        "last_scraped": "2026-11-05",
+        "last_scraped": "2026-12-28",
         "reseller_qty_cap": 4
       }
     ],
@@ -4989,23 +4985,23 @@
         "custom_min": null,
         "custom_max": null,
         "discounts": {
-          "UPI": 16.0,
+          "UPI": 16,
           "Debit Card": 14.75,
-          "Credit Card": 14.1,
-          "Amazon pay": 14.0,
-          "CC on UPI": 13.65,
+          "Credit Card": 13.95,
           "Pay With Rewards": 12.7,
-          "Diners Club": 13.75,
+          "Amazon pay": 14,
+          "CC on UPI": 13.65,
           "Wallets": 13.65,
-          "Amex": 13.75
+          "Amex": 13.75,
+          "Diners Club": 13.75
         },
         "best_payment_method": "UPI",
-        "best_discount_pct": 16.0,
+        "best_discount_pct": 16,
         "stack_limit": null,
         "value_cap": null,
         "purchase_cap_per_txn": null,
         "status": "active",
-        "last_scraped": "2026-11-05",
+        "last_scraped": "2026-12-28",
         "reseller_qty_cap": 4
       }
     ],
@@ -5043,13 +5039,13 @@
         "discounts": {
           "UPI": 13.75,
           "Debit Card": 12.5,
-          "Credit Card": 11.85,
+          "Credit Card": 11.7,
+          "Pay With Rewards": 10.45,
           "Amazon pay": 11.75,
           "CC on UPI": 11.4,
-          "Pay With Rewards": 10.45,
-          "Diners Club": 11.5,
           "Wallets": 11.4,
-          "Amex": 11.5
+          "Amex": 11.5,
+          "Diners Club": 11.5
         },
         "best_payment_method": "UPI",
         "best_discount_pct": 13.75,
@@ -5057,7 +5053,7 @@
         "value_cap": null,
         "purchase_cap_per_txn": null,
         "status": "active",
-        "last_scraped": "2026-11-05",
+        "last_scraped": "2026-12-28",
         "reseller_qty_cap": 4
       }
     ],
@@ -5155,13 +5151,13 @@
         "discounts": {
           "UPI": 3.75,
           "Debit Card": 2.5,
-          "Credit Card": 1.85,
+          "Credit Card": 1.7,
+          "Pay With Rewards": 0.45,
           "Amazon pay": 1.75,
           "CC on UPI": 1.4,
-          "Pay With Rewards": 0.45,
-          "Diners Club": 1.5,
           "Wallets": 1.4,
-          "Amex": 1.5
+          "Amex": 1.5,
+          "Diners Club": 1.5
         },
         "best_payment_method": "UPI",
         "best_discount_pct": 3.75,
@@ -5169,7 +5165,7 @@
         "value_cap": null,
         "purchase_cap_per_txn": null,
         "status": "active",
-        "last_scraped": "2026-11-05",
+        "last_scraped": "2026-12-28",
         "reseller_qty_cap": 4
       }
     ],
@@ -5331,23 +5327,23 @@
         "custom_min": null,
         "custom_max": null,
         "discounts": {
-          "UPI": 24.0,
+          "UPI": 24,
           "Debit Card": 22.75,
-          "Credit Card": 22.1,
-          "Amazon pay": 22.0,
-          "CC on UPI": 21.65,
+          "Credit Card": 21.95,
           "Pay With Rewards": 20.7,
-          "Diners Club": 21.75,
+          "Amazon pay": 22,
+          "CC on UPI": 21.65,
           "Wallets": 21.65,
-          "Amex": 21.75
+          "Amex": 21.75,
+          "Diners Club": 21.75
         },
         "best_payment_method": "UPI",
-        "best_discount_pct": 24.0,
+        "best_discount_pct": 24,
         "stack_limit": 1,
         "value_cap": null,
         "purchase_cap_per_txn": null,
         "status": "active",
-        "last_scraped": "2026-11-05",
+        "last_scraped": "2026-12-28",
         "reseller_qty_cap": 4
       }
     ],
@@ -5382,23 +5378,23 @@
         "custom_min": null,
         "custom_max": null,
         "discounts": {
-          "UPI": 13.25,
-          "Debit Card": 12.0,
-          "Credit Card": 11.35,
-          "Amazon pay": 11.25,
-          "CC on UPI": 10.9,
-          "Pay With Rewards": 9.95,
-          "Diners Club": 11.0,
-          "Wallets": 10.9,
-          "Amex": 11.0
+          "UPI": 13,
+          "Debit Card": 11.75,
+          "Credit Card": 10.95,
+          "Pay With Rewards": 9.7,
+          "Amazon pay": 11,
+          "CC on UPI": 10.65,
+          "Wallets": 10.65,
+          "Amex": 10.75,
+          "Diners Club": 10.75
         },
         "best_payment_method": "UPI",
-        "best_discount_pct": 13.25,
+        "best_discount_pct": 13,
         "stack_limit": 1,
         "value_cap": null,
         "purchase_cap_per_txn": null,
         "status": "active",
-        "last_scraped": "2026-11-05",
+        "last_scraped": "2026-12-28",
         "reseller_qty_cap": 4
       }
     ],
@@ -6095,23 +6091,23 @@
         "custom_min": 100,
         "custom_max": 10000,
         "discounts": {
-          "UPI": 4.0,
+          "UPI": 4,
           "Debit Card": 2.75,
-          "Credit Card": 2.1,
-          "Amazon pay": 2.0,
-          "CC on UPI": 1.65,
+          "Credit Card": 1.95,
           "Pay With Rewards": 0.7,
-          "Diners Club": 1.75,
+          "Amazon pay": 2,
+          "CC on UPI": 1.65,
           "Wallets": 1.65,
-          "Amex": 1.75
+          "Amex": 1.75,
+          "Diners Club": 1.75
         },
         "best_payment_method": "UPI",
-        "best_discount_pct": 4.0,
+        "best_discount_pct": 4,
         "stack_limit": null,
         "value_cap": null,
         "purchase_cap_per_txn": null,
         "status": "active",
-        "last_scraped": "2026-11-05",
+        "last_scraped": "2026-12-28",
         "reseller_qty_cap": 4
       }
     ],
@@ -6156,14 +6152,14 @@
         "custom_max": 50000,
         "discounts": {
           "UPI": 10.25,
-          "Debit Card": 9.0,
-          "Credit Card": 8.35,
+          "Debit Card": 9,
+          "Credit Card": 8.2,
+          "Pay With Rewards": 6.95,
           "Amazon pay": 8.25,
           "CC on UPI": 7.9,
-          "Pay With Rewards": 6.95,
-          "Diners Club": 8.0,
           "Wallets": 7.9,
-          "Amex": 8.0
+          "Amex": 8,
+          "Diners Club": 8
         },
         "best_payment_method": "UPI",
         "best_discount_pct": 10.25,
@@ -6171,7 +6167,7 @@
         "value_cap": null,
         "purchase_cap_per_txn": null,
         "status": "active",
-        "last_scraped": "2026-11-05",
+        "last_scraped": "2026-12-28",
         "reseller_qty_cap": 4
       }
     ],
@@ -6501,13 +6497,13 @@
         "discounts": {
           "UPI": 5.5,
           "Debit Card": 4.25,
-          "Credit Card": 3.6,
+          "Credit Card": 3.45,
+          "Pay With Rewards": 2.2,
           "Amazon pay": 3.5,
           "CC on UPI": 3.15,
-          "Pay With Rewards": 2.2,
-          "Diners Club": 3.25,
           "Wallets": 3.15,
-          "Amex": 3.25
+          "Amex": 3.25,
+          "Diners Club": 3.25
         },
         "best_payment_method": "UPI",
         "best_discount_pct": 5.5,
@@ -6515,7 +6511,7 @@
         "value_cap": null,
         "purchase_cap_per_txn": null,
         "status": "active",
-        "last_scraped": "2026-11-05",
+        "last_scraped": "2026-12-28",
         "reseller_qty_cap": 4
       }
     ],
@@ -7028,14 +7024,14 @@
         "custom_max": 20000,
         "discounts": {
           "UPI": 13.25,
-          "Debit Card": 12.0,
-          "Credit Card": 11.35,
+          "Debit Card": 12,
+          "Credit Card": 11.2,
+          "Pay With Rewards": 9.95,
           "Amazon pay": 11.25,
           "CC on UPI": 10.9,
-          "Pay With Rewards": 9.95,
-          "Diners Club": 11.0,
           "Wallets": 10.9,
-          "Amex": 11.0
+          "Amex": 11,
+          "Diners Club": 11
         },
         "best_payment_method": "UPI",
         "best_discount_pct": 13.25,
@@ -7043,7 +7039,7 @@
         "value_cap": null,
         "purchase_cap_per_txn": null,
         "status": "active",
-        "last_scraped": "2026-11-05",
+        "last_scraped": "2026-12-28",
         "reseller_qty_cap": 4
       }
     ],
@@ -7191,14 +7187,14 @@
         "custom_max": 10000,
         "discounts": {
           "UPI": 10.25,
-          "Debit Card": 9.0,
-          "Credit Card": 8.35,
+          "Debit Card": 9,
+          "Credit Card": 8.2,
+          "Pay With Rewards": 6.95,
           "Amazon pay": 8.25,
           "CC on UPI": 7.9,
-          "Pay With Rewards": 6.95,
-          "Diners Club": 8.0,
           "Wallets": 7.9,
-          "Amex": 8.0
+          "Amex": 8,
+          "Diners Club": 8
         },
         "best_payment_method": "UPI",
         "best_discount_pct": 10.25,
@@ -7206,7 +7202,7 @@
         "value_cap": null,
         "purchase_cap_per_txn": null,
         "status": "active",
-        "last_scraped": "2026-11-05",
+        "last_scraped": "2026-12-28",
         "reseller_qty_cap": 4
       }
     ],
@@ -7247,14 +7243,14 @@
         "custom_max": 50000,
         "discounts": {
           "UPI": 13.25,
-          "Debit Card": 12.0,
-          "Credit Card": 11.35,
+          "Debit Card": 12,
+          "Credit Card": 11.2,
+          "Pay With Rewards": 9.95,
           "Amazon pay": 11.25,
           "CC on UPI": 10.9,
-          "Pay With Rewards": 9.95,
-          "Diners Club": 11.0,
           "Wallets": 10.9,
-          "Amex": 11.0
+          "Amex": 11,
+          "Diners Club": 11
         },
         "best_payment_method": "UPI",
         "best_discount_pct": 13.25,
@@ -7262,7 +7258,7 @@
         "value_cap": null,
         "purchase_cap_per_txn": null,
         "status": "active",
-        "last_scraped": "2026-11-05",
+        "last_scraped": "2026-12-28",
         "reseller_qty_cap": 4
       }
     ],
@@ -7886,13 +7882,13 @@
         "discounts": {
           "UPI": 8.75,
           "Debit Card": 7.5,
-          "Credit Card": 6.85,
+          "Credit Card": 6.7,
+          "Pay With Rewards": 5.45,
           "Amazon pay": 6.75,
           "CC on UPI": 6.4,
-          "Pay With Rewards": 5.45,
-          "Diners Club": 6.5,
           "Wallets": 6.4,
-          "Amex": 6.5
+          "Amex": 6.5,
+          "Diners Club": 6.5
         },
         "best_payment_method": "UPI",
         "best_discount_pct": 8.75,
@@ -7900,7 +7896,7 @@
         "value_cap": null,
         "purchase_cap_per_txn": null,
         "status": "active",
-        "last_scraped": "2026-11-05",
+        "last_scraped": "2026-12-28",
         "reseller_qty_cap": 4
       }
     ],
@@ -7937,23 +7933,23 @@
         "custom_min": null,
         "custom_max": null,
         "discounts": {
-          "UPI": 22.0,
+          "UPI": 22,
           "Debit Card": 20.75,
-          "Credit Card": 20.1,
-          "Amazon pay": 20.0,
-          "CC on UPI": 19.65,
+          "Credit Card": 19.95,
           "Pay With Rewards": 18.7,
-          "Diners Club": 19.75,
+          "Amazon pay": 20,
+          "CC on UPI": 19.65,
           "Wallets": 19.65,
-          "Amex": 19.75
+          "Amex": 19.75,
+          "Diners Club": 19.75
         },
         "best_payment_method": "UPI",
-        "best_discount_pct": 22.0,
+        "best_discount_pct": 22,
         "stack_limit": 1,
         "value_cap": null,
         "purchase_cap_per_txn": null,
         "status": "active",
-        "last_scraped": "2026-11-05",
+        "last_scraped": "2026-12-28",
         "reseller_qty_cap": 4
       }
     ],
@@ -7995,14 +7991,14 @@
         "custom_max": 10000,
         "discounts": {
           "UPI": 8.25,
-          "Debit Card": 7.0,
-          "Credit Card": 6.35,
+          "Debit Card": 7,
+          "Credit Card": 6.2,
+          "Pay With Rewards": 4.95,
           "Amazon pay": 6.25,
           "CC on UPI": 5.9,
-          "Pay With Rewards": 4.95,
-          "Diners Club": 6.0,
           "Wallets": 5.9,
-          "Amex": 6.0
+          "Amex": 6,
+          "Diners Club": 6
         },
         "best_payment_method": "UPI",
         "best_discount_pct": 8.25,
@@ -8010,7 +8006,7 @@
         "value_cap": null,
         "purchase_cap_per_txn": null,
         "status": "active",
-        "last_scraped": "2026-11-05",
+        "last_scraped": "2026-12-28",
         "reseller_qty_cap": 4
       }
     ],
@@ -8049,13 +8045,13 @@
         "discounts": {
           "UPI": 9.75,
           "Debit Card": 8.5,
-          "Credit Card": 7.85,
+          "Credit Card": 7.7,
+          "Pay With Rewards": 6.45,
           "Amazon pay": 7.75,
           "CC on UPI": 7.4,
-          "Pay With Rewards": 6.45,
-          "Diners Club": 7.5,
           "Wallets": 7.4,
-          "Amex": 7.5
+          "Amex": 7.5,
+          "Diners Club": 7.5
         },
         "best_payment_method": "UPI",
         "best_discount_pct": 9.75,
@@ -8063,7 +8059,7 @@
         "value_cap": null,
         "purchase_cap_per_txn": null,
         "status": "active",
-        "last_scraped": "2026-11-05",
+        "last_scraped": "2026-12-28",
         "reseller_qty_cap": null
       }
     ],
@@ -8139,13 +8135,13 @@
         "discounts": {
           "UPI": 5.5,
           "Debit Card": 3.65,
-          "Credit Card": 3.6,
-          "Amazon pay": 3.15,
-          "Pay With Rewards": 2.45,
+          "Credit Card": 3.51,
           "CC on UPI": 2.75,
-          "Diners Club": 3.25,
           "Wallets": 3.15,
-          "Amex": 3.25
+          "Amex": 3.25,
+          "Amazon pay": 3.15,
+          "Diners Club": 3.25,
+          "Pay With Rewards": 2.75
         },
         "best_payment_method": "UPI",
         "best_discount_pct": 5.5,
@@ -8153,7 +8149,7 @@
         "value_cap": null,
         "purchase_cap_per_txn": null,
         "status": "active",
-        "last_scraped": "2026-11-05",
+        "last_scraped": "2026-12-28",
         "reseller_qty_cap": 4
       }
     ],
@@ -8197,20 +8193,20 @@
         "custom_min": null,
         "custom_max": null,
         "discounts": {
-          "UPI": 2.75,
-          "Debit Card": 1.5,
-          "Credit Card": 0.85,
-          "CC on UPI": 0.4,
-          "Diners Club": 0.5,
-          "Amex": 0.5
+          "UPI": 2.5,
+          "Debit Card": 1.25,
+          "Credit Card": 0.45,
+          "CC on UPI": 0.15,
+          "Amex": 0.25,
+          "Diners Club": 0.25
         },
         "best_payment_method": "UPI",
-        "best_discount_pct": 2.75,
+        "best_discount_pct": 2.5,
         "stack_limit": 1,
         "value_cap": null,
         "purchase_cap_per_txn": null,
         "status": "active",
-        "last_scraped": "2026-11-05",
+        "last_scraped": "2026-12-28",
         "reseller_qty_cap": 4
       },
       {
@@ -8266,10 +8262,10 @@
         "discounts": {
           "UPI": 2.25,
           "Debit Card": 0.4,
-          "Credit Card": 0.35,
-          "CC on UPI": 0.0,
-          "Diners Club": 0.0,
-          "Amex": 0.0
+          "Credit Card": 0.2,
+          "CC on UPI": 0,
+          "Amex": 0,
+          "Diners Club": 0
         },
         "best_payment_method": "UPI",
         "best_discount_pct": 2.25,
@@ -8277,7 +8273,7 @@
         "value_cap": null,
         "purchase_cap_per_txn": null,
         "status": "active",
-        "last_scraped": "2026-11-05",
+        "last_scraped": "2026-12-28",
         "reseller_qty_cap": 4
       },
       {
@@ -8295,20 +8291,20 @@
         "custom_min": null,
         "custom_max": null,
         "discounts": {
-          "UPI": 2.6,
-          "Debit Card": 1.35,
-          "Credit Card": 0.7,
-          "CC on UPI": 0.25,
-          "Amex": 0.35,
-          "Diners Club": 0.35
+          "UPI": 2.5,
+          "Debit Card": 1.25,
+          "Credit Card": 0.45,
+          "CC on UPI": 0.15,
+          "Amex": 0.25,
+          "Diners Club": 0.25
         },
         "best_payment_method": "UPI",
-        "best_discount_pct": 2.6,
+        "best_discount_pct": 2.5,
         "stack_limit": null,
         "value_cap": null,
         "purchase_cap_per_txn": null,
         "status": "active",
-        "last_scraped": "2026-11-05",
+        "last_scraped": "2026-12-28",
         "reseller_qty_cap": 4
       }
     ],
@@ -8349,23 +8345,23 @@
         "custom_min": 100,
         "custom_max": 10000,
         "discounts": {
-          "UPI": 7.0,
-          "Debit Card": 5.75,
-          "Credit Card": 5.1,
-          "Amazon pay": 5.0,
-          "CC on UPI": 4.65,
-          "Pay With Rewards": 3.7,
-          "Diners Club": 4.75,
-          "Wallets": 4.65,
-          "Amex": 4.75
+          "UPI": 3,
+          "Debit Card": 1.75,
+          "Credit Card": 0.95,
+          "Pay With Rewards": 0,
+          "Amazon pay": 1,
+          "CC on UPI": 0.65,
+          "Wallets": 0.65,
+          "Amex": 0.75,
+          "Diners Club": 0.75
         },
         "best_payment_method": "UPI",
-        "best_discount_pct": 7.0,
+        "best_discount_pct": 3,
         "stack_limit": null,
         "value_cap": null,
         "purchase_cap_per_txn": null,
         "status": "active",
-        "last_scraped": "2026-11-05",
+        "last_scraped": "2026-12-28",
         "reseller_qty_cap": 4
       }
     ],
@@ -8428,14 +8424,14 @@
         "custom_max": null,
         "discounts": {
           "UPI": 0.75,
-          "Debit Card": 0.0,
-          "Credit Card": 0.0,
-          "Amazon pay": 0.0,
-          "CC on UPI": 0.0,
-          "Pay With Rewards": 0.0,
-          "Diners Club": 0.0,
-          "Wallets": 0.0,
-          "Amex": 0.0
+          "Debit Card": 0,
+          "Credit Card": 0,
+          "Pay With Rewards": 0,
+          "Amazon pay": 0,
+          "CC on UPI": 0,
+          "Wallets": 0,
+          "Amex": 0,
+          "Diners Club": 0
         },
         "best_payment_method": "UPI",
         "best_discount_pct": 0.75,
@@ -8443,7 +8439,7 @@
         "value_cap": null,
         "purchase_cap_per_txn": null,
         "status": "active",
-        "last_scraped": "2026-11-05",
+        "last_scraped": "2026-12-28",
         "reseller_qty_cap": 8
       }
     ],
@@ -8518,20 +8514,20 @@
         "custom_min": null,
         "custom_max": null,
         "discounts": {
-          "UPI": 10.0,
+          "UPI": 10,
           "Debit Card": 8.75,
-          "Credit Card": 8.1,
+          "Credit Card": 7.95,
           "CC on UPI": 7.65,
-          "Diners Club": 7.75,
-          "Amex": 7.75
+          "Amex": 7.75,
+          "Diners Club": 7.75
         },
         "best_payment_method": "UPI",
-        "best_discount_pct": 10.0,
+        "best_discount_pct": 10,
         "stack_limit": null,
         "value_cap": null,
         "purchase_cap_per_txn": null,
         "status": "active",
-        "last_scraped": "2026-11-05",
+        "last_scraped": "2026-12-28",
         "reseller_qty_cap": 4
       }
     ],
@@ -8577,13 +8573,13 @@
         "discounts": {
           "UPI": 16.75,
           "Debit Card": 15.5,
-          "Credit Card": 14.85,
+          "Credit Card": 14.7,
+          "Pay With Rewards": 13.45,
           "Amazon pay": 14.75,
           "CC on UPI": 14.4,
-          "Pay With Rewards": 13.45,
-          "Diners Club": 14.5,
           "Wallets": 14.4,
-          "Amex": 14.5
+          "Amex": 14.5,
+          "Diners Club": 14.5
         },
         "best_payment_method": "UPI",
         "best_discount_pct": 16.75,
@@ -8591,7 +8587,7 @@
         "value_cap": null,
         "purchase_cap_per_txn": null,
         "status": "active",
-        "last_scraped": "2026-11-05",
+        "last_scraped": "2026-12-28",
         "reseller_qty_cap": 4
       }
     ],
@@ -8789,13 +8785,13 @@
         "discounts": {
           "UPI": 9.75,
           "Debit Card": 8.5,
-          "Credit Card": 7.85,
+          "Credit Card": 7.7,
+          "Pay With Rewards": 6.45,
           "Amazon pay": 7.75,
           "CC on UPI": 7.4,
-          "Pay With Rewards": 6.45,
-          "Diners Club": 7.5,
           "Wallets": 7.4,
-          "Amex": 7.5
+          "Amex": 7.5,
+          "Diners Club": 7.5
         },
         "best_payment_method": "UPI",
         "best_discount_pct": 9.75,
@@ -8803,7 +8799,7 @@
         "value_cap": null,
         "purchase_cap_per_txn": null,
         "status": "active",
-        "last_scraped": "2026-11-05",
+        "last_scraped": "2026-12-28",
         "reseller_qty_cap": 4
       }
     ],
@@ -8844,14 +8840,14 @@
         "custom_max": 10000,
         "discounts": {
           "UPI": 13.25,
-          "Debit Card": 12.0,
-          "Credit Card": 11.35,
+          "Debit Card": 12,
+          "Credit Card": 11.2,
+          "Pay With Rewards": 9.95,
           "Amazon pay": 11.25,
           "CC on UPI": 10.9,
-          "Pay With Rewards": 9.95,
-          "Diners Club": 11.0,
           "Wallets": 10.9,
-          "Amex": 11.0
+          "Amex": 11,
+          "Diners Club": 11
         },
         "best_payment_method": "UPI",
         "best_discount_pct": 13.25,
@@ -8859,7 +8855,7 @@
         "value_cap": null,
         "purchase_cap_per_txn": null,
         "status": "active",
-        "last_scraped": "2026-11-05",
+        "last_scraped": "2026-12-28",
         "reseller_qty_cap": 4
       }
     ],
@@ -8971,7 +8967,7 @@
         "stack_limit": null,
         "value_cap": null,
         "purchase_cap_per_txn": null,
-        "status": "active",
+        "status": "inactive",
         "last_scraped": "2026-11-05",
         "reseller_qty_cap": 4
       }
@@ -9071,23 +9067,23 @@
         "custom_min": 500,
         "custom_max": 49999,
         "discounts": {
-          "UPI": 8.0,
+          "UPI": 8,
           "Debit Card": 6.75,
-          "Credit Card": 6.1,
-          "Amazon pay": 6.0,
-          "CC on UPI": 5.65,
+          "Credit Card": 5.95,
           "Pay With Rewards": 4.7,
-          "Diners Club": 5.75,
+          "Amazon pay": 6,
+          "CC on UPI": 5.65,
           "Wallets": 5.65,
-          "Amex": 5.75
+          "Amex": 5.75,
+          "Diners Club": 5.75
         },
         "best_payment_method": "UPI",
-        "best_discount_pct": 8.0,
+        "best_discount_pct": 8,
         "stack_limit": 1,
         "value_cap": null,
         "purchase_cap_per_txn": null,
         "status": "active",
-        "last_scraped": "2026-11-05",
+        "last_scraped": "2026-12-28",
         "reseller_qty_cap": 2
       }
     ],
@@ -9220,23 +9216,23 @@
         "custom_min": null,
         "custom_max": null,
         "discounts": {
-          "UPI": 15.0,
+          "UPI": 15,
           "Debit Card": 13.75,
-          "Credit Card": 13.1,
-          "Amazon pay": 13.0,
-          "CC on UPI": 12.65,
+          "Credit Card": 12.95,
           "Pay With Rewards": 11.7,
-          "Diners Club": 12.75,
+          "Amazon pay": 13,
+          "CC on UPI": 12.65,
           "Wallets": 12.65,
-          "Amex": 12.75
+          "Amex": 12.75,
+          "Diners Club": 12.75
         },
         "best_payment_method": "UPI",
-        "best_discount_pct": 15.0,
+        "best_discount_pct": 15,
         "stack_limit": 1,
         "value_cap": null,
         "purchase_cap_per_txn": null,
         "status": "active",
-        "last_scraped": "2026-11-05",
+        "last_scraped": "2026-12-28",
         "reseller_qty_cap": 4
       }
     ],
@@ -9277,11 +9273,11 @@
         "discounts": {
           "UPI": 16.75,
           "Debit Card": 15.5,
-          "Credit Card": 14.85,
+          "Credit Card": 14.7,
           "Pay With Rewards": 13.45,
-          "Wallets": 14.4,
           "Amazon pay": 14.75,
           "CC on UPI": 14.4,
+          "Wallets": 14.4,
           "Amex": 14.5,
           "Diners Club": 14.5
         },
@@ -9291,7 +9287,7 @@
         "value_cap": null,
         "purchase_cap_per_txn": null,
         "status": "active",
-        "last_scraped": "2026-11-05",
+        "last_scraped": "2026-12-28",
         "reseller_qty_cap": 4
       },
       {
@@ -9393,23 +9389,23 @@
         "custom_min": 500,
         "custom_max": 10000,
         "discounts": {
-          "UPI": 11.25,
-          "Debit Card": 10.0,
-          "Credit Card": 9.35,
-          "Amazon pay": 9.25,
-          "CC on UPI": 8.9,
-          "Pay With Rewards": 7.95,
-          "Diners Club": 9.0,
-          "Wallets": 8.9,
-          "Amex": 9.0
+          "UPI": 5.25,
+          "Debit Card": 5.25,
+          "Credit Card": 5.25,
+          "Pay With Rewards": 5.25,
+          "Amazon pay": 5.25,
+          "CC on UPI": 5.25,
+          "Wallets": 5.25,
+          "Amex": 5.25,
+          "Diners Club": 5.25
         },
         "best_payment_method": "UPI",
-        "best_discount_pct": 11.25,
+        "best_discount_pct": 5.25,
         "stack_limit": null,
         "value_cap": null,
         "purchase_cap_per_txn": null,
         "status": "active",
-        "last_scraped": "2026-11-05",
+        "last_scraped": "2026-12-28",
         "reseller_qty_cap": 4
       }
     ],
@@ -9560,23 +9556,23 @@
         "custom_min": 100,
         "custom_max": 10000,
         "discounts": {
-          "UPI": 5.0,
+          "UPI": 5,
           "Debit Card": 3.75,
-          "Credit Card": 3.1,
-          "Amazon pay": 3.0,
-          "CC on UPI": 2.65,
+          "Credit Card": 2.95,
           "Pay With Rewards": 1.7,
-          "Diners Club": 2.75,
+          "Amazon pay": 3,
+          "CC on UPI": 2.65,
           "Wallets": 2.65,
-          "Amex": 2.75
+          "Amex": 2.75,
+          "Diners Club": 2.75
         },
         "best_payment_method": "UPI",
-        "best_discount_pct": 5.0,
+        "best_discount_pct": 5,
         "stack_limit": null,
         "value_cap": null,
         "purchase_cap_per_txn": null,
         "status": "active",
-        "last_scraped": "2026-11-05",
+        "last_scraped": "2026-12-28",
         "reseller_qty_cap": 4
       }
     ],
@@ -9672,13 +9668,13 @@
         "discounts": {
           "UPI": 7.75,
           "Debit Card": 6.5,
-          "Credit Card": 5.85,
+          "Credit Card": 5.7,
+          "Pay With Rewards": 4.45,
           "Amazon pay": 5.75,
           "CC on UPI": 5.4,
-          "Pay With Rewards": 4.45,
-          "Diners Club": 5.5,
           "Wallets": 5.4,
-          "Amex": 5.5
+          "Amex": 5.5,
+          "Diners Club": 5.5
         },
         "best_payment_method": "UPI",
         "best_discount_pct": 7.75,
@@ -9686,7 +9682,7 @@
         "value_cap": null,
         "purchase_cap_per_txn": null,
         "status": "active",
-        "last_scraped": "2026-11-05",
+        "last_scraped": "2026-12-28",
         "reseller_qty_cap": 4
       }
     ],
@@ -9727,13 +9723,13 @@
         "discounts": {
           "UPI": 10.75,
           "Debit Card": 9.5,
-          "Credit Card": 8.85,
+          "Credit Card": 8.7,
+          "Pay With Rewards": 7.45,
           "Amazon pay": 8.75,
           "CC on UPI": 8.4,
-          "Pay With Rewards": 7.45,
-          "Diners Club": 8.5,
           "Wallets": 8.4,
-          "Amex": 8.5
+          "Amex": 8.5,
+          "Diners Club": 8.5
         },
         "best_payment_method": "UPI",
         "best_discount_pct": 10.75,
@@ -9741,7 +9737,7 @@
         "value_cap": null,
         "purchase_cap_per_txn": null,
         "status": "active",
-        "last_scraped": "2026-11-05",
+        "last_scraped": "2026-12-28",
         "reseller_qty_cap": 4
       }
     ],
@@ -9898,14 +9894,14 @@
         "custom_max": 10000,
         "discounts": {
           "UPI": 10.25,
-          "Debit Card": 9.0,
-          "Credit Card": 8.35,
+          "Debit Card": 9,
+          "Credit Card": 8.2,
+          "Pay With Rewards": 6.95,
           "Amazon pay": 8.25,
           "CC on UPI": 7.9,
-          "Pay With Rewards": 6.95,
-          "Diners Club": 8.0,
           "Wallets": 7.9,
-          "Amex": 8.0
+          "Amex": 8,
+          "Diners Club": 8
         },
         "best_payment_method": "UPI",
         "best_discount_pct": 10.25,
@@ -9913,7 +9909,7 @@
         "value_cap": null,
         "purchase_cap_per_txn": null,
         "status": "active",
-        "last_scraped": "2026-11-05",
+        "last_scraped": "2026-12-28",
         "reseller_qty_cap": 4
       }
     ],
@@ -10157,13 +10153,13 @@
         "discounts": {
           "UPI": 15.75,
           "Debit Card": 14.5,
-          "Credit Card": 13.85,
+          "Credit Card": 13.7,
+          "Pay With Rewards": 12.45,
           "Amazon pay": 13.75,
           "CC on UPI": 13.4,
-          "Pay With Rewards": 12.45,
-          "Diners Club": 13.5,
           "Wallets": 13.4,
-          "Amex": 13.5
+          "Amex": 13.5,
+          "Diners Club": 13.5
         },
         "best_payment_method": "UPI",
         "best_discount_pct": 15.75,
@@ -10171,7 +10167,7 @@
         "value_cap": null,
         "purchase_cap_per_txn": null,
         "status": "active",
-        "last_scraped": "2026-11-05",
+        "last_scraped": "2026-12-28",
         "reseller_qty_cap": 4
       }
     ],
@@ -10268,14 +10264,14 @@
         "custom_max": null,
         "discounts": {
           "UPI": 9.25,
-          "Debit Card": 8.0,
-          "Credit Card": 7.35,
+          "Debit Card": 8,
+          "Credit Card": 7.2,
+          "Pay With Rewards": 5.95,
           "Amazon pay": 7.25,
           "CC on UPI": 6.9,
-          "Pay With Rewards": 5.95,
-          "Diners Club": 7.0,
           "Wallets": 6.9,
-          "Amex": 7.0
+          "Amex": 7,
+          "Diners Club": 7
         },
         "best_payment_method": "UPI",
         "best_discount_pct": 9.25,
@@ -10283,7 +10279,7 @@
         "value_cap": null,
         "purchase_cap_per_txn": null,
         "status": "active",
-        "last_scraped": "2026-11-05",
+        "last_scraped": "2026-12-28",
         "reseller_qty_cap": 4
       }
     ],
@@ -10318,23 +10314,23 @@
         "custom_min": null,
         "custom_max": null,
         "discounts": {
-          "UPI": 14.0,
+          "UPI": 14,
           "Debit Card": 12.75,
-          "Credit Card": 12.1,
-          "Amazon pay": 12.0,
-          "CC on UPI": 11.65,
+          "Credit Card": 11.95,
           "Pay With Rewards": 10.7,
-          "Diners Club": 11.75,
+          "Amazon pay": 12,
+          "CC on UPI": 11.65,
           "Wallets": 11.65,
-          "Amex": 11.75
+          "Amex": 11.75,
+          "Diners Club": 11.75
         },
         "best_payment_method": "UPI",
-        "best_discount_pct": 14.0,
+        "best_discount_pct": 14,
         "stack_limit": 1,
         "value_cap": null,
         "purchase_cap_per_txn": null,
         "status": "active",
-        "last_scraped": "2026-11-05",
+        "last_scraped": "2026-12-28",
         "reseller_qty_cap": 4
       }
     ],
@@ -10375,10 +10371,10 @@
         "discounts": {
           "UPI": 6.75,
           "Debit Card": 5.5,
-          "Credit Card": 4.85,
+          "Credit Card": 4.7,
           "CC on UPI": 4.4,
-          "Diners Club": 4.5,
-          "Amex": 4.5
+          "Amex": 4.5,
+          "Diners Club": 4.5
         },
         "best_payment_method": "UPI",
         "best_discount_pct": 6.75,
@@ -10386,7 +10382,7 @@
         "value_cap": null,
         "purchase_cap_per_txn": null,
         "status": "active",
-        "last_scraped": "2026-11-05",
+        "last_scraped": "2026-12-28",
         "reseller_qty_cap": 4
       }
     ],
@@ -10649,13 +10645,13 @@
         "discounts": {
           "UPI": 11.75,
           "Debit Card": 10.5,
-          "Credit Card": 9.85,
+          "Credit Card": 9.7,
+          "Pay With Rewards": 8.45,
           "Amazon pay": 9.75,
           "CC on UPI": 9.4,
-          "Pay With Rewards": 8.45,
-          "Diners Club": 9.5,
           "Wallets": 9.4,
-          "Amex": 9.5
+          "Amex": 9.5,
+          "Diners Club": 9.5
         },
         "best_payment_method": "UPI",
         "best_discount_pct": 11.75,
@@ -10663,7 +10659,7 @@
         "value_cap": null,
         "purchase_cap_per_txn": null,
         "status": "active",
-        "last_scraped": "2026-11-05",
+        "last_scraped": "2026-12-28",
         "reseller_qty_cap": 4
       }
     ],
@@ -10759,11 +10755,11 @@
         "custom_max": 10000,
         "discounts": {
           "UPI": 0.75,
-          "Debit Card": 0.0,
-          "Credit Card": 0.0,
-          "CC on UPI": 0.0,
-          "Diners Club": 0.0,
-          "Amex": 0.0
+          "Debit Card": 0,
+          "Credit Card": 0,
+          "CC on UPI": 0,
+          "Amex": 0,
+          "Diners Club": 0
         },
         "best_payment_method": "UPI",
         "best_discount_pct": 0.75,
@@ -10771,7 +10767,7 @@
         "value_cap": null,
         "purchase_cap_per_txn": null,
         "status": "active",
-        "last_scraped": "2026-11-05",
+        "last_scraped": "2026-12-28",
         "reseller_qty_cap": 4
       }
     ],
@@ -10813,23 +10809,23 @@
         "custom_min": 100,
         "custom_max": 10000,
         "discounts": {
-          "UPI": 10.0,
+          "UPI": 10,
           "Debit Card": 8.75,
-          "Credit Card": 8.1,
-          "Amazon pay": 8.0,
-          "CC on UPI": 7.65,
+          "Credit Card": 7.95,
           "Pay With Rewards": 6.7,
-          "Diners Club": 7.75,
+          "Amazon pay": 8,
+          "CC on UPI": 7.65,
           "Wallets": 7.65,
-          "Amex": 7.75
+          "Amex": 7.75,
+          "Diners Club": 7.75
         },
         "best_payment_method": "UPI",
-        "best_discount_pct": 10.0,
+        "best_discount_pct": 10,
         "stack_limit": 7,
         "value_cap": null,
         "purchase_cap_per_txn": null,
         "status": "active",
-        "last_scraped": "2026-11-05",
+        "last_scraped": "2026-12-28",
         "reseller_qty_cap": 4
       }
     ],
@@ -10900,13 +10896,13 @@
         "discounts": {
           "UPI": 8.75,
           "Debit Card": 7.5,
-          "Credit Card": 6.85,
+          "Credit Card": 6.7,
+          "Pay With Rewards": 5.45,
           "Amazon pay": 6.75,
           "CC on UPI": 6.4,
-          "Pay With Rewards": 5.45,
-          "Diners Club": 6.5,
           "Wallets": 6.4,
-          "Amex": 6.5
+          "Amex": 6.5,
+          "Diners Club": 6.5
         },
         "best_payment_method": "UPI",
         "best_discount_pct": 8.75,
@@ -10914,7 +10910,7 @@
         "value_cap": null,
         "purchase_cap_per_txn": null,
         "status": "active",
-        "last_scraped": "2026-11-05",
+        "last_scraped": "2026-12-28",
         "reseller_qty_cap": 4
       }
     ],
@@ -10952,23 +10948,23 @@
         "custom_min": 250,
         "custom_max": 5000,
         "discounts": {
-          "UPI": 11.0,
+          "UPI": 11,
           "Debit Card": 9.75,
-          "Credit Card": 9.1,
-          "Amazon pay": 9.0,
-          "CC on UPI": 8.65,
+          "Credit Card": 8.95,
           "Pay With Rewards": 7.7,
-          "Diners Club": 8.75,
+          "Amazon pay": 9,
+          "CC on UPI": 8.65,
           "Wallets": 8.65,
-          "Amex": 8.75
+          "Amex": 8.75,
+          "Diners Club": 8.75
         },
         "best_payment_method": "UPI",
-        "best_discount_pct": 11.0,
+        "best_discount_pct": 11,
         "stack_limit": null,
         "value_cap": null,
         "purchase_cap_per_txn": null,
         "status": "active",
-        "last_scraped": "2026-11-05",
+        "last_scraped": "2026-12-28",
         "reseller_qty_cap": 4
       }
     ],
@@ -11010,23 +11006,23 @@
         "custom_min": null,
         "custom_max": null,
         "discounts": {
-          "UPI": 8.0,
+          "UPI": 8,
           "Debit Card": 6.75,
-          "Credit Card": 6.1,
-          "Amazon pay": 6.0,
-          "CC on UPI": 5.65,
+          "Credit Card": 5.95,
           "Pay With Rewards": 4.7,
-          "Diners Club": 5.75,
+          "Amazon pay": 6,
+          "CC on UPI": 5.65,
           "Wallets": 5.65,
-          "Amex": 5.75
+          "Amex": 5.75,
+          "Diners Club": 5.75
         },
         "best_payment_method": "UPI",
-        "best_discount_pct": 8.0,
+        "best_discount_pct": 8,
         "stack_limit": null,
         "value_cap": null,
         "purchase_cap_per_txn": null,
         "status": "active",
-        "last_scraped": "2026-11-05",
+        "last_scraped": "2026-12-28",
         "reseller_qty_cap": 4
       }
     ],
@@ -11070,13 +11066,13 @@
         "discounts": {
           "UPI": 11.75,
           "Debit Card": 10.5,
-          "Credit Card": 9.85,
+          "Credit Card": 9.7,
+          "Pay With Rewards": 8.45,
           "Amazon pay": 9.75,
           "CC on UPI": 9.4,
-          "Pay With Rewards": 8.45,
-          "Diners Club": 9.5,
           "Wallets": 9.4,
-          "Amex": 9.5
+          "Amex": 9.5,
+          "Diners Club": 9.5
         },
         "best_payment_method": "UPI",
         "best_discount_pct": 11.75,
@@ -11084,7 +11080,7 @@
         "value_cap": null,
         "purchase_cap_per_txn": null,
         "status": "active",
-        "last_scraped": "2026-11-05",
+        "last_scraped": "2026-12-28",
         "reseller_qty_cap": 4
       }
     ],
@@ -11120,14 +11116,14 @@
         "custom_max": null,
         "discounts": {
           "UPI": 8.25,
-          "Debit Card": 7.0,
-          "Credit Card": 6.35,
+          "Debit Card": 7,
+          "Credit Card": 6.2,
+          "Pay With Rewards": 4.95,
           "Amazon pay": 6.25,
           "CC on UPI": 5.9,
-          "Pay With Rewards": 4.95,
-          "Diners Club": 6.0,
           "Wallets": 5.9,
-          "Amex": 6.0
+          "Amex": 6,
+          "Diners Club": 6
         },
         "best_payment_method": "UPI",
         "best_discount_pct": 8.25,
@@ -11135,7 +11131,7 @@
         "value_cap": null,
         "purchase_cap_per_txn": null,
         "status": "active",
-        "last_scraped": "2026-11-05",
+        "last_scraped": "2026-12-28",
         "reseller_qty_cap": null
       }
     ],
@@ -11176,13 +11172,13 @@
         "discounts": {
           "UPI": 36.75,
           "Debit Card": 35.5,
-          "Credit Card": 34.85,
+          "Credit Card": 34.7,
+          "Pay With Rewards": 33.45,
           "Amazon pay": 34.75,
           "CC on UPI": 34.4,
-          "Pay With Rewards": 33.45,
-          "Diners Club": 34.5,
           "Wallets": 34.4,
-          "Amex": 34.5
+          "Amex": 34.5,
+          "Diners Club": 34.5
         },
         "best_payment_method": "UPI",
         "best_discount_pct": 36.75,
@@ -11190,7 +11186,7 @@
         "value_cap": null,
         "purchase_cap_per_txn": null,
         "status": "active",
-        "last_scraped": "2026-11-05",
+        "last_scraped": "2026-12-28",
         "reseller_qty_cap": 4
       }
     ],
@@ -11288,14 +11284,14 @@
         "custom_max": null,
         "discounts": {
           "UPI": 16.25,
-          "Debit Card": 15.0,
-          "Credit Card": 14.35,
+          "Debit Card": 15,
+          "Credit Card": 14.2,
+          "Pay With Rewards": 12.95,
           "Amazon pay": 14.25,
           "CC on UPI": 13.9,
-          "Pay With Rewards": 12.95,
-          "Diners Club": 14.0,
           "Wallets": 13.9,
-          "Amex": 14.0
+          "Amex": 14,
+          "Diners Club": 14
         },
         "best_payment_method": "UPI",
         "best_discount_pct": 16.25,
@@ -11303,7 +11299,7 @@
         "value_cap": null,
         "purchase_cap_per_txn": null,
         "status": "active",
-        "last_scraped": "2026-11-05",
+        "last_scraped": "2026-12-28",
         "reseller_qty_cap": 4
       }
     ],
@@ -11396,23 +11392,23 @@
         "custom_min": 100,
         "custom_max": 10000,
         "discounts": {
-          "UPI": 13.25,
-          "Debit Card": 12.0,
-          "Credit Card": 11.35,
-          "Amazon pay": 11.25,
-          "CC on UPI": 10.9,
-          "Pay With Rewards": 9.95,
-          "Diners Club": 11.0,
-          "Wallets": 10.9,
-          "Amex": 11.0
+          "UPI": 13,
+          "Debit Card": 11.75,
+          "Credit Card": 10.95,
+          "Pay With Rewards": 9.7,
+          "Amazon pay": 11,
+          "CC on UPI": 10.65,
+          "Wallets": 10.65,
+          "Amex": 10.75,
+          "Diners Club": 10.75
         },
         "best_payment_method": "UPI",
-        "best_discount_pct": 13.25,
+        "best_discount_pct": 13,
         "stack_limit": null,
         "value_cap": null,
         "purchase_cap_per_txn": null,
         "status": "active",
-        "last_scraped": "2026-11-05",
+        "last_scraped": "2026-12-28",
         "reseller_qty_cap": 4
       }
     ],
@@ -11462,7 +11458,7 @@
         "stack_limit": 5,
         "value_cap": null,
         "purchase_cap_per_txn": null,
-        "status": "active",
+        "status": "inactive",
         "last_scraped": "2026-11-05",
         "reseller_qty_cap": 4
       }
@@ -11562,14 +11558,14 @@
         "custom_max": null,
         "discounts": {
           "UPI": 10.25,
-          "Debit Card": 9.0,
-          "Credit Card": 8.35,
+          "Debit Card": 9,
+          "Credit Card": 8.2,
+          "Pay With Rewards": 6.95,
           "Amazon pay": 8.25,
           "CC on UPI": 7.9,
-          "Pay With Rewards": 6.95,
-          "Diners Club": 8.0,
           "Wallets": 7.9,
-          "Amex": 8.0
+          "Amex": 8,
+          "Diners Club": 8
         },
         "best_payment_method": "UPI",
         "best_discount_pct": 10.25,
@@ -11577,7 +11573,7 @@
         "value_cap": null,
         "purchase_cap_per_txn": null,
         "status": "active",
-        "last_scraped": "2026-11-05",
+        "last_scraped": "2026-12-28",
         "reseller_qty_cap": 4
       }
     ],
@@ -11628,7 +11624,7 @@
         "stack_limit": 5,
         "value_cap": null,
         "purchase_cap_per_txn": null,
-        "status": "active",
+        "status": "inactive",
         "last_scraped": "2026-11-05",
         "reseller_qty_cap": 4
       },
@@ -11649,13 +11645,13 @@
         "discounts": {
           "UPI": 2.5,
           "Debit Card": 1.25,
-          "Credit Card": 0.6,
+          "Credit Card": 0.45,
+          "Pay With Rewards": 0,
           "Amazon pay": 0.5,
           "CC on UPI": 0.15,
-          "Pay With Rewards": 0.0,
-          "Diners Club": 0.25,
           "Wallets": 0.15,
-          "Amex": 0.25
+          "Amex": 0.25,
+          "Diners Club": 0.25
         },
         "best_payment_method": "UPI",
         "best_discount_pct": 2.5,
@@ -11663,7 +11659,7 @@
         "value_cap": null,
         "purchase_cap_per_txn": null,
         "status": "active",
-        "last_scraped": "2026-11-05",
+        "last_scraped": "2026-12-28",
         "reseller_qty_cap": 4
       }
     ],
@@ -11753,13 +11749,13 @@
         "discounts": {
           "UPI": 7.5,
           "Debit Card": 6.25,
-          "Credit Card": 5.6,
+          "Credit Card": 5.45,
+          "Pay With Rewards": 4.2,
           "Amazon pay": 5.5,
           "CC on UPI": 5.15,
-          "Pay With Rewards": 4.2,
-          "Diners Club": 5.25,
           "Wallets": 5.15,
-          "Amex": 5.25
+          "Amex": 5.25,
+          "Diners Club": 5.25
         },
         "best_payment_method": "UPI",
         "best_discount_pct": 7.5,
@@ -11767,7 +11763,7 @@
         "value_cap": null,
         "purchase_cap_per_txn": null,
         "status": "active",
-        "last_scraped": "2026-11-05",
+        "last_scraped": "2026-12-28",
         "reseller_qty_cap": 4
       }
     ],
@@ -12061,23 +12057,23 @@
         "custom_min": 100,
         "custom_max": 15000,
         "discounts": {
-          "UPI": 13.0,
+          "UPI": 13,
           "Debit Card": 11.75,
-          "Credit Card": 11.1,
-          "Amazon pay": 11.0,
-          "CC on UPI": 10.65,
+          "Credit Card": 10.95,
           "Pay With Rewards": 9.7,
-          "Diners Club": 10.75,
+          "Amazon pay": 11,
+          "CC on UPI": 10.65,
           "Wallets": 10.65,
-          "Amex": 10.75
+          "Amex": 10.75,
+          "Diners Club": 10.75
         },
         "best_payment_method": "UPI",
-        "best_discount_pct": 13.0,
+        "best_discount_pct": 13,
         "stack_limit": 1,
         "value_cap": null,
         "purchase_cap_per_txn": null,
         "status": "active",
-        "last_scraped": "2026-11-05",
+        "last_scraped": "2026-12-28",
         "reseller_qty_cap": 4
       }
     ],
@@ -12124,13 +12120,13 @@
         "discounts": {
           "UPI": 11.75,
           "Debit Card": 10.5,
-          "Credit Card": 9.85,
+          "Credit Card": 9.7,
+          "Pay With Rewards": 8.45,
           "Amazon pay": 9.75,
           "CC on UPI": 9.4,
-          "Pay With Rewards": 8.45,
-          "Diners Club": 9.5,
           "Wallets": 9.4,
-          "Amex": 9.5
+          "Amex": 9.5,
+          "Diners Club": 9.5
         },
         "best_payment_method": "UPI",
         "best_discount_pct": 11.75,
@@ -12138,7 +12134,7 @@
         "value_cap": null,
         "purchase_cap_per_txn": null,
         "status": "active",
-        "last_scraped": "2026-11-05",
+        "last_scraped": "2026-12-28",
         "reseller_qty_cap": 4
       }
     ],
@@ -12210,23 +12206,23 @@
         "custom_min": 100,
         "custom_max": 50000,
         "discounts": {
-          "UPI": 5.0,
+          "UPI": 5,
           "Debit Card": 3.75,
-          "Credit Card": 3.1,
-          "Amazon pay": 3.0,
-          "CC on UPI": 2.65,
+          "Credit Card": 2.95,
           "Pay With Rewards": 1.7,
-          "Diners Club": 2.75,
+          "Amazon pay": 3,
+          "CC on UPI": 2.65,
           "Wallets": 2.65,
-          "Amex": 2.75
+          "Amex": 2.75,
+          "Diners Club": 2.75
         },
         "best_payment_method": "UPI",
-        "best_discount_pct": 5.0,
+        "best_discount_pct": 5,
         "stack_limit": null,
         "value_cap": null,
         "purchase_cap_per_txn": null,
         "status": "active",
-        "last_scraped": "2026-11-05",
+        "last_scraped": "2026-12-28",
         "reseller_qty_cap": 4
       }
     ],
@@ -12636,23 +12632,23 @@
         "custom_min": null,
         "custom_max": null,
         "discounts": {
-          "UPI": 11.0,
+          "UPI": 11,
           "Debit Card": 9.75,
-          "Credit Card": 9.1,
-          "Amazon pay": 9.0,
-          "CC on UPI": 8.65,
+          "Credit Card": 8.95,
           "Pay With Rewards": 7.7,
-          "Diners Club": 8.75,
+          "Amazon pay": 9,
+          "CC on UPI": 8.65,
           "Wallets": 8.65,
-          "Amex": 8.75
+          "Amex": 8.75,
+          "Diners Club": 8.75
         },
         "best_payment_method": "UPI",
-        "best_discount_pct": 11.0,
+        "best_discount_pct": 11,
         "stack_limit": null,
         "value_cap": null,
         "purchase_cap_per_txn": null,
         "status": "active",
-        "last_scraped": "2026-11-05",
+        "last_scraped": "2026-12-28",
         "reseller_qty_cap": 4
       }
     ],
@@ -12749,23 +12745,23 @@
         "custom_min": null,
         "custom_max": null,
         "discounts": {
-          "UPI": 12.0,
+          "UPI": 12,
           "Debit Card": 10.75,
-          "Credit Card": 10.1,
-          "Amazon pay": 10.0,
-          "CC on UPI": 9.65,
+          "Credit Card": 9.95,
           "Pay With Rewards": 8.7,
-          "Diners Club": 9.75,
+          "Amazon pay": 10,
+          "CC on UPI": 9.65,
           "Wallets": 9.65,
-          "Amex": 9.75
+          "Amex": 9.75,
+          "Diners Club": 9.75
         },
         "best_payment_method": "UPI",
-        "best_discount_pct": 12.0,
+        "best_discount_pct": 12,
         "stack_limit": null,
         "value_cap": null,
         "purchase_cap_per_txn": null,
         "status": "active",
-        "last_scraped": "2026-11-05",
+        "last_scraped": "2026-12-28",
         "reseller_qty_cap": 4
       }
     ],
@@ -12908,13 +12904,13 @@
         "discounts": {
           "UPI": 17.75,
           "Debit Card": 16.5,
-          "Credit Card": 15.85,
+          "Credit Card": 15.7,
+          "Pay With Rewards": 14.45,
           "Amazon pay": 15.75,
           "CC on UPI": 15.4,
-          "Pay With Rewards": 14.45,
-          "Diners Club": 15.5,
           "Wallets": 15.4,
-          "Amex": 15.5
+          "Amex": 15.5,
+          "Diners Club": 15.5
         },
         "best_payment_method": "UPI",
         "best_discount_pct": 17.75,
@@ -12922,7 +12918,7 @@
         "value_cap": null,
         "purchase_cap_per_txn": null,
         "status": "active",
-        "last_scraped": "2026-11-05",
+        "last_scraped": "2026-12-28",
         "reseller_qty_cap": 4
       }
     ],
@@ -12959,13 +12955,13 @@
         "discounts": {
           "UPI": 12.75,
           "Debit Card": 11.5,
-          "Credit Card": 10.85,
+          "Credit Card": 10.7,
+          "Pay With Rewards": 9.45,
           "Amazon pay": 10.75,
           "CC on UPI": 10.4,
-          "Pay With Rewards": 9.45,
-          "Diners Club": 10.5,
           "Wallets": 10.4,
-          "Amex": 10.5
+          "Amex": 10.5,
+          "Diners Club": 10.5
         },
         "best_payment_method": "UPI",
         "best_discount_pct": 12.75,
@@ -12973,7 +12969,7 @@
         "value_cap": null,
         "purchase_cap_per_txn": null,
         "status": "active",
-        "last_scraped": "2026-11-05",
+        "last_scraped": "2026-12-28",
         "reseller_qty_cap": null
       }
     ],
@@ -13016,14 +13012,14 @@
         "custom_max": null,
         "discounts": {
           "UPI": 13.25,
-          "Debit Card": 12.0,
-          "Credit Card": 11.35,
+          "Debit Card": 12,
+          "Credit Card": 11.2,
+          "Pay With Rewards": 9.95,
           "Amazon pay": 11.25,
           "CC on UPI": 10.9,
-          "Pay With Rewards": 9.95,
-          "Diners Club": 11.0,
           "Wallets": 10.9,
-          "Amex": 11.0
+          "Amex": 11,
+          "Diners Club": 11
         },
         "best_payment_method": "UPI",
         "best_discount_pct": 13.25,
@@ -13031,7 +13027,7 @@
         "value_cap": null,
         "purchase_cap_per_txn": null,
         "status": "active",
-        "last_scraped": "2026-11-05",
+        "last_scraped": "2026-12-28",
         "reseller_qty_cap": 4
       }
     ],
@@ -13579,23 +13575,23 @@
         "custom_min": 100,
         "custom_max": 10000,
         "discounts": {
-          "UPI": 12.0,
-          "Debit Card": 10.75,
-          "Credit Card": 10.1,
-          "Amazon pay": 10.0,
-          "CC on UPI": 9.65,
-          "Pay With Rewards": 8.7,
-          "Diners Club": 9.75,
-          "Wallets": 9.65,
-          "Amex": 9.75
+          "UPI": 18,
+          "Debit Card": 16.75,
+          "Credit Card": 15.95,
+          "Pay With Rewards": 14.7,
+          "Amazon pay": 16,
+          "CC on UPI": 15.65,
+          "Wallets": 15.65,
+          "Amex": 15.75,
+          "Diners Club": 15.75
         },
         "best_payment_method": "UPI",
-        "best_discount_pct": 12.0,
+        "best_discount_pct": 18,
         "stack_limit": 1,
         "value_cap": null,
         "purchase_cap_per_txn": null,
         "status": "active",
-        "last_scraped": "2026-11-05",
+        "last_scraped": "2026-12-28",
         "reseller_qty_cap": 4
       },
       {
@@ -13961,11 +13957,11 @@
         "custom_max": null,
         "discounts": {
           "UPI": 6.25,
-          "Debit Card": 5.0,
-          "Credit Card": 4.35,
+          "Debit Card": 5,
+          "Credit Card": 4.2,
           "CC on UPI": 3.9,
-          "Diners Club": 4.0,
-          "Amex": 4.0
+          "Amex": 4,
+          "Diners Club": 4
         },
         "best_payment_method": "UPI",
         "best_discount_pct": 6.25,
@@ -13973,7 +13969,7 @@
         "value_cap": null,
         "purchase_cap_per_txn": null,
         "status": "active",
-        "last_scraped": "2026-11-05",
+        "last_scraped": "2026-12-28",
         "reseller_qty_cap": 4
       }
     ],
@@ -14046,10 +14042,10 @@
         "discounts": {
           "UPI": 7.75,
           "Debit Card": 6.5,
-          "Credit Card": 5.85,
+          "Credit Card": 5.7,
           "CC on UPI": 5.4,
-          "Diners Club": 5.5,
-          "Amex": 5.5
+          "Amex": 5.5,
+          "Diners Club": 5.5
         },
         "best_payment_method": "UPI",
         "best_discount_pct": 7.75,
@@ -14057,7 +14053,7 @@
         "value_cap": null,
         "purchase_cap_per_txn": null,
         "status": "active",
-        "last_scraped": "2026-11-05",
+        "last_scraped": "2026-12-28",
         "reseller_qty_cap": 4
       }
     ],
@@ -14096,20 +14092,20 @@
         "custom_min": 100,
         "custom_max": 10000,
         "discounts": {
-          "UPI": 1.75,
-          "Debit Card": 0.5,
-          "Credit Card": 0.0,
-          "CC on UPI": 0.0,
-          "Diners Club": 0.0,
-          "Amex": 0.0
+          "UPI": 2.05,
+          "Debit Card": 0.8,
+          "Credit Card": 0,
+          "CC on UPI": 0,
+          "Amex": 0,
+          "Diners Club": 0
         },
         "best_payment_method": "UPI",
-        "best_discount_pct": 1.75,
+        "best_discount_pct": 2.05,
         "stack_limit": 15,
         "value_cap": null,
         "purchase_cap_per_txn": null,
         "status": "active",
-        "last_scraped": "2026-11-05",
+        "last_scraped": "2026-12-28",
         "reseller_qty_cap": 4
       }
     ],
@@ -14207,13 +14203,13 @@
         "discounts": {
           "UPI": 20.5,
           "Debit Card": 19.25,
-          "Credit Card": 18.6,
+          "Credit Card": 18.45,
+          "Pay With Rewards": 17.2,
           "Amazon pay": 18.5,
           "CC on UPI": 18.15,
-          "Pay With Rewards": 17.2,
-          "Diners Club": 18.25,
           "Wallets": 18.15,
-          "Amex": 18.25
+          "Amex": 18.25,
+          "Diners Club": 18.25
         },
         "best_payment_method": "UPI",
         "best_discount_pct": 20.5,
@@ -14221,7 +14217,7 @@
         "value_cap": null,
         "purchase_cap_per_txn": null,
         "status": "active",
-        "last_scraped": "2026-11-05",
+        "last_scraped": "2026-12-28",
         "reseller_qty_cap": 4
       }
     ],
@@ -14344,20 +14340,20 @@
         "custom_min": null,
         "custom_max": null,
         "discounts": {
-          "UPI": 10.0,
+          "UPI": 10,
           "Debit Card": 8.75,
-          "Credit Card": 8.1,
+          "Credit Card": 7.95,
           "CC on UPI": 7.65,
-          "Diners Club": 7.75,
-          "Amex": 7.75
+          "Amex": 7.75,
+          "Diners Club": 7.75
         },
         "best_payment_method": "UPI",
-        "best_discount_pct": 10.0,
+        "best_discount_pct": 10,
         "stack_limit": null,
         "value_cap": null,
         "purchase_cap_per_txn": null,
         "status": "active",
-        "last_scraped": "2026-11-05",
+        "last_scraped": "2026-12-28",
         "reseller_qty_cap": 4
       }
     ],
@@ -14618,20 +14614,20 @@
         "custom_min": null,
         "custom_max": null,
         "discounts": {
-          "UPI": 10.0,
+          "UPI": 10,
           "Debit Card": 8.75,
-          "Credit Card": 8.1,
+          "Credit Card": 7.95,
           "CC on UPI": 7.65,
-          "Diners Club": 7.75,
-          "Amex": 7.75
+          "Amex": 7.75,
+          "Diners Club": 7.75
         },
         "best_payment_method": "UPI",
-        "best_discount_pct": 10.0,
+        "best_discount_pct": 10,
         "stack_limit": 1,
         "value_cap": null,
         "purchase_cap_per_txn": null,
         "status": "active",
-        "last_scraped": "2026-11-05",
+        "last_scraped": "2026-12-28",
         "reseller_qty_cap": 4
       }
     ],
@@ -14866,23 +14862,23 @@
         "custom_min": null,
         "custom_max": null,
         "discounts": {
-          "UPI": 13.0,
+          "UPI": 13,
           "Debit Card": 11.75,
-          "Credit Card": 11.1,
-          "Amazon pay": 11.0,
-          "CC on UPI": 10.65,
+          "Credit Card": 10.95,
           "Pay With Rewards": 9.7,
-          "Diners Club": 10.75,
+          "Amazon pay": 11,
+          "CC on UPI": 10.65,
           "Wallets": 10.65,
-          "Amex": 10.75
+          "Amex": 10.75,
+          "Diners Club": 10.75
         },
         "best_payment_method": "UPI",
-        "best_discount_pct": 13.0,
+        "best_discount_pct": 13,
         "stack_limit": null,
         "value_cap": null,
         "purchase_cap_per_txn": null,
         "status": "active",
-        "last_scraped": "2026-11-05",
+        "last_scraped": "2026-12-28",
         "reseller_qty_cap": 4
       }
     ],
@@ -15039,13 +15035,13 @@
         "discounts": {
           "UPI": 26.75,
           "Debit Card": 25.5,
-          "Credit Card": 24.85,
+          "Credit Card": 24.7,
+          "Pay With Rewards": 23.45,
           "Amazon pay": 24.75,
           "CC on UPI": 24.4,
-          "Pay With Rewards": 23.45,
-          "Diners Club": 24.5,
           "Wallets": 24.4,
-          "Amex": 24.5
+          "Amex": 24.5,
+          "Diners Club": 24.5
         },
         "best_payment_method": "UPI",
         "best_discount_pct": 26.75,
@@ -15053,7 +15049,7 @@
         "value_cap": null,
         "purchase_cap_per_txn": null,
         "status": "active",
-        "last_scraped": "2026-11-05",
+        "last_scraped": "2026-12-28",
         "reseller_qty_cap": 4
       }
     ],
@@ -15147,23 +15143,23 @@
         "custom_min": 500,
         "custom_max": 100000,
         "discounts": {
-          "UPI": 4.0,
+          "UPI": 4,
           "Debit Card": 2.75,
-          "Credit Card": 2.1,
-          "Amazon pay": 2.0,
-          "CC on UPI": 1.65,
+          "Credit Card": 1.95,
           "Pay With Rewards": 0.7,
-          "Diners Club": 1.75,
+          "Amazon pay": 2,
+          "CC on UPI": 1.65,
           "Wallets": 1.65,
-          "Amex": 1.75
+          "Amex": 1.75,
+          "Diners Club": 1.75
         },
         "best_payment_method": "UPI",
-        "best_discount_pct": 4.0,
+        "best_discount_pct": 4,
         "stack_limit": 1,
         "value_cap": null,
         "purchase_cap_per_txn": null,
         "status": "active",
-        "last_scraped": "2026-11-05",
+        "last_scraped": "2026-12-28",
         "reseller_qty_cap": null
       }
     ],
@@ -15257,13 +15253,13 @@
         "discounts": {
           "UPI": 14.75,
           "Debit Card": 13.5,
-          "Credit Card": 12.85,
+          "Credit Card": 12.7,
+          "Pay With Rewards": 11.45,
           "Amazon pay": 12.75,
           "CC on UPI": 12.4,
-          "Pay With Rewards": 11.45,
-          "Diners Club": 12.5,
           "Wallets": 12.4,
-          "Amex": 12.5
+          "Amex": 12.5,
+          "Diners Club": 12.5
         },
         "best_payment_method": "UPI",
         "best_discount_pct": 14.75,
@@ -15271,7 +15267,7 @@
         "value_cap": null,
         "purchase_cap_per_txn": null,
         "status": "active",
-        "last_scraped": "2026-11-05",
+        "last_scraped": "2026-12-28",
         "reseller_qty_cap": 4
       }
     ],
@@ -15307,23 +15303,23 @@
         "custom_min": 2500,
         "custom_max": 30000,
         "discounts": {
-          "UPI": 8.0,
+          "UPI": 8,
           "Debit Card": 6.75,
-          "Credit Card": 6.1,
-          "Amazon pay": 6.0,
-          "CC on UPI": 5.65,
+          "Credit Card": 5.95,
           "Pay With Rewards": 4.7,
-          "Diners Club": 5.75,
+          "Amazon pay": 6,
+          "CC on UPI": 5.65,
           "Wallets": 5.65,
-          "Amex": 5.75
+          "Amex": 5.75,
+          "Diners Club": 5.75
         },
         "best_payment_method": "UPI",
-        "best_discount_pct": 8.0,
+        "best_discount_pct": 8,
         "stack_limit": null,
         "value_cap": null,
         "purchase_cap_per_txn": null,
         "status": "active",
-        "last_scraped": "2026-11-05",
+        "last_scraped": "2026-12-28",
         "reseller_qty_cap": 4
       }
     ],
@@ -15546,20 +15542,20 @@
         "custom_min": 100,
         "custom_max": 10000,
         "discounts": {
-          "UPI": 2.0,
-          "Debit Card": 2.0,
-          "Credit Card": 2.0,
-          "CC on UPI": 1.65,
-          "Diners Club": 1.75,
-          "Amex": 1.75
+          "UPI": 3.25,
+          "Debit Card": 2,
+          "Credit Card": 1.2,
+          "CC on UPI": 0.9,
+          "Amex": 1,
+          "Diners Club": 1
         },
         "best_payment_method": "UPI",
-        "best_discount_pct": 2.0,
+        "best_discount_pct": 3.25,
         "stack_limit": null,
         "value_cap": null,
         "purchase_cap_per_txn": null,
         "status": "active",
-        "last_scraped": "2026-11-05",
+        "last_scraped": "2026-12-28",
         "reseller_qty_cap": 4
       },
       {
@@ -15593,7 +15589,7 @@
         "stack_limit": null,
         "value_cap": null,
         "purchase_cap_per_txn": null,
-        "status": "active",
+        "status": "inactive",
         "last_scraped": "2026-11-05",
         "reseller_qty_cap": 4
       }
@@ -16293,13 +16289,13 @@
         "discounts": {
           "UPI": 17.5,
           "Debit Card": 16.25,
-          "Credit Card": 15.6,
+          "Credit Card": 15.45,
+          "Pay With Rewards": 14.2,
           "Amazon pay": 15.5,
           "CC on UPI": 15.15,
-          "Pay With Rewards": 14.2,
-          "Diners Club": 15.25,
           "Wallets": 15.15,
-          "Amex": 15.25
+          "Amex": 15.25,
+          "Diners Club": 15.25
         },
         "best_payment_method": "UPI",
         "best_discount_pct": 17.5,
@@ -16307,7 +16303,7 @@
         "value_cap": null,
         "purchase_cap_per_txn": null,
         "status": "active",
-        "last_scraped": "2026-11-05",
+        "last_scraped": "2026-12-28",
         "reseller_qty_cap": 4
       }
     ],
@@ -16345,20 +16341,20 @@
         "custom_min": 100,
         "custom_max": 10000,
         "discounts": {
-          "UPI": 10.0,
+          "UPI": 10,
           "Debit Card": 8.75,
-          "Credit Card": 8.1,
+          "Credit Card": 7.95,
           "CC on UPI": 7.65,
-          "Diners Club": 7.75,
-          "Amex": 7.75
+          "Amex": 7.75,
+          "Diners Club": 7.75
         },
         "best_payment_method": "UPI",
-        "best_discount_pct": 10.0,
+        "best_discount_pct": 10,
         "stack_limit": null,
         "value_cap": null,
         "purchase_cap_per_txn": null,
         "status": "active",
-        "last_scraped": "2026-11-05",
+        "last_scraped": "2026-12-28",
         "reseller_qty_cap": 4
       }
     ],
@@ -16493,14 +16489,14 @@
         "custom_max": 100000,
         "discounts": {
           "UPI": 10.25,
-          "Debit Card": 9.0,
-          "Credit Card": 8.35,
+          "Debit Card": 9,
+          "Credit Card": 8.2,
+          "Pay With Rewards": 6.95,
           "Amazon pay": 8.25,
           "CC on UPI": 7.9,
-          "Pay With Rewards": 6.95,
-          "Diners Club": 8.0,
           "Wallets": 7.9,
-          "Amex": 8.0
+          "Amex": 8,
+          "Diners Club": 8
         },
         "best_payment_method": "UPI",
         "best_discount_pct": 10.25,
@@ -16508,7 +16504,7 @@
         "value_cap": null,
         "purchase_cap_per_txn": null,
         "status": "active",
-        "last_scraped": "2026-11-05",
+        "last_scraped": "2026-12-28",
         "reseller_qty_cap": 4
       }
     ],
@@ -16652,23 +16648,23 @@
         "custom_min": null,
         "custom_max": null,
         "discounts": {
-          "UPI": 13.0,
+          "UPI": 13,
           "Debit Card": 11.75,
-          "Credit Card": 11.1,
-          "Amazon pay": 11.0,
-          "CC on UPI": 10.65,
+          "Credit Card": 10.95,
           "Pay With Rewards": 9.7,
-          "Diners Club": 10.75,
+          "Amazon pay": 11,
+          "CC on UPI": 10.65,
           "Wallets": 10.65,
-          "Amex": 10.75
+          "Amex": 10.75,
+          "Diners Club": 10.75
         },
         "best_payment_method": "UPI",
-        "best_discount_pct": 13.0,
+        "best_discount_pct": 13,
         "stack_limit": 1,
         "value_cap": null,
         "purchase_cap_per_txn": null,
         "status": "active",
-        "last_scraped": "2026-11-05",
+        "last_scraped": "2026-12-28",
         "reseller_qty_cap": 4
       }
     ],
@@ -16711,13 +16707,13 @@
         "discounts": {
           "UPI": 8.75,
           "Debit Card": 7.5,
-          "Credit Card": 6.85,
+          "Credit Card": 6.7,
+          "Pay With Rewards": 5.45,
           "Amazon pay": 6.75,
           "CC on UPI": 6.4,
-          "Pay With Rewards": 5.45,
-          "Diners Club": 6.5,
           "Wallets": 6.4,
-          "Amex": 6.5
+          "Amex": 6.5,
+          "Diners Club": 6.5
         },
         "best_payment_method": "UPI",
         "best_discount_pct": 8.75,
@@ -16725,7 +16721,7 @@
         "value_cap": null,
         "purchase_cap_per_txn": null,
         "status": "active",
-        "last_scraped": "2026-11-05",
+        "last_scraped": "2026-12-28",
         "reseller_qty_cap": 4
       }
     ],
@@ -16766,23 +16762,23 @@
         "custom_min": 100,
         "custom_max": 10000,
         "discounts": {
-          "UPI": 3.0,
+          "UPI": 3,
           "Debit Card": 1.75,
-          "Credit Card": 1.1,
-          "Amazon pay": 1.0,
+          "Credit Card": 0.95,
+          "Pay With Rewards": 0,
+          "Amazon pay": 1,
           "CC on UPI": 0.65,
-          "Pay With Rewards": 0.0,
-          "Diners Club": 0.75,
           "Wallets": 0.65,
-          "Amex": 0.75
+          "Amex": 0.75,
+          "Diners Club": 0.75
         },
         "best_payment_method": "UPI",
-        "best_discount_pct": 3.0,
+        "best_discount_pct": 3,
         "stack_limit": null,
         "value_cap": null,
         "purchase_cap_per_txn": null,
         "status": "active",
-        "last_scraped": "2026-11-05",
+        "last_scraped": "2026-12-28",
         "reseller_qty_cap": 4
       }
     ],
@@ -17033,13 +17029,13 @@
         "discounts": {
           "UPI": 11.75,
           "Debit Card": 10.5,
-          "Credit Card": 9.85,
+          "Credit Card": 9.7,
+          "Pay With Rewards": 8.45,
           "Amazon pay": 9.75,
           "CC on UPI": 9.4,
-          "Pay With Rewards": 8.45,
-          "Diners Club": 9.5,
           "Wallets": 9.4,
-          "Amex": 9.5
+          "Amex": 9.5,
+          "Diners Club": 9.5
         },
         "best_payment_method": "UPI",
         "best_discount_pct": 11.75,
@@ -17047,7 +17043,7 @@
         "value_cap": null,
         "purchase_cap_per_txn": null,
         "status": "active",
-        "last_scraped": "2026-11-05",
+        "last_scraped": "2026-12-28",
         "reseller_qty_cap": 4
       }
     ],
@@ -17189,13 +17185,13 @@
         "discounts": {
           "UPI": 7.5,
           "Debit Card": 6.25,
-          "Credit Card": 5.6,
+          "Credit Card": 5.45,
+          "Pay With Rewards": 4.2,
           "Amazon pay": 5.5,
           "CC on UPI": 5.15,
-          "Pay With Rewards": 4.2,
-          "Diners Club": 5.25,
           "Wallets": 5.15,
-          "Amex": 5.25
+          "Amex": 5.25,
+          "Diners Club": 5.25
         },
         "best_payment_method": "UPI",
         "best_discount_pct": 7.5,
@@ -17203,7 +17199,7 @@
         "value_cap": null,
         "purchase_cap_per_txn": null,
         "status": "active",
-        "last_scraped": "2026-11-05",
+        "last_scraped": "2026-12-28",
         "reseller_qty_cap": 4
       }
     ],
@@ -17703,13 +17699,13 @@
         "discounts": {
           "UPI": 7.5,
           "Debit Card": 6.25,
-          "Credit Card": 5.6,
+          "Credit Card": 5.45,
+          "Pay With Rewards": 4.2,
           "Amazon pay": 5.5,
           "CC on UPI": 5.15,
-          "Pay With Rewards": 4.2,
-          "Diners Club": 5.25,
           "Wallets": 5.15,
-          "Amex": 5.25
+          "Amex": 5.25,
+          "Diners Club": 5.25
         },
         "best_payment_method": "UPI",
         "best_discount_pct": 7.5,
@@ -17717,7 +17713,7 @@
         "value_cap": null,
         "purchase_cap_per_txn": null,
         "status": "active",
-        "last_scraped": "2026-11-05",
+        "last_scraped": "2026-12-28",
         "reseller_qty_cap": 4
       }
     ],
@@ -17820,13 +17816,13 @@
         "discounts": {
           "UPI": 8.5,
           "Debit Card": 7.25,
-          "Credit Card": 6.6,
+          "Credit Card": 6.45,
+          "Pay With Rewards": 5.2,
           "Amazon pay": 6.5,
           "CC on UPI": 6.15,
-          "Pay With Rewards": 5.2,
-          "Diners Club": 6.25,
           "Wallets": 6.15,
-          "Amex": 6.25
+          "Amex": 6.25,
+          "Diners Club": 6.25
         },
         "best_payment_method": "UPI",
         "best_discount_pct": 8.5,
@@ -17834,7 +17830,7 @@
         "value_cap": null,
         "purchase_cap_per_txn": null,
         "status": "active",
-        "last_scraped": "2026-11-05",
+        "last_scraped": "2026-12-28",
         "reseller_qty_cap": 4
       }
     ],
@@ -17929,14 +17925,14 @@
         "custom_max": null,
         "discounts": {
           "UPI": 12.25,
-          "Debit Card": 11.0,
-          "Credit Card": 10.35,
+          "Debit Card": 11,
+          "Credit Card": 10.2,
+          "Pay With Rewards": 8.95,
           "Amazon pay": 10.25,
           "CC on UPI": 9.9,
-          "Pay With Rewards": 8.95,
-          "Diners Club": 10.0,
           "Wallets": 9.9,
-          "Amex": 10.0
+          "Amex": 10,
+          "Diners Club": 10
         },
         "best_payment_method": "UPI",
         "best_discount_pct": 12.25,
@@ -17944,7 +17940,7 @@
         "value_cap": null,
         "purchase_cap_per_txn": null,
         "status": "active",
-        "last_scraped": "2026-11-05",
+        "last_scraped": "2026-12-28",
         "reseller_qty_cap": 4
       }
     ],
@@ -18098,23 +18094,23 @@
         "custom_min": 500,
         "custom_max": 5000,
         "discounts": {
-          "UPI": 7.0,
+          "UPI": 7,
           "Debit Card": 5.75,
-          "Credit Card": 5.1,
-          "Amazon pay": 5.0,
-          "CC on UPI": 4.65,
+          "Credit Card": 4.95,
           "Pay With Rewards": 3.7,
-          "Diners Club": 4.75,
+          "Amazon pay": 5,
+          "CC on UPI": 4.65,
           "Wallets": 4.65,
-          "Amex": 4.75
+          "Amex": 4.75,
+          "Diners Club": 4.75
         },
         "best_payment_method": "UPI",
-        "best_discount_pct": 7.0,
+        "best_discount_pct": 7,
         "stack_limit": null,
         "value_cap": null,
         "purchase_cap_per_txn": null,
         "status": "active",
-        "last_scraped": "2026-11-05",
+        "last_scraped": "2026-12-28",
         "reseller_qty_cap": 4
       }
     ],
@@ -18211,14 +18207,14 @@
         "custom_max": 100000,
         "discounts": {
           "UPI": 10.25,
-          "Debit Card": 9.0,
-          "Credit Card": 8.35,
+          "Debit Card": 9,
+          "Credit Card": 8.2,
+          "Pay With Rewards": 6.95,
           "Amazon pay": 8.25,
           "CC on UPI": 7.9,
-          "Pay With Rewards": 6.95,
-          "Diners Club": 8.0,
           "Wallets": 7.9,
-          "Amex": 8.0
+          "Amex": 8,
+          "Diners Club": 8
         },
         "best_payment_method": "UPI",
         "best_discount_pct": 10.25,
@@ -18226,7 +18222,7 @@
         "value_cap": null,
         "purchase_cap_per_txn": null,
         "status": "active",
-        "last_scraped": "2026-11-05",
+        "last_scraped": "2026-12-28",
         "reseller_qty_cap": 3
       }
     ],
@@ -18922,14 +18918,14 @@
         "custom_max": null,
         "discounts": {
           "UPI": 9.25,
-          "Debit Card": 8.0,
-          "Credit Card": 7.35,
+          "Debit Card": 8,
+          "Credit Card": 7.2,
+          "Pay With Rewards": 5.95,
           "Amazon pay": 7.25,
           "CC on UPI": 6.9,
-          "Pay With Rewards": 5.95,
-          "Diners Club": 7.0,
           "Wallets": 6.9,
-          "Amex": 7.0
+          "Amex": 7,
+          "Diners Club": 7
         },
         "best_payment_method": "UPI",
         "best_discount_pct": 9.25,
@@ -18937,7 +18933,7 @@
         "value_cap": null,
         "purchase_cap_per_txn": null,
         "status": "active",
-        "last_scraped": "2026-11-05",
+        "last_scraped": "2026-12-28",
         "reseller_qty_cap": 4
       },
       {
@@ -19023,13 +19019,13 @@
         "discounts": {
           "UPI": 7.75,
           "Debit Card": 6.5,
-          "Credit Card": 5.85,
+          "Credit Card": 5.7,
+          "Pay With Rewards": 4.45,
           "Amazon pay": 5.75,
           "CC on UPI": 5.4,
-          "Pay With Rewards": 4.45,
-          "Diners Club": 5.5,
           "Wallets": 5.4,
-          "Amex": 5.5
+          "Amex": 5.5,
+          "Diners Club": 5.5
         },
         "best_payment_method": "UPI",
         "best_discount_pct": 7.75,
@@ -19037,7 +19033,7 @@
         "value_cap": null,
         "purchase_cap_per_txn": null,
         "status": "active",
-        "last_scraped": "2026-11-05",
+        "last_scraped": "2026-12-28",
         "reseller_qty_cap": 4
       }
     ],
@@ -19220,23 +19216,23 @@
         "custom_min": 1000,
         "custom_max": 30000,
         "discounts": {
-          "UPI": 13.0,
-          "Debit Card": 11.75,
-          "Credit Card": 11.1,
-          "Amazon pay": 11.0,
-          "CC on UPI": 10.65,
-          "Pay With Rewards": 9.7,
-          "Diners Club": 10.75,
-          "Wallets": 10.65,
-          "Amex": 10.75
+          "UPI": 5.25,
+          "Debit Card": 4,
+          "Credit Card": 3.2,
+          "Pay With Rewards": 1.95,
+          "Amazon pay": 3.25,
+          "CC on UPI": 2.9,
+          "Wallets": 2.9,
+          "Amex": 3,
+          "Diners Club": 3
         },
         "best_payment_method": "UPI",
-        "best_discount_pct": 13.0,
+        "best_discount_pct": 5.25,
         "stack_limit": 1,
         "value_cap": null,
         "purchase_cap_per_txn": null,
         "status": "active",
-        "last_scraped": "2026-11-05",
+        "last_scraped": "2026-12-28",
         "reseller_qty_cap": 4
       }
     ],
@@ -19331,23 +19327,23 @@
         "custom_min": 100,
         "custom_max": 10000,
         "discounts": {
-          "UPI": 23.0,
+          "UPI": 23,
           "Debit Card": 21.75,
-          "Credit Card": 21.1,
-          "Amazon pay": 21.0,
-          "CC on UPI": 20.65,
+          "Credit Card": 20.95,
           "Pay With Rewards": 19.7,
-          "Diners Club": 20.75,
+          "Amazon pay": 21,
+          "CC on UPI": 20.65,
           "Wallets": 20.65,
-          "Amex": 20.75
+          "Amex": 20.75,
+          "Diners Club": 20.75
         },
         "best_payment_method": "UPI",
-        "best_discount_pct": 23.0,
+        "best_discount_pct": 23,
         "stack_limit": null,
         "value_cap": null,
         "purchase_cap_per_txn": null,
         "status": "active",
-        "last_scraped": "2026-11-05",
+        "last_scraped": "2026-12-28",
         "reseller_qty_cap": 4
       }
     ],
@@ -19393,14 +19389,14 @@
         "custom_max": 20000,
         "discounts": {
           "UPI": 8.25,
-          "Debit Card": 7.0,
-          "Credit Card": 6.35,
+          "Debit Card": 7,
+          "Credit Card": 6.2,
+          "Pay With Rewards": 4.95,
           "Amazon pay": 6.25,
           "CC on UPI": 5.9,
-          "Pay With Rewards": 4.95,
-          "Diners Club": 6.0,
           "Wallets": 5.9,
-          "Amex": 6.0
+          "Amex": 6,
+          "Diners Club": 6
         },
         "best_payment_method": "UPI",
         "best_discount_pct": 8.25,
@@ -19408,7 +19404,7 @@
         "value_cap": null,
         "purchase_cap_per_txn": null,
         "status": "active",
-        "last_scraped": "2026-11-05",
+        "last_scraped": "2026-12-28",
         "reseller_qty_cap": 4
       }
     ],
@@ -19451,10 +19447,10 @@
         "discounts": {
           "UPI": 9.75,
           "Debit Card": 8.5,
-          "Credit Card": 7.85,
+          "Credit Card": 7.7,
           "CC on UPI": 7.4,
-          "Diners Club": 7.5,
-          "Amex": 7.5
+          "Amex": 7.5,
+          "Diners Club": 7.5
         },
         "best_payment_method": "UPI",
         "best_discount_pct": 9.75,
@@ -19462,7 +19458,7 @@
         "value_cap": null,
         "purchase_cap_per_txn": null,
         "status": "active",
-        "last_scraped": "2026-11-05",
+        "last_scraped": "2026-12-28",
         "reseller_qty_cap": null
       }
     ],
@@ -19551,23 +19547,23 @@
         "custom_min": null,
         "custom_max": null,
         "discounts": {
-          "UPI": 14.0,
+          "UPI": 14,
           "Debit Card": 12.75,
-          "Credit Card": 12.1,
-          "Amazon pay": 12.0,
-          "CC on UPI": 11.65,
+          "Credit Card": 11.95,
           "Pay With Rewards": 10.7,
-          "Diners Club": 11.75,
+          "Amazon pay": 12,
+          "CC on UPI": 11.65,
           "Wallets": 11.65,
-          "Amex": 11.75
+          "Amex": 11.75,
+          "Diners Club": 11.75
         },
         "best_payment_method": "UPI",
-        "best_discount_pct": 14.0,
+        "best_discount_pct": 14,
         "stack_limit": 1,
         "value_cap": null,
         "purchase_cap_per_txn": null,
         "status": "active",
-        "last_scraped": "2026-11-05",
+        "last_scraped": "2026-12-28",
         "reseller_qty_cap": 4
       }
     ],
@@ -20103,13 +20099,13 @@
         "discounts": {
           "UPI": 10.75,
           "Debit Card": 9.5,
-          "Credit Card": 8.85,
+          "Credit Card": 8.7,
+          "Pay With Rewards": 7.45,
           "Amazon pay": 8.75,
           "CC on UPI": 8.4,
-          "Pay With Rewards": 7.45,
-          "Diners Club": 8.5,
           "Wallets": 8.4,
-          "Amex": 8.5
+          "Amex": 8.5,
+          "Diners Club": 8.5
         },
         "best_payment_method": "UPI",
         "best_discount_pct": 10.75,
@@ -20117,7 +20113,7 @@
         "value_cap": null,
         "purchase_cap_per_txn": null,
         "status": "active",
-        "last_scraped": "2026-11-05",
+        "last_scraped": "2026-12-28",
         "reseller_qty_cap": 4
       }
     ],
@@ -20334,13 +20330,13 @@
         "discounts": {
           "UPI": 8.5,
           "Debit Card": 7.25,
-          "Credit Card": 6.6,
+          "Credit Card": 6.45,
+          "Pay With Rewards": 5.2,
           "Amazon pay": 6.5,
           "CC on UPI": 6.15,
-          "Pay With Rewards": 5.2,
-          "Diners Club": 6.25,
           "Wallets": 6.15,
-          "Amex": 6.25
+          "Amex": 6.25,
+          "Diners Club": 6.25
         },
         "best_payment_method": "UPI",
         "best_discount_pct": 8.5,
@@ -20348,7 +20344,7 @@
         "value_cap": null,
         "purchase_cap_per_txn": null,
         "status": "active",
-        "last_scraped": "2026-11-05",
+        "last_scraped": "2026-12-28",
         "reseller_qty_cap": 4
       }
     ],
@@ -20516,23 +20512,23 @@
         "custom_min": null,
         "custom_max": null,
         "discounts": {
-          "UPI": 6.0,
+          "UPI": 6,
           "Debit Card": 4.75,
-          "Credit Card": 4.1,
-          "Amazon pay": 4.0,
-          "CC on UPI": 3.65,
+          "Credit Card": 3.95,
           "Pay With Rewards": 2.7,
-          "Diners Club": 3.75,
+          "Amazon pay": 4,
+          "CC on UPI": 3.65,
           "Wallets": 3.65,
-          "Amex": 3.75
+          "Amex": 3.75,
+          "Diners Club": 3.75
         },
         "best_payment_method": "UPI",
-        "best_discount_pct": 6.0,
+        "best_discount_pct": 6,
         "stack_limit": 5,
         "value_cap": null,
         "purchase_cap_per_txn": null,
         "status": "active",
-        "last_scraped": "2026-11-05",
+        "last_scraped": "2026-12-28",
         "reseller_qty_cap": 4
       }
     ],
@@ -20685,23 +20681,23 @@
         "custom_min": 100,
         "custom_max": 10000,
         "discounts": {
-          "UPI": 13.0,
+          "UPI": 13,
           "Debit Card": 11.75,
-          "Credit Card": 11.1,
-          "Amazon pay": 11.0,
-          "CC on UPI": 10.65,
+          "Credit Card": 10.95,
           "Pay With Rewards": 9.7,
-          "Diners Club": 10.75,
+          "Amazon pay": 11,
+          "CC on UPI": 10.65,
           "Wallets": 10.65,
-          "Amex": 10.75
+          "Amex": 10.75,
+          "Diners Club": 10.75
         },
         "best_payment_method": "UPI",
-        "best_discount_pct": 13.0,
+        "best_discount_pct": 13,
         "stack_limit": null,
         "value_cap": null,
         "purchase_cap_per_txn": null,
         "status": "active",
-        "last_scraped": "2026-11-05",
+        "last_scraped": "2026-12-28",
         "reseller_qty_cap": 4
       }
     ],
@@ -20739,23 +20735,23 @@
         "custom_min": null,
         "custom_max": null,
         "discounts": {
-          "UPI": 21.0,
+          "UPI": 21,
           "Debit Card": 19.75,
-          "Credit Card": 19.1,
-          "Amazon pay": 19.0,
-          "CC on UPI": 18.65,
+          "Credit Card": 18.95,
           "Pay With Rewards": 17.7,
-          "Diners Club": 18.75,
+          "Amazon pay": 19,
+          "CC on UPI": 18.65,
           "Wallets": 18.65,
-          "Amex": 18.75
+          "Amex": 18.75,
+          "Diners Club": 18.75
         },
         "best_payment_method": "UPI",
-        "best_discount_pct": 21.0,
+        "best_discount_pct": 21,
         "stack_limit": 1,
         "value_cap": null,
         "purchase_cap_per_txn": null,
         "status": "active",
-        "last_scraped": "2026-11-05",
+        "last_scraped": "2026-12-28",
         "reseller_qty_cap": 4
       }
     ],
@@ -21073,14 +21069,14 @@
         "custom_max": 2000,
         "discounts": {
           "UPI": 8.25,
-          "Debit Card": 7.0,
-          "Credit Card": 6.35,
+          "Debit Card": 7,
+          "Credit Card": 6.2,
+          "Pay With Rewards": 4.95,
           "Amazon pay": 6.25,
           "CC on UPI": 5.9,
-          "Pay With Rewards": 4.95,
-          "Diners Club": 6.0,
           "Wallets": 5.9,
-          "Amex": 6.0
+          "Amex": 6,
+          "Diners Club": 6
         },
         "best_payment_method": "UPI",
         "best_discount_pct": 8.25,
@@ -21088,7 +21084,7 @@
         "value_cap": null,
         "purchase_cap_per_txn": null,
         "status": "active",
-        "last_scraped": "2026-11-05",
+        "last_scraped": "2026-12-28",
         "reseller_qty_cap": 4
       }
     ],
@@ -21135,11 +21131,11 @@
         "custom_max": 10000,
         "discounts": {
           "UPI": 10.25,
-          "Debit Card": 9.0,
-          "Credit Card": 8.35,
+          "Debit Card": 9,
+          "Credit Card": 8.2,
           "CC on UPI": 7.9,
-          "Diners Club": 8.0,
-          "Amex": 8.0
+          "Amex": 8,
+          "Diners Club": 8
         },
         "best_payment_method": "UPI",
         "best_discount_pct": 10.25,
@@ -21147,7 +21143,7 @@
         "value_cap": null,
         "purchase_cap_per_txn": null,
         "status": "active",
-        "last_scraped": "2026-11-05",
+        "last_scraped": "2026-12-28",
         "reseller_qty_cap": 4
       }
     ],
@@ -21193,13 +21189,13 @@
         "discounts": {
           "UPI": 6.75,
           "Debit Card": 5.5,
-          "Credit Card": 4.85,
+          "Credit Card": 4.7,
+          "Pay With Rewards": 3.45,
           "Amazon pay": 4.75,
           "CC on UPI": 4.4,
-          "Pay With Rewards": 3.45,
-          "Diners Club": 4.5,
           "Wallets": 4.4,
-          "Amex": 4.5
+          "Amex": 4.5,
+          "Diners Club": 4.5
         },
         "best_payment_method": "UPI",
         "best_discount_pct": 6.75,
@@ -21207,7 +21203,7 @@
         "value_cap": null,
         "purchase_cap_per_txn": null,
         "status": "active",
-        "last_scraped": "2026-11-05",
+        "last_scraped": "2026-12-28",
         "reseller_qty_cap": 4
       },
       {
@@ -21286,13 +21282,13 @@
         "discounts": {
           "UPI": 10.75,
           "Debit Card": 9.5,
-          "Credit Card": 8.85,
+          "Credit Card": 8.7,
+          "Pay With Rewards": 7.45,
           "Amazon pay": 8.75,
           "CC on UPI": 8.4,
-          "Pay With Rewards": 7.45,
-          "Diners Club": 8.5,
           "Wallets": 8.4,
-          "Amex": 8.5
+          "Amex": 8.5,
+          "Diners Club": 8.5
         },
         "best_payment_method": "UPI",
         "best_discount_pct": 10.75,
@@ -21300,7 +21296,7 @@
         "value_cap": null,
         "purchase_cap_per_txn": null,
         "status": "active",
-        "last_scraped": "2026-11-05",
+        "last_scraped": "2026-12-28",
         "reseller_qty_cap": 4
       }
     ],
@@ -21502,10 +21498,10 @@
         "discounts": {
           "UPI": 10.75,
           "Debit Card": 9.5,
-          "Credit Card": 8.85,
+          "Credit Card": 8.7,
           "CC on UPI": 8.4,
-          "Diners Club": 8.5,
-          "Amex": 8.5
+          "Amex": 8.5,
+          "Diners Club": 8.5
         },
         "best_payment_method": "UPI",
         "best_discount_pct": 10.75,
@@ -21513,7 +21509,7 @@
         "value_cap": null,
         "purchase_cap_per_txn": null,
         "status": "active",
-        "last_scraped": "2026-11-05",
+        "last_scraped": "2026-12-28",
         "reseller_qty_cap": 4
       }
     ],
@@ -21658,23 +21654,23 @@
         "custom_min": 100,
         "custom_max": 10000,
         "discounts": {
-          "UPI": 18.0,
+          "UPI": 18,
           "Debit Card": 16.75,
-          "Credit Card": 16.1,
-          "Amazon pay": 16.0,
-          "CC on UPI": 15.65,
+          "Credit Card": 15.95,
           "Pay With Rewards": 14.7,
-          "Diners Club": 15.75,
+          "Amazon pay": 16,
+          "CC on UPI": 15.65,
           "Wallets": 15.65,
-          "Amex": 15.75
+          "Amex": 15.75,
+          "Diners Club": 15.75
         },
         "best_payment_method": "UPI",
-        "best_discount_pct": 18.0,
+        "best_discount_pct": 18,
         "stack_limit": null,
         "value_cap": null,
         "purchase_cap_per_txn": null,
         "status": "active",
-        "last_scraped": "2026-11-05",
+        "last_scraped": "2026-12-28",
         "reseller_qty_cap": 4
       }
     ],
@@ -21822,20 +21818,20 @@
         "custom_min": 100,
         "custom_max": 10000,
         "discounts": {
-          "UPI": 10.0,
+          "UPI": 10,
           "Debit Card": 8.75,
-          "Credit Card": 8.1,
+          "Credit Card": 7.95,
           "CC on UPI": 7.65,
-          "Diners Club": 7.75,
-          "Amex": 7.75
+          "Amex": 7.75,
+          "Diners Club": 7.75
         },
         "best_payment_method": "UPI",
-        "best_discount_pct": 10.0,
+        "best_discount_pct": 10,
         "stack_limit": null,
         "value_cap": null,
         "purchase_cap_per_txn": null,
         "status": "active",
-        "last_scraped": "2026-11-05",
+        "last_scraped": "2026-12-28",
         "reseller_qty_cap": 4
       }
     ],
@@ -21877,14 +21873,14 @@
         "custom_max": 50000,
         "discounts": {
           "UPI": 13.25,
-          "Debit Card": 12.0,
-          "Credit Card": 11.35,
+          "Debit Card": 12,
+          "Credit Card": 11.2,
+          "Pay With Rewards": 9.95,
           "Amazon pay": 11.25,
           "CC on UPI": 10.9,
-          "Pay With Rewards": 9.95,
-          "Diners Club": 11.0,
           "Wallets": 10.9,
-          "Amex": 11.0
+          "Amex": 11,
+          "Diners Club": 11
         },
         "best_payment_method": "UPI",
         "best_discount_pct": 13.25,
@@ -21892,7 +21888,7 @@
         "value_cap": null,
         "purchase_cap_per_txn": null,
         "status": "active",
-        "last_scraped": "2026-11-05",
+        "last_scraped": "2026-12-28",
         "reseller_qty_cap": 4
       }
     ],
@@ -21969,23 +21965,23 @@
         "custom_min": null,
         "custom_max": null,
         "discounts": {
-          "UPI": 8.0,
+          "UPI": 8,
           "Debit Card": 6.75,
-          "Credit Card": 6.1,
-          "Amazon pay": 6.0,
-          "CC on UPI": 5.65,
+          "Credit Card": 5.95,
           "Pay With Rewards": 4.7,
-          "Diners Club": 5.75,
+          "Amazon pay": 6,
+          "CC on UPI": 5.65,
           "Wallets": 5.65,
-          "Amex": 5.75
+          "Amex": 5.75,
+          "Diners Club": 5.75
         },
         "best_payment_method": "UPI",
-        "best_discount_pct": 8.0,
+        "best_discount_pct": 8,
         "stack_limit": null,
         "value_cap": null,
         "purchase_cap_per_txn": null,
         "status": "active",
-        "last_scraped": "2026-11-05",
+        "last_scraped": "2026-12-28",
         "reseller_qty_cap": 4
       }
     ],
@@ -22023,23 +22019,23 @@
         "custom_min": null,
         "custom_max": null,
         "discounts": {
-          "UPI": 20.0,
+          "UPI": 20,
           "Debit Card": 18.75,
-          "Credit Card": 18.1,
-          "Amazon pay": 18.0,
-          "CC on UPI": 17.65,
+          "Credit Card": 17.95,
           "Pay With Rewards": 16.7,
-          "Diners Club": 17.75,
+          "Amazon pay": 18,
+          "CC on UPI": 17.65,
           "Wallets": 17.65,
-          "Amex": 17.75
+          "Amex": 17.75,
+          "Diners Club": 17.75
         },
         "best_payment_method": "UPI",
-        "best_discount_pct": 20.0,
+        "best_discount_pct": 20,
         "stack_limit": 5,
         "value_cap": null,
         "purchase_cap_per_txn": null,
         "status": "active",
-        "last_scraped": "2026-11-05",
+        "last_scraped": "2026-12-28",
         "reseller_qty_cap": 4
       }
     ],
@@ -22339,23 +22335,23 @@
         "custom_min": 100,
         "custom_max": 10000,
         "discounts": {
-          "UPI": 8.0,
+          "UPI": 8,
           "Debit Card": 6.75,
-          "Credit Card": 6.1,
-          "Amazon pay": 6.0,
-          "CC on UPI": 5.65,
+          "Credit Card": 5.95,
           "Pay With Rewards": 4.7,
-          "Diners Club": 5.75,
+          "Amazon pay": 6,
+          "CC on UPI": 5.65,
           "Wallets": 5.65,
-          "Amex": 5.75
+          "Amex": 5.75,
+          "Diners Club": 5.75
         },
         "best_payment_method": "UPI",
-        "best_discount_pct": 8.0,
+        "best_discount_pct": 8,
         "stack_limit": 5,
         "value_cap": null,
         "purchase_cap_per_txn": null,
         "status": "active",
-        "last_scraped": "2026-11-05",
+        "last_scraped": "2026-12-28",
         "reseller_qty_cap": 4
       }
     ],
@@ -22452,13 +22448,13 @@
         "discounts": {
           "UPI": 15.75,
           "Debit Card": 14.5,
-          "Credit Card": 13.85,
+          "Credit Card": 13.7,
+          "Pay With Rewards": 12.45,
           "Amazon pay": 13.75,
           "CC on UPI": 13.4,
-          "Pay With Rewards": 12.45,
-          "Diners Club": 13.5,
           "Wallets": 13.4,
-          "Amex": 13.5
+          "Amex": 13.5,
+          "Diners Club": 13.5
         },
         "best_payment_method": "UPI",
         "best_discount_pct": 15.75,
@@ -22466,7 +22462,7 @@
         "value_cap": null,
         "purchase_cap_per_txn": null,
         "status": "active",
-        "last_scraped": "2026-11-05",
+        "last_scraped": "2026-12-28",
         "reseller_qty_cap": 2
       }
     ],
@@ -22622,23 +22618,23 @@
         "custom_min": 5000,
         "custom_max": 10000,
         "discounts": {
-          "UPI": 10.0,
+          "UPI": 10,
           "Debit Card": 8.75,
-          "Credit Card": 8.1,
-          "Amazon pay": 8.0,
-          "CC on UPI": 7.65,
+          "Credit Card": 7.95,
           "Pay With Rewards": 6.7,
-          "Diners Club": 7.75,
+          "Amazon pay": 8,
+          "CC on UPI": 7.65,
           "Wallets": 7.65,
-          "Amex": 7.75
+          "Amex": 7.75,
+          "Diners Club": 7.75
         },
         "best_payment_method": "UPI",
-        "best_discount_pct": 10.0,
+        "best_discount_pct": 10,
         "stack_limit": 1,
         "value_cap": null,
         "purchase_cap_per_txn": null,
         "status": "active",
-        "last_scraped": "2026-11-05",
+        "last_scraped": "2026-12-28",
         "reseller_qty_cap": 4
       }
     ],
@@ -23290,14 +23286,14 @@
         "custom_max": 5000,
         "discounts": {
           "UPI": 10.25,
-          "Debit Card": 9.0,
-          "Credit Card": 8.35,
+          "Debit Card": 9,
+          "Credit Card": 8.2,
+          "Pay With Rewards": 6.95,
           "Amazon pay": 8.25,
           "CC on UPI": 7.9,
-          "Pay With Rewards": 6.95,
-          "Diners Club": 8.0,
           "Wallets": 7.9,
-          "Amex": 8.0
+          "Amex": 8,
+          "Diners Club": 8
         },
         "best_payment_method": "UPI",
         "best_discount_pct": 10.25,
@@ -23305,7 +23301,7 @@
         "value_cap": null,
         "purchase_cap_per_txn": null,
         "status": "active",
-        "last_scraped": "2026-11-05",
+        "last_scraped": "2026-12-28",
         "reseller_qty_cap": 4
       }
     ],
@@ -23972,13 +23968,13 @@
         "discounts": {
           "UPI": 14.75,
           "Debit Card": 13.5,
-          "Credit Card": 12.85,
+          "Credit Card": 12.7,
+          "Pay With Rewards": 11.45,
           "Amazon pay": 12.75,
           "CC on UPI": 12.4,
-          "Pay With Rewards": 11.45,
-          "Diners Club": 12.5,
           "Wallets": 12.4,
-          "Amex": 12.5
+          "Amex": 12.5,
+          "Diners Club": 12.5
         },
         "best_payment_method": "UPI",
         "best_discount_pct": 14.75,
@@ -23986,7 +23982,7 @@
         "value_cap": null,
         "purchase_cap_per_txn": null,
         "status": "active",
-        "last_scraped": "2026-11-05",
+        "last_scraped": "2026-12-28",
         "reseller_qty_cap": 4
       }
     ],
@@ -24025,23 +24021,23 @@
         "custom_min": 100,
         "custom_max": 10000,
         "discounts": {
-          "UPI": 14.0,
+          "UPI": 14,
           "Debit Card": 12.75,
-          "Credit Card": 12.1,
-          "Amazon pay": 12.0,
-          "CC on UPI": 11.65,
+          "Credit Card": 11.95,
           "Pay With Rewards": 10.7,
-          "Diners Club": 11.75,
+          "Amazon pay": 12,
+          "CC on UPI": 11.65,
           "Wallets": 11.65,
-          "Amex": 11.75
+          "Amex": 11.75,
+          "Diners Club": 11.75
         },
         "best_payment_method": "UPI",
-        "best_discount_pct": 14.0,
+        "best_discount_pct": 14,
         "stack_limit": null,
         "value_cap": null,
         "purchase_cap_per_txn": null,
         "status": "active",
-        "last_scraped": "2026-11-05",
+        "last_scraped": "2026-12-28",
         "reseller_qty_cap": 4
       }
     ],
@@ -24078,23 +24074,23 @@
         "custom_min": 100,
         "custom_max": 10000,
         "discounts": {
-          "UPI": 10.0,
+          "UPI": 10,
           "Debit Card": 8.75,
-          "Credit Card": 8.1,
-          "Amazon pay": 8.0,
-          "CC on UPI": 7.65,
+          "Credit Card": 7.95,
           "Pay With Rewards": 6.7,
-          "Diners Club": 7.75,
+          "Amazon pay": 8,
+          "CC on UPI": 7.65,
           "Wallets": 7.65,
-          "Amex": 7.75
+          "Amex": 7.75,
+          "Diners Club": 7.75
         },
         "best_payment_method": "UPI",
-        "best_discount_pct": 10.0,
+        "best_discount_pct": 10,
         "stack_limit": null,
         "value_cap": null,
         "purchase_cap_per_txn": null,
         "status": "active",
-        "last_scraped": "2026-11-05",
+        "last_scraped": "2026-12-28",
         "reseller_qty_cap": 4
       }
     ],
@@ -24354,13 +24350,13 @@
         "discounts": {
           "UPI": 10.75,
           "Debit Card": 9.5,
-          "Credit Card": 8.85,
+          "Credit Card": 8.7,
+          "Pay With Rewards": 7.45,
           "Amazon pay": 8.75,
           "CC on UPI": 8.4,
-          "Pay With Rewards": 7.45,
-          "Diners Club": 8.5,
           "Wallets": 8.4,
-          "Amex": 8.5
+          "Amex": 8.5,
+          "Diners Club": 8.5
         },
         "best_payment_method": "UPI",
         "best_discount_pct": 10.75,
@@ -24368,7 +24364,7 @@
         "value_cap": null,
         "purchase_cap_per_txn": null,
         "status": "active",
-        "last_scraped": "2026-11-05",
+        "last_scraped": "2026-12-28",
         "reseller_qty_cap": 4
       }
     ],
@@ -24515,7 +24511,7 @@
         "stack_limit": null,
         "value_cap": null,
         "purchase_cap_per_txn": null,
-        "status": "active",
+        "status": "inactive",
         "last_scraped": "2026-11-05",
         "reseller_qty_cap": 4
       }
@@ -24558,13 +24554,13 @@
         "discounts": {
           "UPI": 11.75,
           "Debit Card": 10.5,
-          "Credit Card": 9.85,
+          "Credit Card": 9.7,
+          "Pay With Rewards": 8.45,
           "Amazon pay": 9.75,
           "CC on UPI": 9.4,
-          "Pay With Rewards": 8.45,
-          "Diners Club": 9.5,
           "Wallets": 9.4,
-          "Amex": 9.5
+          "Amex": 9.5,
+          "Diners Club": 9.5
         },
         "best_payment_method": "UPI",
         "best_discount_pct": 11.75,
@@ -24572,7 +24568,7 @@
         "value_cap": null,
         "purchase_cap_per_txn": null,
         "status": "active",
-        "last_scraped": "2026-11-05",
+        "last_scraped": "2026-12-28",
         "reseller_qty_cap": 4
       }
     ],
@@ -24610,11 +24606,11 @@
         "custom_max": 10000,
         "discounts": {
           "UPI": 8.25,
-          "Debit Card": 7.0,
-          "Credit Card": 6.35,
+          "Debit Card": 7,
+          "Credit Card": 6.2,
           "CC on UPI": 5.9,
-          "Diners Club": 6.0,
-          "Amex": 6.0
+          "Amex": 6,
+          "Diners Club": 6
         },
         "best_payment_method": "UPI",
         "best_discount_pct": 8.25,
@@ -24622,7 +24618,7 @@
         "value_cap": null,
         "purchase_cap_per_txn": null,
         "status": "active",
-        "last_scraped": "2026-11-05",
+        "last_scraped": "2026-12-28",
         "reseller_qty_cap": 4
       }
     ],
@@ -24784,13 +24780,13 @@
         "discounts": {
           "UPI": 8.5,
           "Debit Card": 7.25,
-          "Credit Card": 6.6,
+          "Credit Card": 6.45,
+          "Pay With Rewards": 5.2,
           "Amazon pay": 6.5,
           "CC on UPI": 6.15,
-          "Pay With Rewards": 5.2,
-          "Diners Club": 6.25,
           "Wallets": 6.15,
-          "Amex": 6.25
+          "Amex": 6.25,
+          "Diners Club": 6.25
         },
         "best_payment_method": "UPI",
         "best_discount_pct": 8.5,
@@ -24798,7 +24794,7 @@
         "value_cap": null,
         "purchase_cap_per_txn": null,
         "status": "active",
-        "last_scraped": "2026-11-05",
+        "last_scraped": "2026-12-28",
         "reseller_qty_cap": 4
       }
     ],
@@ -25106,20 +25102,20 @@
         "custom_min": 100,
         "custom_max": 10000,
         "discounts": {
-          "UPI": 4.0,
+          "UPI": 4,
           "Debit Card": 2.75,
-          "Credit Card": 2.1,
+          "Credit Card": 1.95,
           "CC on UPI": 1.65,
-          "Diners Club": 1.75,
-          "Amex": 1.75
+          "Amex": 1.75,
+          "Diners Club": 1.75
         },
         "best_payment_method": "UPI",
-        "best_discount_pct": 4.0,
+        "best_discount_pct": 4,
         "stack_limit": null,
         "value_cap": null,
         "purchase_cap_per_txn": null,
         "status": "active",
-        "last_scraped": "2026-11-05",
+        "last_scraped": "2026-12-28",
         "reseller_qty_cap": 4
       }
     ],
@@ -25160,23 +25156,23 @@
         "custom_min": 100,
         "custom_max": 50000,
         "discounts": {
-          "UPI": 8.0,
+          "UPI": 8,
           "Debit Card": 6.75,
-          "Credit Card": 6.1,
-          "Amazon pay": 6.0,
-          "CC on UPI": 5.65,
+          "Credit Card": 5.95,
           "Pay With Rewards": 4.7,
-          "Diners Club": 5.75,
+          "Amazon pay": 6,
+          "CC on UPI": 5.65,
           "Wallets": 5.65,
-          "Amex": 5.75
+          "Amex": 5.75,
+          "Diners Club": 5.75
         },
         "best_payment_method": "UPI",
-        "best_discount_pct": 8.0,
+        "best_discount_pct": 8,
         "stack_limit": 5,
         "value_cap": null,
         "purchase_cap_per_txn": null,
         "status": "active",
-        "last_scraped": "2026-11-05",
+        "last_scraped": "2026-12-28",
         "reseller_qty_cap": 4
       }
     ],
@@ -25221,13 +25217,13 @@
         "discounts": {
           "UPI": 8.5,
           "Debit Card": 7.25,
-          "Credit Card": 6.6,
+          "Credit Card": 6.45,
+          "Pay With Rewards": 5.2,
           "Amazon pay": 6.5,
           "CC on UPI": 6.15,
-          "Pay With Rewards": 5.2,
-          "Diners Club": 6.25,
           "Wallets": 6.15,
-          "Amex": 6.25
+          "Amex": 6.25,
+          "Diners Club": 6.25
         },
         "best_payment_method": "UPI",
         "best_discount_pct": 8.5,
@@ -25235,7 +25231,7 @@
         "value_cap": null,
         "purchase_cap_per_txn": null,
         "status": "active",
-        "last_scraped": "2026-11-05",
+        "last_scraped": "2026-12-28",
         "reseller_qty_cap": 4
       }
     ],
@@ -25279,13 +25275,13 @@
         "discounts": {
           "UPI": 7.75,
           "Debit Card": 6.5,
-          "Credit Card": 5.85,
+          "Credit Card": 5.7,
+          "Pay With Rewards": 4.45,
           "Amazon pay": 5.75,
           "CC on UPI": 5.4,
-          "Pay With Rewards": 4.45,
-          "Diners Club": 5.5,
           "Wallets": 5.4,
-          "Amex": 5.5
+          "Amex": 5.5,
+          "Diners Club": 5.5
         },
         "best_payment_method": "UPI",
         "best_discount_pct": 7.75,
@@ -25293,7 +25289,7 @@
         "value_cap": null,
         "purchase_cap_per_txn": null,
         "status": "active",
-        "last_scraped": "2026-11-05",
+        "last_scraped": "2026-12-28",
         "reseller_qty_cap": 4
       }
     ],
@@ -25328,14 +25324,14 @@
         "custom_max": null,
         "discounts": {
           "UPI": 17.25,
-          "Debit Card": 16.0,
-          "Credit Card": 15.35,
+          "Debit Card": 16,
+          "Credit Card": 15.2,
+          "Pay With Rewards": 13.95,
           "Amazon pay": 15.25,
           "CC on UPI": 14.9,
-          "Pay With Rewards": 13.95,
-          "Diners Club": 15.0,
           "Wallets": 14.9,
-          "Amex": 15.0
+          "Amex": 15,
+          "Diners Club": 15
         },
         "best_payment_method": "UPI",
         "best_discount_pct": 17.25,
@@ -25343,7 +25339,7 @@
         "value_cap": null,
         "purchase_cap_per_txn": null,
         "status": "active",
-        "last_scraped": "2026-11-05",
+        "last_scraped": "2026-12-28",
         "reseller_qty_cap": 1
       }
     ],
@@ -25384,13 +25380,13 @@
         "discounts": {
           "UPI": 8.5,
           "Debit Card": 7.25,
-          "Credit Card": 6.6,
+          "Credit Card": 6.45,
+          "Pay With Rewards": 5.2,
           "Amazon pay": 6.5,
           "CC on UPI": 6.15,
-          "Pay With Rewards": 5.2,
-          "Diners Club": 6.25,
           "Wallets": 6.15,
-          "Amex": 6.25
+          "Amex": 6.25,
+          "Diners Club": 6.25
         },
         "best_payment_method": "UPI",
         "best_discount_pct": 8.5,
@@ -25398,7 +25394,7 @@
         "value_cap": null,
         "purchase_cap_per_txn": null,
         "status": "active",
-        "last_scraped": "2026-11-05",
+        "last_scraped": "2026-12-28",
         "reseller_qty_cap": 4
       }
     ],
@@ -25441,23 +25437,23 @@
         "custom_min": null,
         "custom_max": null,
         "discounts": {
-          "UPI": 13.0,
+          "UPI": 13,
           "Debit Card": 11.75,
-          "Credit Card": 11.1,
-          "Amazon pay": 11.0,
-          "CC on UPI": 10.65,
+          "Credit Card": 10.95,
           "Pay With Rewards": 9.7,
-          "Diners Club": 10.75,
+          "Amazon pay": 11,
+          "CC on UPI": 10.65,
           "Wallets": 10.65,
-          "Amex": 10.75
+          "Amex": 10.75,
+          "Diners Club": 10.75
         },
         "best_payment_method": "UPI",
-        "best_discount_pct": 13.0,
+        "best_discount_pct": 13,
         "stack_limit": null,
         "value_cap": null,
         "purchase_cap_per_txn": null,
         "status": "active",
-        "last_scraped": "2026-11-05",
+        "last_scraped": "2026-12-28",
         "reseller_qty_cap": 4
       }
     ],
@@ -25493,20 +25489,20 @@
         "custom_min": 1000,
         "custom_max": 10000,
         "discounts": {
-          "UPI": 10.0,
-          "Debit Card": 10.0,
-          "Credit Card": 10.0,
-          "CC on UPI": 10.0,
-          "Diners Club": 10.0,
-          "Amex": 10.0
+          "UPI": 10,
+          "Debit Card": 10,
+          "Credit Card": 10,
+          "CC on UPI": 10,
+          "Amex": 10,
+          "Diners Club": 10
         },
         "best_payment_method": "UPI",
-        "best_discount_pct": 10.0,
+        "best_discount_pct": 10,
         "stack_limit": null,
         "value_cap": null,
         "purchase_cap_per_txn": null,
         "status": "active",
-        "last_scraped": "2026-11-05",
+        "last_scraped": "2026-12-28",
         "reseller_qty_cap": 4
       }
     ],
@@ -25818,13 +25814,13 @@
         "discounts": {
           "UPI": 9.75,
           "Debit Card": 8.5,
-          "Credit Card": 7.85,
+          "Credit Card": 7.7,
+          "Pay With Rewards": 6.45,
           "Amazon pay": 7.75,
           "CC on UPI": 7.4,
-          "Pay With Rewards": 6.45,
-          "Diners Club": 7.5,
           "Wallets": 7.4,
-          "Amex": 7.5
+          "Amex": 7.5,
+          "Diners Club": 7.5
         },
         "best_payment_method": "UPI",
         "best_discount_pct": 9.75,
@@ -25832,7 +25828,7 @@
         "value_cap": null,
         "purchase_cap_per_txn": null,
         "status": "active",
-        "last_scraped": "2026-11-05",
+        "last_scraped": "2026-12-28",
         "reseller_qty_cap": 4
       }
     ],
@@ -25870,23 +25866,23 @@
         "custom_min": null,
         "custom_max": null,
         "discounts": {
-          "UPI": 11.0,
+          "UPI": 11,
           "Debit Card": 9.75,
-          "Credit Card": 9.1,
-          "Amazon pay": 9.0,
-          "CC on UPI": 8.65,
+          "Credit Card": 8.95,
           "Pay With Rewards": 7.7,
-          "Diners Club": 8.75,
+          "Amazon pay": 9,
+          "CC on UPI": 8.65,
           "Wallets": 8.65,
-          "Amex": 8.75
+          "Amex": 8.75,
+          "Diners Club": 8.75
         },
         "best_payment_method": "UPI",
-        "best_discount_pct": 11.0,
+        "best_discount_pct": 11,
         "stack_limit": 1,
         "value_cap": null,
         "purchase_cap_per_txn": null,
         "status": "active",
-        "last_scraped": "2026-11-05",
+        "last_scraped": "2026-12-28",
         "reseller_qty_cap": 4
       }
     ],
@@ -25999,23 +25995,23 @@
         "custom_min": null,
         "custom_max": null,
         "discounts": {
-          "UPI": 20.0,
+          "UPI": 20,
           "Debit Card": 18.75,
-          "Credit Card": 18.1,
-          "Amazon pay": 18.0,
-          "CC on UPI": 17.65,
+          "Credit Card": 17.95,
           "Pay With Rewards": 16.7,
-          "Diners Club": 17.75,
+          "Amazon pay": 18,
+          "CC on UPI": 17.65,
           "Wallets": 17.65,
-          "Amex": 17.75
+          "Amex": 17.75,
+          "Diners Club": 17.75
         },
         "best_payment_method": "UPI",
-        "best_discount_pct": 20.0,
+        "best_discount_pct": 20,
         "stack_limit": 1,
         "value_cap": null,
         "purchase_cap_per_txn": null,
         "status": "active",
-        "last_scraped": "2026-11-05",
+        "last_scraped": "2026-12-28",
         "reseller_qty_cap": 4
       }
     ],
@@ -26057,13 +26053,13 @@
         "discounts": {
           "UPI": 22.5,
           "Debit Card": 21.25,
-          "Credit Card": 20.6,
+          "Credit Card": 20.45,
+          "Pay With Rewards": 19.2,
           "Amazon pay": 20.5,
           "CC on UPI": 20.15,
-          "Pay With Rewards": 19.2,
-          "Diners Club": 20.25,
           "Wallets": 20.15,
-          "Amex": 20.25
+          "Amex": 20.25,
+          "Diners Club": 20.25
         },
         "best_payment_method": "UPI",
         "best_discount_pct": 22.5,
@@ -26071,7 +26067,7 @@
         "value_cap": null,
         "purchase_cap_per_txn": null,
         "status": "active",
-        "last_scraped": "2026-11-05",
+        "last_scraped": "2026-12-28",
         "reseller_qty_cap": 4
       }
     ],
@@ -26110,23 +26106,23 @@
         "custom_min": null,
         "custom_max": null,
         "discounts": {
-          "UPI": 5.0,
+          "UPI": 5,
           "Debit Card": 3.75,
-          "Credit Card": 3.1,
-          "Amazon pay": 3.0,
-          "CC on UPI": 2.65,
+          "Credit Card": 2.95,
           "Pay With Rewards": 1.7,
-          "Diners Club": 2.75,
+          "Amazon pay": 3,
+          "CC on UPI": 2.65,
           "Wallets": 2.65,
-          "Amex": 2.75
+          "Amex": 2.75,
+          "Diners Club": 2.75
         },
         "best_payment_method": "UPI",
-        "best_discount_pct": 5.0,
+        "best_discount_pct": 5,
         "stack_limit": null,
         "value_cap": null,
         "purchase_cap_per_txn": null,
         "status": "active",
-        "last_scraped": "2026-11-05",
+        "last_scraped": "2026-12-28",
         "reseller_qty_cap": 4
       }
     ],
@@ -26296,14 +26292,14 @@
         "custom_max": null,
         "discounts": {
           "UPI": 8.25,
-          "Debit Card": 7.0,
-          "Credit Card": 6.35,
+          "Debit Card": 7,
+          "Credit Card": 6.2,
+          "Pay With Rewards": 4.95,
           "Amazon pay": 6.25,
           "CC on UPI": 5.9,
-          "Pay With Rewards": 4.95,
-          "Diners Club": 6.0,
           "Wallets": 5.9,
-          "Amex": 6.0
+          "Amex": 6,
+          "Diners Club": 6
         },
         "best_payment_method": "UPI",
         "best_discount_pct": 8.25,
@@ -26311,7 +26307,7 @@
         "value_cap": null,
         "purchase_cap_per_txn": null,
         "status": "active",
-        "last_scraped": "2026-11-05",
+        "last_scraped": "2026-12-28",
         "reseller_qty_cap": 4
       }
     ],
@@ -26443,14 +26439,14 @@
         "custom_max": null,
         "discounts": {
           "UPI": 6.25,
-          "Debit Card": 5.0,
-          "Credit Card": 4.35,
+          "Debit Card": 5,
+          "Credit Card": 4.2,
+          "Pay With Rewards": 2.95,
           "Amazon pay": 4.25,
           "CC on UPI": 3.9,
-          "Pay With Rewards": 2.95,
-          "Diners Club": 4.0,
           "Wallets": 3.9,
-          "Amex": 4.0
+          "Amex": 4,
+          "Diners Club": 4
         },
         "best_payment_method": "UPI",
         "best_discount_pct": 6.25,
@@ -26458,7 +26454,7 @@
         "value_cap": null,
         "purchase_cap_per_txn": null,
         "status": "active",
-        "last_scraped": "2026-11-05",
+        "last_scraped": "2026-12-28",
         "reseller_qty_cap": 4
       }
     ],
@@ -26497,13 +26493,13 @@
         "discounts": {
           "UPI": 18.75,
           "Debit Card": 17.5,
-          "Credit Card": 16.85,
+          "Credit Card": 16.7,
+          "Pay With Rewards": 15.45,
           "Amazon pay": 16.75,
           "CC on UPI": 16.4,
-          "Pay With Rewards": 15.45,
-          "Diners Club": 16.5,
           "Wallets": 16.4,
-          "Amex": 16.5
+          "Amex": 16.5,
+          "Diners Club": 16.5
         },
         "best_payment_method": "UPI",
         "best_discount_pct": 18.75,
@@ -26511,7 +26507,7 @@
         "value_cap": null,
         "purchase_cap_per_txn": null,
         "status": "active",
-        "last_scraped": "2026-11-05",
+        "last_scraped": "2026-12-28",
         "reseller_qty_cap": 4
       }
     ],
@@ -26905,13 +26901,13 @@
         "discounts": {
           "UPI": 9.75,
           "Debit Card": 8.5,
-          "Credit Card": 7.85,
+          "Credit Card": 7.7,
+          "Pay With Rewards": 6.45,
           "Amazon pay": 7.75,
           "CC on UPI": 7.4,
-          "Pay With Rewards": 6.45,
-          "Diners Club": 7.5,
           "Wallets": 7.4,
-          "Amex": 7.5
+          "Amex": 7.5,
+          "Diners Club": 7.5
         },
         "best_payment_method": "UPI",
         "best_discount_pct": 9.75,
@@ -26919,7 +26915,7 @@
         "value_cap": null,
         "purchase_cap_per_txn": null,
         "status": "active",
-        "last_scraped": "2026-11-05",
+        "last_scraped": "2026-12-28",
         "reseller_qty_cap": 4
       }
     ],
@@ -27011,13 +27007,13 @@
         "discounts": {
           "UPI": 12.75,
           "Debit Card": 11.5,
-          "Credit Card": 10.85,
+          "Credit Card": 10.7,
+          "Pay With Rewards": 9.45,
           "Amazon pay": 10.75,
           "CC on UPI": 10.4,
-          "Pay With Rewards": 9.45,
-          "Diners Club": 10.5,
           "Wallets": 10.4,
-          "Amex": 10.5
+          "Amex": 10.5,
+          "Diners Club": 10.5
         },
         "best_payment_method": "UPI",
         "best_discount_pct": 12.75,
@@ -27025,7 +27021,7 @@
         "value_cap": null,
         "purchase_cap_per_txn": null,
         "status": "active",
-        "last_scraped": "2026-11-05",
+        "last_scraped": "2026-12-28",
         "reseller_qty_cap": 4
       }
     ],
@@ -27197,7 +27193,7 @@
         "stack_limit": null,
         "value_cap": null,
         "purchase_cap_per_txn": null,
-        "status": "active",
+        "status": "inactive",
         "last_scraped": "2026-11-05",
         "reseller_qty_cap": 4
       }
@@ -27241,14 +27237,14 @@
         "custom_max": null,
         "discounts": {
           "UPI": 5.25,
-          "Debit Card": 4.0,
-          "Credit Card": 3.35,
+          "Debit Card": 4,
+          "Credit Card": 3.2,
+          "Pay With Rewards": 1.95,
           "Amazon pay": 3.25,
           "CC on UPI": 2.9,
-          "Pay With Rewards": 1.95,
-          "Diners Club": 3.0,
           "Wallets": 2.9,
-          "Amex": 3.0
+          "Amex": 3,
+          "Diners Club": 3
         },
         "best_payment_method": "UPI",
         "best_discount_pct": 5.25,
@@ -27256,7 +27252,7 @@
         "value_cap": null,
         "purchase_cap_per_txn": null,
         "status": "active",
-        "last_scraped": "2026-11-05",
+        "last_scraped": "2026-12-28",
         "reseller_qty_cap": 4
       }
     ],
@@ -27300,13 +27296,13 @@
         "discounts": {
           "UPI": 3.5,
           "Debit Card": 2.25,
-          "Credit Card": 1.6,
+          "Credit Card": 1.45,
+          "Pay With Rewards": 0.2,
           "Amazon pay": 1.5,
           "CC on UPI": 1.15,
-          "Pay With Rewards": 0.2,
-          "Diners Club": 1.25,
           "Wallets": 1.15,
-          "Amex": 1.25
+          "Amex": 1.25,
+          "Diners Club": 1.25
         },
         "best_payment_method": "UPI",
         "best_discount_pct": 3.5,
@@ -27314,7 +27310,7 @@
         "value_cap": null,
         "purchase_cap_per_txn": null,
         "status": "active",
-        "last_scraped": "2026-11-05",
+        "last_scraped": "2026-12-28",
         "reseller_qty_cap": 4
       }
     ],
@@ -27354,23 +27350,23 @@
         "custom_min": null,
         "custom_max": null,
         "discounts": {
-          "UPI": 10.0,
+          "UPI": 10,
           "Debit Card": 8.75,
-          "Credit Card": 8.1,
-          "Amazon pay": 8.0,
-          "CC on UPI": 7.65,
+          "Credit Card": 7.95,
           "Pay With Rewards": 6.7,
-          "Diners Club": 7.75,
+          "Amazon pay": 8,
+          "CC on UPI": 7.65,
           "Wallets": 7.65,
-          "Amex": 7.75
+          "Amex": 7.75,
+          "Diners Club": 7.75
         },
         "best_payment_method": "UPI",
-        "best_discount_pct": 10.0,
+        "best_discount_pct": 10,
         "stack_limit": 1,
         "value_cap": null,
         "purchase_cap_per_txn": null,
         "status": "active",
-        "last_scraped": "2026-11-05",
+        "last_scraped": "2026-12-28",
         "reseller_qty_cap": 4
       }
     ],
@@ -28323,23 +28319,23 @@
         "custom_min": 100,
         "custom_max": 10000,
         "discounts": {
-          "UPI": 8.0,
+          "UPI": 8,
           "Debit Card": 6.75,
-          "Credit Card": 6.1,
-          "Amazon pay": 6.0,
-          "CC on UPI": 5.65,
+          "Credit Card": 5.95,
           "Pay With Rewards": 4.7,
-          "Diners Club": 5.75,
+          "Amazon pay": 6,
+          "CC on UPI": 5.65,
           "Wallets": 5.65,
-          "Amex": 5.75
+          "Amex": 5.75,
+          "Diners Club": 5.75
         },
         "best_payment_method": "UPI",
-        "best_discount_pct": 8.0,
+        "best_discount_pct": 8,
         "stack_limit": null,
         "value_cap": null,
         "purchase_cap_per_txn": null,
         "status": "active",
-        "last_scraped": "2026-11-05",
+        "last_scraped": "2026-12-28",
         "reseller_qty_cap": 4
       }
     ],
@@ -30276,23 +30272,23 @@
         "custom_min": 100,
         "custom_max": 10000,
         "discounts": {
-          "UPI": 11.0,
+          "UPI": 11,
           "Debit Card": 9.75,
-          "Credit Card": 9.1,
+          "Credit Card": 8.95,
           "Pay With Rewards": 7.7,
-          "Wallets": 8.65,
-          "Amazon pay": 9.0,
+          "Amazon pay": 9,
           "CC on UPI": 8.65,
+          "Wallets": 8.65,
           "Amex": 8.75,
           "Diners Club": 8.75
         },
         "best_payment_method": "UPI",
-        "best_discount_pct": 11.0,
+        "best_discount_pct": 11,
         "stack_limit": null,
         "value_cap": null,
         "purchase_cap_per_txn": null,
         "status": "active",
-        "last_scraped": "2026-11-05",
+        "last_scraped": "2026-12-28",
         "reseller_qty_cap": 4
       }
     ],
@@ -30344,23 +30340,23 @@
         "custom_min": 100,
         "custom_max": 10000,
         "discounts": {
-          "UPI": 11.0,
+          "UPI": 11,
           "Debit Card": 9.75,
-          "Credit Card": 9.1,
+          "Credit Card": 8.95,
           "Pay With Rewards": 7.7,
-          "Wallets": 8.65,
-          "Amazon pay": 9.0,
+          "Amazon pay": 9,
           "CC on UPI": 8.65,
+          "Wallets": 8.65,
           "Amex": 8.75,
           "Diners Club": 8.75
         },
         "best_payment_method": "UPI",
-        "best_discount_pct": 11.0,
+        "best_discount_pct": 11,
         "stack_limit": null,
         "value_cap": null,
         "purchase_cap_per_txn": null,
         "status": "active",
-        "last_scraped": "2026-11-05",
+        "last_scraped": "2026-12-28",
         "reseller_qty_cap": 4
       }
     ],
@@ -31138,14 +31134,14 @@
         "custom_max": null,
         "discounts": {
           "UPI": 3.25,
-          "Debit Card": 2.0,
-          "Credit Card": 1.35,
+          "Debit Card": 2,
+          "Credit Card": 1.2,
+          "Pay With Rewards": 0,
           "Amazon pay": 1.25,
           "CC on UPI": 0.9,
-          "Pay With Rewards": 0.0,
-          "Diners Club": 1.0,
           "Wallets": 0.9,
-          "Amex": 1.0
+          "Amex": 1,
+          "Diners Club": 1
         },
         "best_payment_method": "UPI",
         "best_discount_pct": 3.25,
@@ -31153,7 +31149,7 @@
         "value_cap": null,
         "purchase_cap_per_txn": null,
         "status": "active",
-        "last_scraped": "2026-11-05",
+        "last_scraped": "2026-12-28",
         "reseller_qty_cap": 4
       }
     ],
@@ -31361,14 +31357,14 @@
         "custom_max": null,
         "discounts": {
           "UPI": 13.25,
-          "Debit Card": 12.0,
-          "Credit Card": 11.35,
+          "Debit Card": 12,
+          "Credit Card": 11.2,
           "Pay With Rewards": 9.95,
-          "Wallets": 10.9,
           "Amazon pay": 11.25,
           "CC on UPI": 10.9,
-          "Amex": 11.0,
-          "Diners Club": 11.0
+          "Wallets": 10.9,
+          "Amex": 11,
+          "Diners Club": 11
         },
         "best_payment_method": "UPI",
         "best_discount_pct": 13.25,
@@ -31376,7 +31372,7 @@
         "value_cap": null,
         "purchase_cap_per_txn": null,
         "status": "active",
-        "last_scraped": "2026-11-05",
+        "last_scraped": "2026-12-28",
         "reseller_qty_cap": 4
       }
     ],
