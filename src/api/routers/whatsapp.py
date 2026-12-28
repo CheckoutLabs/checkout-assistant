@@ -9,6 +9,10 @@ cleanly even when WhatsApp is not configured.
 """
 from __future__ import annotations
 
+import hashlib
+import hmac
+import json
+
 from fastapi import APIRouter, HTTPException, Query, Request
 from fastapi.responses import PlainTextResponse, Response
 
@@ -32,7 +36,16 @@ async def verify_webhook(request: Request):
 
 @router.post("/webhook")
 async def receive_message(request: Request) -> dict[str, str]:
-    body = await request.json()
+    raw = await request.body()
+    secret = get_settings().WHATSAPP_APP_SECRET
+    if secret:
+        expected = "sha256=" + hmac.new(secret.encode(), raw, hashlib.sha256).hexdigest()
+        given = request.headers.get("x-hub-signature-256", "")
+        if not hmac.compare_digest(expected.encode(), given.encode()):
+            raise HTTPException(status_code=401, detail="bad signature")
+    else:
+        print("[Webhook] WHATSAPP_APP_SECRET is not set: message not verified")
+    body = json.loads(raw)
     await whatsapp_service.handle_incoming(body)
     return {"status": "ok"}
 
