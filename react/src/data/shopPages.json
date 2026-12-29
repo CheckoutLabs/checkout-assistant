@@ -2317,7 +2317,7 @@
         10000
       ],
       "min_amount": 500,
-      "max_amount": 10000,
+      "max_amount": 50000,
       "typed": false,
       "steps": [
         "Go to Blinkit App",
@@ -2327,12 +2327,20 @@
         "Enter the 16 digit card number and 6 digit pin and tap on claim"
       ],
       "terms": [
-        "Comes with 12 months validity",
-        "Gift card redemptions are limited to ₹25,000 per user within a calendar month",
-        "Multiple Gift Cards can be clubbed in a single order of purchase",
-        "Gift cards, once purchased, cannot be cancelled or refunded"
+        "Comes with the validity of 6 months and will be accepted only online on the Blinkit mobile application.",
+        "This is a one-time use GV/GC. Once the GV/GC is added to the Blinkit Wallet, you can partially redeem the balance as per your convenience.",
+        "The Gift card redemptions are limited to Rs 25,000 per user, per calendar month.",
+        "The Gift card can be clubbed with the existing offers.",
+        "The Gift card can be redeemed only towards the purchase of eligible products on the Blinkit Platform. It cannot be used to buy other Gift Cards or Vouchers.",
+        "Multiple Gift cards can be used against one bill.",
+        "No refunds and no returns on gift cards, E-Gift cards and E-Gift vouchers."
       ],
-      "labels": []
+      "labels": [
+        {
+          "label": "Works with offers",
+          "quote": "The Gift card can be clubbed with the existing offers."
+        }
+      ]
     },
     "sellers": [
       {
@@ -2416,7 +2424,11 @@
     ],
     "restrictions": [],
     "multiUse": true,
-    "canClub": false,
+    "canClub": true,
+    "ruleEvidence": {
+      "oneTime": "This is a one-time use GV/GC. Once the GV/GC is added to the Blinkit Wallet, you can partially redeem the balance as per your convenience.",
+      "clubOffers": "The Gift card can be clubbed with the existing offers."
+    },
     "history": {
       "dealo": {
         "2026-11-24": 2.0,

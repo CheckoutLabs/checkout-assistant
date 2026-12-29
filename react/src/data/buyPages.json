@@ -3441,7 +3441,7 @@
    ],
    "in_store": false,
    "min_amount": 500,
-   "max_amount": 10000,
+   "max_amount": 50000,
    "cards": [
     500,
     1000,
@@ -3470,26 +3470,36 @@
       "source": "Maximize"
      },
      {
-      "icon": "cal",
-      "title": "12 months",
-      "sub": "validity",
-      "tone": "info",
-      "quote": "Comes with 12 months validity"
+      "icon": "repeat",
+      "title": "One use",
+      "sub": "spend it all",
+      "tone": "no",
+      "quote": "This is a one-time use GV/GC. Once the GV/GC is added to the Blinkit Wallet, you can partially redeem the balance as per your convenience."
      },
      {
-      "icon": "undo",
-      "title": "No refund",
-      "sub": "once bought",
-      "tone": "no",
-      "quote": "Gift cards, once purchased, cannot be cancelled or refunded"
+      "icon": "tag",
+      "title": "Offers",
+      "sub": "still apply",
+      "tone": "yes",
+      "quote": "The Gift card can be clubbed with the existing offers."
+     },
+     {
+      "icon": "cal",
+      "title": "6 months",
+      "sub": "validity",
+      "tone": "info",
+      "quote": "Comes with the validity of 6 months and will be accepted only online on the Blinkit mobile application."
      }
     ],
     "cant": [],
     "terms": [
-     "Comes with 12 months validity",
-     "Gift card redemptions are limited to ₹25,000 per user within a calendar month",
-     "Multiple Gift Cards can be clubbed in a single order of purchase",
-     "Gift cards, once purchased, cannot be cancelled or refunded"
+     "Comes with the validity of 6 months and will be accepted only online on the Blinkit mobile application.",
+     "This is a one-time use GV/GC. Once the GV/GC is added to the Blinkit Wallet, you can partially redeem the balance as per your convenience.",
+     "The Gift card redemptions are limited to Rs 25,000 per user, per calendar month.",
+     "The Gift card can be clubbed with the existing offers.",
+     "The Gift card can be redeemed only towards the purchase of eligible products on the Blinkit Platform. It cannot be used to buy other Gift Cards or Vouchers.",
+     "Multiple Gift cards can be used against one bill.",
+     "No refunds and no returns on gift cards, E-Gift cards and E-Gift vouchers."
     ],
     "steps": [
      "Go to Blinkit App",
