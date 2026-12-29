@@ -13621,10 +13621,9 @@
     "ONLINE"
    ],
    "in_store": false,
-   "min_amount": 499,
+   "min_amount": 1099,
    "max_amount": 2199,
    "cards": [
-    499,
     1099,
     2199
    ],
