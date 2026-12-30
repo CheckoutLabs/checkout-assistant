@@ -652,7 +652,6 @@
         500,
         600,
         750,
-        900,
         1000,
         1250,
         1500,
@@ -4859,7 +4858,6 @@
         2000,
         2500,
         3000,
-        5000,
         10000
       ],
       "min_amount": 100,
@@ -5231,7 +5229,7 @@
     "website": "https://www.dailyobjects.com/",
     "checked": "2026-12-30",
     "hubble": {
-      "pct": 10.0,
+      "pct": 13.0,
       "brand_name": "Daily Objects",
       "in_store": false,
       "works": [
@@ -5339,7 +5337,8 @@
     "canClub": true,
     "history": {
       "dealo": {
-        "2026-11-10": 10.0
+        "2026-11-10": 10.0,
+        "2026-12-30": 13.0
       },
       "maximize": {
         "2026-07-26": 16.75
@@ -8245,7 +8244,7 @@
     "website": "https://www.thehouseofrare.com/",
     "checked": "2026-12-30",
     "hubble": {
-      "pct": 8.0,
+      "pct": 10.0,
       "brand_name": "Rare Rabbit",
       "in_store": false,
       "works": [
@@ -8370,7 +8369,8 @@
     },
     "history": {
       "dealo": {
-        "2026-11-23": 8.0
+        "2026-11-23": 8.0,
+        "2026-12-30": 10.0
       },
       "maximize": {
         "2026-11-05": 11.0
@@ -17354,70 +17354,6 @@
       },
       "woohoo": {
         "2026-12-28": 13
-      }
-    }
-  },
-  {
-    "slug": "naturals-salon",
-    "name": "Naturals Salon",
-    "website": "https://www.naturals.in/",
-    "checked": "2026-12-30",
-    "hubble": {
-      "pct": 16.0,
-      "brand_name": "Naturals Salons",
-      "in_store": false,
-      "works": [
-        "OFFLINE",
-        "ONLINE"
-      ],
-      "cards": [
-        10000,
-        20000
-      ],
-      "min_amount": 10000,
-      "max_amount": 20000,
-      "typed": false,
-      "steps": [
-        "Log in to the Naturals Wallet portal: https://naturalswallet.woohoo.in/en-gb/wallet/login",
-        "Enter your registered mobile number and click Continue.",
-        "Enter the OTP received on your mobile and click Verify.",
-        "Provide the required details, including First Name, Last Name, and other mandatory information.",
-        "Click on Add Card, enter the Card Number and Card PIN, and select Add Card to complete the process."
-      ],
-      "terms": [
-        "Comes with the validity of 1 year and can be redeemed against services at Naturals Salons.",
-        "This E- Gift Card can be redeemed till there is value available for a service till 365 days",
-        "If the purchase amount is more than your Gift card value, you may compliment that purchase in any form of payment accepted by naturals Salon outlets.",
-        "Only valid E-Gift Cards at the sole discretion of Groom India – natural Salons shall be accepted for redemption.",
-        "To locate your nearest Naturals Salon, log on to https://www.naturals.in/SALON_LOCATOR/index.html",
-        "Offers cannot be combined—you can’t use multiple discounts or vouchers together",
-        "No returns and no refunds on Gift cards, E-Gift cards and E-Gift vouchers."
-      ],
-      "labels": [
-        {
-          "label": "No other offers",
-          "quote": "Offers cannot be combined—you can’t use multiple discounts or vouchers together"
-        }
-      ]
-    },
-    "sellers": [],
-    "best": {
-      "source": "dealo",
-      "pct": 16.0
-    },
-    "online": true,
-    "offline": true,
-    "stack": null,
-    "steps": [],
-    "restrictions": [],
-    "multiUse": null,
-    "canClub": false,
-    "ruleEvidence": {
-      "clubOffers": "Offers cannot be combined—you can’t use multiple discounts or vouchers together"
-    },
-    "history": {
-      "dealo": {
-        "2026-11-23": 16.0
       }
     }
   },
@@ -27227,7 +27163,7 @@
     "website": "https://www.titaneyeplus.com/",
     "checked": "2026-12-30",
     "hubble": {
-      "pct": 5.0,
+      "pct": 6.0,
       "brand_name": "Titan Eye+",
       "in_store": true,
       "works": [
@@ -27235,7 +27171,6 @@
       ],
       "cards": [
         500,
-        1000,
         10000,
         15000,
         20000,
@@ -27273,7 +27208,7 @@
     "sellers": [],
     "best": {
       "source": "dealo",
-      "pct": 5.0
+      "pct": 6.0
     },
     "online": false,
     "offline": true,
@@ -27290,7 +27225,8 @@
     },
     "history": {
       "dealo": {
-        "2026-12-10": 5.0
+        "2026-12-10": 5.0,
+        "2026-12-30": 6.0
       }
     }
   },

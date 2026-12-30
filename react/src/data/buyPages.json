@@ -6430,7 +6430,7 @@
    "brand_id": "01H60WWBPK61W78F2DY6GZRKGP",
    "brand_name": "Daily Objects",
    "logo": "https://cdn.myhubble.money/voucher-products/daliy-objects/square-logo/active.webp",
-   "discount_pct": 10.0,
+   "discount_pct": 13.0,
    "works": [
     "ONLINE"
    ],
@@ -8965,7 +8965,6 @@
     2000,
     2500,
     3000,
-    5000,
     10000
    ],
    "typed": false,
@@ -19098,92 +19097,6 @@
    }
   }
  },
- "naturals-salons": {
-  "checked": "2026-12-30",
-  "brand": {
-   "brand_id": "01KV2DKJ5NN01P9B8G6PGGXXSQ",
-   "brand_name": "Naturals Salons",
-   "logo": "https://cdn.myhubble.money/voucher-products/naturals/square-logo/active.webp",
-   "discount_pct": 16.0,
-   "works": [
-    "OFFLINE",
-    "ONLINE"
-   ],
-   "in_store": false,
-   "min_amount": 10000,
-   "max_amount": 20000,
-   "cards": [
-    10000,
-    20000
-   ],
-   "typed": false,
-   "max_cards": null,
-   "card": {
-    "facts": [
-     {
-      "icon": "globe",
-      "title": "Online",
-      "sub": "& in store",
-      "tone": "info"
-     },
-     {
-      "icon": "stack",
-      "title": "Many",
-      "sub": "per order",
-      "tone": "yes",
-      "quote": "Can the cards be clubbed? Use several gift cards in one purchase",
-      "source": "Maximize"
-     },
-     {
-      "icon": "cal",
-      "title": "1 year",
-      "sub": "validity",
-      "tone": "info",
-      "quote": "Comes with the validity of 1 year and can be redeemed against services at Naturals Salons."
-     },
-     {
-      "icon": "undo",
-      "title": "No refund",
-      "sub": "once bought",
-      "tone": "no",
-      "quote": "No returns and no refunds on Gift cards, E-Gift cards and E-Gift vouchers."
-     }
-    ],
-    "cant": [],
-    "terms": [
-     "Comes with the validity of 1 year and can be redeemed against services at Naturals Salons.",
-     "This E- Gift Card can be redeemed till there is value available for a service till 365 days",
-     "If the purchase amount is more than your Gift card value, you may compliment that purchase in any form of payment accepted by naturals Salon outlets.",
-     "Only valid E-Gift Cards at the sole discretion of Groom India – natural Salons shall be accepted for redemption.",
-     "To locate your nearest Naturals Salon, log on to https://www.naturals.in/SALON_LOCATOR/index.html",
-     "Offers cannot be combined—you can’t use multiple discounts or vouchers together",
-     "No returns and no refunds on Gift cards, E-Gift cards and E-Gift vouchers."
-    ],
-    "steps": [
-     "Log in to the Naturals Wallet portal: https://naturalswallet.woohoo.in/en-gb/wallet/login",
-     "Enter your registered mobile number and click Continue.",
-     "Enter the OTP received on your mobile and click Verify.",
-     "Provide the required details, including First Name, Last Name, and other mandatory information.",
-     "Click on Add Card, enter the Card Number and Card PIN, and select Add Card to complete the process."
-    ],
-    "ways": {
-     "store": [
-      "Visit your nearest Naturals Salon outlet.",
-      "Inform the cashier about the voucher before availing the service.",
-      "Share the mobile number and OTP to cashier at the time of billing.",
-      "If the bill exceeds the voucher value, pay the remaining amount by other payment methods"
-     ],
-     "online": [
-      "Log in to the Naturals Wallet portal: https://naturalswallet.woohoo.in/en-gb/wallet/login",
-      "Enter your registered mobile number and click Continue.",
-      "Enter the OTP received on your mobile and click Verify.",
-      "Provide the required details, including First Name, Last Name, and other mandatory information.",
-      "Click on Add Card, enter the Card Number and Card PIN, and select Add Card to complete the process."
-     ]
-    }
-   }
-  }
- },
  "nature-s-basket": {
   "checked": "2026-12-30",
   "brand": {
@@ -22575,7 +22488,7 @@
    "brand_id": "01M1GETSVNJM2J2915BEY2081X",
    "brand_name": "Rare Rabbit",
    "logo": "https://cdn.myhubble.money/voucher-products/rare_rabit/square-logo/active.webp",
-   "discount_pct": 8.0,
+   "discount_pct": 10.0,
    "works": [
     "OFFLINE",
     "ONLINE"
@@ -26306,7 +26219,6 @@
     500,
     600,
     750,
-    900,
     1000,
     1250,
     1500,
@@ -28569,7 +28481,7 @@
    "brand_id": "01GMMP0C5Y6AFHSQ6AR897CDNG",
    "brand_name": "Titan Eye+",
    "logo": "https://cdn.myhubble.money/voucher-products/titaneyeplus/square-logo/active.webp",
-   "discount_pct": 5.0,
+   "discount_pct": 6.0,
    "works": [
     "OFFLINE"
    ],
@@ -28578,7 +28490,6 @@
    "max_amount": 125000,
    "cards": [
     500,
-    1000,
     10000,
     15000,
     20000,
