@@ -10533,6 +10533,209 @@
    }
   }
  },
+ "giva-jewellery-men": {
+  "checked": "2027-01-02",
+  "brand": {
+   "brand_id": "01KZKT76V8HZN9AWGCDKARHDEK",
+   "brand_name": "GIVA Jewellery Men",
+   "logo": "https://cdn.myhubble.money/voucher-products/giva_men/square-logo/active.webp",
+   "discount_pct": 12.5,
+   "works": [
+    "OFFLINE",
+    "ONLINE"
+   ],
+   "in_store": false,
+   "min_amount": 500,
+   "max_amount": 100000,
+   "cards": [],
+   "typed": true,
+   "max_cards": null,
+   "card": {
+    "facts": [
+     {
+      "icon": "globe",
+      "title": "Online",
+      "sub": "& in store",
+      "tone": "info"
+     },
+     {
+      "icon": "cal",
+      "title": "6 months",
+      "sub": "validity",
+      "tone": "info",
+      "quote": "Comes with the validity of 6 months, and can be accepted on https://www.giva.co/ or Giva Jewellery App."
+     }
+    ],
+    "cant": [],
+    "terms": [
+     "Comes with the validity of 6 months, and can be accepted on https://www.giva.co/ or Giva Jewellery App.",
+     "The Gift Cards are only valid on Silver Jewellery, Perfumes and Candles.",
+     "Gift Cards are not Valid on Gold, Gold Diamonds, Silver Diamond Jewellery, Silver & Gold Coins, Idols, Utensils, or Anklets.",
+     "Orders placed using Gift Cards cannot be modified.",
+     "Gift Cards are multi redeemable."
+    ],
+    "steps": [
+     "Visit us at https://www.giva.co/ or download the GIVA Jewellery App.",
+     "Proceed to checkout and enter your 16-digit gift card number and 6-digit PIN in the ‘Apply Gift Card’ field",
+     "Redeem the amount of your choice."
+    ],
+    "ways": {
+     "store": [
+      "Visit a GIVA store near you (or visit https://www.giva.co/pages/store-locator to find the nearest store)",
+      "Select the products of your choice.",
+      "While billing, prompt the store team about redeeming your gift card.",
+      "Punch in the details as requested by them.",
+      "Redeem the amount of your choice."
+     ],
+     "online": [
+      "Visit us at https://www.giva.co/ or download the GIVA Jewellery App.",
+      "Proceed to checkout and enter your 16-digit gift card number and 6-digit PIN in the ‘Apply Gift Card’ field",
+      "Redeem the amount of your choice."
+     ]
+    }
+   }
+  }
+ },
+ "giva-silver-coin": {
+  "checked": "2027-01-02",
+  "brand": {
+   "brand_id": "01K1QP5P3Q58QVQ46Q0QQ47D11",
+   "brand_name": "Giva Silver Coin",
+   "logo": "https://cdn.myhubble.money/voucher-products/givasilvercoin/square-logo/active.webp",
+   "discount_pct": 3.0,
+   "works": [
+    "OFFLINE",
+    "ONLINE"
+   ],
+   "in_store": false,
+   "min_amount": 500,
+   "max_amount": 100000,
+   "cards": [],
+   "typed": true,
+   "max_cards": null,
+   "card": {
+    "facts": [
+     {
+      "icon": "globe",
+      "title": "Online",
+      "sub": "& in store",
+      "tone": "info"
+     },
+     {
+      "icon": "stack",
+      "title": "Up to 10",
+      "sub": "per order",
+      "tone": "yes",
+      "quote": "Up to 10 GV/GCs can be used in a single transaction.",
+      "source": "Maximize"
+     }
+    ],
+    "cant": [],
+    "terms": [
+     "Comes with 6 months from the date of issue. This is a GIVA Silver Coin Gift Card (GV/GC) that will be accepted on the website, App & Store - https://www.giva.co/collections/silver-coins",
+     "Not applicable on Gold Jewellery, Gold Coins.",
+     "The user with GIVA GC is deemed the beneficiary.",
+     "Once activated, the membership cannot be transferred to another user."
+    ],
+    "steps": [
+     "Visit us at https://www.giva.co/ or download the GIVA Jewellery App.",
+     "Proceed to checkout and enter your 16-digit gift card number and 6-digit PIN in the ‘Apply Gift Card’ field",
+     "Redeem the amount of your choice."
+    ],
+    "ways": {
+     "store": [
+      "Visit a GIVA store near you or visit https://www.giva.co/pages/store-locator to find the nearest store.",
+      "Select the products of your choice.",
+      "While billing, prompt the store team about redeeming your gift card.",
+      "Punch in the details as requested by them.",
+      "Redeem the amount of your choice."
+     ],
+     "online": [
+      "Visit us at https://www.giva.co/ or download the GIVA Jewellery App.",
+      "Proceed to checkout and enter your 16-digit gift card number and 6-digit PIN in the ‘Apply Gift Card’ field",
+      "Redeem the amount of your choice."
+     ]
+    }
+   }
+  }
+ },
+ "glam-studio": {
+  "checked": "2027-01-02",
+  "brand": {
+   "brand_id": "01J0QQE72CHY3ME2NJD2T62XN1",
+   "brand_name": "Glam Studio",
+   "logo": "https://cdn.myhubble.money/voucher-products/glam-studios/square-logo/active.webp",
+   "discount_pct": 8.0,
+   "works": [
+    "OFFLINE"
+   ],
+   "in_store": true,
+   "min_amount": 500,
+   "max_amount": 10000,
+   "cards": [
+    500,
+    1000
+   ],
+   "typed": false,
+   "max_cards": 1,
+   "card": {
+    "facts": [
+     {
+      "icon": "store",
+      "title": "In store",
+      "sub": "show the code",
+      "tone": "info"
+     },
+     {
+      "icon": "one",
+      "title": "1 card",
+      "sub": "per bill",
+      "tone": "no"
+     },
+     {
+      "icon": "repeat",
+      "title": "One use",
+      "sub": "spend it all",
+      "tone": "no",
+      "quote": "This is a one-time use card and any unused balance will lapse"
+     },
+     {
+      "icon": "tag",
+      "title": "No offers",
+      "sub": "on top",
+      "tone": "no",
+      "quote": "Multiple Gift Cards cannot be clubbed in Single Invoice/ Order"
+     },
+     {
+      "icon": "cal",
+      "title": "6 months",
+      "sub": "validity",
+      "tone": "info",
+      "quote": "Comes with 6 months validity"
+     }
+    ],
+    "cant": [],
+    "terms": [
+     "Comes with 6 months validity",
+     "This is a one-time use card and any unused balance will lapse",
+     "Multiple Gift Cards cannot be clubbed in Single Invoice/ Order",
+     "Gift cards, once purchased, cannot be cancelled or refunded"
+    ],
+    "steps": [
+     "Check the participating Glam Studios Store-https://www.glamstudios.in/ that accepts Gift Cards",
+     "Call and book the appointment with the help of a toll-free number-8010000444 or the website",
+     "Your gift card will be redeemed in the store once the appointment is done"
+    ],
+    "ways": {
+     "store": [
+      "Check the participating Glam Studios Store-https://www.glamstudios.in/ that accepts Gift Cards",
+      "Call and book the appointment with the help of a toll-free number-8010000444 or the website",
+      "Your gift card will be redeemed in the store once the appointment is done"
+     ]
+    }
+   }
+  }
+ },
  "goibibo": {
   "checked": "2027-01-02",
   "brand": {
@@ -10691,6 +10894,156 @@
       "After choosing your hotel, proceed to the Payments page.",
       "Select the Gift Card option to view your saved cards. Click ‘Continue’, choose the gift card you want to use, and hit ‘Apply’. You can apply a partial amount or the full balance.",
       "If your gift card covers the full amount, simply confirm your booking. If not, pay the remaining balance to complete your reservation."
+     ]
+    }
+   }
+  }
+ },
+ "grt-jewellers": {
+  "checked": "2027-01-02",
+  "brand": {
+   "brand_id": "01HQ5YX4YYG60K3GTE2PQ6F3MS",
+   "brand_name": "GRT Jewellers",
+   "logo": "https://cdn.myhubble.money/voucher-products/grt-jwel-card/square-logo/active.webp",
+   "discount_pct": 1.5,
+   "works": [
+    "OFFLINE"
+   ],
+   "in_store": true,
+   "min_amount": 500,
+   "max_amount": 50000,
+   "cards": [],
+   "typed": true,
+   "max_cards": null,
+   "card": {
+    "facts": [
+     {
+      "icon": "store",
+      "title": "In store",
+      "sub": "show the code",
+      "tone": "info"
+     },
+     {
+      "icon": "one",
+      "title": "1 card",
+      "sub": "per bill",
+      "tone": "no",
+      "quote": "Can the cards be clubbed? Multiple cards can't be clubbed",
+      "source": "Maximize"
+     },
+     {
+      "icon": "repeat",
+      "title": "One use",
+      "sub": "spend it all",
+      "tone": "no",
+      "quote": "This is a one-time use card and any unused balance will lapse"
+     },
+     {
+      "icon": "cal",
+      "title": "1 year",
+      "sub": "validity",
+      "tone": "info",
+      "quote": "Comes with 1-year validity and is redeemable on the physical Retail Outlets"
+     },
+     {
+      "icon": "undo",
+      "title": "No refund",
+      "sub": "once bought",
+      "tone": "no",
+      "quote": "Gift cards, once purchased, cannot be cancelled or refunded"
+     }
+    ],
+    "cant": [],
+    "terms": [
+     "Comes with 1-year validity and is redeemable on the physical Retail Outlets",
+     "This is a one-time use card and any unused balance will lapse",
+     "Gift cards, once purchased, cannot be cancelled or refunded"
+    ],
+    "steps": [
+     "Visit the nearest outlet that accepts the gift card. To locate the nearest outlet please visit https://www.grtjewels.com/storelocator/",
+     "Inform the cashier the payment mode as gift card.",
+     "Share the gift card details to cashier at the time of billing."
+    ],
+    "ways": {
+     "store": [
+      "Visit the nearest outlet that accepts the gift card. To locate the nearest outlet please visit https://www.grtjewels.com/storelocator/",
+      "Inform the cashier the payment mode as gift card.",
+      "Share the gift card details to cashier at the time of billing."
+     ]
+    }
+   }
+  }
+ },
+ "gupta-distributors": {
+  "checked": "2027-01-02",
+  "brand": {
+   "brand_id": "01HGATG8XW7SA2CC0K0WZ1AH2K",
+   "brand_name": "Gupta Distributors",
+   "logo": "https://cdn.myhubble.money/voucher-products/gupta-distributors/square-logo/active.webp",
+   "discount_pct": 2.0,
+   "works": [
+    "OFFLINE"
+   ],
+   "in_store": true,
+   "min_amount": 500,
+   "max_amount": 10000,
+   "cards": [],
+   "typed": true,
+   "max_cards": null,
+   "card": {
+    "facts": [
+     {
+      "icon": "store",
+      "title": "In store",
+      "sub": "show the code",
+      "tone": "info"
+     },
+     {
+      "icon": "stack",
+      "title": "Many",
+      "sub": "per bill",
+      "tone": "yes",
+      "quote": "Two or more cards can be clubbed for single purchase.",
+      "source": "BuyHatke"
+     },
+     {
+      "icon": "repeat",
+      "title": "Reuse",
+      "sub": "till ₹0",
+      "tone": "yes",
+      "quote": "This E-Gift card can be redeemed multiple times till balance gets exhausted or card gets expired. Two or more cards can be clubbed for single purchase."
+     },
+     {
+      "icon": "cal",
+      "title": "1 year",
+      "sub": "validity",
+      "tone": "info",
+      "quote": "Comes with 1 year validity can be redeemed only at Gupta Distributors Offline Retail Outlets (http://www.guptadistributors.com/store-locator.html)"
+     },
+     {
+      "icon": "undo",
+      "title": "No refund",
+      "sub": "once bought",
+      "tone": "no",
+      "quote": "Gift cards, once purchased, cannot be cancelled or refunded"
+     }
+    ],
+    "cant": [],
+    "terms": [
+     "Comes with 1 year validity can be redeemed only at Gupta Distributors Offline Retail Outlets (http://www.guptadistributors.com/store-locator.html)",
+     "This E-Gift card can be redeemed multiple times till balance gets exhausted or card gets expired. Two or more cards can be clubbed for single purchase.",
+     "Gift cards, once purchased, cannot be cancelled or refunded"
+    ],
+    "steps": [
+     "Go to Gupta distributors and expresses intent to use Gift Card as payment mode",
+     "Selects product & share gift card details with cashier during checkout",
+     "In case of the total bill value goes higher than Gift card Redemption value, opt for other mode of payment like credit / debit / wallet etc. for balance payment"
+    ],
+    "ways": {
+     "store": [
+      "Go to Gupta distributors and expresses intent to use Gift Card as payment mode",
+      "Selects product & share gift card details with cashier during checkout",
+      "In case of the total bill value goes higher than Gift card Redemption value, opt for other mode of payment like credit / debit / wallet etc. for balance payment"
      ]
     }
    }
@@ -11502,6 +11855,86 @@
    }
   }
  },
+ "honest-bowl": {
+  "checked": "2027-01-02",
+  "brand": {
+   "brand_id": "01KJ2X5PDYP0ZGSBM4R4T3AJRR",
+   "brand_name": "Honest Bowl",
+   "logo": "https://cdn.myhubble.money/voucher-products/honest_bowl/square-logo/active.webp",
+   "discount_pct": 10.0,
+   "works": [
+    "ONLINE"
+   ],
+   "in_store": false,
+   "min_amount": 500,
+   "max_amount": 2000,
+   "cards": [
+    500,
+    1000,
+    1500,
+    2000
+   ],
+   "typed": false,
+   "max_cards": 1,
+   "card": {
+    "facts": [
+     {
+      "icon": "globe",
+      "title": "Online",
+      "sub": "shopping",
+      "tone": "info"
+     },
+     {
+      "icon": "one",
+      "title": "1 card",
+      "sub": "per bill",
+      "tone": "no"
+     },
+     {
+      "icon": "repeat",
+      "title": "Reuse",
+      "sub": "till ₹0",
+      "tone": "yes",
+      "quote": "The EatSure Gift Card can be redeemed multiple times until the value of the Gift Card is exhausted"
+     },
+     {
+      "icon": "tag",
+      "title": "No offers",
+      "sub": "on top",
+      "tone": "no",
+      "quote": "Multiple gift cards cannot be clubbed in one order and the user needs to add the Gift Card to the EatSure User Account"
+     },
+     {
+      "icon": "cal",
+      "title": "1 year",
+      "sub": "validity",
+      "tone": "info",
+      "quote": "Comes with 1-year validity and is only redeemable on the EatSure iOS/android app"
+     }
+    ],
+    "cant": [],
+    "terms": [
+     "Comes with 1-year validity and is only redeemable on the EatSure iOS/android app",
+     "Multiple gift cards cannot be clubbed in one order and the user needs to add the Gift Card to the EatSure User Account",
+     "The EatSure Gift Card can be redeemed multiple times until the value of the Gift Card is exhausted"
+    ],
+    "steps": [
+     "Go to EatSure android/iOS app.",
+     "Select the items of your choice & proceed to checkout. Fill the required address details.",
+     "Select the Pay by Gift Card option.",
+     "Enter your 16-digit Gift Card number and PIN number. Pay balance amount using other available payment modes."
+    ],
+    "ways": {
+     "online": [
+      "Go to EatSure android/iOS app.",
+      "Select the items of your choice & proceed to checkout. Fill the required address details.",
+      "Select the Pay by Gift Card option.",
+      "Enter your 16-digit Gift Card number and PIN number. Pay balance amount using other available payment modes."
+     ]
+    }
+   }
+  }
+ },
  "hoora": {
   "checked": "2027-01-02",
   "brand": {
@@ -11569,6 +12002,71 @@
       "Open the Hoora app, select your vehicle type, brand, and model. Then choose your preferred service, date, and time slot, and proceed to checkout.",
       "Tap Apply Coupons/Gift Vouchers, enter your Hoora Voucher Code, and tap Apply. Review the payment summary, then click on Pay Now.",
       "Once the voucher is applied, review the payment summary and tap Pay Now to complete the booking."
+     ]
+    }
+   }
+  }
+ },
+ "hopintown-plus": {
+  "checked": "2027-01-02",
+  "brand": {
+   "brand_id": "01HKYV7HFHC3ESA58MAA2F82HV",
+   "brand_name": "HopInTown Plus",
+   "logo": "https://cdn.myhubble.money/voucher-products/hopintown-plus/square-logo/active.webp",
+   "discount_pct": 7.0,
+   "works": [
+    "ONLINE"
+   ],
+   "in_store": false,
+   "min_amount": 999,
+   "max_amount": 999,
+   "cards": [],
+   "typed": true,
+   "max_cards": null,
+   "card": {
+    "facts": [
+     {
+      "icon": "globe",
+      "title": "Online",
+      "sub": "shopping",
+      "tone": "info"
+     },
+     {
+      "icon": "undo",
+      "title": "No refund",
+      "sub": "once bought",
+      "tone": "no",
+      "quote": "Gift cards, once purchased, cannot be cancelled or refunded"
+     }
+    ],
+    "cant": [],
+    "terms": [
+     "Comes with 90 days validity and can be redeemed on www.hopintown.com/redeem to become a member & avail of membership benefits for the entire membership duration",
+     "This e-card can be redeemed only at Hopintown e-commerce portal & m-commerce site or app and offers 1 year membership",
+     "Gift cards, once purchased, cannot be cancelled or refunded"
+    ],
+    "steps": [
+     "Once you buy this e-card, you will get an email with 16 digit card number & 6 digit pin",
+     "The e-card has to be redeemed on HopInTown website or mobile site to become a member & avail of membership benefits for the entire membership duration",
+     "Login to www.hopintown.com/redeem",
+     "Enter 16 digit Card Number and 6 digit PIN, click on “Check Validity”",
+     "Enter Member Details like Name, Mobile Number and Email ID etc, click on “Redeem”",
+     "On successful redemption, the HopInTown membership helpdesk team will connect with you and get you started with the membership",
+     "The membership start dates are generally 1st / 11th / 21st of any month. You will be assigned the membership start date closest to redemption date",
+     "In case you have bought a Pack of 2, 3 or 5 memberships, you can share the details with the membership helpdesk team, so that the same can be gifted to the concerned persons(s) as per your requirement",
+     "For any queries, email to members@hopintown.com or whatsapp message on exclusive member concierge +91-7506602080"
+    ],
+    "ways": {
+     "online": [
+      "Once you buy this e-card, you will get an email with 16 digit card number & 6 digit pin",
+      "The e-card has to be redeemed on HopInTown website or mobile site to become a member & avail of membership benefits for the entire membership duration",
+      "Login to www.hopintown.com/redeem",
+      "Enter 16 digit Card Number and 6 digit PIN, click on “Check Validity”",
+      "Enter Member Details like Name, Mobile Number and Email ID etc, click on “Redeem”",
+      "On successful redemption, the HopInTown membership helpdesk team will connect with you and get you started with the membership",
+      "The membership start dates are generally 1st / 11th / 21st of any month. You will be assigned the membership start date closest to redemption date",
+      "In case you have bought a Pack of 2, 3 or 5 memberships, you can share the details with the membership helpdesk team, so that the same can be gifted to the concerned persons(s) as per your requirement",
+      "For any queries, email to members@hopintown.com or whatsapp message on exclusive member concierge +91-7506602080"
      ]
     }
    }
@@ -12103,6 +12601,234 @@
    }
   }
  },
+ "indriya": {
+  "checked": "2027-01-02",
+  "brand": {
+   "brand_id": "01KV2H847EXH3F5K36QYTJK7D3",
+   "brand_name": "INDRIYA",
+   "logo": "https://cdn.myhubble.money/voucher-products/indriya/square-logo/active.webp",
+   "discount_pct": 1.75,
+   "works": [
+    "OFFLINE"
+   ],
+   "in_store": true,
+   "min_amount": 1000,
+   "max_amount": 199000,
+   "cards": [],
+   "typed": true,
+   "max_cards": null,
+   "card": {
+    "facts": [
+     {
+      "icon": "store",
+      "title": "In store",
+      "sub": "show the code",
+      "tone": "info"
+     },
+     {
+      "icon": "stack",
+      "title": "Many",
+      "sub": "per bill",
+      "tone": "yes",
+      "quote": "Multiple Gift cards can be clubbed in a single order.",
+      "source": "Hubble"
+     },
+     {
+      "icon": "repeat",
+      "title": "One use",
+      "sub": "spend it all",
+      "tone": "no",
+      "quote": "This Gift card is allowed for one-time redemption only. Any unused balance on the Gift card will not be refunded or credited."
+     },
+     {
+      "icon": "tag",
+      "title": "No offers",
+      "sub": "on top",
+      "tone": "no",
+      "quote": "This e-Gift Card cannot be clubbed with Special Priced items."
+     },
+     {
+      "icon": "undo",
+      "title": "No refund",
+      "sub": "once bought",
+      "tone": "no",
+      "quote": "No returns and no refunds on Gift cards, E-Gift cards and E-Gift vouchers."
+     }
+    ],
+    "cant": [],
+    "terms": [
+     "Comes with the validity of 200 days from the issuance of the Gift card and can be redeemed at at the participating Indriya showrooms",
+     "For list of stores visit – https://www.indriya.com/jewellery-stores",
+     "This Gift card is allowed for one-time redemption only. Any unused balance on the Gift card will not be refunded or credited.",
+     "Multiple Gift cards can be clubbed in a single order.",
+     "This e-Gift Card cannot be clubbed with Special Priced items.",
+     "These Gift card terms are subject to change at any time, without any prior notice. However, any such change shall be effective prospective and shall not adversely affect the Gift card issued prior to such change.",
+     "No returns and no refunds on Gift cards, E-Gift cards and E-Gift vouchers."
+    ],
+    "steps": [
+     "Walk in-to INDRIYA - Aditya Birla Jewellery Store. To locate the nearest outlet please visit https://www.indriya.com/jewellery-stores",
+     "Select the products which you wish to purchase.",
+     "At the Billing Counter, inform the cashier about the choice of making payment using Gift Cards",
+     "Cashier selects Gift Card as payment mode, convey the card number and card pin to the cashier and he will complete the billing process."
+    ],
+    "ways": {
+     "store": [
+      "Walk in-to INDRIYA - Aditya Birla Jewellery Store. To locate the nearest outlet please visit https://www.indriya.com/jewellery-stores",
+      "Select the products which you wish to purchase.",
+      "At the Billing Counter, inform the cashier about the choice of making payment using Gift Cards",
+      "Cashier selects Gift Card as payment mode, convey the card number and card pin to the cashier and he will complete the billing process."
+     ]
+    }
+   }
+  }
+ },
+ "indriya-gold-jewellery": {
+  "checked": "2027-01-02",
+  "brand": {
+   "brand_id": "01M19NEEXTNDP1GW4AX67AB0XM",
+   "brand_name": "INDRIYA - Gold Jewellery",
+   "logo": "https://cdn.myhubble.money/voucher-products/indriya_gold/square-logo/active.webp",
+   "discount_pct": 3.25,
+   "works": [
+    "OFFLINE"
+   ],
+   "in_store": true,
+   "min_amount": 1000,
+   "max_amount": 199000,
+   "cards": [],
+   "typed": true,
+   "max_cards": null,
+   "card": {
+    "facts": [
+     {
+      "icon": "store",
+      "title": "In store",
+      "sub": "show the code",
+      "tone": "info"
+     },
+     {
+      "icon": "stack",
+      "title": "Many",
+      "sub": "per bill",
+      "tone": "yes",
+      "quote": "Multiple Gift cards can be clubbed in a single order.",
+      "source": "Hubble"
+     },
+     {
+      "icon": "repeat",
+      "title": "One use",
+      "sub": "spend it all",
+      "tone": "no",
+      "quote": "This E-GV is allowed for one-time redemption only. Any unused balance on the e-GV will not be refunded or credited."
+     },
+     {
+      "icon": "undo",
+      "title": "No refund",
+      "sub": "once bought",
+      "tone": "no",
+      "quote": "No refunds and no returns on Gift cards, E-Gift cards and E-Gift vouchers."
+     }
+    ],
+    "cant": [],
+    "terms": [
+     "Comes with the validity of 200 days from the issuance of the Gift card and can be redeemed at at the participating Indriya showrooms",
+     "For the list of stores, visit – Indriya - Aditya Birla Jewellery - Best Store for Gold and Diamond Jewellery Designs.",
+     "This e-Gift card is valid on all jewellery products except coins.",
+     "This E-GV is allowed for one-time redemption only. Any unused balance on the e-GV will not be refunded or credited.",
+     "Multiple Gift cards can be clubbed in a single order.",
+     "No refunds and no returns on Gift cards, E-Gift cards and E-Gift vouchers."
+    ],
+    "steps": [
+     "Walk in-to INDRIYA - Aditya Birla Jewellery Store. To locate the nearest outlet please visit https://www.indriya.com/jewellery-stores",
+     "Select the products which you wish to purchase.",
+     "At the Billing Counter, inform the cashier about the choice of making payment using Gift Cards",
+     "Cashier selects Gift Card as payment mode, convey the card number and card pin to the cashier and he will complete the billing process."
+    ],
+    "ways": {
+     "store": [
+      "Walk in-to INDRIYA - Aditya Birla Jewellery Store. To locate the nearest outlet please visit https://www.indriya.com/jewellery-stores",
+      "Select the products which you wish to purchase.",
+      "At the Billing Counter, inform the cashier about the choice of making payment using Gift Cards",
+      "Cashier selects Gift Card as payment mode, convey the card number and card pin to the cashier and he will complete the billing process."
+     ]
+    }
+   }
+  }
+ },
+ "indriya-studded-jewellery": {
+  "checked": "2027-01-02",
+  "brand": {
+   "brand_id": "01M19Q2SSXXGPFCKE3GPKC85HV",
+   "brand_name": "INDRIYA - Studded Jewellery",
+   "logo": "https://cdn.myhubble.money/voucher-products/indriya_studded/square-logo/active.webp",
+   "discount_pct": 4.25,
+   "works": [
+    "OFFLINE"
+   ],
+   "in_store": true,
+   "min_amount": 1000,
+   "max_amount": 199000,
+   "cards": [],
+   "typed": true,
+   "max_cards": null,
+   "card": {
+    "facts": [
+     {
+      "icon": "store",
+      "title": "In store",
+      "sub": "show the code",
+      "tone": "info"
+     },
+     {
+      "icon": "stack",
+      "title": "Many",
+      "sub": "per bill",
+      "tone": "yes",
+      "quote": "Multiple GVs can be clubbed in a single order.",
+      "source": "Hubble"
+     },
+     {
+      "icon": "repeat",
+      "title": "One use",
+      "sub": "spend it all",
+      "tone": "no",
+      "quote": "This e-GV is allowed for one-time redemption only. Any unused balance on the e-GV will not be refunded or credited."
+     },
+     {
+      "icon": "undo",
+      "title": "No refund",
+      "sub": "once bought",
+      "tone": "no",
+      "quote": "No refunds and no returns on Gift cards, E-Gift cards and E-Gift vouchers."
+     }
+    ],
+    "cant": [],
+    "terms": [
+     "Comes with a validity of 200 days from the date of issuance and will be accepted at participating Indriya showrooms in India. For list of stores visit – https://www.indriya.com/",
+     "This E-Gift card is valid on Studded, Diamond, Polki, Platinum & Solitaire jewellery.",
+     "This GV is not valid on purchase of Coins & Plain Gold jewellery.",
+     "This e-GV is allowed for one-time redemption only. Any unused balance on the e-GV will not be refunded or credited.",
+     "Multiple GVs can be clubbed in a single order.",
+     "This e-GV is only entitlement to credit to the extent of the load value of the Gift card and is non- cashable.",
+     "No refunds and no returns on Gift cards, E-Gift cards and E-Gift vouchers."
+    ],
+    "steps": [
+     "Walk in-to INDRIYA - Aditya Birla Jewellery Store. To locate the nearest outlet please visit https://www.indriya.com/jewellery-stores",
+     "Select the products which you wish to purchase.",
+     "At the Billing Counter, inform the cashier about the choice of making payment using Gift Cards",
+     "Cashier selects Gift Card as payment mode, convey the card number and card pin to the cashier and he will complete the billing process."
+    ],
+    "ways": {
+     "store": [
+      "Walk in-to INDRIYA - Aditya Birla Jewellery Store. To locate the nearest outlet please visit https://www.indriya.com/jewellery-stores",
+      "Select the products which you wish to purchase.",
+      "At the Billing Counter, inform the cashier about the choice of making payment using Gift Cards",
+      "Cashier selects Gift Card as payment mode, convey the card number and card pin to the cashier and he will complete the billing process."
+     ]
+    }
+   }
+  }
+ },
  "inglot": {
   "checked": "2027-01-02",
   "brand": {
@@ -12178,6 +12904,71 @@
       "Use the outlet locator (find the link in Terms and conditions on previous screen) to locate the nearest outlet that accepts this brand card",
       "Select your choice of product",
       "Share your brand card no. with the cashier at the time of billing & pay the remaining amount by any other payment mode"
+     ]
+    }
+   }
+  }
+ },
+ "instafab-plus": {
+  "checked": "2027-01-02",
+  "brand": {
+   "brand_id": "01KG4VH32A2Y98Q79HQR9EKE9N",
+   "brand_name": "Instafab Plus",
+   "logo": "https://cdn.myhubble.money/voucher-products/instafab_plus/square-logo/active.webp",
+   "discount_pct": 8.0,
+   "works": [
+    "ONLINE"
+   ],
+   "in_store": false,
+   "min_amount": 500,
+   "max_amount": 20000,
+   "cards": [
+    500,
+    1000,
+    2000
+   ],
+   "typed": false,
+   "max_cards": null,
+   "card": {
+    "facts": [
+     {
+      "icon": "globe",
+      "title": "Online",
+      "sub": "shopping",
+      "tone": "info"
+     },
+     {
+      "icon": "stack",
+      "title": "Many",
+      "sub": "per order",
+      "tone": "yes",
+      "quote": "Multiple GV/GCs can be combined and added to the e-Pay balance.",
+      "source": "Gyftr"
+     },
+     {
+      "icon": "cal",
+      "title": "6 months",
+      "sub": "validity",
+      "tone": "info",
+      "quote": "Comes with 6 months validity and will be accepted only on www.instafabplus.com"
+     }
+    ],
+    "cant": [],
+    "terms": [
+     "Comes with 6 months validity and will be accepted only on www.instafabplus.com",
+     "The Gift card can be converted into e-Pay at the holder's convenience.",
+     "The e-Pay balance must be linked to the registered mobile number"
+    ],
+    "steps": [
+     "Visit the website www.instafabplus.com",
+     "Add products to your cart.",
+     "Select the ePay option to pay using gift cards."
+    ],
+    "ways": {
+     "online": [
+      "Visit the website www.instafabplus.com",
+      "Add products to your cart.",
+      "Select the ePay option to pay using gift cards."
      ]
     }
    }
